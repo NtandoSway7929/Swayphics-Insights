@@ -256,7 +256,7 @@
     }
     var existing = state.reviews.find(function (review) { return review.author_id === state.user.id; });
     var form = el("form", "community-review-form");
-    form.appendChild(el("p", "community-muted", existing ? "Update your review" : "How useful was this article?"));
+    form.appendChild(el("p", "community-muted", existing ? "Update your review" : "How useful did you find this article?"));
     var rating = el("input", "community-rating-value");
     rating.type = "hidden";
     rating.name = "rating";
@@ -363,7 +363,7 @@
     if (!reviewList) return;
     reviewList.replaceChildren();
     if (!state.reviews.length) {
-      reviewList.appendChild(el("p", "community-empty", "No reviews yet. Be the first to share what you thought."));
+      reviewList.appendChild(el("p", "community-empty", "No reader feedback yet. You can be the first to share your perspective."));
       return;
     }
     state.reviews.forEach(function (review) {
@@ -485,7 +485,7 @@
       roots.sort(function (a, b) { return new Date(b.created_at) - new Date(a.created_at); });
     }
     if (!roots.length) {
-      commentList.appendChild(el("p", "community-empty", "No comments yet. Start a constructive conversation."));
+      commentList.appendChild(el("p", "community-empty", "The discussion is open. Share a considered perspective or question."));
       return;
     }
     roots.forEach(function (comment) {
