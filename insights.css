@@ -280,9 +280,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
    or adding another overlay. The source image already contains its white duotone
    and logo-gradient quotation. */
 .insights-hero-banner{
- width:100%;
- max-width:1671px;
- margin:0 auto;
+ width:100vw;
+ max-width:none;
+ margin:0 0 0 calc(50% - 50vw);
  overflow:hidden;
  background:#f8f9fc;
  line-height:0;
