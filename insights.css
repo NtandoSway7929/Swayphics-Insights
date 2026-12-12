@@ -289,6 +289,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
  background:#f8f9fc;
  line-height:0;
 }
+.insights-hero-banner::before{
+ content:"";
+ position:absolute;
+ z-index:1;
+ top:0;
+ right:0;
+ left:0;
+ height:clamp(90px,13vw,190px);
+ background:linear-gradient(
+  180deg,
+  #fff 0%,
+  rgba(255,255,255,.82) 24%,
+  rgba(255,255,255,.38) 62%,
+  rgba(255,255,255,0) 100%
+ );
+ pointer-events:none;
+}
 .insights-hero-banner::after{
  content:"";
  position:absolute;
