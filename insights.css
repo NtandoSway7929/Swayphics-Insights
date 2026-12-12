@@ -330,3 +330,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
  height:auto;
  object-fit:contain;
 }
+
+
+/* Standalone practical resources on the publication homepage. */
+.practical-resources{width:min(1160px,calc(100% - 56px));margin:0 auto;padding:0 0 82px}
+.practical-resources .section-heading{margin-bottom:17px}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;border-top:1px solid var(--insights-line)}
+.resource-card{min-width:0;padding:21px 0 23px;border-bottom:1px solid var(--insights-line)}
+.resource-type{margin:0 0 7px;color:#6f43c7;font-size:.72rem;font-weight:700}
+.resource-card h3{margin:0 0 8px;color:#20232c;font-family:var(--insights-reading);font-size:1.34rem;font-weight:500;line-height:1.25}
+.resource-card h3 a:hover{color:#6841bd;text-decoration:underline;text-underline-offset:4px}
+.resource-card>p:not(.resource-type){margin:0;color:var(--insights-muted);font-size:.83rem;line-height:1.7}
+.resource-card .resource-action{display:inline-block;margin-top:12px;color:#343944;font-size:.78rem;font-weight:700;text-decoration:underline;text-decoration-color:var(--insights-violet);text-underline-offset:4px}
+.resource-card .resource-action:hover{color:#6841bd}
+@media(max-width:680px){
+ .practical-resources{width:calc(100% - 40px);padding-bottom:58px}
+ .resource-grid{grid-template-columns:minmax(0,1fr)}
+ .resource-card{padding:18px 0 20px}
+ .resource-card h3{font-size:1.22rem}
+}
