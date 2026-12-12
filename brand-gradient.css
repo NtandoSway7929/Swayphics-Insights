@@ -1,0 +1,158 @@
+/* Swayphics Insights — shared logo-gradient system
+   Source colours: #8c52ff → #5ce1e6 at 90deg.
+   This file is imported before page styles; !important keeps the brand treatment
+   consistent across the publication, community and Executive Toolkit pages. */
+:root {
+  --insights-violet: #8c52ff;
+  --insights-cyan: #5ce1e6;
+  --insights-gradient: linear-gradient(90deg, #8c52ff 0%, #5ce1e6 100%);
+  --insights-gradient-soft: linear-gradient(90deg, rgba(140,82,255,.09), rgba(92,225,230,.14));
+}
+
+/* Primary actions use the full logo gradient. Dark text preserves contrast
+   across both the violet and cyan ends of the gradient. */
+body.insights-site button:not(.menu-toggle):not(.community-social-button):not(.community-outline-button):not(.presence-secondary-button):not(.community-text-button):not(.community-action-button):not(.community-star-button):not(.footer-links button):not(.article-tools button) {
+  border: 1px solid transparent !important;
+  background: var(--insights-gradient) !important;
+  color: #000 !important;
+  box-shadow: 0 5px 14px rgba(140,82,255,.12) !important;
+  transition: filter .18s ease, box-shadow .18s ease, transform .18s ease !important;
+}
+body.insights-site button:not(.menu-toggle):not(.community-social-button):not(.community-outline-button):not(.presence-secondary-button):not(.community-text-button):not(.community-action-button):not(.community-star-button):not(.footer-links button):not(.article-tools button):hover {
+  filter: saturate(1.08) brightness(.97) !important;
+  box-shadow: 0 7px 18px rgba(140,82,255,.19) !important;
+}
+body.insights-site button:not(.menu-toggle):not(.community-social-button):not(.community-outline-button):not(.presence-secondary-button):not(.community-text-button):not(.community-action-button):not(.community-star-button):not(.footer-links button):not(.article-tools button):focus-visible {
+  outline: 2px solid var(--insights-violet) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px rgba(92,225,230,.24) !important;
+}
+
+/* Secondary and social sign-in actions retain their light treatment with a
+   gradient border rather than introducing a competing brand colour. */
+body.insights-site .community-outline-button,
+body.insights-site .presence-secondary-button,
+body.insights-site .insights-cookie-actions button:first-child,
+body.insights-site .community-social-button {
+  border: 1px solid transparent !important;
+  background: linear-gradient(#fff,#fff) padding-box, var(--insights-gradient) border-box !important;
+  color: #242630 !important;
+}
+body.insights-site .community-outline-button:hover,
+body.insights-site .presence-secondary-button:hover,
+body.insights-site .insights-cookie-actions button:first-child:hover,
+body.insights-site .community-social-button:hover {
+  background: var(--insights-gradient-soft) padding-box, var(--insights-gradient) border-box !important;
+  color: #242630 !important;
+}
+body.insights-site .community-social-button:focus-visible,
+body.insights-site .community-outline-button:focus-visible,
+body.insights-site .presence-secondary-button:focus-visible {
+  outline: 2px solid var(--insights-violet) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px rgba(92,225,230,.22) !important;
+}
+
+/* Editorial links, navigation states and lightweight action controls. */
+body.insights-site .primary-navigation a:hover,
+body.insights-site .primary-navigation a[aria-current="page"],
+body.insights-site .topic-nav a:hover,
+body.insights-site .featured-copy h3 a:hover,
+body.insights-site .story-copy h3 a:hover,
+body.insights-site .read-link:hover,
+body.insights-site .footer-links a:hover,
+body.insights-site .article-content a:hover,
+body.insights-site .article-sources a:hover,
+body.insights-site .insights-tool-promo a:hover,
+body.insights-site .article-video-resource a:hover,
+body.insights-site .presence-result li a:hover,
+body.insights-site .division-link:hover,
+body.insights-site .division-footer-nav a:hover,
+body.insights-site .related-item a:hover {
+  background-image: var(--insights-gradient) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  text-decoration-color: var(--insights-violet) !important;
+}
+body.insights-site .article-content a,
+body.insights-site .article-sources a,
+body.insights-site .insights-tool-promo a,
+body.insights-site .presence-support a,
+body.insights-site .article-video-resource a,
+body.insights-site .presence-result li a,
+body.insights-site .division-link,
+body.insights-site .division-footer-nav a,
+body.insights-site .article-tools button,
+body.insights-site .community-text-button {
+  color: var(--insights-violet) !important;
+  text-decoration-color: var(--insights-cyan) !important;
+}
+body.insights-site .article-tools button:hover,
+body.insights-site .footer-links button:hover,
+body.insights-site .community-text-button:hover,
+body.insights-site .community-action-button.is-active {
+  background-image: var(--insights-gradient) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+body.insights-site .community-star-button.is-filled {
+  color: var(--insights-violet) !important;
+}
+body.insights-site .story-category,
+body.insights-site .article-category,
+body.insights-site .editorial-note-label,
+body.insights-site .presence-result-label,
+body.insights-site .toolkit-resource-type {
+  background-image: var(--insights-gradient) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* Form focus, check states and result accents use the same palette. */
+body.insights-site a:focus-visible,
+body.insights-site input:focus-visible,
+body.insights-site select:focus-visible,
+body.insights-site textarea:focus-visible {
+  outline: 2px solid var(--insights-violet) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px rgba(92,225,230,.2) !important;
+}
+body.insights-site .insights-community input:focus,
+body.insights-site .insights-community select:focus,
+body.insights-site .insights-community textarea:focus,
+body.insights-site .article-search input:focus-visible {
+  outline: 2px solid var(--insights-violet) !important;
+  box-shadow: 0 0 0 4px rgba(92,225,230,.2) !important;
+}
+body.insights-site .presence-options input,
+body.insights-site .cashflow-checklist input,
+body.insights-site .enquiry-checklist input,
+body.insights-site .pricing-checklist input,
+body.insights-site .toolkit-check-section input {
+  accent-color: var(--insights-violet) !important;
+}
+body.insights-site .presence-result {
+  border-top: 2px solid transparent !important;
+  border-image: var(--insights-gradient) 1 !important;
+}
+body.insights-site .pricing-results div {
+  border-bottom: 2px solid transparent !important;
+  border-image: var(--insights-gradient) 1 !important;
+}
+body.insights-site .pricing-results strong,
+body.insights-site .presence-result-label {
+  color: var(--insights-violet) !important;
+}
+body.insights-site .article-content .checklist li::before {
+  border-right-color: var(--insights-violet) !important;
+  border-bottom-color: var(--insights-cyan) !important;
+}
+body.insights-site .toolkit-check-section input:checked {
+  background: var(--insights-violet) !important;
+}
