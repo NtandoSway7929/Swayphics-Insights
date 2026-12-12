@@ -1,3 +1,4 @@
+@import url("/brand-gradient.css?v=20261213-1");
 :root{
  --insights-violet:#8c52ff;--insights-cyan:#5ce1e6;
  --insights-gradient:linear-gradient(90deg,#8c52ff 0%,#5ce1e6 100%);
