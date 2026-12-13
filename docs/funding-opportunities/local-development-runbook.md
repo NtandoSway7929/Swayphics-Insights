@@ -235,3 +235,21 @@ A separate hardening branch, `fix/portal-token-revocation-hardening`, now adds a
 The client portal SQL RPCs also have inconsistent token-length validation. The admin issuer creates 64-character tokens using 32 cryptographically random bytes, stores only SHA-256 hashes, and sets a 90-day expiry. The token table is RLS-protected by an administrator-only policy. Anonymous users do not have row SELECT/DML grants, although ancillary privileges including TRUNCATE remain on the anon ACL and require separate least-privilege review.
 
 No RPC, Edge Function, database object or production data was modified. The next remediation should be a focused backend code review and test run for the defence-in-depth change. Do not deploy it as part of the Funding & Business Opportunities database migration.
+
+
+## Backup and restore gate (13 December 2026)
+
+The Supabase organization and project are on the Free plan. Current Supabase documentation says automatic daily database backups are available on Pro, Team and Enterprise plans. Free-tier projects should regularly export data using the Supabase CLI `db dump` command and keep off-site backups. Source: [Supabase Database Backups](https://supabase.com/docs/guides/platform/backups).
+
+The supplied 13 December schema-only export is a schema inspection artifact, not a data-bearing backup. It cannot restore production rows. No full logical database backup, encrypted off-site copy or restore drill has been confirmed.
+
+Supabase's database backup documentation also notes that actual Storage API objects are not included in database backups. The six current buckets (`portfolio`, `swayphics-client-files`, `swayphics-email-attachments`, `swayphics-payment-proofs`, `swayphics-budget-receipts`, `swayphics-payment-receipts`) require a separate object backup and recovery test.
+
+**Production migration gate remains blocked** until the owner has:
+1. A full data-bearing logical database backup, kept private and encrypted.
+2. A second encrypted off-site copy and defined retention.
+3. Separate Storage object backup, including bucket configuration and object paths.
+4. An isolated restore test confirming critical schema, data, Auth dependencies, policies, functions, triggers and Storage objects.
+5. Recorded backup timestamp, tool version, file size, checksum, storage locations, retention and restore results.
+
+Do not attach full production database or Storage backups to GitHub or this conversation. No full backup, Storage export or restore was performed in the current audit.
