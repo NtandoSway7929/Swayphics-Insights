@@ -110,3 +110,27 @@ Share only the tool names and version output. Do not paste passwords, access tok
 ## Current checkpoint
 
 The Windows runtime versions are now confirmed. The backend repository has been located, but its migration files and the hosted migration history do not match exactly, and the repository has a previously documented clean-install baseline gap. No local CLI installation, schema export, migration, database change or deployment has been performed in this checkpoint.
+
+
+## Follow-up diagnostic: PostgreSQL utilities and npm command shims
+
+The user confirmed on 13 December 2026:
+
+- `pg_dump`, `pg_restore`, `pg_dumpall` and `pg_config` are installed, all PostgreSQL 17.12.
+- `npm.cmd` and `npx.cmd` are available at `C:\Program Files\nodejs\`.
+- Both `npm.cmd --version` and `npx.cmd --version` return 11.19.0.
+- The `npm.ps1` PowerShell execution-policy restriction can be avoided by invoking the `.cmd` shims. Do not change the execution policy.
+
+### Export decision
+
+Use the installed PostgreSQL 17.12 `pg_dump.exe` directly for an initial schema-only export. The hosted database is PostgreSQL 17, so the local client major version matches.
+
+The export command must use `--schema-only` and must not include `--data-only`. Do not suppress ACLs or ownership metadata: preserve GRANT/REVOKE statements, function ownership and object definitions for review. Do not run `pg_dumpall` or export cluster-wide roles at this stage.
+
+Use the direct database connection for PostgreSQL native tools where the local network supports IPv6. If the network cannot reach the direct endpoint, use the dashboard-provided **Session pooler** details (port 5432), not transaction mode (port 6543). Copy the exact host, port and username shown by the Supabase Dashboard Connect panel; do not compose a pooler hostname or username manually. Enter the database password only at the hidden `pg_dump --password` prompt, never in the command or chat.
+
+A full schema-only dump is intended to include the application's objects and relevant customisations on managed schemas such as Auth and Storage, without exporting table rows. The file must remain local until it is checked for accidental secrets or embedded credentials. It must not be committed to GitHub. If supplied for review, attach the schema-only file directly in the conversation after verifying that it is the intended file.
+
+### No installation performed
+
+No new software, npm packages, Supabase CLI, Docker runtime, roles or database objects have been installed or created by this diagnostic.
