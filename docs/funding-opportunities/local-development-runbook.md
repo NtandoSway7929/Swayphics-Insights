@@ -269,3 +269,79 @@ The backend draft PR [SWA #453](https://github.com/NtandoSway7929/SWA/pull/453) 
 The disposable database workflow used an isolated local Supabase stack on a GitHub-hosted runner. It applied its selected test migrations, passed database preflight and invariants, payment/refund transaction scenarios, and 20 repeated two-worker webhook lease races. The isolated stack was stopped successfully. No hosted project was targeted.
 
 PR #453 remains open and in draft, and no code has been merged or deployed. The earlier "revocation bypass" statement was corrected: current `SWA/main` already filters portal-token queries by `active = true`. The PR adds an additional returned-row state check only.
+
+
+### Windows PowerShell: create a private full logical database archive
+
+The following is a proposed command for the owner to run locally. It has not been executed as part of this audit. It uses the Session Pooler credentials already tested in this conversation, prompts for the password without displaying it, and creates a custom-format archive containing database schema and table data.
+
+```powershell
+$pgBin = Split-Path (Get-Command psql.exe -ErrorAction Stop).Source
+$pgDump = Join-Path $pgBin "pg_dump.exe"
+$pgRestore = Join-Path $pgBin "pg_restore.exe"
+
+if (!(Test-Path $pgDump)) { throw "pg_dump.exe was not found." }
+if (!(Test-Path $pgRestore)) { throw "pg_restore.exe was not found." }
+
+$dbHost = "aws-1-eu-west-1.pooler.supabase.com"
+$dbPort = 5432
+$dbUser = "postgres.sqifhribgsqfaxgtobsa"
+
+$outDir = Join-Path $env:LOCALAPPDATA "Swayphics\Backups"
+New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+
+$stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+$outFile = Join-Path $outDir "swayphics-full-db-$stamp.dump"
+
+$env:PGSSLMODE = "require"
+$env:PGCONNECT_TIMEOUT = "30"
+$dumpExitCode = 1
+
+try {
+    & $pgDump `
+        --host="$dbHost" `
+        --port="$dbPort" `
+        --username="$dbUser" `
+        --dbname="postgres" `
+        --format=custom `
+        --compress=6 `
+        --file="$outFile" `
+        --password
+
+    $dumpExitCode = $LASTEXITCODE
+}
+finally {
+    Remove-Item Env:PGSSLMODE -ErrorAction SilentlyContinue
+    Remove-Item Env:PGCONNECT_TIMEOUT -ErrorAction SilentlyContinue
+}
+
+if ($dumpExitCode -ne 0) {
+    if (Test-Path $outFile) { Remove-Item $outFile -Force }
+    throw "Full database export failed. No database changes were made."
+}
+
+if (!(Test-Path $outFile) -or (Get-Item $outFile).Length -eq 0) {
+    throw "The database archive is missing or empty."
+}
+
+& $pgRestore --list $outFile | Out-Null
+$archiveListExitCode = $LASTEXITCODE
+if ($archiveListExitCode -ne 0) {
+    throw "pg_restore could not read the archive catalogue. Do not treat this file as a valid backup."
+}
+
+$info = Get-Item $outFile
+$hash = Get-FileHash $outFile -Algorithm SHA256
+
+[pscustomobject]@{
+    FullName = $info.FullName
+    SizeMB = [math]::Round($info.Length / 1MB, 2)
+    LastWriteTime = $info.LastWriteTime
+    SHA256 = $hash.Hash
+    ArchiveCatalogueReadable = $true
+}
+```
+
+**Important:** this produces a data-bearing database archive, not a Storage file backup. It can contain Auth user records, client contacts, financial records, portal metadata and other confidential data. Keep it private, encrypted at rest, and outside all Git repositories. Do not attach or send the archive in chat. After creation, place a second encrypted copy in an approved off-site location.
+
+`pg_restore --list` only confirms that the archive catalogue can be read. It does not prove that the full archive can be restored. A separate isolated restore drill is still required before the production migration gate can be cleared.
