@@ -9,12 +9,12 @@
   --insights-gradient-soft: linear-gradient(90deg, rgba(140,82,255,.09), rgba(92,225,230,.14));
 }
 
-/* Primary actions use the full logo gradient. Dark text preserves contrast
-   across both the violet and cyan ends of the gradient. */
+/* Primary actions use the full logo gradient with consistent white text. */
 body.insights-site button:not(.menu-toggle):not(.community-social-button):not(.community-outline-button):not(.presence-secondary-button):not(.insights-cookie-actions button:first-child):not(.community-text-button):not(.community-action-button):not(.community-star-button):not(.footer-links button):not(.article-tools button) {
   border: 1px solid transparent !important;
   background: var(--insights-gradient) !important;
-  color: #000 !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
   box-shadow: 0 5px 14px rgba(140,82,255,.12) !important;
   transition: filter .18s ease, box-shadow .18s ease, transform .18s ease !important;
 }
