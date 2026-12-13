@@ -230,7 +230,7 @@ A read-only source review of the hosted schema export and `SWA/main` identified 
 
 **Audit correction:** a fresh direct read of current `SWA/main` shows that the shared `supabase/functions/_shared/yoco.ts::resolvePortalToken` already filters `active = true` in the database query. The previous claim that the helper omitted the active-state filter was incorrect and came from stale search content. No revoked-token bypass was confirmed.
 
-A separate hardening branch, `fix/portal-token-revocation-hardening`, now adds a defensive `data.active === true` check after the query and expands the Deno regression test to cover the returned-row state, active filter, maximum token length, expiry and inactive tokens. CI verification is pending. No Edge Function has been deployed.
+A separate hardening branch, `fix/portal-token-revocation-hardening`, adds a defensive `data.active === true` check after the query and expands the Deno regression test to cover the returned-row state, active filter, maximum token length, expiry and inactive tokens. Draft pull request [#453](https://github.com/NtandoSway7929/SWA/pull/453) passed all six GitHub Actions checks on 13 December 2026. It remains open, draft and unmerged. No Edge Function has been deployed.
 
 The client portal SQL RPCs also have inconsistent token-length validation. The admin issuer creates 64-character tokens using 32 cryptographically random bytes, stores only SHA-256 hashes, and sets a 90-day expiry. The token table is RLS-protected by an administrator-only policy. Anonymous users do not have row SELECT/DML grants, although ancillary privileges including TRUNCATE remain on the anon ACL and require separate least-privilege review.
 
@@ -253,3 +253,19 @@ Supabase's database backup documentation also notes that actual Storage API obje
 5. Recorded backup timestamp, tool version, file size, checksum, storage locations, retention and restore results.
 
 Do not attach full production database or Storage backups to GitHub or this conversation. No full backup, Storage export or restore was performed in the current audit.
+
+
+## Portal-token hardening CI result (13 December 2026)
+
+The backend draft PR [SWA #453](https://github.com/NtandoSway7929/SWA/pull/453) passed all six GitHub Actions checks on head commit `f0111139bb4b6d8f09da072432bb0ad74c27ad67`:
+
+- Deno formatting, type checks and tests.
+- Disposable Supabase migrations and SQL tests.
+- Paystack live integration validation.
+- PostgreSQL grammar check for Yoco SQL.
+- PostgreSQL provider-isolation regression.
+- Full Swayphics repository validation.
+
+The disposable database workflow used an isolated local Supabase stack on a GitHub-hosted runner. It applied its selected test migrations, passed database preflight and invariants, payment/refund transaction scenarios, and 20 repeated two-worker webhook lease races. The isolated stack was stopped successfully. No hosted project was targeted.
+
+PR #453 remains open and in draft, and no code has been merged or deployed. The earlier "revocation bypass" statement was corrected: current `SWA/main` already filters portal-token queries by `active = true`. The PR adds an additional returned-row state check only.
