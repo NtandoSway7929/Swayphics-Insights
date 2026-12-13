@@ -134,3 +134,87 @@ A full schema-only dump is intended to include the application's objects and rel
 ### No installation performed
 
 No new software, npm packages, Supabase CLI, Docker runtime, roles or database objects have been installed or created by this diagnostic.
+
+
+## Production schema-only export inspected (13 December 2026)
+
+The user supplied the schema-only PostgreSQL export from the hosted Swayphics Web project. The file was inspected locally in the conversation runtime and was not added to this repository.
+
+### Export integrity and scope
+
+- Dump source server: PostgreSQL 17.6.
+- Dump client: PostgreSQL 17.12.
+- File size: 1,805,862 bytes; 45,870 text lines.
+- The dump contains schema definitions and ACLs, not table rows. No `COPY` data sections or `INSERT INTO` statements were present.
+- Initial credential-pattern scan found no obvious hard-coded database password, API key, access token or JWT. This is a screening result, not a formal guarantee that every possible secret format is absent.
+- The export includes Supabase-managed schemas and extensions as well as application schemas. It is a diagnostic snapshot, not a clean-room restore or a directly replayable migration baseline.
+- Keep the raw export local/private. Do not commit it to GitHub or include production rows, Auth data or secret values in fixtures.
+
+### Confirmed object inventory
+
+Counts parsed from the full export:
+
+| Object | Count |
+|---|---:|
+| Tables across included schemas | 182 |
+| Tables in `public` | 128 |
+| Functions | 301 |
+| Triggers | 102 |
+| Indexes | 373 |
+| RLS policies | 174 |
+| RLS-enabled tables | 158 |
+
+The 174 policies comprise 164 in `public` and 10 in `storage`. All 128 `public` tables have RLS enabled.
+
+No Funding & Business Opportunities tables or dedicated supplier-network tables exist in the current exported schema. Implementation remains additive; do not repurpose unrelated Swayphics, InnerMe, payment or Insights community tables.
+
+### RLS and private-schema findings
+
+- Fourteen RLS-enabled `public` tables have no policies. They are internal operational/payment/rate-limit tables. The export shows the relevant row-level data privileges concentrated on `service_role`, rather than public or authenticated user DML. Keep this fail-closed posture and do not add client-facing policies to these tables.
+- `innerme_private` contains three tables. Two have RLS enabled but no policies. One, `yoco_test_payment_cleanup_audit`, does not have RLS enabled and has no explicit table grants in the dump. The schema is not granted to `anon`; this is a defence-in-depth hardening item, not evidence of current anonymous table access.
+- `swayphics_private.client_association_authorizations` has RLS enabled but no policies and no direct client-facing table grants in the dump.
+- Total: 17 RLS-enabled tables across the application/private schemas have no policies (14 `public`, two `innerme_private`, one `swayphics_private`). Lack of a policy is not a defect by itself when the object is intended to be service-only or inaccessible to client roles.
+- A separate reviewed migration can enable RLS on `innerme_private.yoco_test_payment_cleanup_audit`, after confirming trigger/service dependencies. Do not bundle that unrelated hardening change into the Funding & Business Opportunities feature migration without a separate test and rollback plan.
+
+### Existing Insights community must be preserved
+
+The production export confirms these existing community tables: `insights_profiles`, `insights_article_reviews`, `insights_comments`, `insights_comment_likes` and `insights_comment_reports`.
+
+Their policies currently provide public reads for profiles, likes and published comments/reviews; authenticated members create and manage their own records; and report review is restricted to Swayphics administrators. Preserve these tables, policies, triggers, constraints and indexes. The new feature must not reuse them. Add regression tests for profile creation, reviews, comments, replies, likes and reports.
+
+### Security-definer RPC review
+
+The export contains 162 SECURITY DEFINER functions across application and managed schemas. This does not mean all are exposed through the API. Seven project-specific public token RPCs have explicit `anon` execution grants, with explicit revocation from `PUBLIC`:
+
+- `get_client_portal`
+- `get_client_onboarding`
+- `get_client_onboarding_assets`
+- `save_client_onboarding`
+- `submit_client_portal_request`
+- `get_swayphics_quote_review`
+- `respond_swayphics_quote_review`
+
+The reviewed token-based functions compare SHA-256 hashes and check active/expiry state. The client portal expiry trigger assigns a 90-day expiry where a new token has no supplied expiry. The client portal request RPC enforces a maximum of five requests per token in a ten-minute window. Quote-review issuance generates 32 random bytes, stores only the SHA-256 hash, expires the link within 14 days and revokes a superseded pending link.
+
+Further review remains necessary before changing these existing RPCs: the client portal functions do not all apply the same explicit minimum/maximum token-length validation, and the portal RPC returns client contact and financial information when a valid bearer token is supplied. Confirm token issuance entropy in the application code and retain negative tests for invalid, expired, revoked and replayed tokens. Do not change the existing functions as part of this feature.
+
+### RLS automation and default ACLs
+
+- The database has a `public.rls_auto_enable()` event-trigger function that attempts to enable RLS on newly created `public` tables. It logs failures rather than aborting the table creation. Therefore, every migration must still explicitly enable RLS and verify the final `relrowsecurity` state.
+- Default ACLs differ according to object owner. For objects created by `postgres`, the public-schema table defaults grant `REFERENCES`, `TRIGGER`, `TRUNCATE` and `MAINTAIN` to `anon`, `authenticated` and `service_role`; these are not ordinary row DML privileges, but should not be mistaken for a minimal ACL.
+- For objects created by `supabase_admin` in `public`, the dump shows default `ALL` grants on future tables, functions and sequences to `anon`, `authenticated` and `service_role`.
+- New migrations must not rely on default ACLs. Confirm the execution/owner role, explicitly revoke unwanted privileges, explicitly grant the minimum required table/function/sequence privileges and verify effective grants after migration. New private records must remain inaccessible through public client APIs.
+- The new business-enquiry flow should continue to use a dedicated server-side Edge Function, not public table grants or a broadly executable SECURITY DEFINER RPC.
+
+### Updated migration decision
+
+The export is now an authoritative snapshot of the hosted schema at the time of export, but it does not reconcile the 131 migration-history entries or repair the repository's missing/extra migration files. The schema snapshot, migration-history list and `SWA` SQL sources must be compared before defining a clean baseline.
+
+Next sequence:
+1. Compare the exported application object definitions with `SWA/main` migration and bootstrap SQL sources.
+2. Reconcile the 131 hosted migration-history entries against the available migration files and document the canonical source of truth.
+3. Prepare additive Funding & Business Opportunities migrations with explicit owner, RLS, grants, indexes, constraints and rollback steps.
+4. Test the new schema and the existing Insights community regression suite in a safe environment.
+5. Do not execute a production migration until backup/restore assurance, security review and the explicit production-change approval gate are complete.
+
+No production database objects or data were changed during this export inspection. No Funding & Business Opportunities migration was applied, and no deployment was made.
