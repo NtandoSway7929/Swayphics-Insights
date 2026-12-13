@@ -47,7 +47,7 @@ A read-only comparison was performed on 13 December 2026:
 | `SWA/main:supabase/migrations` | 105 SQL files |
 | Hosted Supabase migration history | 131 entries |
 
-After normalising leading timestamp prefixes in migration names, 84 names appeared in both sets. 47 hosted migration-history names had no matching SQL file in `SWA/main`, and 21 SQL-file names in `SWA/main` had no matching hosted history entry. A number of shared names also had different version timestamps.
+After normalising numeric timestamp prefixes (including both 12- and 14-digit prefixes), 98 unique migration names appear in both sets, 31 unique names appear only in the hosted ledger, and five unique names appear only in the repository. Among the 98 shared names, 70 have different timestamp versions. A separate exact timestamp comparison found only 29 of the 105 repository file versions in the hosted ledger; **76 repository migration files have timestamp prefixes that the hosted ledger does not contain**.
 
 This is material migration-history drift. The repository migration directory cannot currently be treated as an exact replay of the hosted project's history.
 
@@ -56,47 +56,29 @@ The repository also documents an older clean-install failure: replay stopped at 
 - [SWA migration-baseline forensic review](https://github.com/NtandoSway7929/SWA/blob/main/supabase/yoco-schema-baseline-forensics-stage-1-50.md)
 - [SWA disposable database workflow and blocker](https://github.com/NtandoSway7929/SWA/blob/main/supabase/yoco-disposable-qa-workflow.md)
 
-**Decision:** do not use `supabase db reset`, `db push`, or a clean replay of the current `SWA/main` migration directory as the validation baseline. First obtain a schema-only export from the actual hosted project and reconcile objects, migration versions, policies, grants, functions, triggers and extensions against the repository.
+**Decision:** do not use `supabase db reset`, `db push`, or a clean replay of the current `SWA/main` migration directory as the validation baseline. Supabase CLI compares migration timestamps, not descriptive names; a linked `db push` could therefore treat 76 local files as unapplied and attempt to rerun historical SQL. The production schema export is now available and has been compared against the live ledger and repository. See the [migration reconciliation report in the SWA backend repository](https://github.com/NtandoSway7929/SWA/blob/feat/funding-business-opportunities/docs/funding-opportunities/migration-reconciliation.md).
 
 ## Recommended approach
 
 1. Keep all Funding & Business Opportunities application changes on `feat/funding-business-opportunities`.
 2. Do not install Docker Desktop solely for this project at this stage.
-3. Prefer the existing PostgreSQL 17 tools for a schema-only inspection export, if `pg_dump.exe` is present alongside `psql.exe`. The next diagnostic checks whether it is installed.
-4. Keep the hosted schema export outside the Git repository until it has been inspected and confirmed to contain schema definitions only. Never export production table data, Auth users, secrets or credentials.
-5. Do not run `supabase db pull`, `supabase db push`, `supabase db reset`, or any linked/remote migration command until the full baseline, backup and target are reviewed.
+3. Use the installed PostgreSQL 17.12 tools to inspect the hosted schema; the schema-only export has now been generated and reviewed.
+4. Keep the hosted schema export outside the Git repository. Never export production table data, Auth users, secrets or credentials.
+5. Do not run `supabase db pull`, `supabase db push`, `supabase db reset`, or migration repair against production until the timestamp drift and historical file effects are individually reconciled, backup/restore is confirmed and the exact target is reviewed.
 6. Do not link the local CLI to production yet.
 7. Use the existing PostgreSQL 17 installation for ordinary SQL syntax and PostgreSQL behaviour only where Supabase-specific extensions, Auth, Storage, Edge Functions and RLS runtime behaviour are not required. This is not equivalent to full Supabase testing.
 
-## Next read-only Windows diagnostic
+## Completed Windows diagnostic (13 December 2026)
 
-Run this in PowerShell. It checks for PostgreSQL utilities beside the confirmed `psql.exe`, and checks the Windows command shims for npm. It does not change the machine or connect to a database.
+The following are now confirmed:
 
-```powershell
-$pgBin = Split-Path (Get-Command psql).Source
+- `pg_dump`, `pg_restore`, `pg_dumpall` and `pg_config`: PostgreSQL 17.12.
+- `npm.cmd` and `npx.cmd`: available; both report 11.19.0.
+- Do not change the PowerShell execution policy. Invoke the `.cmd` shims rather than `npm.ps1`.
+- Supabase CLI and Docker are not installed. Do not install Docker Desktop solely for this project on the current low-resource Windows machine.
+- PostgreSQL authentication and Session Pooler connectivity were verified. A schema-only dump was successfully generated and inspected.
 
-foreach ($tool in @("pg_dump", "pg_restore", "pg_dumpall", "pg_config")) {
-    $path = Join-Path $pgBin "$tool.exe"
-    if (Test-Path $path) {
-        & $path --version
-    } else {
-        "$tool.exe not found"
-    }
-}
-
-Get-Command npm.cmd,npx.cmd -ErrorAction SilentlyContinue |
-    Select-Object Name, Source
-
-if (Get-Command npm.cmd -ErrorAction SilentlyContinue) {
-    & (Get-Command npm.cmd).Source --version
-}
-
-if (Get-Command npx.cmd -ErrorAction SilentlyContinue) {
-    & (Get-Command npx.cmd).Source --version
-}
-```
-
-Share only the tool names and version output. Do not paste passwords, access tokens, database connection strings or secret environment variables into chat.
+No passwords, tokens or connection strings are stored in this runbook.
 
 ## Safety rules
 
@@ -208,13 +190,35 @@ Further review remains necessary before changing these existing RPCs: the client
 
 ### Updated migration decision
 
-The export is now an authoritative snapshot of the hosted schema at the time of export, but it does not reconcile the 131 migration-history entries or repair the repository's missing/extra migration files. The schema snapshot, migration-history list and `SWA` SQL sources must be compared before defining a clean baseline.
+The export is an authoritative snapshot of the hosted schema at export time. The live ledger and `SWA/main` migration directory have now been compared. The migration history is not ready for a normal Supabase CLI deployment: 76 local migration file versions are absent from the hosted ledger, and 31 hosted migration names have no matching-name file in the timestamped directory. Some effects exist in standalone SQL assets or in the exported schema; other source/effect pairs remain unverified. Two local provider-usage permission migrations do not match the live table ACL.
+
+The full comparison is recorded in the [SWA migration reconciliation report](https://github.com/NtandoSway7929/SWA/blob/feat/funding-business-opportunities/docs/funding-opportunities/migration-reconciliation.md).
 
 Next sequence:
-1. Compare the exported application object definitions with `SWA/main` migration and bootstrap SQL sources.
-2. Reconcile the 131 hosted migration-history entries against the available migration files and document the canonical source of truth.
-3. Prepare additive Funding & Business Opportunities migrations with explicit owner, RLS, grants, indexes, constraints and rollback steps.
-4. Test the new schema and the existing Insights community regression suite in a safe environment.
-5. Do not execute a production migration until backup/restore assurance, security review and the explicit production-change approval gate are complete.
+1. Keep the historical migration directory and hosted ledger unchanged while the feature is built.
+2. Define a dedicated additive Funding & Business Opportunities migration path in the backend repository. Do not rely on the current `SWA/main` migration directory for a normal `db push`.
+3. Explicitly set RLS and the minimum required grants for every new object; do not rely on owner-dependent default ACLs.
+4. Test additive SQL against PostgreSQL 17 and use separate fixtures for Supabase Auth/RLS behavior. Regression-test the existing Insights community.
+5. Confirm backup/restore assurance, review the exact production SQL, define rollback and obtain explicit production-change approval before any hosted migration.
 
 No production database objects or data were changed during this export inspection. No Funding & Business Opportunities migration was applied, and no deployment was made.
+
+
+## Phase 1.15 reconciliation checkpoint (13 December 2026)
+
+The production schema export and hosted migration ledger have been reconciled against `SWA/main` at the descriptive-name and timestamp levels.
+
+- Hosted ledger: 131 records.
+- Backend timestamped migration files: 105.
+- Only 29 repository file timestamps are present in the hosted ledger.
+- 76 repository file timestamps are absent from the hosted ledger and could be treated as pending by the CLI.
+- 98 unique descriptive names are shared after normalising numeric prefixes; 70 of these names have different timestamp versions.
+- 31 unique names exist only in hosted history; five unique names exist only in the repository.
+- Duplicate names occur in both sources.
+- The repository contains standalone SQL assets for parts of the hosted schema, but these are not a complete ordered replacement for the missing migration files.
+- Two repository-only provider-usage privilege migrations are not reflected in the live schema ACL.
+- Existing Insights community objects and policies are present and must remain unchanged.
+
+**Deployment restriction:** do not run `supabase db push`, `supabase db reset` or a bulk `supabase migration repair` against the hosted project. Supabase documents that CLI migration matching is timestamp-based. A migration-history repair changes tracking records without running SQL and must only be used after each relevant schema/data effect is independently verified.
+
+The backend reconciliation report is maintained in `NtandoSway7929/SWA`, branch `feat/funding-business-opportunities`. No production schema, data or migration-history records were changed during the audit.
