@@ -222,3 +222,14 @@ The production schema export and hosted migration ledger have been reconciled ag
 **Deployment restriction:** do not run `supabase db push`, `supabase db reset` or a bulk `supabase migration repair` against the hosted project. Supabase documents that CLI migration matching is timestamp-based. A migration-history repair changes tracking records without running SQL and must only be used after each relevant schema/data effect is independently verified.
 
 The backend reconciliation report is maintained in `NtandoSway7929/SWA`, branch `feat/funding-business-opportunities`. No production schema, data or migration-history records were changed during the audit.
+
+
+## Anonymous portal-token security audit (13 December 2026)
+
+A read-only source review of the hosted schema export and `SWA/main` identified seven token-based public SECURITY DEFINER RPCs. Their grants, validation logic, portal token issuance, RLS and Edge Function callers are documented in the [backend migration and security reconciliation report](https://github.com/NtandoSway7929/SWA/blob/feat/funding-business-opportunities/docs/funding-opportunities/migration-reconciliation.md#8-anonymous-bearer-token-rpc-and-portal-token-audit).
+
+**High-priority finding:** the shared `supabase/functions/_shared/yoco.ts::resolvePortalToken` helper is used by Yoco and Paystack checkout/status endpoints but does not enforce `active = true`. The sibling bank-transfer and client-document resolvers do. A revoked client portal token may therefore continue to be accepted by the four payment endpoints until expiry. The existing Deno test explicitly expects inactive tokens to be rejected, but the current helper does not perform the active-state filter needed for that assertion. Runtime test execution was not performed in this audit.
+
+The client portal SQL RPCs also have inconsistent token-length validation. The admin issuer creates 64-character tokens using 32 cryptographically random bytes, stores only SHA-256 hashes, and sets a 90-day expiry. The token table is RLS-protected by an administrator-only policy. Anonymous users do not have row SELECT/DML grants, although ancillary privileges including TRUNCATE remain on the anon ACL and require separate least-privilege review.
+
+No RPC, Edge Function, database object or production data was modified. The next remediation should be a focused backend code change on an isolated feature/fix branch, with tests for active, inactive, expired, malformed and revoked tokens across all payment endpoints. Do not deploy it as part of the Funding & Business Opportunities database migration.
