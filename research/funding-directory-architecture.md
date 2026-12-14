@@ -500,3 +500,39 @@ Every public-procurement record must explicitly carry:
 - `attendance_prequalification`: boolean.
 
 The closing date and briefing date are separate fields. A deadline extension does not change briefing attendance eligibility unless the issuer explicitly says so.
+
+
+## 11. Publication pipeline and public-feed boundary
+
+The canonical registry is `research/opportunities/records.json`. It is the internal source of truth; the public website must never read the research fixtures or draft research notes directly.
+
+The generated public feed is `data/funding-opportunities.json`, consumed by the directory interface. Build it with:
+
+```sh
+node research/build-public-funding-feed.cjs
+```
+
+The builder is deliberately fail-closed. A record is eligible for the feed only when all of the following hold:
+- `publication_status` is `PUB-PUBLISHED` and `publicly_publishable` is exactly `true`;
+- verification level is `VER-SECOND-REVIEWED`;
+- the record is not an internal sample fixture;
+- a valid verification timestamp and future next-review date exist;
+- any closing date has not passed;
+- intake is not marked closed;
+- at least one labelled official HTTPS opportunity link and one primary-source HTTPS evidence item exist;
+- public display fields are present.
+
+The builder excludes all non-published records. If a record is marked published but fails any publication gate, the build exits unsuccessfully and lists the blockers. It never silently repairs, promotes, archives or changes a canonical record.
+
+Use `--as-of YYYY-MM-DD` for reproducible checks and `--check` in CI to confirm the committed public feed exactly matches the canonical registry. The CI pipeline also runs the structural validator and publication-pipeline regression tests.
+
+### Review and status handling
+
+- **Deadline passed:** the public-feed build fails until an editor checks the issuer notice and corrects the intake/publication state. Do not assume a deadline extension.
+- **Issuer withdrawal/cancellation:** change the canonical record to `PUB-WITHDRAWN`, set `publicly_publishable: false`, record the issuer evidence and correction note, then rebuild. A published flag that conflicts with a withdrawn status is a CI failure.
+- **Replacement notice:** create a new record with its own ID and slug; link the predecessor with `supersedes_id`. Do not overwrite a materially different procurement or funding call.
+- **Review overdue:** update the evidence and next review date after checking the issuer source. An overdue published record blocks the feed build.
+- **Paused/restricted/unknown:** these are not equivalent to open. Publish only with explicit status wording and a visible material restriction.
+- **No automatic status inference:** dates and status codes are checked, not rewritten. Human review is required before changing a record's status or publication state.
+
+The first canonical registry and public feed are intentionally empty. Internal sample fixtures remain separate and cannot leak into the public directory.
