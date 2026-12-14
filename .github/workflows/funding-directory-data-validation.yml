@@ -1,0 +1,34 @@
+name: Funding directory data validation
+
+on:
+  push:
+    branches:
+      - main
+      - docs/funding-opportunity-source-register
+    paths:
+      - "research/fixtures/**"
+      - "research/funding-directory-taxonomy-v1.json"
+      - "research/validate-funding-opportunities.cjs"
+      - ".github/workflows/funding-directory-data-validation.yml"
+  pull_request:
+    paths:
+      - "research/fixtures/**"
+      - "research/funding-directory-taxonomy-v1.json"
+      - "research/validate-funding-opportunities.cjs"
+      - ".github/workflows/funding-directory-data-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate sample opportunity records
+        run: node research/validate-funding-opportunities.cjs research/fixtures/funding-opportunities-sample-v0.1.json
