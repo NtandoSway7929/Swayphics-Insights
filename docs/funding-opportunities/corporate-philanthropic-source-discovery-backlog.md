@@ -28,7 +28,8 @@ A corporate supplier programme is not automatically a public grant. A supplier d
 | CORP-STDB-001 | Standard Bank Enterprise Development FAQs: https://www.standardbank.co.za/southafrica/business/products-and-services/business-solutions/industry/enterprise-development-solutions-frequently-asked-questions | Bank enterprise and supplier development | Programme eligibility is linked to supplier relationships with Standard Bank or its suppliers; page describes specific turnover and account conditions. | Corporate/bank supplier development; not a general grant listing. | Confirm current programme intake, funding instrument and terms, whether supplier status is a strict prerequisite for each stream, and the current application route. |
 | CORP-ABSA-001 | Absa Procurement Marketplace: https://www.absa.co.za/business/procurement-marketplace/ | Corporate procurement and supplier development | Suppliers can create profiles and view procurement categories; qualifying SMMEs may be considered for supplier development. The page says funding is linked to an awarded offtake agreement or procurement contract. | Separate supplier registration, procurement opportunity and contract-linked finance records. | Confirm current marketplace access, current ESD selection process, finance terms and whether any distinct open programme call exists. Do not label profile registration as funding. |
 | CORP-SASOL-001 | Sasol ESD Supplier Development: https://esd.sasol.com/programme/supplier-development/ | Corporate supplier development | Page describes structured development and mentorship, with participation by nomination and no open application for this programme. Registration on Linkage creates a profile but does not confirm selection. | Nomination-based business support; supplier-readiness pathway. | Confirm current nomination criteria, geographic/sector scope, Linkage role and whether additional Sasol programmes have separate open calls. Do not present this programme as open for direct application. |
-| PHIL-FRF-001 | FirstRand Foundation / FirstRand Empowerment Foundation grants portal: https://www.grantapplication.firstrand.co.za/Foundation/Grants?AspxAutoDetectCookieSupport=1 | Corporate foundation / philanthropic grantmaking | Portal describes separate mandates, including community outcomes and economic participation of Black people and women through education, employment and entrepreneurship. It directs applicants to check mandate fit and open calls. | Grantmaking to public-benefit activity; applicant type and programme-specific eligibility must be confirmed before classification as an SMME opportunity. | Identify the relevant legal foundation for each call, eligible applicant forms, current call status, geography, focus areas, grant conditions and application window. |
+| PHIL-FRF-001 | FirstRand Foundation (FRF), grants portal: https://www.grantapplication.firstrand.co.za/Foundation/Grants | Corporate foundation / philanthropic grantmaking | FirstRand's official foundation page identifies FRF as its corporate foundation, established in 1998. The shared grants portal describes FRF's community-outcomes mandate and says it funds qualifying public-benefit organisations in South Africa, predominantly through partnerships and calls for proposals. | Separate FRF source/programme record; public-benefit funding, not general commercial SMME finance. | Verify each specific FRF call, eligible organisation and activity, terms, dates and application route. Portal is operated by FirstRand Bank Limited as appointed service provider, not the grantmaking foundation. |
+| PHIL-FREF-001 | FirstRand Empowerment Foundation (FREF), via shared grants portal: https://www.grantapplication.firstrand.co.za/Foundation/Grants | Independent B-BBEE-linked foundation / philanthropic grantmaking | FirstRand's official page identifies FREF as a separate foundation established in 2005, with its own endowment and public-benefit mandate. The shared portal describes its focus on economic participation of Black people and women through education, employment and entrepreneurship in selected priority sectors. | Separate FREF source/programme record; public-benefit funding, not general commercial SMME finance. | Verify each specific FREF call, mandate fit, eligible organisation/activity, terms, dates and application route. Do not merge FREF with FRF or treat the portal operator as the funder. |
 | PHIL-CJTF-001 | Community Just Transition Fund: https://www.communityjtfund.org/grant-funding/ | Independent philanthropic/community grantmaker | Page describes annual calls for South African community-rooted organisations working across environmental and socioeconomic justice; grants include accompaniment support. | Community/NPO or eligible organisation grantmaking; not general commercial SMME finance. | Confirm legal fund administrator, latest call dates, eligible organisation forms and geographies, grant amounts/conditions, and official application channel. |
 | CORP-STDB-FLAC-001 | Standard Bank / AfDB FLAC technical-assistance grant FAQ: https://www.standardbank.co.za/southafrica/business/bizconnect/afdb-sme-support-deal--faq | Bank-linked donor-funded technical assistance | FAQ describes technical-assistance support for qualifying women-led SMEs in South Africa, tied to specified bank products and eligibility conditions. | Targeted technical assistance associated with bank finance; do not assume it is an unrestricted cash grant. | Confirm programme availability in 2026/27, exact support delivery, eligible products, application route, selection and any partner funding limits. |
 | PUBLIC-SETA-SERVICES-001 | Services SETA Strategic Projects Funding Window 2026/27: https://www.servicesseta.org.za/strategic-projects-funding-window-2026-27-now-open/ | Public-sector SETA grantmaking (adjacent, not corporate/philanthropic) | Notice describes a funding window for eligible registered non-profit organisations and community organisations. | Separate public-sector NPO project grant stream. | Verify current closing date, full call pack, applicant registration criteria and submission channel before creating a public opportunity record. Do not place this source in the private/philanthropic class. |
@@ -101,7 +102,7 @@ Until these fields are completed, no row should be promoted into the canonical s
 | CORP-STDB-001 | Retain as a bank enterprise/supplier-development lead; not a confirmed general grant source. | Separate each Standard Bank programme stream. Establish the responsible legal entity, whether supplier status is mandatory, the instrument for each stream, current intake and tested application route. |
 | CORP-ABSA-001 | Retain as a procurement/supplier-development and possible contract-linked finance lead. | Treat marketplace registration, procurement events, supplier development and any finance facility as distinct records. Confirm the legal finance provider, whether an awarded contract/offtake is required, the terms and current access route. |
 | CORP-SASOL-001 | Retain as a nomination-based supplier-development lead, not an open application. | Verify the current programme owner, nomination authority and criteria, geographic/sector scope, Linkage's precise role, and whether the described no-open-application position remains current. |
-| PHIL-FRF-001 | Hold for legal-funder disambiguation. | The row groups FirstRand Foundation and FirstRand Empowerment Foundation under one portal. Establish the correct legal grantmaker and mandate for each call; do not merge them into one source record unless the legal and operational relationship is documented. Confirm applicant form, current call and grant conditions. |
+| PHIL-FRF-001 / PHIL-FREF-001 | Split into two distinct foundation source records; legal distinction confirmed. | FRF and FREF are separate foundations with different origins and strategic mandates. The shared portal is operated by FirstRand Bank Limited as their appointed service provider. Keep each call attached to the correct foundation and verify its specific mandate and conditions. |
 | PHIL-CJTF-001 | Retain as a community/philanthropic grantmaking lead; administrator and applicant eligibility unresolved. | Identify the legal fund administrator and grant decision-maker; obtain the current call pack and confirm eligible legal forms, community/geographic scope, grant terms, dates and application channel. |
 | CORP-STDB-FLAC-001 | Retain as a bank-linked technical-assistance lead; instrument wording requires correction or substantiation. | Do not call it a cash grant based only on the FAQ label. Confirm the donor/implementing partners, whether support is cash or in-kind technical assistance, qualifying bank products, current availability and selection route. |
 | PUBLIC-SETA-SERVICES-001 | Reclassify outside this corporate/philanthropic backlog. | Keep it in the public-sector/SETA source queue. Verify the official call pack, applicant eligibility, closing date and submission route there; do not count it as corporate or philanthropic coverage. |
@@ -138,3 +139,61 @@ Before any candidate is admitted:
 Recommended next sequence: resolve FirstRand's legal-funder split; identify the Community Just Transition Fund administrator; then verify the Standard Bank, Absa and Sasol programme streams individually. Review the Standard Bank/AfDB technical-assistance item after its instrument and partner roles are clarified. Process Services SETA in the separate public-sector queue.
 
 **Release decision:** no candidate is promoted by this audit. No current call, intake, funding amount, application deadline or applicant eligibility is confirmed by this documentation review. The seven rows remain discovery leads, with Services SETA explicitly outside this backlog's corporate/philanthropic scope.
+
+
+## 8. Official-source verification update: FirstRand foundations and CJTF
+
+**Checked:** 14 December 2026 (South Africa time)  
+**Method:** official foundation/fund websites and the official grant portal. This is a source-page review, not an independent legal-register search, a submission test, or confirmation that an individual applicant will qualify.
+
+### 8.1 FirstRand: legal and operational separation resolved
+
+FirstRand's official foundations page distinguishes:
+
+- **FirstRand Foundation (FRF):** established in 1998 as the corporate social-investment vehicle for FirstRand Group and its customer-facing businesses.
+- **FirstRand Empowerment Foundation (FREF):** established in 2005 as part of FirstRand Limited's B-BBEE transaction, with a distinct endowment and public-benefit purpose.
+
+The shared grants portal confirms that the foundations have distinct mandates. FRF covers a broad set of community outcomes, including healthcare, disaster relief, GBVF, education, sport and arts, environmental sustainability and social infrastructure. FREF focuses on economic participation of Black people and women through education, employment and entrepreneurship in selected priority sectors.
+
+The portal's eligibility guidance is for qualifying South African public-benefit organisations and other specified qualifying juristic entities. It is not a general route for an ordinary for-profit SMME seeking working capital or unrestricted business finance. The foundations describe funding as predominantly partnership-led, with calls for proposals and co-designed initiatives.
+
+The portal terms identify **FirstRand Bank Limited as website owner, service provider and appointed operator** for the foundations' grant-application website. It must therefore be recorded as platform operator/administrator, not substituted for either foundation as the grantmaker.
+
+**Record decision:** replace the combined PHIL-FRF-001 entry with separate FRF and FREF source records. The legal distinction and broad mandates are supported by official pages. Individual calls, the foundation responsible for each call, and applicant-specific eligibility still require call-level verification. Do not promote either source to a live funding opportunity based on the general grants page alone.
+
+Official sources:
+- FirstRand foundations overview: https://www.firstrand.co.za/foundations/foundations/
+- FirstRand grants portal: https://www.grantapplication.firstrand.co.za/Foundation/Grants
+- Portal eligibility: https://www.grantapplication.firstrand.co.za/Home/WhoCanApply
+- Portal terms of use: https://www.grantapplication.firstrand.co.za/Home/TermsOfUse
+
+### 8.2 Community Just Transition Fund: administrator and current call
+
+The CJTF's official homepage identifies the Fund as a South African non-profit company (NPC registration **2024/711249/08**) and a public benefit organisation (PBO registration **930088308**). Its official grant pages describe the Fund as the grantmaking body, with applications screened by CJTF staff and reviewed by a Grants Committee. The available page evidence does not justify naming a separate external legal fund administrator. The Partnerships and Community Support Manager is identified as the process contact; that role should not be confused with the independent Grants Committee's assessment function.
+
+The official homepage and grants-and-partners page currently advertise the inaugural Call for Proposals as open, with applications closing **15 January 2027**. The grant-funding page states that:
+- applicants must be rooted in and part of the community they serve;
+- work must address environmental and socioeconomic justice in a socially inclusive just transition;
+- the organisation must be based in South Africa;
+- standard grants are R100,000–R500,000 for one year, paid in tranches against agreed milestones;
+- a separate Rapid Response mechanism offers R25,000–R150,000 for urgent community needs.
+
+The grants-and-partners page says proposals may be submitted online or offline by email. It identifies the Partnerships and Community Support Manager as the contact for application-process queries. The call page and full call pack must control any additional legal-form, geographic, thematic, documentation or budget requirements. Do not infer that all commercial businesses qualify merely because they operate in an affected community.
+
+**Record decision:** the CJTF is now a stronger, official-source-supported philanthropic grantmaker candidate, and a current dated call has been identified. Keep the funder/source record separate from the inaugural call/intake record. Before public listing, retain the actual call pack and verify all detailed eligibility conditions, application instructions, deadline timezone and any amendments. This review does not submit an application or guarantee eligibility.
+
+Official sources:
+- CJTF homepage and legal registration details: https://www.communityjtfund.org/
+- Grants and partners / current call: https://www.communityjtfund.org/grants-and-partners/
+- Grant funding / eligibility and grant structure: https://www.communityjtfund.org/grant-funding/
+- Grants Committee: https://www.communityjtfund.org/grants-committee/
+
+### 8.3 Updated disposition
+
+| Record | Current evidence status | Remaining gate |
+|---|---|---|
+| PHIL-FRF-001 | Foundation identity and broad mandate confirmed from official FirstRand sources. | Verify each FRF call, its applicant class, terms and dates. |
+| PHIL-FREF-001 | Separate foundation identity and broad mandate confirmed from official FirstRand sources. | Verify each FREF call, its applicant class, terms and dates. |
+| PHIL-CJTF-001 | Fund identity, NPC/PBO registration, published eligibility framework, grant ranges and an advertised open call confirmed from official CJTF pages. | Retain and inspect the full call pack; confirm all detailed eligibility and submission requirements, deadline timezone and amendments before public listing. |
+
+**No application was submitted.** No applicant eligibility decision was made. The FirstRand records remain programme-source leads rather than confirmed open calls; CJTF has a dated open call advertised by the official fund, but public listing remains subject to the call-pack review and the normal editorial release gate.
