@@ -4,13 +4,13 @@ const assert = require("node:assert/strict");
 const { chromium } = require("playwright");
 
 const baseURL = "http://127.0.0.1:4173";
-const pageURL = \`\${baseURL}/funding-procurement-readiness-check/\`;
+const pageURL = `${baseURL}/funding-procurement-readiness-check/`;
 let passed = 0;
 
 async function check(label, fn) {
   await fn();
   passed += 1;
-  console.log(\`PASS \${passed}: \${label}\`);
+  console.log(`PASS ${passed}: ${label}`);
 }
 
 (async () => {
@@ -30,7 +30,7 @@ async function check(label, fn) {
   page.on("pageerror", error => pageErrors.push(error.message));
   page.on("response", response => {
     if (response.url().startsWith(baseURL) && response.status() >= 400) {
-      localFailures.push(\`\${response.status()} \${response.url()}\`);
+      localFailures.push(`${response.status()} ${response.url()}`);
     }
   });
 
@@ -184,7 +184,7 @@ async function check(label, fn) {
       assert.deepEqual(localFailures, []);
     });
 
-    console.log(\`\nRESULT: \${passed} browser checks passed.\`);
+    console.log(`\nRESULT: ${passed} browser checks passed.`);
   } finally {
     await browser.close();
   }
