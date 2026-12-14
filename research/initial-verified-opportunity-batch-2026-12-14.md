@@ -250,3 +250,112 @@ The second review identified a recurring procurement-data problem: portals may s
 - submission route and link-request cutoffs.
 
 **No bidder eligibility is inferred from a future closing date alone.**
+
+
+---
+
+## 8. Expanded Mpumalanga and national opportunity batch — 14 December 2026
+
+This addendum broadens the inventory beyond DBSA and technology calls. It prioritises issuer-issued tender packs and provincial bid bulletins. Records remain internal research candidates pending a final live check and independent review before publication.
+
+### OPP-2026-1214-05 — CETA 2026/27 Special Discretionary Grant Expression of Interest
+
+| Field | Verified detail |
+|---|---|
+| Issuer | Construction Education and Training Authority (CETA) |
+| Type | Sector funding / Special Discretionary Grant expression of interest |
+| Status at check | Application window open |
+| Application window | 3 December 2026 to 17 January 2027 |
+| Eligible applicant types named in advert | TVET Colleges, CET Colleges, public institutions, trade unions, cooperatives, small businesses operating in the construction sector, and CBOs/NGOs/NPOs/NPCs |
+| Purpose | Skills-development interventions in the construction sector |
+| Listed pathways | Construction-sector cooperative skills; small businesses funded for growth skills; entrepreneurship training and business start-up support; community/non-profit skills development; TVET lecturer industry exposure; TVET/CET college infrastructure; worker-initiated training |
+| Submission | EOI form and required documents to ssp@ceta.co.za, subject “2026/27 Special DG Expression of Interest” |
+| Closing date | 17 January 2027 |
+| Official advert | https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf |
+| Date verified | 14 December 2026 |
+
+**Editorial note:** This is a genuine time-bound sector funding window, but not a general-purpose business grant. Small businesses must operate in the construction sector, and proposals must align with the advert's pathways and the separate evaluation criteria. Funding is discretionary; submission does not guarantee an award. Publish with the applicant-type restrictions visible.
+
+### OPP-2026-1214-06 — Mpumalanga PWRT/2046/26/MP: Carolina office accommodation
+
+| Field | Verified detail |
+|---|---|
+| Issuer | Mpumalanga Department of Public Works, Roads and Transport |
+| Type | Provincial public procurement; office accommodation |
+| Status at check | Open |
+| Scope | Office accommodation for the Department of Agriculture, Rural Development, Land and Environmental Affairs at Carolina, Gert Sibande District, for five years |
+| Compulsory briefing | 12 January 2027 at 10:00, Cost Centre, Carolina, Department of Public Works, Roads & Transport |
+| Bid document fee | R150, non-refundable |
+| Closing date and time | 25 January 2027 at 12:00 |
+| Submission | Any of the eight regional branches specified in the Mpumalanga Provincial SCM Bid Bulletin |
+| Official source | Mpumalanga Provincial SCM Bid Bulletin, Volume 366, dated 9 December 2026: https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf |
+| Date verified | 14 December 2026 |
+
+**Editorial note:** This is a property/office-accommodation opportunity, not a general facilities-services tender. The full pack and property/landlord requirements must be assessed before publication. Compulsory briefing is still in the future at the research date.
+
+### OPP-2026-1214-07 — Nkomazi Local Municipality NKO 61/2026: accredited training provider panel
+
+| Field | Verified detail |
+|---|---|
+| Issuer | Nkomazi Local Municipality |
+| Type | Municipal procurement; request for proposals |
+| Status at check | Open |
+| Scope | Panel of accredited service providers for skills programmes, learnerships and apprenticeships for 36 months |
+| Closing date and time | 19 January 2027 at 12:00 |
+| Briefing | Non-compulsory briefing held 11 December 2026 at 10:00, Malelane Municipal Town Hall (Kobwa Hall) |
+| Applicant capability | Relevant QCTO/SETA accreditation; registered programmes; qualified facilitators, assessors and moderators; institutional delivery capacity and relevant learning resources |
+| Key requirements | Programme alignment with QCTO, SAQA, SETA and applicable quality-assurance requirements; full returnable schedules, CSD/tax and B-BBEE evidence as specified in the pack |
+| Submission | Sealed bid deposited at the municipal bid box, 9 Park Street, Malelane; no email submission |
+| Official tender pack | https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf |
+| Date verified | 14 December 2026 |
+
+**Editorial note:** This is relevant only to accredited training providers with the required programme scope and delivery capacity. The briefing is expressly non-compulsory, so its having passed does not itself exclude new bidders. Do not present this as an opportunity for unaccredited consultants or individual trainers. The tender pack states that the municipal appointment is as-and-when-required and subject to approved programmes and available budget.
+
+### OPP-2026-1214-08 — Nkomazi Special Economic Zone NSEZ/2026/10: CIDB 4CE+ civil engineering vendor database
+
+| Field | Verified detail |
+|---|---|
+| Issuer | Nkomazi Special Economic Zone (NSEZ) |
+| Type | Expression of interest; contractor prequalification and vendor-database registration |
+| Status at check | Open |
+| Scope | Prequalification and registration of civil engineering contractors for works at the Mpumalanga Nkomazi Economic Zone, Komatipoort |
+| Mandatory grading | CIDB 4CE or higher |
+| Closing date | 27 January 2027; bulletin transcription shows 12:00 AM, which must be confirmed against the full tender pack before publication |
+| Submission | Sealed envelope at the address stated in the bid bulletin; confirm exact delivery location and closing-time convention in the complete pack |
+| Documents | Free download via eTender Publication Portal and MEGA website, according to the bulletin |
+| Official source | Mpumalanga Provincial SCM Bid Bulletin, Volume 366, 9 December 2026: https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf |
+| Date verified | 14 December 2026 |
+
+**Editorial note:** This is vendor-database prequalification, not an awarded contract or a guaranteed work pipeline. Restrict the listing to civil-engineering contractors with CIDB 4CE or higher. Confirm the exact closing time and complete submission requirements from the tender pack before public release.
+
+### OPP-2026-1214-09 — Nkomazi Special Economic Zone NSEZ/2026/11: professional services vendor database
+
+A secondary listing reports an EOI for prequalification and registration of professional service providers on a vendor database for planning, design and construction management of bulk electrical and ICT infrastructure at the Mpumalanga Nkomazi Economic Zone, with a reported closing date of 28 January 2027 at 12:00. The original issuer-issued tender pack has not yet been retrieved in this research pass.
+
+**Editorial status: Discovery lead only — do not publish.** Retrieve the full NSEZ/MEGA or eTender pack, verify the bid number, professional registrations, scope, closing time and submission method before creating a listing.
+
+### 8.1 Mpumalanga cancellation and re-advertisement control
+
+The December 2026 Mpumalanga Provincial SCM Bid Bulletin, Volume 366, records the original TREA/027/26/MP office-furniture bid as cancelled, then separately includes a re-advertisement with a 25 January 2027 closing date and a R150 document fee. Do not merge the original cancelled record with the later re-advertisement. The bulletin must be read as a cancellation plus a separately advertised successor record. Verify the successor pack and submission details before publication.
+
+### 8.2 National funding route refresh — SEDFA
+
+SEDFA's current official website now directs new funding applications through OneSEDFA, where businesses create a profile, complete a readiness assessment, view programme matches, apply and track applications. It lists direct lending products and programme routes including TREP, the Youth Fund/Peo Pele, Construction Fund, Imbali for Her, Supplier Development and other support. The site currently states direct lending products range from R50,000 to R15 million depending on programme, TREP up to R1 million, and Youth Challenge Fund up to R2 million for start-ups and R15 million for growth enterprises.
+
+**Editorial treatment:** These are current programme descriptions, not proof that every product has an open, unrestricted intake. For each programme, the directory must link to its own current criteria and application route, label intake only as confirmed by the live OneSEDFA process or issuer, and avoid copying generic lending ceilings onto individual programme listings. Official source: https://www.sedfa.org.za/ and OneSEDFA: https://www.onesedfa.org.za/.
+
+### 8.3 Mpumalanga procurement watchlist — not yet approved as listings
+
+The Provincial SCM Bid Bulletin and National Treasury-sourced tender index surfaced additional Mpumalanga items, including Public Works regional PPE and firefighting-equipment tenders, Gert Sibande stationery supply, forestry water-quality management, herbicide supply, and Eskom plant maintenance. These are not all suitable for a general SMME audience. Each must be screened for compulsory site visits, technical credentials, CIDB or other grading, contract scale, briefing attendance and submission method before promotion.
+
+The National Treasury eTender portal remains the authoritative discovery and document-download route for advertised public tenders: https://www.etenders.gov.za/home/opportunities. The Mpumalanga Provincial Treasury bid bulletin is a primary provincial source: https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf.
+
+### 8.4 Current batch disposition
+
+- **Candidate for public listing after final pack review:** CETA 2026/27 Special Discretionary Grant EOI; PWRT/2046/26/MP; Nkomazi NKO 61/2026.
+- **Candidate with a material time ambiguity to resolve first:** NSEZ/2026/10 (CIDB 4CE+ vendor database), specifically the closing-time transcription and complete submission requirements.
+- **Discovery lead only:** NSEZ/2026/11 professional-services vendor database EOI.
+- **Programme directory refresh:** SEDFA programme pages and OneSEDFA route; individual intake status must be confirmed programme by programme.
+- **Do not publish as active:** Original TREA/027/26/MP cancelled bid; only its successor re-advertisement may be considered after full-pack verification.
+
+No application has been submitted, no issuer has been contacted, and no applicant or supplier information has been collected.
