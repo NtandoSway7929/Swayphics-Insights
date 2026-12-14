@@ -359,3 +359,67 @@ SEDFA's July-September 2026 publication states that applications take place annu
 | Imbali for Her | Has SEDFA announced the next annual application window? | Dated official intake announcement. |
 
 **Publication control:** These reconciliations clarify programme identity and the currently published terms. They do not establish that any of the five programmes is accepting applications today. Keep the opportunity-level intake status qualified until the evidence in the final column is obtained.
+
+
+## 10. Taxonomy and state-axis reconciliation
+
+**Purpose:** This section normalises the register's editorial descriptions against the canonical opportunity-class, instrument and workflow vocabularies. It does not claim a fresh source check. The evidence snapshot and source observations above retain their original 14 December 2026 review date.
+
+### 10.1 Record-by-record classification decisions
+
+The following are proposed internal mappings. Where the source material does not support a defensible single primary class, the record must remain outside public category facets until an editor resolves it. Do not force a convenient class simply to make the record filterable.
+
+| Register record | Primary opportunity class | Instrument mapping | Applicant type / focus | Classification and publication control |
+|---|---|---|---|---|
+| KIPP | other_verified_opportunity provisionally, pending editor sign-off | Record only evidenced alternatives/components: grant_non_repayable only if current terms establish that status; loan; equity; quasi_equity. Do not assign blended_grant_and_loan unless the same transaction combines those components. | registered_small_business, registered_medium_business, innovation_led; market_ready_product and commercialisation only where criteria support them. | “SME commercialisation finance” is not a canonical class. The page describes case-by-case alternatives, not necessarily a blended package. Retain rationale and resolve primary class before publication. |
+| IESFoF manager appointment | other_verified_opportunity | not_applicable for an appointment/manager-selection process; do not label the R600m target or anchor commitments as applicant funding. | fund_manager_or_investment_firm; intermediary_or_implementer only if the call's eligibility definition supports it. | Institutional manager appointment, not an SME funding call. Keep outside general SME funding results. Passed compulsory briefing prerequisite remains an actionability blocker pending written clarification. |
+| Mechanical Expander EOI | research_or_innovation_call | licensing_or_commercial_partnership; add equity or other instruments only if the EOI expressly offers them as transaction terms, not merely as possible respondent capabilities. | large_enterprise, research_institution, university_or_tvet, consortium_or_partnership, or other specified entity only where the notice permits them. | Specialist technology-commercialisation EOI. Do not describe potential partnership structures as confirmed funding or awards. |
+| Living Labs 2026 | grant_call only if the call terms establish a grant award; otherwise business_support pending review of the terms of reference | grant_non_repayable only if the call terms establish it; otherwise not_stated | Applicant types and sector tags remain source-defined; place tags restricted to Ehlanzeni and Bojanala. | Canonical lifecycle closed; never show an active application action. Preserve uncertainty in instrument classification until the call terms are checked. |
+| Land Bank BFS | blended_finance | blended_grant_and_loan | Agricultural applicant types only as explicitly defined in scheme criteria; agriculture focus. | Canonical lifecycle paused while the authority's suspension remains evidenced. This applies only to grant-supported BFS applications, not all Land Bank lending. |
+| Jobs Fund 13th Round | grant_call | grant_non_repayable only where the round's terms confirm the grant character; preserve match-funding requirements separately. | intermediary_or_implementer and other round-defined applicants; do not infer general SME applicant eligibility. | Canonical lifecycle closed. Keep the 13th round historical; a later round requires a new record and evidence. |
+| TREP | blended_finance | blended_grant_and_loan | Applicant types, sectors and youth/women/township/rural focus tags only as supported by current published criteria. | Programme-level terms may be described with the residual legacy-page caveat. No confirmed intake: do not assign lifecycle open to an intake or include in Open results. |
+| SEMS | blended_finance if the stated grant component is part of the facility; otherwise retain separate loan and conditional grant components and flag primary-class review | loan; grant_recoverable_or_conditional or grant_non_repayable only after current terms establish the grant's conditions | registered_small_business and manufacturing sector only where criteria support them. | Standardise display name to Small Enterprise Manufacturing Support (SEMS). Intake remains unconfirmed; an Apply Now link does not prove an open intake. |
+| Peo Pele Youth Fund | blended_finance only where current programme terms establish both grant and repayable finance; otherwise loan_or_credit pending term confirmation | Use verified loan terms; do not infer a grant component from generic blended-finance wording | startup or registered_small_business and youth_focused only where eligibility criteria support them. | Keep the historic launch intake separate from any later intake. Do not reopen it based on the current programme page or portal link. |
+| Youth Challenge Fund | blended_finance only if current YCF terms establish mixed grant/repayable components; otherwise loan_or_credit pending confirmation | Record start-up/growth channel terms separately; do not copy Peo Pele pricing or ceilings | Applicant types, stages and focus tags must follow the YCF guideline for the relevant channel. | Maintain a separate programme and intake identity from Peo Pele. Current intake remains unconfirmed. |
+| Imbali for Her | blended_finance only if current terms establish a combined grant/loan facility; otherwise loan_or_credit pending confirmation | Preserve grant and loan components separately and qualify any amount by enterprise stage and viability | women_owned_businesses only where the ownership threshold is explicitly supported; applicant type remains source-defined. | Annual programme route; next intake unconfirmed. Do not expose as Open based on the standing programme page or OneSEDFA route. |
+
+### 10.2 Canonical lifecycle, verification and publication mapping
+
+The editorial status phrases in sections 1–9 are descriptive research labels. They are not additional machine states. The following mapping governs any future structured record created from this register.
+
+| Evidence-backed situation | Lifecycle status | Verification state | Publication treatment |
+|---|---|---|---|
+| KIPP page explicitly says window open, but deadline and current detailed criteria need checks | open only for the specific intake if the current source still supports it; otherwise retain the last evidence-supported lifecycle | in_research until current criteria, route and claim-level evidence are reviewed; verified only after required review | Not automatically publishable. Do not expose an Open actionable listing until current verification and editorial approval pass. |
+| IESFoF submission period not yet elapsed on the 14 December snapshot, but compulsory briefing/RSVP dates passed | open only while official submission window remains current; do not infer paused/closed | awaiting_funder_clarification for the effect of missed prerequisite | Exclude from actionable Open results and remove submission CTA until clarification resolves the prerequisite. |
+| Mechanical Expander EOI with future deadline on snapshot date | open only if the EOI is currently accepting submissions; otherwise update from fresh official evidence | in_research pending final addendum/route check; verified after current review | Specialist category only after review and editorial approval. |
+| Living Labs and Jobs Fund 13th round deadlines passed | closed, or expired only where no explicit authority closure is available and the deadline rule applies | verified for historical closure if cited deadline evidence is retained | Historical/closed presentation only; no application action. |
+| Land Bank confirms grant-supported BFS suspension | paused | verified while current suspension evidence remains within review period; otherwise verification_expired | Clearly qualify as BFS-only pause; no BFS application action. |
+| TREP, SEMS, Peo Pele, YCF and Imbali programme pages exist but current intake is not established | Do not assign open to a non-existent or unconfirmed intake. Programme entity may be maintained separately; any intake record remains needs_verification until evidence supports a more specific state. | in_research or awaiting_funder_clarification according to the outstanding question | Programme information may be separately published if approved; no open-opportunity result, deadline claim or application CTA for an unconfirmed intake. |
+
+The values above are not a substitute for a record-specific evidence review. Do not set verification_state to verified merely because a source page was accessed; each material claim and the relevant intake must be supported.
+
+### 10.3 Applicant, sector and geography safeguards
+
+1. “SME”, “youth”, “women”, “agriculture”, “innovation” and similar words in a programme title or editorial summary do not automatically establish every applicant-type, sector or programme-focus tag.
+2. Do not infer micro/small/medium status without the programme's applicable definition and thresholds.
+3. Distinguish the applicant's place of business from the project, farm, delivery or investment location.
+4. A national programme page does not by itself establish that every applicant or project in all provinces is eligible.
+5. For specialist institutional calls, use the actual eligible applicant entity types. Do not place them in general SME-facing facets.
+6. Where a criterion or classification is unresolved, leave it unknown and withhold that facet assignment rather than broadening eligibility.
+
+### 10.4 Register-level release gate
+
+Before any record in this register is converted into a public opportunity listing:
+
+- create or confirm a distinct programme record and, where applicable, a distinct intake/opportunity record;
+- verify the exact official source and capture dated evidence for each material claim;
+- resolve the primary opportunity class and record the rationale;
+- assign instruments independently from opportunity class and only where their terms are evidenced;
+- verify applicant type, stage, sector, focus and eligible geography against the actual criteria;
+- establish current intake status separately from the existence of a programme or application route;
+- assess compulsory prerequisites, addenda, deadlines and route integrity;
+- set lifecycle, verification and publication states independently;
+- suppress uncertain claims or the actionable listing as required by the public listing and filtering standards; and
+- obtain independent human review and publication approval.
+
+This reconciliation is a documentation control only. It does not refresh official sources, approve publication, create database records, or authorise backend changes.
