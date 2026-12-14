@@ -1,7 +1,7 @@
 /* Funding and procurement readiness tool */
 .readiness-shell{max-width:980px}
 .readiness-header{max-width:790px;margin:0 auto 34px}
-.readiness-eyebrow{margin:0 0 9px;color:#6841bd;font-family:var(--insights-ui);font-size:.72rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase}
+.readiness-eyebrow{margin:0 0 9px;color:#3156b8;font-family:var(--insights-ui);font-size:.72rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase}
 .readiness-header h1{margin:0;color:#20232c;font-family:var(--insights-reading);font-size:clamp(2rem,4vw,2.8rem);font-weight:500;line-height:1.1;letter-spacing:-.02em}
 .readiness-privacy{margin:18px 0 0;padding:13px 15px;border-left:3px solid #3156b8;background:#f5f7fb;color:#454c58;font-size:.82rem;line-height:1.65}
 .readiness-start,.readiness-assessment,.readiness-results,.readiness-disclaimer{max-width:790px;margin:36px auto 0}
