@@ -4,12 +4,16 @@ on:
   push:
     branches:
       - feat/funding-opportunities-directory-ui
+      - feat/funding-opportunity-detail-pages
     paths:
       - "funding-business-opportunities/**"
       - "funding-directory.css"
       - "funding-directory.js"
       - "data/funding-opportunities.json"
       - "research/test-funding-directory-ui.cjs"
+      - "research/generate-opportunity-pages.cjs"
+      - "research/test-opportunity-detail-pages.cjs"
+      - "research/templates/opportunity-detail.html"
       - ".github/workflows/funding-directory-ui.yml"
   pull_request:
     paths:
@@ -18,6 +22,9 @@ on:
       - "funding-directory.js"
       - "data/funding-opportunities.json"
       - "research/test-funding-directory-ui.cjs"
+      - "research/generate-opportunity-pages.cjs"
+      - "research/test-opportunity-detail-pages.cjs"
+      - "research/templates/opportunity-detail.html"
       - ".github/workflows/funding-directory-ui.yml"
 
 permissions:
@@ -31,5 +38,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Check JavaScript syntax
+        run: |
+          node --check funding-directory.js
+          node --check research/generate-opportunity-pages.cjs
       - name: Run directory UI smoke tests
         run: node research/test-funding-directory-ui.cjs
+      - name: Test opportunity detail page generation
+        run: node research/test-opportunity-detail-pages.cjs
+      - name: Generate approved opportunity detail pages
+        run: node research/generate-opportunity-pages.cjs
