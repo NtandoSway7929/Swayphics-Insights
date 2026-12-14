@@ -210,7 +210,7 @@ async function check(label, fn) {
       });
       assert.equal(back.disabled, true);
       assert.equal(back.opacity, "1");
-      assert.equal(back.background, "rgb(244, 246, 249)");
+      assert.equal(back.background, "rgb(255, 255, 255)");
       assert.ok(contrastRatio(back.foreground, back.background) >= 4.5);
     });
 
