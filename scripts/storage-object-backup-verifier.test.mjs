@@ -86,7 +86,7 @@ test('rejects a duplicate bucket/key object record', async (t) => {
   const f = await fixture(t);
   const duplicate = [...f.records, { ...f.records[0] }];
   await f.writeSummary(duplicate, { objectCount: 3, totalObjectBytes: 13 });
-  await assert.rejects(verifyBackup(f.root, expectedBuckets, silentLogger), /duplicate bucket\\/key/);
+  await assert.rejects(verifyBackup(f.root, expectedBuckets, silentLogger), /duplicate bucket.key/);
 });
 
 test('rejects incorrect inventory totals in the summary', async (t) => {
