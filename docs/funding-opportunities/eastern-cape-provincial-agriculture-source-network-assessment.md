@@ -4,13 +4,13 @@
 **Repository branch:** `feat/funding-business-opportunities`  
 **Proposed source ID:** `EC-AGRI-001`  
 **Assessment status:** Candidate source; source remediation completed 14 December 2026; not admitted to the operational monitoring register  
-**Opportunity status:** 2027/28 Farmer Support Programme round closed; no currently open applicant opportunity verified
+**Opportunity status:** 2027/28 Farmer Support Programme deadline reportedly extended to 14 November 2026 and now elapsed; extension evidence is a mirrored MEC social post, not an accessible departmental notice; no currently open applicant opportunity verified
 
 ## 1. Executive finding
 
 The Eastern Cape Department of Agriculture (ECDoA) is a relevant provincial source for farmer support, production infrastructure, extension and advisory services, household food security, agricultural training, veterinary services and agribusiness development. Its official website publishes programme descriptions, programme contacts, district offerings and a 2027/28 Agriculture Production Infrastructure Support Programme application notice.
 
-A Farmer's Weekly report dated 21 October 2026, quoting the MEC for Agriculture, states that applications for the department's 2027/28 Farmer Support Programme closed on 30 October 2026. The reported support categories include livestock, crop inputs, mechanisation, household gardens and infrastructure. The round is therefore treated as closed at the review date.
+Farmer's Weekly reported on 21 October 2026 that the initial deadline for the department's 2027/28 Farmer Support Programme was 30 October 2026. A 3 November 2026 post reproduced on the MEC Nonceba Kontsiwe page hosted by Govserv states in isiXhosa that the closing date was extended to 14 November 2026. The extension post appears alongside the original English call text, which still displays 30 October. The extension is therefore recorded as corroborating evidence from a mirrored MEC social feed; an accessible dated extension notice on the department's own website was not found. Both dates have passed by 14 December 2026. The reported support categories include livestock, crop production, household food production and infrastructure.
 
 The department's official infrastructure-support PDF carries a 2027/28 programme title, but its page also includes a historical 10 October 2025 deadline in the advert text and says that new applications will be placed in a backlog database rather than guaranteeing support during 2027/28. Because the document's dates and cycle references require reconciliation, it is not used as proof of a currently open intake. No Eastern Cape agriculture opportunity is classified as open.
 
@@ -99,7 +99,7 @@ The infrastructure-support PDF also lists district-specific officials for applic
 | Source identity | Verified through official department website |
 | Authority role | Provincial agriculture department and farmer-support programme operator |
 | Canonical endpoint | Official programme, district and department pages identified |
-| Current 2027/28 Farmer Support round | Reported closed 30 October 2026 |
+| Current 2027/28 Farmer Support round | Reported extended from 30 October to 14 November 2026; both dates elapsed by 14 December, with extension supported by a mirrored MEC social post rather than a department-hosted notice |
 | Infrastructure support document | Official PDF exists; title/date/backlog wording requires reconciliation |
 | Ilima Lokulima | Programme activity and budget evidenced; current applicant intake not verified |
 | CASP/Producer Support | Budget allocations and provincial programme activity evidenced; no current applicant call verified |
@@ -113,7 +113,7 @@ The infrastructure-support PDF also lists district-specific officials for applic
 ## 6. Recommended source-network treatment
 
 Retain `EC-AGRI-001` as a **candidate provincial source** for the agriculture vertical. Do not yet add it to the active operational monitoring register. Before admission:
-1. Obtain the original general 2027/28 Farmer Support Programme advert and category-specific application forms, and reconcile the 30 October 2026 deadline.
+1. Obtain the original general 2027/28 Farmer Support Programme advert and category-specific application forms, and obtain an accessible department-hosted record confirming the reported 14 November 2026 extension.
 2. Ask for or locate an authoritative clarification of the 2027/28 Agriculture Production Infrastructure Support Programme PDF's 10 October 2025 deadline, backlog status and whether a new intake is currently being accepted.
 3. Obtain current eligibility, document checklists, support ceilings, assessment criteria and submission channels for each support category.
 4. Verify the current district-office directory and programme contact details.
@@ -121,7 +121,7 @@ Retain `EC-AGRI-001` as a **candidate provincial source** for the agriculture ve
 6. Review monitoring/access conditions, assign an actual owner and backup, and record a dated monitoring event.
 
 For opportunity publishing:
-- Do not mark the 2027/28 Farmer Support Programme open; the reported 30 October 2026 deadline has passed.
+- Do not mark the 2027/28 Farmer Support Programme open; the reported 14 November 2026 extended deadline has passed, and retain the evidence-quality caveat on the extension.
 - Do not use the infrastructure PDF as proof of an open round until the conflicting date and backlog language are clarified.
 - Do not convert Ilima Lokulima or CASP budget allocations into individual funding calls.
 - Keep district extension, training and advisory services separate from grant listings.
@@ -139,7 +139,7 @@ For opportunity publishing:
 
 ## 8. Scope and limitations
 
-This is a desk-based source assessment. No department or district official was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. The 30 October 2026 general programme deadline is based on a secondary report quoting the MEC. The official infrastructure-support PDF has unresolved date/cycle metadata and is not treated as a live call. Budget allocations and programme activity do not establish current applicant intake. No production database, automation, public listing, merge or deployment was changed by this assessment.
+This is a desk-based source assessment. No department or district official was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. The initial 30 October 2026 general programme deadline is supported by a secondary report quoting the MEC; the reported 14 November extension is evidenced by a social post mirrored on Govserv and has not been located as a department-hosted notice. The official infrastructure-support PDF has unresolved date/cycle metadata and is not treated as a live call. Budget allocations and programme activity do not establish current applicant intake. No production database, automation, public listing, merge or deployment was changed by this assessment.
 
 
 ## 9. Source-remediation follow-up — 14 December 2026
@@ -148,11 +148,11 @@ The official source endpoints and the conflicting infrastructure document were r
 
 ### 9.1 General Farmer Support call: status and evidence
 
-The 2027/28 general Farmer Support Programme deadline remains **30 October 2026**, supported by Farmer's Weekly's 21 October 2026 report quoting MEC Nonceba Kontsiwe. The report identifies subsistence and smallholder farmers and describes livestock, crop, household food-production, mechanisation and infrastructure categories. It says applications were available through departmental social-media platforms and local offices, and that assessment occurs at local, district, provincial and national levels. Applying does not guarantee support.
+Farmer's Weekly's 21 October 2026 report quotes MEC Nonceba Kontsiwe and records the initial 30 October 2026 deadline for the 2027/28 Farmer Support Programme. A 3 November 2026 post on the MEC Nonceba Kontsiwe page, as reproduced by Govserv, states in isiXhosa that the deadline was extended to 14 November 2026. The mirrored post retains the original English call text showing 30 October, but the isiXhosa extension notice explicitly provides 14 November as the revised deadline. This is the best accessible evidence found for the extension; it is not a department-hosted dated notice and has not been independently authenticated against the original social-platform post. The programme categories on the initial notice are livestock production, crop production, household food production and infrastructure development. Applications were described as available through department social-media platforms and local offices; no closing time or complete submission method was verified. Both stated dates had passed by 14 December 2026.
 
 The original general-call notice and complete category-specific application pack were not independently retrieved from an accessible official department page. The department's Farmer-Support-Application-Form page is marked last updated 14 October 2026, but its accessible content shows no form attachment or terms. The department's Applications index, checked on 14 December, visibly lists only an Internal Bursary Application Form. This is an evidence gap, not proof that no other forms exist elsewhere on the department website or social channels.
 
-**Classification:** 2027/28 general Farmer Support round reported closed; primary notice and full application pack remain unverified. Do not represent the secondary report as an official notice.
+**Classification:** 2027/28 general Farmer Support round reported closed after a reported extension to 14 November 2026. The original call and category pack remain unverified on an accessible official department endpoint; the extension is evidenced by a mirrored MEC social post and must carry that limitation.
 
 ### 9.2 Infrastructure notice: date and backlog reconciliation
 
@@ -172,8 +172,8 @@ The department's current website navigation exposes separate Applications, Docum
 
 ### 9.4 Revised admission decision
 
-EC-AGRI-001 remains a candidate source. The research conflict is now documented, but the source is **not yet admission-ready** because:
-1. The original general 2027/28 Farmer Support notice and category-specific forms remain unverified in an accessible primary source.
+EC-AGRI-001 remains a candidate source. The deadline discrepancy is better documented, but the source is **not yet admission-ready** because:
+1. The original general 2027/28 Farmer Support notice and category-specific forms remain unverified in an accessible primary source; the reported extension still lacks a department-hosted dated notice.
 2. The 2027/28 infrastructure intake deadline and whether new submissions are currently accepted remain unconfirmed.
 3. Current district contact details need revalidation.
 4. Monitoring owner, backup, access/terms review, first manual monitoring event and cadence remain unassigned or outstanding operational decisions.
@@ -187,5 +187,48 @@ The department remains a valid source candidate for manual discovery. Do not add
 3. Eastern Cape Department of Agriculture, Applications index, checked 14 December 2026: https://ecagriculture.gov.za/application/
 4. Eastern Cape Department of Agriculture, compiled farmer-support PDF: https://ecagriculture.gov.za/wp-content/uploads/2025/09/Advert-for-farmer-support-Program-2025_26.pdf
 5. Farmer's Weekly, 21 October 2026, “Eastern Cape emerging farmers urged to apply for 2027/28 support”: https://www.farmersweekly.co.za/agri-news/south-africa/eastern-cape-emerging-farmers-urged-to-apply-for-2027-28-support/
+
+No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, monitoring cadence or event was invented. No database, automation, public listing, merge or deployment was changed.
+
+
+## 10. Admission-preparation revalidation — 14 December 2026
+
+### 10.1 General Farmer Support deadline correction
+
+The previously recorded 30 October 2026 deadline was the initial date reported by Farmer's Weekly on 21 October 2026. A post dated 3 November 2026 on the MEC Nonceba Kontsiwe page, reproduced by Govserv, states in isiXhosa that the closing date for the Eastern Cape Department of Agriculture farmer-support applications was extended to 14 November 2026. The post appears with the English call text, which still contains the original 30 October date.
+
+This improves the deadline evidence but does not provide a department-hosted notice or an independently authenticated original social-platform record. The correct evidence label is **reported extension to 14 November 2026, corroborated by a mirrored MEC social post**. The round is elapsed as at 14 December 2026. Do not carry the original date forward as the final deadline, and do not infer a closing time or a later intake.
+
+### 10.2 Official application endpoint and programme route
+
+The department's Applications index was checked on 14 December 2026. Its visible list contained only an Internal Bursary Application Form; it did not expose a Farmer Support Programme application pack. The separate Farmer-Support-Application-Form page remains marked as last updated 14 October 2026, but its accessible page body contains no visible attachment or application terms. This does not prove that forms were unavailable through local offices or departmental social channels; it means the complete call pack and submission instructions remain unavailable through the reviewed public website endpoints.
+
+The official programmes page continues to describe Farmer Support and Development as responsible for extension/advisory services, household agriculture, food security and farmer-support programmes. It publishes the Chief Director Farmer Support & Development contact number **040 602 5039**. The published contact is a programme escalation lead, not proof of a current intake or a confirmed application-receiving office.
+
+### 10.3 District routing recheck
+
+The department's Districts page was checked on 14 December 2026 and continues to identify six districts: Alfred Nzo, Amathole, Chris Hani, Joe Gqabi, OR Tambo and Sarah Baartman. It names district directors. However, the page does not publish a complete, consistently populated set of telephone numbers and email addresses for all six districts. The exact receiving local office for an applicant's project location was not established. Confirm that route directly with the department before any future referral; no office was contacted in this review.
+
+### 10.4 Infrastructure programme remains a separate unresolved route
+
+The department-hosted compiled PDF contains a section titled Agriculture Production Infrastructure Support Programme 2027/28, but the same document carries 10 October 2025 deadlines in the adjacent 2026/27 crop and livestock adverts and repeats that date at the end of the infrastructure section. It also describes an existing infrastructure backlog and says new applications may be added to a database without guaranteeing support during 2027/28. The conflicting cycle/date metadata means the PDF cannot establish a currently open 2027/28 intake. Keep this infrastructure route separate from the general Farmer Support call and do not substitute the general programme's reported 14 November 2026 deadline for an infrastructure-specific deadline.
+
+The PDF's extracted text was available during this review, but the web screenshot renderer could not access the PDF pages; visual layout was therefore not independently checked in this pass.
+
+### 10.5 Revised research and admission decision
+
+**Research disposition:** EC-AGRI-001 remains a candidate source with stronger deadline-history and department-contact evidence. The general 2027/28 round is reported closed after an extension to 14 November 2026. The department-hosted call pack and extension notice remain unverified through the accessible website; the infrastructure intake remains unconfirmed; and district receiving-office mapping is incomplete.
+
+**Operational disposition:** EC-AGRI-001 remains **not admitted** to the operational source-monitoring register. The owner, backup, source-specific access/terms review, approved cadence, first genuine timestamped monitoring event and next-review timestamp remain outstanding. Desk research does not satisfy those controls.
+
+### 10.6 Evidence added in this follow-up
+
+1. Farmer's Weekly, 21 October 2026, initial 30 October deadline and programme categories: https://www.farmersweekly.co.za/agri-news/south-africa/eastern-cape-emerging-farmers-urged-to-apply-for-2027-28-support/
+2. MEC Nonceba Kontsiwe page on Govserv, 3 November 2026 mirrored post reporting extension to 14 November 2026: https://www.govserv.org/ZA/Unknown/102794822580613/MEC-Nonceba-Kontsiwe
+3. Eastern Cape Department of Agriculture, Applications index, checked 14 December 2026: https://ecagriculture.gov.za/application/
+4. Eastern Cape Department of Agriculture, Farmer-Support-Application-Form page, last updated 14 October 2026: https://ecagriculture.gov.za/documents/farmer-support-application-form/
+5. Eastern Cape Department of Agriculture, programmes and Farmer Support and Development contact: https://ecagriculture.gov.za/programmes/
+6. Eastern Cape Department of Agriculture, district directory: https://ecagriculture.gov.za/districts/
+7. Eastern Cape Department of Agriculture, compiled farmer-support PDF: https://ecagriculture.gov.za/wp-content/uploads/2025/09/Advert-for-farmer-support-Program-2025_26.pdf
 
 No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, monitoring cadence or event was invented. No database, automation, public listing, merge or deployment was changed.
