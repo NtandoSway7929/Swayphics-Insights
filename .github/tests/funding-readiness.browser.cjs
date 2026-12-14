@@ -305,6 +305,7 @@ async function check(label, fn) {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.locator("[data-pathway='funding']").waitFor();
+    await page.addScriptTag({ path: require.resolve("axe-core/axe.min.js") });
 
     await check("Mobile layout has no horizontal overflow at 375px", async () => {
       const width = await page.evaluate(() => document.documentElement.scrollWidth);
