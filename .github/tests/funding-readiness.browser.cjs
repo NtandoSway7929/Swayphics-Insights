@@ -9,9 +9,13 @@ let passed = 0;
 
 
 function getRgbChannels(color) {
-  const values = color.match(/\d+(?:\.\d+)?/g);
-  assert.ok(values && values.length >= 3, `Unable to parse computed colour: ${color}`);
-  return values.slice(0, 3).map(value => Number(value) / 255);
+  const open = color.indexOf("(");
+  const close = color.lastIndexOf(")");
+  const values = open >= 0 && close > open
+    ? color.slice(open + 1, close).split(",").map(value => Number(value.trim()))
+    : [];
+  assert.ok(values.length >= 3 && values.slice(0, 3).every(Number.isFinite), `Unable to parse computed colour: ${color}`);
+  return values.slice(0, 3).map(value => value / 255);
 }
 
 function relativeLuminance(color) {
