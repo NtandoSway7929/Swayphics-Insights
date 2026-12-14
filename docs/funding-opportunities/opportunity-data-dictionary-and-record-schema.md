@@ -1,6 +1,6 @@
 # Opportunity Data Dictionary and Record Schema
 
-**Document status:** Implementation-ready data specification  
+**Document status:** Logical data specification; implementation review required  
 **Applies to:** Swayphics Insights opportunity discovery, verification, publication, filtering and audit history  
 **Companion standards:** `national-coverage-framework.md`, `source-monitoring-specification.md`, `opportunity-verification-workflow.md`, `public-opportunity-listing-template.md`, `opportunity-category-and-filtering-taxonomy.md`
 
@@ -130,7 +130,7 @@ Verification state is independent of lifecycle status. A record may have a lifec
 - `suppressed`
 - `withdrawn`
 
-Only `published` records are eligible for public discovery. An approved but unpublished record remains private.
+Only `published` records are eligible for public discovery, and only while their verification remains current and all public-discovery gates pass. A published record may be suppressed from active public discovery when evidence becomes stale or a material issue arises. An approved but unpublished record remains private.
 
 ## 6. Dates, deadlines and application windows
 
@@ -354,9 +354,9 @@ Internal-only fields include researcher notes, risk flags, private correspondenc
 Enforce these rules in the application and, where supported, at database level:
 
 1. Every opportunity has one primary class, one `lifecycle_status`, one `verification_state` and one `publication_state`.
-2. Published records must be verified, have a current official evidence item, have an identifiable issuer/funder where applicable, and pass editorial review.
-3. `published` cannot coexist with `unverified`, `rejected` or `verification_expired`.
-4. A public application action requires a confirmed active route. An enquiry-only route must be labelled as an enquiry.
+2. Published actionable records must be verified, have current official evidence for every material public claim, have an identifiable issuer/funder where applicable, and pass editorial review. Where a record is retained as programme information with intake unconfirmed, its public wording and route must follow the public listing template and it must be excluded from active/open discovery.
+3. `published` cannot coexist with `unverified`, `rejected` or `verification_expired` for an actionable public listing. If verification expires after publication, the public projection must be suppressed until re-verification and editorial approval; preserve publication history and do not erase the prior publication event.
+4. A public application action requires a confirmed active route for the current intake, supported by current evidence. An enquiry-only route must be labelled as an enquiry and must not be presented as an application route.
 5. A public deadline requires a linked evidence item and explicit time precision.
 6. A financial amount requires currency, amount basis and evidence.
 7. A percentage must be between 0 and 100; amount minimum cannot exceed maximum.
@@ -383,7 +383,7 @@ Use least privilege, audit administrative changes and protect private notes and 
 
 ## 17. Suggested API and query behaviour
 
-Public read endpoints should return only records where `publication_state = published` and verification remains current. Internal endpoints must enforce role permissions server-side; hiding fields in the interface is not access control.
+Public read endpoints and public page generation must return only records where `publication_state = published`, `verification_state = verified`, current authoritative evidence supports the material claims, the lifecycle is appropriate for the requested view, and no unresolved prerequisite or material conflict blocks safe action. Programme-information pages with unconfirmed intakes must be separately classified and must not enter active/open opportunity results. Internal endpoints must enforce role permissions server-side; hiding fields in the interface is not access control.
 
 Recommended query behaviour:
 - Filter by canonical class, instrument, applicant type, sector, business stage, geography and `lifecycle_status`.
@@ -476,3 +476,49 @@ Do not guess these answers from this document. Inspect the current application a
 ## Revision note
 
 This documentation-only revision renames the opportunity lifecycle field from the ambiguous `status` to `lifecycle_status` and aligns the root record, public projection, example record, filtering guidance and audit-event wording with the three-axis model. `verification_state` and `publication_state` remain separate fields. This does not rename or modify any live database column, API, application code or production data; implementation naming remains subject to backend inspection and an approved migration plan.
+
+
+## 22. State-axis consistency and public projection safeguards
+
+The three root fields are independent and have distinct meanings:
+
+| Field | Question answered | Must not represent |
+|---|---|---|
+| `lifecycle_status` | What is the authority-supported real-world state of this opportunity or intake? | Evidence freshness, editorial approval, page visibility or fetch success. |
+| `verification_state` | Is the evidence sufficient, attributable and current for the material claims? | Whether the funder has closed or paused the intake. |
+| `publication_state` | Has the record passed editorial control, and should its public presentation be visible? | Whether applications are actually open. |
+
+### 22.1 Stale verification
+
+When verification becomes `verification_expired`:
+- Do not automatically change `lifecycle_status` to `expired`, `paused` or `closed`.
+- Suppress the actionable public projection and application action until current evidence is obtained.
+- Preserve the last published version and its audit history.
+- Record the reason, affected claims, next review action and reviewer.
+- After re-verification, require editorial approval before restoring active public visibility.
+
+### 22.2 Distinguish programme information from actionable intake
+
+A programme may exist even when no current intake is confirmed. The data model and public projection must not infer an open opportunity from a standing programme page, a generic portal route or an old brochure.
+
+Where the product chooses to retain such information, identify it as programme information with current intake unconfirmed. It must not be returned by active/open opportunity filters and must not expose an application CTA. Keep the underlying lifecycle, verification and publication states accurate; do not create a new lifecycle enum to represent this editorial presentation.
+
+### 22.3 Prerequisite and conflict handling
+
+A passed or ambiguous mandatory briefing, registration or pre-qualification step is a material eligibility/application-route issue. Store the prerequisite as a dated record, preserve whether it is mandatory and its stated effect if missed, and suppress ordinary application prompts until the administrator's position is clear.
+
+Conflicting official terms must remain traceable to separate evidence items. Do not overwrite one amount, date or eligibility rule with another without a documented resolution. If the conflict materially affects an applicant's decision, suppress actionable public presentation until resolved or accurately qualified under the public listing template.
+
+### 22.4 Public projection contract
+
+The public read model must be an allowlisted projection, not a direct exposure of the internal opportunity row. It may include only approved public fields and must exclude private correspondence, internal reviewer notes, source risk flags, personal contact details not intended for publication, and security metadata.
+
+For an active/open result, require all of the following at query or server boundary:
+1. `lifecycle_status = open`.
+2. `verification_state = verified` and the verification has not passed its review threshold.
+3. `publication_state = published`.
+4. Current authoritative evidence supports status, eligibility, geography, instrument, material terms and the application route.
+5. The application route is confirmed for the current intake.
+6. No unresolved mandatory prerequisite or material source conflict blocks safe action.
+
+Client-side filtering or hidden interface elements are not access control. Enforce this contract server-side and test it against direct API access.
