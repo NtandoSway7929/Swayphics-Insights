@@ -51,7 +51,7 @@ The reviewed provinces use materially different applicant processes:
 - Limpopo uses a central 2027/28 Farmer Support pack with separate forms by producer scale and activity, and a fixed deadline.
 - Eastern Cape's general support deadline is known through a secondary report quoting the MEC; its infrastructure notice requires date/backlog clarification.
 - Mpumalanga publishes a 2027/28 CASP form, but the form itself does not establish an open window; it explicitly states support is delivered through departmental procurement rather than direct transfers. The separately named Bridge Fund's terms and relationship to the province's announced Agro-Fund and national BFS remain unresolved.
-- Northern Cape describes an application route through district agriculture offices and selected Thusong centres, but does not publish a verified current general deadline in the reviewed evidence.
+- Northern Cape's live Thusong service page describes an application route through district agriculture offices or selected Thusong centres, but does not state continuous intake or a current deadline. The only official form located is labelled 2025/26 (posted June 2024); current district contacts and agriculture-specific centre schedules remain unverified.
 - KwaZulu-Natal's 29 July 2026 official archive lists emerging/subsistence support, land preparation and planting-programme notices, but complete applicant terms and deadlines remain unverified; its graduate portal is under technical maintenance. The linked graduate project-funding advert is explicitly a closed 2025/26 non-repayable grant (up to R1.5m), while a separate fifth-cohort host call for June 2027/28 to 2028/29 has unverified terms and status. Mechanisation procurement is a supplier route, not farmer funding.
 - Free State and North West have programme and budget evidence, but a current 2027/28 applicant pack was not verified.
 - Gauteng needs the strongest primary-source remediation before a reliable applicant route can be described.
@@ -114,7 +114,7 @@ The nine candidates should not be added to the active monitoring register as a b
 | 3 | EC-AGRI-001 | Remediation completed 14 Dec 2026: separated the reported closed general round from the infrastructure backlog route; checked current Applications and document landing pages; recorded missing primary pack and unresolved infrastructure intake. Before admission, retrieve primary general-call pack if available, confirm infrastructure intake directly from an authoritative current notice, and revalidate district contacts. |
 | 4 | MP-AGRI-001 | Remediation completed 14 Dec 2026: verified official 2027/28 CASP form, non-cash procurement method, checklist and district contacts; recorded secondary-reported 11 Sep 2026 deadline; separated Bridge Fund from official R400m Agro-Fund and national BFS pending proof of relationship. Before admission, retrieve primary CASP advert, Bridge Fund terms/administrator and current intake route. |
 | 5 | KZN-AGRI-001 | Remediation completed 14 Dec 2026: identified 29 Jul emerging/subsistence, land-preparation and planting notices; separated farmer beneficiary support, mechanisation supplier procurement, fifth-cohort host placement and graduate project grant. Confirmed the linked R1.5m graduate grant advert is a closed 2025/26 call. Before admission, retrieve full current beneficiary/host notices, verify deadlines and contacts, and confirm whether a newer graduate grant call exists. |
-| 6 | NC-AGRI-001 | Obtain current CASP/Ilima forms and category guide; confirm whether the standing route is open to the relevant applicant type; revalidate district and Thusong schedules. |
+| 6 | NC-AGRI-001 | Remediation completed 14 Dec 2026: confirmed the live form-request/application steps and required documents; identified only a 2025/26 official form; rechecked current general Thusong directory and found agriculture-specific centre schedules stale or unavailable. Before admission, obtain current 2026/27 or 2027/28 pack, confirm intake cadence/status, and validate district contacts and agriculture-specific centre availability. |
 | 7 | FS-AGRI-001 | Obtain current 2027/28 Farmer Support call, application pack and district submission details; confirm whether the prior annual process will repeat. |
 | 8 | NW-AGRI-001 | Obtain current 2027/28 CASP/Ilima applicant notice, forms and terms; confirm programme contacts and district submission route. |
 | 9 | GP-AGRI-001 | Identify current official department programme endpoint and retrieve current Farmer Support/CASP call, forms, eligibility, deadlines and submission route before admission consideration. |
@@ -237,5 +237,19 @@ The review also recovered the separate graduate project-funding advert: it is ex
 
 Updated provincial assessment:
 - [KwaZulu-Natal provincial agriculture assessment](kwazulu-natal-provincial-agriculture-source-network-assessment.md)
+
+No external enquiry or application was made. No owner, backup, cadence or monitoring event was invented. No opportunity was published and no database, automation, merge or deployment was changed.
+
+
+## 13. Northern Cape source-remediation update — 14 December 2026
+
+The Northern Cape follow-up confirmed that the live Thusong application-based agricultural-support page describes the steps for requesting CASP/Ilima forms through a district agriculture office or selected Thusong centre, and lists core supporting documents. It does **not** state that applications are accepted continuously and does not publish a current closing date. The only official application form located is explicitly labelled 2025/26 and was posted on 7 June 2024. Its download endpoint could not be retrieved for content inspection, so it cannot serve as evidence of current terms.
+
+The DAERL contact page confirms the provincial contact centre (087 630 0387; weekdays 07:30–16:00). The current general Thusong directory lists centre addresses and hours, but those details do not prove agriculture-specific application assistance. The agricultural service page marks two centres' agriculture service as unavailable and shows only expired March–June 2026 dates for another centre. A current district agriculture office contact directory and current agriculture-specific centre schedule remain unverified.
+
+**Revised status:** NC-AGRI-001 remains a candidate and is not admission-ready. No current CASP/Ilima intake is confirmed open. The next evidence gate is a current applicant pack and programme guide, explicit confirmation of intake status/cadence, current district contacts and agriculture-specific Thusong service availability. Operational owner/backup, access/terms review and first manual monitoring event remain outstanding.
+
+Updated provincial assessment:
+- [Northern Cape provincial agriculture assessment](northern-cape-provincial-agriculture-source-network-assessment.md)
 
 No external enquiry or application was made. No owner, backup, cadence or monitoring event was invented. No opportunity was published and no database, automation, merge or deployment was changed.
