@@ -359,3 +359,128 @@ The National Treasury eTender portal remains the authoritative discovery and doc
 - **Do not publish as active:** Original TREA/027/26/MP cancelled bid; only its successor re-advertisement may be considered after full-pack verification.
 
 No application has been submitted, no issuer has been contacted, and no applicant or supplier information has been collected.
+
+
+---
+
+## 9. National funding and SETA programme verification — 14 December 2026
+
+This review expands the national funding catalogue and records which routes are programmes, which are currently evidenced as open calls, and which must remain in a watchlist. Amounts below are programme-level published figures, not promises of approval or proof of available allocation.
+
+### 9.1 National Empowerment Fund (NEF) — programme catalogue, not a dated call
+
+A dtic / NEF briefing to the Portfolio Committee on Small Business Development dated 18 November 2026 lists the following NEF funding products and indicative funding ranges:
+
+| NEF product | Published funding range | Main focus stated in briefing |
+|---|---:|---|
+| iMbewu Fund | R250,000–R15 million | Entrepreneurship, procurement and franchise finance |
+| uMnotho Fund | R2 million–R75 million | New ventures, acquisitions, expansion and capital markets |
+| Rural, Township & Community Development | R1 million–R50 million | Enterprise development and expansion in rural and township economies |
+| Strategic Projects Fund | Up to R75 million | Early-stage strategic projects, black industrialists and priority growth sectors |
+| Women Empowerment | R250,000–R75 million | Finance across products for black women-owned and managed businesses |
+
+**Official evidence:** dtic / NEF Portfolio Committee briefing, 18 November 2026: https://www.thedtic.gov.za/wp-content/uploads/NEF-PC-Small-Business.-Spaza-Shop-Fund.-18-Nov-2026.pdf (NEF product table, PDF page 27).
+
+**Editorial status:** Add these as programme-directory entries only after linking each product to the NEF's current operative product criteria and confirming the current intake route. Do not describe these as grants: NEF is a development-finance institution and the financing instrument, security, ownership criteria, commercial viability requirements and due diligence depend on the relevant product. Do not present a maximum product ceiling as a guaranteed or generally available award.
+
+### 9.2 UIF–NEF R1 billion enterprise fund — announced, application route not yet confirmed
+
+The Department of Employment and Labour announced on 25 September 2026 that the Unemployment Insurance Fund and NEF had launched a R1 billion partnership, with R500 million contributed by each institution. The stated purpose is to finance qualifying black-owned and black-managed businesses with growth potential, support enterprise sustainability and contribute to job creation and retention.
+
+**Official announcement:** https://www.labour.gov.za/launch-of-r1-billion-fund-should-be-the-beginning-of-more-partnerships-across-government-and-with-business-labour-and-dev
+
+**Editorial status:** **Pipeline / application mechanics to be confirmed.** The announcement establishes the partnership and fund size but does not itself provide a public application window, full eligibility schedule, product terms, or a dedicated submission route. Do not create an Open listing or invite applications until NEF/UIF publishes those details. Monitor the NEF and Department of Employment and Labour channels.
+
+### 9.3 dtic Black Industrialists Scheme (BIS) — current programme and digital submission route
+
+- **Programme:** Black Industrialists Scheme.
+- **Instrument:** Cost-sharing grant of 30%–50% for approved entities, up to R50 million, subject to the applicable guidelines and project assessment.
+- **Focus:** Black industrialists creating value-adding industrial capacity in manufacturing and targeted productive sectors, including agro-processing, clean technology and energy, mineral beneficiation, industrial infrastructure, ICT, chemicals, pharmaceuticals, textiles and localisation sectors.
+- **Ownership/control:** The dtic page describes high levels of ownership above 51%, black management control, operational control and long-term commitment as characteristics of a black industrialist.
+- **Eligible cost categories named:** Capital investment; feasibility studies for a bankable business plan (up to R3 million); post-investment support (up to R500,000); business-development services (up to R2 million).
+- **Submission route:** The dtic states that, effective 1 June 2026, all BIS applications must be submitted through the Online Incentive Solution (OIS); email applications are no longer accepted.
+- **Official programme page:** https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/black-industrialists-scheme-bis/
+- **OIS portal:** https://oisportal.thedtic.gov.za/
+
+**Editorial status:** Programme listing / application route available; not a dated funding call. The existence of the OIS “new application” function does not independently confirm that a particular applicant or project qualifies, that an allocation is available, or that every incentive is accepting submissions at a given moment. Direct applicants to the live scheme guidelines and OIS, and require a current status check before publication.
+
+### 9.4 NYDA Grant Programme — standing programme; current intake status not stated as a dated call
+
+The NYDA's official programme page states that the grant programme combines financial and non-financial support for young entrepreneurs at promising and early stages, including mentorship, business consultancy, market linkages and business-management training.
+
+Published criteria and exclusions include:
+- Youth aged 18–35, South African citizens and residents, with relevant or potential enterprise skills.
+- Annual business turnover generally not above R750,000; cooperatives have a separate R1 million threshold.
+- Lifetime cumulative grant limit of R200,000 per individual/business, with a stated R250,000 exception for cooperatives in agriculture and technology-related projects.
+- The page excludes several uses, including vehicles, refinancing existing loans, settling SARS liabilities, and certain research/prototyping and patent costs.
+- The application process includes required documents, proof of attending business-management training, a 10-minute business pitch and NYDA due diligence.
+- NYDA states a branch processing service standard of 30 working days; this is not a guarantee of approval or total time to disbursement.
+
+**Official page:** https://www.nyda.gov.za/Products-Services/NYDA-Grant-Programme.html
+
+**Editorial status:** Programme directory entry / portal route. The page provides a portal registration route but no dated call deadline or explicit statement that intake is continuously open. Use “programme available — confirm current intake with NYDA”, not “rolling” unless the agency confirms it. The full thresholds and current application pack must be checked before publishing a simplified eligibility summary.
+
+### 9.5 Services SETA 2026/27 funding windows — closed; monitor next cycle
+
+Services SETA's 2026/27 Regular Discretionary Grants (2026/27-DG-03), Strategic Projects (SP2026/27-04) and Strategic Partnership: Public Entities (SP2026/27-01) windows were extended to 29 November 2026. The official 20 November notice states the revised deadline; the official 22 November portal notice confirmed that the application portal was open for submissions to that deadline.
+
+- Regular Discretionary Grants were directed at eligible employers, sector associations, professional bodies, trade unions/federations and accredited Skills Development Providers within the Services SETA scope.
+- Strategic Projects were directed at eligible registered non-profit organisations.
+- Strategic Partnerships (Public Entities) had a separate eligible applicant class.
+- The SETA warned that submission did not guarantee an award and that applications were subject to compliance checks, evaluation, due diligence and available allocation.
+
+**Official deadline notice:** https://serviceseta.org.za/services-seta-extends-2026-27-funding-windows-to-29-november/  
+**Official portal-open notice:** https://serviceseta.org.za/services-seta-application-portal-now-open/
+
+**Editorial status as at 14 December 2026:** **Closed / archive.** Do not keep these 2026/27 windows in an active opportunity feed. Monitor for a new formally announced window and do not assume prior applications transfer to a later call.
+
+### 9.6 CETA 2026/27 Special Discretionary Grant — retain as a live dated call
+
+The CETA 2026/27 Special Discretionary Grant EOI remains a candidate for the active batch, with the official advert setting the application period from 3 December 2026 to 17 January 2027. Its applicant types and construction-sector pathways must be shown clearly; it is not a general small-business grant.
+
+**Official advert:** https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf
+
+### 9.7 Industrial Financing platform — discovery gateway, not a funding provider
+
+The Industrial Financing platform is an initiative of the dtic in partnership with IDC, NEF and ECIC. It consolidates discovery, comparison and eligibility-preparation information for industrial finance. Applications remain submitted to, administered by and assessed by the relevant participating institution.
+
+**Official gateway:** https://industrialfinancing.co.za/
+
+**Editorial treatment:** Include as a “find industrial finance” resource in the directory's funding tools section. Do not list the platform itself as a funder, award-maker or single application portal. Link each opportunity to its administering institution.
+
+### 9.8 Spaza Shop Support Fund — announced programme; do not publish as open until application rules are available
+
+The 18 November 2026 dtic / NEF briefing describes a R500 million Spaza Shop Support Fund launched with the Department of Small Business Development. Its stated objectives include improving food safety, competitiveness and sustainability of South African-owned township and rural spaza shops. The briefing identifies business refurbishments, wholesale aggregation and non-financial support such as training, regulatory compliance and capacity building.
+
+**Official briefing:** https://www.thedtic.gov.za/wp-content/uploads/NEF-PC-Small-Business.-Spaza-Shop-Fund.-18-Nov-2026.pdf
+
+**Editorial status:** **Pipeline / operational details required.** The briefing confirms the fund and its objectives but the material reviewed does not establish a current public application window, complete eligibility criteria, funding instrument, maximum per-business amount or application link. Do not infer these from secondary articles or earlier spaza-shop programmes. Await the current official implementation notice and application pack.
+
+### 9.9 TIA open-call scan — no additional general SMME funding call verified
+
+TIA's official Open Calls page currently lists:
+- IESFoF Fund-of-Funds Manager call (specialist fund-manager eligibility; briefing gate previously passed in the earlier research record);
+- Mechanical Expander Technology commercialisation EOI (specialist health/medtech partners; already captured in Section 2);
+- Living Labs Programme for Ehlanzeni and Bojanala, whose 4 December 2026 deadline has passed.
+
+**Official page:** https://www.tia.org.za/category/open-calls/
+
+**Editorial status:** No new general-purpose SMME grant call was verified in this scan. Keep the specialist EOI and briefing-gated fund-manager call in their existing categories; archive the expired Living Labs call. Continue monitoring for new calls rather than re-labelling programme pages as open funding.
+
+### 9.10 National funding inventory — status summary as at 14 December 2026
+
+| Institution / programme | Correct directory treatment |
+|---|---|
+| NEF iMbewu, uMnotho, Rural/Township/Community, Strategic Projects, Women Empowerment | Programme directory; confirm product criteria and intake |
+| UIF–NEF R1bn partnership | Announced pipeline; application route and terms not yet confirmed |
+| dtic Black Industrialists Scheme | Programme directory; OIS route; confirm live eligibility and availability |
+| NYDA Grant Programme | Programme directory; confirm current intake and full thresholds |
+| Services SETA 2026/27 windows | Closed / archive; monitor next cycle |
+| CETA 2026/27 Special DG EOI | Candidate open call to 17 January 2027; construction-sector and applicant-type restrictions |
+| Industrial Financing platform | Funding discovery gateway; not a funder |
+| Spaza Shop Support Fund | Announced programme; application pack and intake not yet verified |
+| TIA Mechanical Expander EOI | Specialist commercialisation EOI; already recorded in Section 2 |
+| TIA IESFoF manager call | Specialist and briefing-gated; already held for eligibility confirmation |
+| TIA Ehlanzeni/Bojanala Living Labs | Closed / archive |
+
+**No applications were submitted, no funder was contacted and no personal or business application documents were collected.**
