@@ -1,0 +1,267 @@
+# Initial funding opportunity verification register
+
+**Register type:** Opportunity-level evidence register  
+**Verification snapshot:** 14 December 2026  
+**Scope:** Initial national calls and programmes surfaced in the source-validation work  
+**Branch:** `feat/funding-business-opportunities`  
+**Status:** Research/documentation snapshot. This is not a live database and does not itself publish listings.
+
+## 1. Reading this register
+
+This register records individual opportunities or programme routes, not merely institutions. Each record separates:
+
+- **Authority status:** what the official source says about the call or programme.
+- **Insights verification status:** whether the evidence is sufficient for a public listing.
+- **Reader actionability:** whether a prospective applicant can still take the required next step.
+- **Applicant class:** who the call is actually intended for.
+
+A call can remain formally open while a compulsory briefing or pre-registration deadline has passed. In that case, do not present it as straightforwardly actionable.
+
+### Status vocabulary
+
+- **Open - verified:** current official evidence confirms the application window is open and no known prerequisite has passed.
+- **Open - restricted / clarification required:** official window remains open, but an important prerequisite or interpretation needs confirmation.
+- **Open - date not stated:** official page explicitly says applications are open, but no closing date is published on the reviewed page.
+- **Programme route available - intake unconfirmed:** an official programme and application route exist, but a dated current intake or explicit rolling-intake statement has not been established.
+- **Upcoming - verified:** official future opening is evidenced.
+- **Closed:** official deadline has passed or the authority confirms closure.
+- **Paused:** authority confirms applications are suspended.
+- **Needs verification:** evidence is incomplete, conflicting, stale, or insufficient for a public open label.
+- **Not an SME funding call:** item is a tender, institutional appointment, supplier EOI, workshop, or partnership route rather than a direct SME funding application.
+
+## 2. Initial verified records
+
+### OPP-KIPP-2026-001 - Khoebo Innovation Promotion Programme (KIPP)
+
+| Field | Verified information |
+|---|---|
+| Authority | Industrial Development Corporation (IDC), programme of the dtic |
+| Opportunity class | SME commercialisation finance |
+| Instrument | Case-by-case mix of limited grants, equity, quasi-equity, loans, or hybrid finance; do not describe as a pure grant |
+| Authority status | **Open - date not stated** |
+| Applicant class | South African small and medium enterprises with locally developed, fully developed and market-ready innovations; grassroots innovators are prioritised |
+| Geography | South Africa |
+| Sector | Cross-sector innovative products, processes and technologies with developmental impact |
+| Maximum stated amount | Up to R7 million per transaction on the current IDC page |
+| Deadline | Not stated on the reviewed current page |
+| Application route | Email a comprehensive business plan to KIPP@idc.co.za; complete the current KIPP screening form |
+| Official source | https://www.idc.co.za/kipp/ |
+| Last verified | 14 December 2026 |
+| Insights publication decision | Eligible for a provisional public listing as “Open - closing date not stated”, subject to a final same-day check of the live application route and current eligibility document |
+
+**Evidence and caveats**
+
+- The current IDC KIPP page explicitly states “THE APPLICATION WINDOW IS NOW OPEN”, describes the programme, gives the R7 million maximum and directs applicants to submit a business plan by email.
+- The page says only locally developed innovations that are fully developed and market-ready will be considered.
+- The linked brochure indexed on IDC's website is dated 2021. It may provide background, but its detailed criteria must not silently override current programme documents. Obtain and review the current eligibility criteria and screening form before writing a detailed eligibility checklist.
+- KIPP's finance can include multiple instruments. The public listing must not call the full amount a grant.
+- No closing date was visible on the current page. Do not invent one; recheck the page and confirm with IDC if deadline certainty is needed.
+
+**Source references:** IDC KIPP current page; IDC KIPP brochure (2021, historical supporting material only).
+
+### OPP-TIA-IESFOF-2026-001 - Institutional Early-Stage Fund-of-Funds (IESFoF) manager appointment
+
+| Field | Verified information |
+|---|---|
+| Authority | Technology Innovation Agency (TIA), with SEDFA |
+| Opportunity class | Institutional fund-manager appointment |
+| Instrument | Appointment of General Partner / Intermediary Fund Manager to manage a fund-of-funds |
+| Authority status | **Open - restricted / clarification required** |
+| Applicant class | Qualified fund-management firms meeting institutional eligibility requirements; not ordinary start-ups applying for a grant |
+| Geography | South Africa |
+| Fund target | R600 million target fund size; R300 million combined TIA and SEDFA anchor commitments |
+| Opening date | 1 December 2026 |
+| Compulsory briefing RSVP | 7 December 2026 |
+| Compulsory briefing | 9 December 2026 |
+| Submission deadline | 21 December 2026, by email |
+| Application route | iesfof@tia.org.za |
+| Official source | https://www.tia.org.za/call-for-proposals-fund-of-funds-manager-institutional-early-stage-fund-of-funds-iesfof/ |
+| Last verified | 14 December 2026 |
+| Insights publication decision | Do not promote as an ordinary SME funding opportunity. If included in a specialist institutional-opportunities section, prominently disclose that the compulsory briefing and RSVP dates have passed and require confirmation from TIA that a firm that did not attend may still submit. |
+
+**Minimum eligibility evidence on the call page**
+
+- FAIS Category II licence with Key Individuals.
+- Minimum 51% black-owned and controlled.
+- At least 10 years of fund-management experience.
+- R1 billion cumulative assets under management.
+- Proven institutional fundraising capacity.
+- Venture-capital and portfolio-management expertise in at least two thematic areas.
+- Ability to contribute the required GP commitment, subject to the call's terms.
+- South African legal organisation and headquarters.
+
+**Critical caveat**
+
+The call remains within its stated submission period on the snapshot date, but the RSVP deadline and compulsory briefing date have already passed. The source does not, in the reviewed page text, explain whether attendance is a disqualifying prerequisite for firms that did not RSVP or attend. This is an actionability blocker. Do not describe this call as readily actionable without written clarification from TIA.
+
+### OPP-TIA-MECH-EOI-2026-001 - Mechanical Expander Technology commercialisation EOI
+
+| Field | Verified information |
+|---|---|
+| Authority | Technology Innovation Agency |
+| Opportunity class | Technology commercialisation / strategic partnership EOI |
+| Instrument | Potential licensing, IP acquisition, joint development, strategic investment, manufacturing, market-access or clinical/regulatory partnership |
+| Authority status | **Open - verified** |
+| Applicant class | Medical-device manufacturers, cardiovascular technology companies, healthcare/medtech companies, life-sciences investors, R&D organisations, clinical-development partners, universities, healthcare innovation hubs and other capable strategic partners |
+| Geography | South Africa and potential international markets; respondents must meet the call's capability requirements |
+| Opening/publication date | Listed by TIA on 3 November 2026 |
+| Closing date | 13 January 2027 |
+| Application route | Written EOI to Eoi.mechanicalexpander@tia.org.za |
+| Official source | https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/ |
+| Last verified | 14 December 2026 |
+| Insights publication decision | May be listed in a specialist technology-commercialisation/partnership category. Do not classify as a grant, general SME funding call, or general medical-business opportunity. |
+
+**Evidence and caveats**
+
+- TIA's notice seeks strategic partners to advance a patented catheter-based heart-valve delivery technology through further development, clinical validation, regulatory approval, manufacturing, licensing, investment and market deployment.
+- The page states a closing date of 13 January 2027.
+- Submission of an EOI does not commit TIA to a transaction.
+- The applicant must demonstrate relevant technical, commercial, financial, clinical, manufacturing, regulatory or market-access capabilities.
+
+### OPP-TIA-LIVINGLABS-2026-001 - Living Labs Programme: Ehlanzeni and Bojanala
+
+| Field | Verified information |
+|---|---|
+| Authority | Technology Innovation Agency |
+| Opportunity class | Place-based programme call |
+| Instrument | Programme support / grant-supported Living Labs implementation; use the call documents for exact funding terms |
+| Authority status | **Closed** |
+| Applicant class | Applicants meeting the call's prescribed requirements for the Ehlanzeni District Municipality (Mpumalanga) or Bojanala Platinum District Municipality (North West) Living Labs |
+| Publication/release | November 2026 |
+| Deadline | 4 December 2026 at 17:00 |
+| Application route | Prescribed application form and project-plan template submitted to livinglabsapplications@tia.org.za |
+| Official source | https://www.tia.org.za/call-for-proposals-living-labs-programme-ehlanzeni-district-municipality-mpumalanga/ |
+| Last verified | 14 December 2026 |
+| Insights publication decision | Archive as closed. Do not show an application CTA. Retain for historical reference and future-round monitoring. |
+
+**Evidence and caveats**
+
+TIA's call page and terms of reference state the 4 December 2026, 17:00 deadline. The call was geographically specific. Do not present it as a national, unrestricted SME grant.
+
+### OPP-LB-BFS-2026-001 - Land Bank Blended Finance Scheme
+
+| Field | Verified information |
+|---|---|
+| Authority | Land and Agricultural Development Bank of South Africa and Department of Agriculture grant allocation |
+| Opportunity class | Agricultural blended finance |
+| Instrument | Repayable Land Bank loan combined with a non-repayable grant contribution |
+| Authority status | **Paused** |
+| Applicant class | Agricultural enterprises/farmers meeting the scheme's programme criteria; not currently accepting new grant-supported applications |
+| Geography | South Africa |
+| Status evidence | Land Bank lender communication and September 2026 update |
+| Application route | No new BFS grant-supported applications while suspension remains in force |
+| Official source | https://landbank.co.za/Investor-Portal/Shared%20Documents/Lender%20Communication%20Update%20_%20Blended%20Finance%20Scheme.pdf |
+| Additional official update | https://landbank.co.za/Investor-Portal/Shared%20Documents/BFS%20Update%20Sep%202026.pdf |
+| Last verified | 14 December 2026 |
+| Insights publication decision | Display as paused only if useful to explain the scheme's current position. Do not invite new BFS applications. State that broader Land Bank lending continues separately. |
+
+**Evidence and caveats**
+
+Land Bank's communication states that new BFS applications are temporarily suspended for the remainder of FY2026/27 or until additional grant funding becomes available. Its September 2026 update says the scheme had run out of grant funds and no new applications were being accepted. The suspension concerns the grant-supported BFS, not all Land Bank lending.
+
+### OPP-JF-13-2026 - Jobs Fund 13th Funding Round
+
+| Field | Verified information |
+|---|---|
+| Authority | Jobs Fund |
+| Opportunity class | Funding round for intermediaries/implementers |
+| Instrument | Grant funding under the round's match-funding requirements |
+| Authority status | **Closed** |
+| Applicant class | The 13th round targeted eligible intermediary applicants, not an unrestricted direct grant application by every SME |
+| Opening date | 18 May 2026 |
+| Closing date | 30 June 2026 |
+| Official source | https://www.jobsfund.org.za/ |
+| Last verified | 14 December 2026 |
+| Insights publication decision | Historical/closed. Monitor for a new round; do not reuse the 13th-round deadline or eligibility for a future call. |
+
+## 3. Official programme routes that are not yet verified as open calls
+
+These programmes have current official pages and application/navigation routes, but the reviewed evidence does not establish a dated current intake or unambiguously confirm continuous rolling applications. They must not be given an “Open” badge until the intake position is confirmed.
+
+### OPP-SEDFA-TREP-ROUTE-001 - Township and Rural Entrepreneurship Programme
+
+- **Class:** Blended finance and business development support.
+- **Official page:** https://www.sedfa.org.za/trep/
+- **Current page information:** The programme page describes funding up to R3 million per business, a 60% loan / grant contribution up to 40% determined by SEDFA's scorecard, repayment terms and sector/geographic coverage.
+- **Route:** Apply through OneSEDFA.
+- **Verification status:** Programme route available - intake unconfirmed.
+- **Required next check:** Confirm directly in OneSEDFA or with SEDFA that the programme is currently accepting new applications and obtain the current full eligibility and funding terms. A page with an “Apply now” link is not, on its own, sufficient proof of a live intake.
+
+### OPP-SEDFA-SEMSP-ROUTE-001 - Small Enterprise Manufacturing Support Programme
+
+- **Class:** Manufacturing enterprise finance/support.
+- **Official page:** https://www.sedfa.org.za/sems/
+- **Current page information:** Describes support for small-scale manufacturers, funding up to R15 million, with up to 20% potentially provided as a grant where necessary, and a loan repayment period of up to 84 months.
+- **Route:** OneSEDFA.
+- **Verification status:** Programme route available - intake unconfirmed.
+- **Required next check:** Confirm current intake, eligibility and current programme terms through SEDFA. Do not call the full facility a grant.
+
+### OPP-SEDFA-PEOPELE-ROUTE-001 - Peo Pele Youth Fund
+
+- **Class:** Youth enterprise blended finance and business development support.
+- **Official page:** https://www.sedfa.org.za/peo-pele/
+- **Current page information:** Current SEDFA page describes funding from R250,000 to R5 million and priority sectors.
+- **Prior validation evidence:** An earlier call page carried a 23 October 2026 closing date.
+- **Verification status:** Needs verification due to potentially conflicting current programme page and previously dated closing notice.
+- **Required next check:** Obtain confirmation of a new intake or official extension. Do not treat a generic current programme page as proof that the October call reopened.
+
+### OPP-SEDFA-IMBALI-ROUTE-001 - Imbali for Her
+
+- **Class:** Women-enterprise finance and non-financial support.
+- **Official programme reference:** SEDFA business-development programme index and July-September 2026 publication.
+- **Programme page/index:** https://www.sedfa.org.za/business-development/
+- **Verification status:** Programme route available - next intake not announced in reviewed evidence.
+- **Evidence note:** SEDFA's publication states that applications occur annually and that the next application date will be communicated in advance.
+- **Required next check:** Monitor for a dated new call. Do not describe as open until a new window is confirmed.
+
+## 4. Items excluded from the open funding list
+
+| Item | Correct treatment | Reason |
+|---|---|---|
+| TIA Fund-of-Funds Manager call | Institutional fund-manager appointment; restricted and clarification required | Applicant is an experienced institutional fund-management firm, not a general SME seeking funding; compulsory briefing date has passed. |
+| TIA Mechanical Expander EOI | Technology commercialisation partnership | It seeks capable strategic partners for a specific patented technology, not applicants for a grant. |
+| TIA Living Labs 2026 | Closed historical call | Deadline passed on 4 December 2026. |
+| Jobs Fund 13th Round | Closed historical funding round | Deadline passed on 30 June 2026; future round must be separately evidenced. |
+| Land Bank BFS | Paused | New grant-supported applications suspended; broader lending is separate. |
+| Peo Pele Youth Fund | Needs verification | Current programme page and earlier dated deadline require reconciliation. |
+| TREP and SEMSP | Programme routes, intake unconfirmed | Application navigation exists, but current intake status needs confirmation. |
+| Imbali for Her | Annual programme, next intake not announced | No verified current application window. |
+
+## 5. First verification actions
+
+| Priority | Record | Action | Required evidence to change status |
+|---|---|---|---|
+| High | KIPP | Obtain current eligibility criteria and screening form; confirm no deadline or intake cap. | Current official document or written IDC confirmation. |
+| High | IESFoF | Ask TIA whether firms that did not RSVP/attend the compulsory briefing may submit by 21 December. | Written official clarification. |
+| High | Mechanical Expander EOI | Confirm no addendum or extension has changed 13 January 2027 deadline. | Current TIA notice/addendum. |
+| High | TREP | Confirm live application intake and current criteria in OneSEDFA. | Portal state or written SEDFA confirmation. |
+| High | SEMSP | Confirm live application intake and current criteria in OneSEDFA. | Portal state or written SEDFA confirmation. |
+| High | Peo Pele | Reconcile prior 23 October closing date with current programme page. | New dated call, extension, or written SEDFA confirmation. |
+| Medium | Imbali for Her | Monitor annual application announcement. | Dated official application notice. |
+| Medium | Land Bank BFS | Recheck for official resumption or new grant allocation. | Official dated Land Bank notice. |
+| Medium | Jobs Fund | Monitor for a new round. | New official call document and round-specific criteria. |
+
+## 6. Publication rules for this register
+
+1. Do not present this research register as a complete national opportunity feed.
+2. Do not label an institution or programme “open” merely because it has a website, product page, portal, or “Apply now” button.
+3. Use the official source's exact deadline and timezone. If no deadline is stated, say so.
+4. A passed compulsory briefing, pre-registration deadline, or eligibility gate must be prominently disclosed and may block an actionable public listing.
+5. Keep closed, expired, paused and unconfirmed records in the internal register for audit and monitoring; suppress application prompts.
+6. A new intake must receive a new opportunity record or a clearly linked new round. Never overwrite historical dates.
+7. Every public listing requires a fresh check immediately before publication and a named human reviewer.
+8. The current authority's call documents and amendments take precedence over this snapshot.
+
+## 7. Evidence sources
+
+- IDC, [Khoebo Innovation Promotion Programme](https://www.idc.co.za/kipp/).
+- IDC, [KIPP brochure](https://www.idc.co.za/wp-content/uploads/2021/05/IDC-KIPP-Brochure.pdf) (2021; historical supporting material).
+- TIA, [IESFoF Fund-of-Funds Manager call](https://www.tia.org.za/call-for-proposals-fund-of-funds-manager-institutional-early-stage-fund-of-funds-iesfof/).
+- TIA, [Mechanical Expander Technology EOI](https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/).
+- TIA, [Living Labs call](https://www.tia.org.za/call-for-proposals-living-labs-programme-ehlanzeni-district-municipality-mpumalanga/).
+- Land Bank, [Blended Finance Scheme lender communication](https://landbank.co.za/Investor-Portal/Shared%20Documents/Lender%20Communication%20Update%20_%20Blended%20Finance%20Scheme.pdf).
+- Land Bank, [September 2026 BFS update](https://landbank.co.za/Investor-Portal/Shared%20Documents/BFS%20Update%20Sep%202026.pdf).
+- Jobs Fund, [official website](https://www.jobsfund.org.za/).
+- SEDFA, [TREP](https://www.sedfa.org.za/trep/), [SEMSP](https://www.sedfa.org.za/sems/), [Peo Pele Youth Fund](https://www.sedfa.org.za/peo-pele/), and [business development programmes](https://www.sedfa.org.za/business-development/).
+
+**Important:** This is an evidence snapshot, not a guarantee that a call remains open after 14 December 2026. Recheck the official authority and its amendments before publishing or applying.
