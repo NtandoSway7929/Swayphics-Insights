@@ -327,7 +327,7 @@
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-1003-A",
+          "source_evidence_id": "SRC-0002",
           "due_at": "2027-01-15T11:00:00+02:00"
         },
         {
@@ -336,7 +336,7 @@
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-1003-A"
+          "source_evidence_id": "SRC-0002"
         },
         {
           "id": "GATE-1003-C",
@@ -344,7 +344,7 @@
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-1003-A"
+          "source_evidence_id": "SRC-0002"
         }
       ],
       "scored_criteria": [],
