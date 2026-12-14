@@ -90,21 +90,25 @@ The opportunity root must not contain a single overloaded `category`, `tags`, `e
 
 ## 5. Controlled lifecycle and workflow values
 
-### 5.1 Public lifecycle status
+### 5.1 Lifecycle status
 
-Use the canonical values from the source-monitoring specification. The allowed values for the current taxonomy are:
+Use exactly the canonical lifecycle values in the source-monitoring specification:
 
-- `upcoming`
+- `discovered`
+- `needs_verification`
+- `verified_upcoming`
 - `open`
-- `open_date_not_stated`
-- `closed`
 - `paused`
+- `closed`
+- `expired`
+- `fully_subscribed`
 - `cancelled`
-- `intake_unconfirmed`
-- `status_under_review`
-- `fully_allocated`
+- `rejected`
+- `archived`
 
-If the existing source-monitoring specification uses a different exact machine value for one of these labels, that existing canonical value takes precedence. Do not create a parallel enum merely to match a display label.
+The meanings and permitted transitions are governed by the source-monitoring specification, section 6. Do not substitute display labels or create parallel lifecycle values such as `upcoming`, `open_date_not_stated`, `intake_unconfirmed`, `status_under_review` or `fully_allocated`.
+
+Editorial qualifiers (for example, “closing date not stated”) belong in a separate qualifier field or structured date/verification metadata. They do not create new lifecycle states. A deadline passing without verified extension or reopening is handled under the canonical `expired` status.
 
 ### 5.2 Verification state
 
@@ -115,7 +119,7 @@ If the existing source-monitoring specification uses a different exact machine v
 - `verification_expired`
 - `rejected`
 
-A record can be `open` but not `verified`; it must not be published in that state. Verification state and lifecycle status are independent dimensions.
+Verification state is independent of lifecycle status. A record may have a lifecycle status of `open` while its verification state is not `verified`, but it must not be published as an actionable open opportunity until the required evidence and human review are complete.
 
 ### 5.3 Publication state
 
@@ -157,13 +161,31 @@ Rules:
 
 ## 7. Financial terms and support instruments
 
-Use an `opportunity_financial_terms` child table. One opportunity may have multiple components.
+Use an `opportunity_financial_terms` child table. One opportunity may have multiple components. The `instrument_type` field must use the canonical values from the companion opportunity taxonomy:
+
+- `grant_non_repayable`
+- `grant_recoverable_or_conditional`
+- `loan`
+- `credit_or_asset_finance`
+- `blended_grant_and_loan`
+- `equity`
+- `quasi_equity`
+- `guarantee_or_risk_share`
+- `tax_or_customs_relief`
+- `procurement_contract`
+- `in_kind_support`
+- `training_or_advisory`
+- `incubation_or_acceleration`
+- `market_access_or_trade_support`
+- `licensing_or_commercial_partnership`
+- `not_applicable`
+- `not_stated`
 
 | Field | Type | Required | Meaning |
 |---|---|---:|---|
 | `term_id` | UUID | Yes | Primary key |
 | `opportunity_id` | UUID | Yes | Parent opportunity |
-| `instrument_type` | Enum | Yes | `grant`, `loan`, `blended_grant_component`, `equity`, `quasi_equity`, `guarantee`, `tax_incentive`, `procurement_value`, `in_kind_support`, `advisory_support`, `other` |
+| `instrument_type` | Enum | Yes | One canonical instrument value listed above |
 | `amount_min` | Decimal | No | Published minimum, if stated |
 | `amount_max` | Decimal | No | Published maximum, if stated |
 | `amount_currency` | Char(3) | Conditional | Required when an amount is present |
@@ -184,8 +206,9 @@ Validation:
 - Percentages must be within 0 to 100.
 - Do not calculate or publish an implied grant amount unless the source gives a valid base and the calculation is explicitly labelled.
 - A programme ceiling is not an individual award amount.
-- A blended facility must preserve its separate grant and repayable components.
+- A blended facility must preserve its separate grant and repayable components as separate, evidence-backed financial-term rows where applicable.
 - Unknown financial terms remain null and should display as “not stated in the current notice” where material.
+- Preserve the issuer's wording and do not infer whether a grant is repayable, conditional or non-repayable.
 
 ## 8. Applicant eligibility and restrictions
 
@@ -216,36 +239,46 @@ Do not store personal applicant profiles, identity numbers, bank details or uplo
 
 ## 9. Geography
 
-Represent geography as structured scope, not free-text tags alone.
+Represent geography as structured scope, not free-text tags alone. Use the canonical geographic scope values in the companion opportunity taxonomy:
+
+- `south_africa_national`
+- `multi_province`
+- `single_province`
+- `district_or_metro`
+- `municipality`
+- `named_local_area`
+- `site_specific`
+- `cross_border_or_international`
+- `not_confirmed`
 
 Recommended fields:
-- `geography_scope`: `national`, `multi_province`, `province`, `district`, `municipality`, `local_area`, `project_site`, `not_stated`.
+- `geography_scope`: exactly one canonical scope value above.
 - `country_code`: ISO 3166-1 alpha-2, e.g. `ZA`.
-- `province_code`: controlled South African province code.
+- `province_code`: canonical South African province value from the companion taxonomy: `eastern_cape`, `free_state`, `gauteng`, `kwazulu_natal`, `limpopo`, `mpumalanga`, `northern_cape`, `north_west`, `western_cape`.
 - `district_code`, `municipality_code`: stable official codes where available.
 - `place_name_source`: issuer wording.
 - `scope_basis`: `applicant_registered_address`, `operating_location`, `project_location`, `beneficiary_location`, `site_location`, `other`, `unclear`.
 - `evidence_item_id`: required evidence link.
 
-Use a join table when multiple provinces or municipalities apply. A national programme with a local project restriction must carry both the programme's national source context and the actual eligible project geography. Never infer national eligibility from a national funder's address.
+Use a join table when multiple provinces or municipalities apply. A national programme with a local project restriction must carry both the programme's national source context and the actual eligible project geography. Never infer national eligibility from a national funder's address. Distinguish applicant location from project/delivery location, and preserve exclusions and site-specific conditions.
 
 ## 10. Classification and filtering relationships
 
-Store taxonomy values in controlled lookup tables or validated enums. Use typed join tables for multi-value dimensions.
+Store taxonomy values in controlled lookup tables or validated enums. Use typed join tables for multi-value dimensions. The companion `opportunity-category-and-filtering-taxonomy.md` is the authoritative source for the canonical machine values and their definitions. Do not maintain duplicate or divergent lists in this data dictionary.
 
 Required dimensions:
-- `primary_class`: exactly one value from the canonical opportunity class taxonomy.
-- `secondary_classes`: zero or more, only when genuinely applicable.
-- `instrument_types`: one or more.
-- `applicant_types`: one or more.
-- `business_stages`: zero or more.
-- `sectors`: zero or more.
-- `programme_focuses`: zero or more, only when the funder explicitly states the focus.
-- `geographic_scopes`: structured as above.
+- `primary_class`: exactly one value from taxonomy section 3 (canonical opportunity class).
+- `secondary_classes`: zero or more values from the same opportunity-class taxonomy, only when genuinely applicable.
+- `instrument_types`: one or more values from taxonomy section 4 (financial and support instrument).
+- `applicant_types`: one or more values from taxonomy section 5 (applicant type).
+- `business_stages`: zero or more values from taxonomy section 6 (business stage).
+- `sectors`: zero or more values from taxonomy section 7 (sector taxonomy).
+- `programme_focuses`: zero or more values from taxonomy section 8 (programme focus and beneficiary tags).
+- `geographic_scopes`: one canonical scope from taxonomy section 9, with eligible provinces/places represented as structured related values.
 
 Keep applicant type separate from ownership/focus. For example, “youth-focused” does not automatically mean that every applicant must be youth-owned. Do not infer gender, age, disability, race or other personal characteristics from a business name or sector. Apply sensitive classifications only when the official criteria explicitly establish the relevant business or applicant requirement and the field is necessary for the programme filter.
 
-Unknown classification is not the same as “all”. Filters must not include a record in a result set merely because the field is null.
+Unknown classification is not the same as “all”. Filters must not include a record in a result set merely because the field is null. Preserve the original source wording and classification rationale in the evidence record.
 
 ## 11. Application routes
 
@@ -439,3 +472,7 @@ The following must be settled against the actual Insights codebase and existing 
 8. Which fields belong in a public read model versus internal relational tables.
 
 Do not guess these answers from this document. Inspect the current application and database design first, then produce a migration proposal for explicit review.
+
+## Revision note
+
+This revision aligns lifecycle status, financial/support instrument values, geographic scope and classification references with the canonical companion specifications. It is a documentation-only correction; it does not alter application code, database objects, records, production configuration or publication state.
