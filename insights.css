@@ -51,6 +51,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
 .read-link:hover{color:#6841bd}
 .story-list{margin-top:13px}
 .story-row{display:grid;grid-template-columns:minmax(150px,200px) minmax(0,1fr);gap:28px;align-items:center;padding:22px 0;border-bottom:1px solid var(--insights-line);scroll-margin-top:20px}
+.story-row.story-row-text-only{grid-template-columns:minmax(0,1fr)}
 .story-thumb{display:block;overflow:hidden;background:var(--insights-soft)}
 .story-thumb img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .story-copy h3{max-width:760px;margin:7px 0 6px;font-family:var(--insights-reading);font-size:1.48rem;font-weight:500;line-height:1.2}
