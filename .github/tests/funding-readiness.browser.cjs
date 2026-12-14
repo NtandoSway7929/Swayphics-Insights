@@ -306,18 +306,25 @@ async function check(label, fn) {
     await page.reload({ waitUntil: "domcontentloaded" });
     await page.locator("[data-pathway='funding']").waitFor();
 
-    await check("Mobile layout has no horizontal overflow and navigation is keyboard dismissible", async () => {
+    await check("Mobile layout has no horizontal overflow at 375px", async () => {
       const width = await page.evaluate(() => document.documentElement.scrollWidth);
       assert.ok(width <= 375, `Document width ${width}px exceeds the 375px viewport.`);
       const headerPadding = await page.locator(".insights-header").evaluate(node => getComputedStyle(node).paddingLeft);
       assert.equal(headerPadding, "22px");
       const logoWidth = await page.locator(".insights-brand img").evaluate(node => Math.round(node.getBoundingClientRect().width));
       assert.equal(logoWidth, 168);
-      const menu = page.locator(".menu-toggle");
-      await menu.click();
-      assert.equal(await menu.getAttribute("aria-expanded"), "true");
-      await page.keyboard.press("Escape");
-      assert.equal(await menu.getAttribute("aria-expanded"), "false");
+    });
+
+    await accessibilityCheck(page, "Mobile page with collapsed navigation passes automated WCAG A/AA checks");
+    const mobileMenu = page.locator(".menu-toggle");
+    await mobileMenu.click();
+    await check("Mobile navigation opens and announces its expanded state", async () => {
+      assert.equal(await mobileMenu.getAttribute("aria-expanded"), "true");
+    });
+    await accessibilityCheck(page, "Expanded mobile navigation passes automated WCAG A/AA checks");
+    await page.keyboard.press("Escape");
+    await check("Escape closes the mobile navigation", async () => {
+      assert.equal(await mobileMenu.getAttribute("aria-expanded"), "false");
     });
 
     await check("Mobile pathway cards and answer options use a single column", async () => {
