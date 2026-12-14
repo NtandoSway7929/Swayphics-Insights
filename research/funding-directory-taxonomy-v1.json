@@ -1,0 +1,155 @@
+{
+  "version": "1.0.0",
+  "opportunity_type": [
+    "TYPE-FUNDING-CALL",
+    "TYPE-FUNDING-PROGRAMME",
+    "TYPE-PUBLIC-PROCUREMENT",
+    "TYPE-SUPPLIER-REGISTRATION",
+    "TYPE-BUSINESS-SUPPORT",
+    "TYPE-STRATEGIC-PARTNERSHIP-EOI",
+    "TYPE-SKILLS-DEVELOPMENT-CALL",
+    "TYPE-FUND-MANAGER-CALL"
+  ],
+  "financial_instrument": [
+    "FIN-GRANT",
+    "FIN-LOAN",
+    "FIN-BLENDED",
+    "FIN-EQUITY",
+    "FIN-QUASI-EQUITY",
+    "FIN-GUARANTEE",
+    "FIN-INCENTIVE",
+    "FIN-VOUCHER",
+    "FIN-NONE",
+    "FIN-UNCONFIRMED"
+  ],
+  "support_modality": [
+    "SUP-CASH",
+    "SUP-ASSET",
+    "SUP-WORKING-CAPITAL",
+    "SUP-TRAINING",
+    "SUP-MENTORSHIP",
+    "SUP-TECHNICAL",
+    "SUP-MARKET-ACCESS",
+    "SUP-PROCUREMENT",
+    "SUP-REGISTRATION",
+    "SUP-INFRASTRUCTURE",
+    "SUP-RESEARCH-COMMERCIALISATION"
+  ],
+  "applicant_type": [
+    "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+    "APP-PRIVATE-COMPANY",
+    "APP-PUBLIC-COMPANY",
+    "APP-COOPERATIVE",
+    "APP-NONPROFIT",
+    "APP-TRUST-OTHER",
+    "APP-PUBLIC-INSTITUTION",
+    "APP-GOVERNMENT-PUBLIC-ENTITY",
+    "APP-CORPORATE-ASSOCIATION",
+    "APP-CONSORTIUM-JV"
+  ],
+  "business_stage": [
+    "STG-IDEA",
+    "STG-STARTUP",
+    "STG-EARLY",
+    "STG-ESTABLISHED",
+    "STG-GROWTH",
+    "STG-DISTRESS",
+    "STG-SCALE",
+    "STG-ANY",
+    "STG-UNSPECIFIED"
+  ],
+  "geography_scope": [
+    "GEO-NATIONAL",
+    "GEO-PROVINCE",
+    "GEO-DISTRICT",
+    "GEO-LOCAL-MUNICIPALITY",
+    "GEO-NAMED-AREA",
+    "GEO-CROSS-BORDER",
+    "GEO-DELIVERY-SITE"
+  ],
+  "sector": [
+    "SEC-AGRICULTURE",
+    "SEC-AGROPROCESSING-FOOD",
+    "SEC-CONSTRUCTION",
+    "SEC-MANUFACTURING",
+    "SEC-ENGINEERING-ENERGY",
+    "SEC-MINING",
+    "SEC-TRANSPORT-LOGISTICS",
+    "SEC-ICT",
+    "SEC-CREATIVE-MEDIA-DESIGN",
+    "SEC-TOURISM-HOSPITALITY",
+    "SEC-RETAIL",
+    "SEC-HEALTH",
+    "SEC-EDUCATION-TRAINING",
+    "SEC-PROFESSIONAL-SERVICES",
+    "SEC-ENVIRONMENT-WATER-WASTE",
+    "SEC-SOCIAL-ECONOMY",
+    "SEC-MULTI-SECTOR",
+    "SEC-UNSPECIFIED"
+  ],
+  "intake_status": [
+    "INTAKE-OPEN",
+    "INTAKE-UPCOMING",
+    "INTAKE-ROLLING",
+    "INTAKE-REGISTRATION",
+    "INTAKE-CLOSED",
+    "INTAKE-PAUSED",
+    "INTAKE-UNKNOWN",
+    "INTAKE-RESTRICTED"
+  ],
+  "publication_status": [
+    "PUB-DRAFT",
+    "PUB-VERIFICATION-REQUIRED",
+    "PUB-SECOND-REVIEW",
+    "PUB-APPROVED",
+    "PUB-PUBLISHED",
+    "PUB-ARCHIVED",
+    "PUB-REJECTED",
+    "PUB-WITHDRAWN",
+    "PUB-SUPERSEDED"
+  ],
+  "verification_level": [
+    "VER-DISCOVERY",
+    "VER-PRIMARY-SOURCE-CHECKED",
+    "VER-FULL-PACK-CHECKED",
+    "VER-SECOND-REVIEWED"
+  ],
+  "gate_type": [
+    "mandatory_pass_fail",
+    "scored",
+    "preference",
+    "post_award",
+    "recommended",
+    "unclear"
+  ],
+  "gate_evidence_status": [
+    "confirmed",
+    "not_applicable",
+    "clarification_required"
+  ],
+  "target_group_condition": [
+    "mandatory",
+    "scored_preference",
+    "priority_focus",
+    "descriptive"
+  ],
+  "submission_method": [
+    "online_portal",
+    "email",
+    "physical",
+    "procurement_portal",
+    "other"
+  ],
+  "evidence_source_type": [
+    "issuer_opportunity_page",
+    "official_tender_pack",
+    "issuer_procurement_index",
+    "official_extension_notice",
+    "issuer_programme_page",
+    "official_call_document",
+    "official_tender_notice",
+    "official_procurement_bulletin",
+    "issuer_call_page",
+    "official_call_announcement"
+  ]
+}
