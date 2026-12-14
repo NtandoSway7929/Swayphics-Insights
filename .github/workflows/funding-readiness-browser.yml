@@ -1,6 +1,19 @@
 name: Funding and procurement readiness browser tests
 
 on:
+  push:
+    branches:
+      - "feat/funding-procurement-readiness-check"
+    paths:
+      - "funding-procurement-readiness-check/**"
+      - "funding-readiness.css"
+      - "funding-readiness.js"
+      - "insights.css"
+      - "brand-gradient.css"
+      - "analytics.js"
+      - "experience.js"
+      - ".github/workflows/funding-readiness-browser.yml"
+      - ".github/tests/funding-readiness.browser.cjs"
   pull_request:
     paths:
       - "funding-procurement-readiness-check/**"
