@@ -38,7 +38,7 @@
   let records = [];
   const text = value => String(value ?? "");
   const safe = value => text(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
-  const safeDetailPath = value => typeof value === "string" && /^\\/funding-business-opportunities\\/opportunities\\/[a-z0-9-]+\\/$/.test(value) ? value : "";
+  const safeDetailPath = value => typeof value === "string" && /^\/funding-business-opportunities\/opportunities\/[a-z0-9-]+\/$/.test(value) ? value : "";
   const includes = (record, query) => {
     const searchable = [record.title,record.issuer_name,record.summary,record.opportunity_identifier,
       ...(record.sectors || []),...(record.geographic_labels || []),...(record.applicant_labels || [])].join(" ").toLowerCase();
