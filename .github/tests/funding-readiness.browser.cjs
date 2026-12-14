@@ -102,6 +102,7 @@ async function check(label, fn) {
     await check("The second answer is retained when navigating forward again", async () => {
       assert.equal(await page.getByLabel("In progress").isChecked(), true);
     });
+    await page.locator("#next-question").click();
 
     for (let i = 2; i < 10; i += 1) {
       await page.getByLabel("Not yet").check();
