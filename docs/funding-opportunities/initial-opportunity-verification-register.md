@@ -292,3 +292,70 @@ This review rechecked the dated records against the currently accessible officia
 5. The Land Bank pause applies to new grant-supported BFS applications, not to Land Bank's wider lending products.
 6. The Jobs Fund 13th round remains closed. Because the official site was inaccessible during this review, the existence or absence of a later round cannot be confirmed.
 7. These observations do not authorise automatic publication. Every public listing still requires a fresh official-source check, evidence capture, and human approval under the verification workflow.
+
+## 9. SEDFA programme reconciliation - 14 December 2026
+
+This reconciliation distinguishes programme identity, published financial terms, and evidence of an active intake. A current programme page or portal link is not treated as proof that a dated funding round is open.
+
+### 9.1 TREP - current enhanced terms versus legacy page content
+
+SEDFA's [TREP page](https://www.sedfa.org.za/trep/) labels its enhanced terms under **“What is new in TREP”** and repeats the new grant share in its note. That section states:
+
+- Maximum facility of R3 million per business.
+- A 60% loan component and grant contribution of up to 40%, determined by SEDFA's Grant Scorecard.
+- Fixed loan pricing of 5% for loan amounts up to R1 million and 8% for facilities above R1 million up to R3 million.
+- Repayment of up to 60 months and a capital-and-interest moratorium of up to six months, subject to cash flow.
+- All sectors are eligible, with digital, green economy, creative and tourism sectors specifically named.
+
+The same page retains older material elsewhere, including a financial-package description of up to R1 million and older eligibility wording. The enhanced section is explicitly identified by SEDFA as what is new, but the page has not been fully harmonised. The earlier register's statement that the current terms could not be selected is therefore refined: use the clearly labelled enhanced terms as the current published programme description, while disclosing the page's residual legacy content and requiring applicants to obtain the applicable written offer/terms from SEDFA before relying on pricing or grant share.
+
+**Record decision:** Update the programme description to the enhanced R3 million facility and its tiered rates. Keep intake status as **unconfirmed** until OneSEDFA or SEDFA confirms that new applications are currently being accepted. An Apply Now link is not conclusive evidence of an active allocation or intake.
+
+### 9.2 SEMS / SEMSP - programme identity and terms
+
+SEDFA's [SEMS page](https://www.sedfa.org.za/sems/) names the programme **Small Enterprise Manufacturing Support** and uses the abbreviation SEMS. The earlier register's “SEMSP” label should be treated as a descriptive legacy abbreviation, not a separate programme.
+
+The current page states:
+- Funding up to R15 million per small enterprise.
+- Up to 20% may be provided as a grant where necessary; the balance is repayable at prime lending rate.
+- Repayment up to 84 months and a capital-and-interest moratorium up to six months.
+- Eligible uses include machinery/equipment, working capital, accreditation, certification and testing.
+- Eligibility includes a registered legal entity, 100% South African citizen ownership, at least two years of operation, predominantly black ownership and management, SARS compliance where applicable, and registration on the Innovation Bridge Portal.
+
+The page has an OneSEDFA application route but does not state a dated intake or expressly confirm continuous rolling applications.
+
+**Record decision:** Standardise the display name to **Small Enterprise Manufacturing Support (SEMS)**. Preserve the R15 million ceiling and up-to-20% grant as current published terms, with the “where necessary” qualification. Keep intake **unconfirmed** pending official intake confirmation.
+
+### 9.3 Peo Pele Youth Fund and Youth Challenge Fund - related, but distinct programmes
+
+The [South African Government record of the Peo Pele launch](https://www.gov.za/news/speeches/minister-stella-tembisa-ndabeni-youth-day-commemoration-and-launch-peo-pele-youth) states that Peo Pele was launched on 27 June 2026, builds on the foundation of the Youth Challenge Fund, and is a dedicated youth-owned enterprise fund. It states that Peo Pele applications opened on launch day and would remain open for two months. It also describes concessionary finance at prime less 2%, with a possible capital repayment moratorium of up to 12 months.
+
+SEDFA's current [Peo Pele page](https://www.sedfa.org.za/peo-pele/) describes funding from R250,000 to R5 million and displays an Apply Now route. Its eligibility wording substantially overlaps with the current [Youth Challenge Fund page](https://www.sedfa.org.za/youth-challenge-fund/), which separately describes start-up and growth funding up to R2 million and R15 million respectively, and also displays an application route.
+
+The evidence supports a relationship of programme succession/build-on, not an identity between the two funds. The official launch speech explicitly distinguishes the new Peo Pele Fund from the Youth Challenge Fund on which it builds. Shared eligibility text on SEDFA pages is not enough to merge their records. The two-month Peo Pele launch window would have elapsed around late August 2026; the register also contains an earlier reported 23 October date, which is not reconciled by the current page or launch speech. A current Apply Now link does not establish whether the original intake was extended, reopened, or replaced by a new round.
+
+**Record decisions:**
+- Maintain separate programme records for Peo Pele and Youth Challenge Fund.
+- Keep the historic Peo Pele launch intake **Needs verification / presumed historical**, not open. Do not infer a new intake from the current programme page.
+- Keep Youth Challenge Fund as a separate programme route with **intake unconfirmed** until SEDFA confirms whether its current portal route is accepting new applications and which channel-specific criteria and ceilings apply.
+- Do not copy Peo Pele's prime-minus-2% rate or moratorium into Youth Challenge Fund records, or copy YCF's channel ceilings into Peo Pele.
+
+### 9.4 Imbali for Her - annual intake control
+
+SEDFA's [Imbali for Her page](https://www.sedfa.org.za/imbali-for-her/) describes blended finance and non-financial support, up to R5 million subject to enterprise stage and viability, and eligibility requiring at least 51% black female ownership, South African citizenship and a registered, tax-compliant business.
+
+SEDFA's July-September 2026 publication states that applications take place annually and that the next application date will be communicated in advance. The current page's OneSEDFA route does not override that explicit annual-intake statement.
+
+**Record decision:** Retain **Programme route available - next intake unconfirmed**. Do not publish as open until SEDFA announces a dated intake.
+
+### 9.5 Outstanding official confirmations
+
+| Programme | Exact question to resolve | Evidence required |
+|---|---|---|
+| TREP | Is OneSEDFA currently accepting new TREP applications under the enhanced R3 million terms, and which published terms control where legacy page text remains? | Dated portal confirmation or written SEDFA response; current programme terms supplied to applicants. |
+| SEMS | Is there a current open or rolling intake, and are the displayed R15 million / up-to-20% grant terms the terms currently applied to new applicants? | Dated portal confirmation or written SEDFA response. |
+| Peo Pele | Did the two-month launch intake close, was it extended/reopened, and what explains the 23 October 2026 date recorded in the earlier research? | Formal dated call, extension, new-round notice, or written SEDFA confirmation. |
+| Youth Challenge Fund | Is the portal currently accepting new YCF applications, and what is the authoritative mapping of start-up/growth ceilings to Red and Blue channels? | Current programme guideline and dated portal confirmation or written SEDFA response. |
+| Imbali for Her | Has SEDFA announced the next annual application window? | Dated official intake announcement. |
+
+**Publication control:** These reconciliations clarify programme identity and the currently published terms. They do not establish that any of the five programmes is accepting applications today. Keep the opportunity-level intake status qualified until the evidence in the final column is obtained.
