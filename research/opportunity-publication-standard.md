@@ -441,3 +441,40 @@ Before a record can be published, the editor must be able to answer:
 10. Which official document supports every material claim?
 
 If any material answer is unknown or contradictory, the record stays internal as Verification required until resolved.
+
+
+## 14. Editorial publication workflow and release controls
+
+The canonical registry at `research/opportunities/records.json` is the internal source of truth. The generated `data/funding-opportunities.json` file is the only feed the public directory should consume.
+
+### State transitions
+
+1. **Discovery:** create an internal record with `PUB-DRAFT`; retain the discovery URL and exact issuer/identifier.
+2. **Primary-source verification:** inspect the issuer page and full documents, amendments, corrigenda, briefing requirements and submission instructions. Record evidence items and the fields each source supports. Move to `PUB-VERIFICATION-REQUIRED` while gaps remain.
+3. **Full-pack review:** capture mandatory gates, scored criteria, preferences, exclusions, opening/closing details, timezone and application route. Resolve material contradictions with the issuer; do not guess.
+4. **Independent second review:** a second reviewer checks the source pack, each material claim, date/status, target applicants and gate classification. Record reviewer identity and review timestamp in internal review metadata; never expose private reviewer data in the public feed.
+5. **Editorial approval:** only after the second review may the editor set `verification_level: VER-SECOND-REVIEWED`, `publication_status: PUB-PUBLISHED` and `publicly_publishable: true`. The three controls are conjunctive; none substitutes for another.
+6. **Feed build:** run `node research/build-public-funding-feed.cjs`. The builder copies only approved public records and strips known internal-only fields.
+7. **CI validation:** run structural validation, publication regression tests and the generated-feed consistency check. A failed gate blocks the change.
+8. **Release:** merge through the repository's normal review process. No automated deployment or automatic promotion is authorised by this pipeline.
+
+### Ongoing monitoring and correction
+
+- Every published record must have a `next_review_at` date. The builder fails if that date is earlier than the build date.
+- A published record with a past closing date or `INTAKE-CLOSED` state blocks the build until an editor verifies the issuer's current notice and corrects the record.
+- A withdrawal/cancellation must be reflected as `PUB-WITHDRAWN` and `publicly_publishable: false`; superseded notices receive a new record and predecessor link.
+- Never assume that a tender extension reopens a compulsory briefing or site-visit gate.
+- Keep the old evidence and correction history in the internal record/repository history; do not silently erase material changes.
+- Paused, restricted and unknown intake states must be clearly labelled; do not present them as open.
+- The build process does not itself decide whether an opportunity remains open. It detects dates/status inconsistencies and requires a human to resolve them.
+
+### Operational commands
+
+```sh
+node research/validate-funding-opportunities.cjs research/opportunities/records.json
+node research/test-publication-pipeline.cjs
+node research/build-public-funding-feed.cjs
+node research/build-public-funding-feed.cjs --check
+```
+
+The public feed is intentionally empty until a real record passes every publication gate. Sample fixtures are for testing only and must never be promoted into production data.
