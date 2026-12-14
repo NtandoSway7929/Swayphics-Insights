@@ -144,7 +144,7 @@ No public RSS/API feed, scraping permission, or automated application route was 
 ### Monitoring and data-model implications
 
 - Maintain separate source types: `funding_programme_index`, `dated_funding_call`, `procurement_tender_index`, `provincial_development_agency`, and `investment_referral_service`.
-- Add a required `target_applicant_type` field with controlled values such as `smm e`, `cooperative`, `individual`, `municipality`, `intermediary`, `research_institution`, `employer`, `supplier`, and `other`. Normalize the spelling to `smme` in implementation.
+- Add a required `target_applicant_type` field with controlled values such as `smme`, `cooperative`, `individual`, `municipality`, `intermediary`, `research_institution`, `employer`, `supplier`, and `other`. Normalize the spelling to `smme` in implementation.
 - For tenders, require tender number, procuring entity, tender type, province, closing date/time/timezone, briefing details, submission route, document links, addenda and status history.
 - Keep Central Supplier Database registration separate from a tender notice and separate from buyer-specific supplier-database registration. Registration is not an award or guarantee of work.
 - No RSS/API, scraping permission or automated submission permission was confirmed for the sources in this tranche. Continue with human-reviewed checks until access terms and technical interfaces are independently established.
