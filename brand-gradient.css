@@ -32,7 +32,6 @@ body.insights-site button:not(.menu-toggle):not(.community-social-button):not(.c
    gradient border rather than introducing a competing brand colour. */
 body.insights-site .community-outline-button,
 body.insights-site .presence-secondary-button,
-body.insights-site .insights-cookie-actions button:first-child,
 body.insights-site .community-social-button {
   border: 1px solid transparent !important;
   background: linear-gradient(#fff,#fff) padding-box, var(--insights-gradient) border-box !important;
@@ -40,7 +39,6 @@ body.insights-site .community-social-button {
 }
 body.insights-site .community-outline-button:hover,
 body.insights-site .presence-secondary-button:hover,
-body.insights-site .insights-cookie-actions button:first-child:hover,
 body.insights-site .community-social-button:hover {
   background: var(--insights-gradient-soft) padding-box, var(--insights-gradient) border-box !important;
   color: #242630 !important;
