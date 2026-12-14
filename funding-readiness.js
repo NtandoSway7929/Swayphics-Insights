@@ -149,6 +149,7 @@
         score += 2;
         strengths.push(question.title);
       } else {
+        if (answer === "1") score += 1;
         actions.push({
           title: question.action,
           status: answer === "1" ? "In progress" : answer === "unsure" ? "Needs checking" : "Not yet started"
