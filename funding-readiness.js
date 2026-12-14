@@ -43,7 +43,7 @@
       guides: [
         { label:"National Treasury eTender Portal", href:"https://www.etenders.gov.za/" },
         { label:"Central Supplier Database", href:"https://secure.csd.gov.za/" },
-        { label:"City of Johannesburg procurement", href:"https://www.joburg.org.za/" }
+        { label:"City of Johannesburg RFQs and tenders", href:"https://www.joburg.org.za/joburg-for-business/tenders-and-quotations/request-for-quotations/" }
       ]
     }
   };
