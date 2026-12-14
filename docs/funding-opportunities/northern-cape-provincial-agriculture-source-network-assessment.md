@@ -1,0 +1,134 @@
+# Northern Cape Provincial Agriculture Source-Network Assessment
+
+**Review date:** 14 December 2026  
+**Repository branch:** `feat/funding-business-opportunities`  
+**Proposed source ID:** `NC-AGRI-001`  
+**Assessment status:** Candidate source; not admitted to the operational monitoring register  
+**Opportunity status:** No currently open applicant opportunity verified
+
+## 1. Executive finding
+
+The Northern Cape Department of Agriculture, Environmental Affairs, Rural Development and Land Reform (DAERL) is a relevant provincial source for farmer development, agricultural production, CASP and Ilima/Letsema implementation, infrastructure, extension and advisory services, food security, rural development and environmental management.
+
+The department's official website is active and carries current December 2026 CASP farmer-graduation news. The Northern Cape Provincial Government's 2026 State of the Province Address reports R205.444 million invested in small-scale farmer support through CASP and Ilima/Letsema in the current financial year, including R75.19 million earmarked for infrastructure projects expected to benefit 435 smallholder farmers. It states a further R226 million allocation for the new financial year, including R100 million for infrastructure and an expected 550 smallholder beneficiaries. These are budget and programme commitments, not an individual applicant call.
+
+A Northern Cape Government Thusong service page describes application-based CASP and Ilima/Letsema support and says farmers can request forms through district agriculture offices or selected Thusong centres. The published service page does not provide a current province-wide application window or closing date. No current Northern Cape applicant call with complete primary terms and a verifiable open deadline was located in this review. No opportunity is classified as open.
+
+## 2. Source identity and authority
+
+- **Department:** Northern Cape Department of Agriculture, Environmental Affairs, Rural Development and Land Reform (DAERL).
+- **Official departmental website:** https://www.northerncape.gov.za/daerl/
+- **Official contact page:** https://www.northerncape.gov.za/daerl/contact-us/
+- **Department address:** 162 George Street, West End, Kimberley.
+- **Provincial contact centre:** +27 87 630 0387; published operating hours Monday to Friday, 07:30–16:00.
+- **Postal address:** Private Bag X 5018, Kimberley, 8300.
+- **MEC portfolio:** Agriculture, Environmental Affairs, Rural Development and Land Reform.
+- **Relevant service functions:** Agricultural Producer Support and Development, CASP and Ilima/Letsema support, extension and advisory services, farmer development and rural support.
+
+The provincial department must be distinguished from the national Department of Agriculture and the Department of Land Reform and Rural Development. National conditional-grant policy and provincial delivery roles are not interchangeable. The provincial department is the relevant first-line source for local applicant routing and provincial programme implementation.
+
+## 3. Programme and opportunity findings
+
+### 3.1 CASP and Ilima/Letsema application-based agricultural support
+
+The Northern Cape Government's Thusong Service Centre service page identifies CASP and Ilima/Letsema as application-based agricultural support programmes. It describes support as resources such as funding, inputs or infrastructure, subject to application, assessment and approval. It says applicants should visit a Thusong Service Centre or district agriculture office, request the relevant forms, submit supporting documentation and await departmental review. Listed documents include South African ID, proof of residence, proof of land access and a farming or business plan. Assessment may include project-feasibility review, resource-availability assessment, site visits and technical evaluations.
+
+The service page states that the application is free and that support is not automatic. It does not specify a province-wide application period, current closing date, full eligibility matrix, programme-specific award ceiling or current 2026/27 or 2027/28 application pack. It therefore provides a useful standing application route, but does not prove that a general intake is open on the review date.
+
+**Intake status:** Application route described; no current open intake or closing date verified.
+
+### 3.2 CASP and Ilima/Letsema funding commitments
+
+The Northern Cape Premier's 2026 State of the Province Address states:
+- R205,444,060 invested in small-scale farmer support through CASP and Ilima/Letsema for the current financial year;
+- R75,190,000 earmarked for infrastructure projects expected to benefit 435 smallholder farmers;
+- R226 million allocated for small-scale farmer support in the new financial year; and
+- R100 million of the new allocation directed to infrastructure development, with an expected 550 smallholder beneficiaries.
+
+These are provincial executive budget and implementation statements. They establish the scale and intended direction of programme support, but do not provide a public application notice, individual applicant eligibility, grant ceiling, application period or guarantee of support to any particular farmer.
+
+The national Department of Agriculture's 2026 budget-vote speech states that CASP and Ilima/Letsema are being merged into a single grant framework. Existing provincial programme labels and historic application routes should therefore be monitored for changes in programme naming, funding administration and applicant process. Do not assume that the merger automatically creates a new applicant call.
+
+### 3.3 CASP farmer graduation and post-training support
+
+The provincial department's 4 December 2026 news release reports a CASP farmer graduation event and calls for continued support beyond training. This is evidence of ongoing programme implementation and beneficiary development. It is not an application call and does not specify a new intake, closing date or funding terms.
+
+Keep farmer graduation, training and post-training support as programme-implementation evidence, not an open funding opportunity.
+
+### 3.4 Extension and service-based agricultural support
+
+A separate Northern Cape Government Thusong service page describes non-application agricultural services for emerging and commercial farmers, rural households and agricultural cooperatives. These include:
+- Farm visits and technical advice.
+- Crop and livestock management guidance.
+- Pest and disease-control guidance.
+- Workshops and business/farm-management training.
+- Assistance with preparing CASP applications and understanding Ilima/Letsema requirements.
+- Needs assessment, follow-up and mentorship by extension officers.
+
+The page says no formal application is required for these services and that extension and training are free. It lists the same departmental contact centre. This is a service/referral route, not a grant or cash-funding opportunity.
+
+The Thusong page contains historical monthly service dates for selected centres in March–June 2026. Those dates are past and must not be presented as current service schedules. Confirm current centre availability and schedules before referring a farmer to a specific centre.
+
+### 3.5 CASP conditional-grant allocation and national planning
+
+The Division of Revenue Act 2026 Schedule 5 records a Northern Cape CASP conditional allocation of R226.850 million for 2026/27 and forward estimates of R240.466 million for 2027/28 and R247.580 million for 2028/29 (amounts in R'000). These are intergovernmental conditional-grant allocations, not direct awards to individual farmers.
+
+The 2026/27 Northern Cape Budget Speech separately reports that the department will receive R783 million and that R714.8 million is allocated over the medium term for CASP. These figures cover a different reporting period and presentation from the Schedule 5 annual allocation table; they should not be added together or treated as applicant-level funding.
+
+The national CASP 2027/28 business-plan approval timetable is an intergovernmental process. It is not a farmer application deadline and cannot be used to infer that a provincial applicant intake is open.
+
+### 3.6 Procurement, tenders and supplier opportunities
+
+The department's official website has a separate Opportunities area for tenders and vacancies. Supplier procurement is a distinct route from farmer-support applications. Tender notices should be recorded in a procurement-source category and assessed using their own bid documents, compulsory briefing requirements, closing dates and supplier eligibility. Do not classify tenders as farmer grants.
+
+## 4. Source-quality and monitoring assessment
+
+| Control | Finding |
+|---|---|
+| Source identity | Verified through official departmental website and provincial government directory |
+| Authority role | Provincial agriculture department with farmer-support and rural-development functions |
+| Canonical endpoints | Official department homepage, contact page and Thusong service pages identified |
+| CASP/Ilima application route | Standing application process described; no current deadline |
+| Current applicant intake | No open call with complete primary terms verified |
+| Budget evidence | 2026 State of Province Address and 2026/27 budget documents |
+| CASP 2027/28 allocation | R240.466 million forward estimate in Division of Revenue Act Schedule 5; not an applicant award pool |
+| Programme implementation | 4 December 2026 CASP farmer graduation release |
+| Extension and advisory route | Free non-application service described; centre schedules require current confirmation |
+| Contact | Provincial contact centre +27 87 630 0387 |
+| Monitoring feasibility | Manual monitoring feasible through official news, opportunities, contact and service pages |
+| Named monitoring owner / backup | Not assigned |
+| Terms and access review | Outstanding |
+| Monitoring event | Not recorded |
+
+## 5. Recommended source-network treatment
+
+Retain `NC-AGRI-001` as a **candidate provincial source** for the agriculture vertical. Do not yet add it to the active operational monitoring register. Before admission:
+1. Obtain the current CASP and Ilima/Letsema applicant forms, programme guide and any 2026/27 or 2027/28 call notices.
+2. Confirm whether the provincial intake is continuous, district-based, periodic or tied to a specific call, and record the actual submission deadline where one exists.
+3. Verify current eligibility, beneficiary categories, required documents, support ceilings, assessment criteria and whether support is cash, in-kind, infrastructure or procured services.
+4. Confirm the programme transition and applicant-facing implications of the national CASP/Ilima/Letsema grant-framework merger.
+5. Verify current district agriculture office contacts and current Thusong service schedules; do not reuse the expired March–June 2026 dates.
+6. Review monitoring/access conditions, assign an actual owner and backup, and record a dated monitoring event.
+
+For opportunity publishing:
+- Do not mark CASP or Ilima/Letsema open based on a standing service description or budget allocation.
+- Do not represent conditional-grant allocations as direct grants to individual farmers.
+- Do not promise support; the official service description states that approval is assessed and not automatic.
+- Keep extension, training and advisory services separate from funding opportunities.
+- Keep procurement tenders separate from applicant funding routes.
+
+## 6. Research evidence
+
+1. Northern Cape Department of Agriculture, Environmental Affairs, Rural Development and Land Reform, official website and current news: https://www.northerncape.gov.za/daerl/
+2. DAERL, official contact page: https://www.northerncape.gov.za/daerl/contact-us/
+3. Northern Cape Government Thusong Service Centre, Application-Based Agricultural Support (CASP and Ilima/Letsema): https://thusong.ncpg.gov.za/service/application-based-agricultural-support
+4. Northern Cape Government Thusong Service Centre, Service-Based Agricultural Support: https://thusong.ncpg.gov.za/service/service-based-agricultural-support
+5. South African Government, Premier Zamani Saul's 2026 Northern Cape State of the Province Address, 26 February 2026: https://www.gov.za/news/speeches/premier-zamani-saul-northern-cape-state-province-address-2026-26-feb-2026
+6. DAERL, 4 December 2026, “MEC Klaaste celebrates CASP farmers’ graduation and calls for continued support beyond training”: https://www.northerncape.gov.za/daerl/2026/12/04/mec-klaaste-celebrates-casp-farmers-graduation-and-calls-for-continued-support-beyond-training/
+7. Northern Cape Provincial Treasury, 2026/27 Budget Speech, 10 March 2026: https://www.treasury.gov.za/documents/provincial%20budget/2026/1.%20Provincial%20Budget%20Speeches/Northern%20Cape%20-%20Budget%20Speech%20-%2010%20March%202026.pdf
+8. Division of Revenue Act 9 of 2026, Government Gazette 54940, Schedule 5, Part A: https://archive.treasury.gov.za/legislation/acts/2026/DivisionRevenueAct%209-2026%203%20July%202026.pdf
+9. National Department of Agriculture, 2026/27 Budget Vote speech, 2 June 2026, CASP and Ilima/Letsema grant-framework merger: https://www.gov.za/news/speeches/minister-john-steenhuisen-agriculture-dept-budget-vote-speech-202627-ncop-02-jun-2026
+
+## 7. Scope and limitations
+
+This is a desk-based source assessment. No department or district office was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. The service pages establish an application route but do not establish a current intake deadline. Budget figures and farmer-graduation news are programme-level evidence, not applicant call terms. Historical Thusong schedules were not treated as current. No production database, automation, public listing, merge or deployment was changed by this assessment.
