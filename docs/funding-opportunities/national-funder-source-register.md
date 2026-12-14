@@ -188,3 +188,84 @@ This sequence is an editorial workload order, not a ranking of funder quality or
 - Do not create database migrations or public directory pages from this document alone. First validate the source list and convert it into a controlled editorial source register.
 
 **Next operational step:** perform a source-by-source validation pass, starting with Priority 1, recording the exact current programme page, available official feeds/newsletters, last-checked date and whether the source publishes calls directly or redirects to an implementing partner.
+
+
+## 11. Source authority, ownership and monitoring-record controls
+
+This section clarifies how the discovery list and its source records must be interpreted. It does not represent a fresh validation of the listed institutions, URLs, mandates or programmes. The source observations and dates already recorded remain historical until each source is checked again.
+
+### 11.1 Distinguish source status from opportunity status
+
+- A source marked **active** means only that the source is retained as a current monitoring target. It does not mean that the institution currently offers funding, that a programme is active, or that an intake is open.
+- A source marked **watch** means its identity, authority, operational status, programme route or evidence is not yet sufficient for sole reliance. It must not independently support a public actionable listing.
+- A source marked **needs validation**, **inactive** or **redirected** must not be treated as an authoritative current route until the issue is resolved and documented.
+- Source status, programme lifecycle, evidence verification and publication state are separate records and must not share one status field.
+- An institution may remain a valid discovery source even when a particular programme has ended. Conversely, a valid programme page does not prove that its intake is currently open.
+
+### 11.2 Authority roles and source resolution
+
+For each opportunity, identify and record separately:
+
+1. **Policy or oversight authority:** the department, statutory authority or public body responsible for the governing policy or legal framework.
+2. **Programme owner:** the institution accountable for the programme's terms, eligibility and decisions.
+3. **Implementing or administering partner:** the entity operating the application process or delivering the programme on the owner's behalf.
+4. **Application platform:** the portal or system through which an applicant submits or tracks an application.
+5. **Evidence source:** the exact notice, guideline, amendment, official page or written confirmation supporting each material claim.
+
+One institution may perform several roles, but do not assume that the domain hosting an application form is the funder or programme owner. Where roles differ, link the applicant to the confirmed official route and identify the responsible programme owner in the listing.
+
+For a third-party or partner-hosted portal, require an official link or written confirmation from the programme owner establishing the partner's role and the portal's legitimacy. A search result, login screen, or unlinked portal is not sufficient.
+
+### 11.3 Source identity, aliases and duplicates
+
+- Maintain one canonical source identity for an institution, with former names, abbreviations, trading names and legacy domains stored as aliases or historical references.
+- Do not create parallel active source records for predecessor institutions after a confirmed merger or institutional succession. Preserve legacy programme records and portals only where they remain necessary for historical applications or evidence.
+- Treat a department homepage, programme catalogue, individual scheme page, official notice and application portal as distinct source endpoints under the appropriate institution/source identity; do not count them as separate funders.
+- Do not merge two institutions merely because they share a portal, administer a common programme or appear in the same directory.
+- Record the effective date and authoritative evidence for a merger, renaming, mandate transfer or programme-administrator change.
+
+### 11.4 Monitoring ownership and overdue controls
+
+A cadence is not an operating control unless responsibility is assigned. Before a source enters a live monitoring cycle, record:
+
+- a named internal owner or accountable editorial role;
+- a backup reviewer or escalation role for high-priority and deadline-sensitive sources;
+- the source's priority and applicable review interval;
+- the last successful check timestamp, next due timestamp and monitoring outcome;
+- the exact endpoint checked and any relevant addendum, redirect or portal state;
+- outstanding validation questions and a dated next action.
+
+If no owner is assigned, mark the source **unassigned** and do not represent its monitoring as operational. If a review is missed, mark it overdue. Do not roll the due date forward as if a successful check occurred. A monitoring failure does not change the opportunity's lifecycle; it may make the verification stale and require suppression of actionable public claims.
+
+### 11.5 Evidence freshness and claim-level use
+
+- A checked institutional homepage establishes, at most, that the homepage was accessed at the recorded time. It does not refresh every programme, intake, amount, deadline, eligibility rule or application route associated with that institution.
+- Record separate access timestamps for separate endpoints when the programme page, call document, addendum and application portal are checked at different times.
+- Preserve source publication/version dates separately from access timestamps. A recently accessed old document is still old evidence.
+- Apply the stricter review interval required by the opportunity's risk and deadline, even if the parent institution's general source cadence is less frequent.
+- Recheck the exact official application route immediately before publication and before deadline-sensitive corrections. A working portal alone does not establish an open intake.
+- If the source redirects, changes domain, becomes inaccessible or presents conflicting information, record the observation and resolve authority before replacing the canonical URL. Do not silently substitute a third-party source.
+- A source-level check may discover a candidate; only opportunity-specific evidence can verify opportunity-specific claims.
+
+### 11.6 Classification and reporting boundaries
+
+- Classify each monitored endpoint by its function: discovery/index, policy/oversight, programme owner, implementing administrator, application portal, procurement notice source, compliance authority or intermediary.
+- Keep procurement, supplier registration, tax/compliance guidance, finance matching and general business-support services distinct from funding awards.
+- Do not count a portal registration, supplier profile, referral or expression of interest as an award or grant application unless the responsible authority's terms define it that way.
+- Source coverage metrics must distinguish institutions, source endpoints, programme records and individual intake records. Do not report endpoint volume as funder coverage or programme volume.
+- Report unresolved source-identity, mandate, domain and administrator questions as validation gaps, not as confirmed sources.
+
+### 11.7 Release gate for this register
+
+Before this register is used as an operational monitoring schedule:
+
+1. Recheck each source's current official identity, domain, mandate and relevant role.
+2. Resolve every **watch**, **needs validation**, redirected or legacy-source item before relying on it for a public route.
+3. Assign an accountable owner and backup role for each priority source.
+4. Confirm the exact programme and application endpoints, not only institutional homepages.
+5. Record endpoint-specific evidence timestamps and the next review due date.
+6. Separate discovery sources from sources authoritative for programme terms and application status.
+7. Confirm source-access conditions before any automation is proposed.
+8. Keep opportunity-level verification and human publication approval as separate mandatory gates.
+
+Until this release gate is completed, the register remains a discovery and planning document, not proof of an operationally staffed monitoring service. This section does not authorise outreach, scraping, integrations, database changes or publication.
