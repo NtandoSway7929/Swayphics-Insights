@@ -78,3 +78,43 @@ Sources:
 - CIDB-issued notice (primary): https://jointventurecalculator.cidb.org.za/TenderSearch/ViewTenderPDF?tenderId=216a5147-8ff5-f111-84e9-3833c5c5611b
 - Secondary extraction of official tender pack (not issuer; corroboration/discovery only): https://zanetwork.co.za/tenders/the-establishment-of-a-panel-of-pre-qualified-cidb-grading-2-to-6-cont-181584
 - National Treasury eTender listing: search tender reference GT/GDARD/061/2026 at https://www.etenders.gov.za/Home/
+
+
+## 5. Eskom E3957MWPEG — Green Finance Function advisory tender (formal invitation verified)
+
+**Status: live official invitation found; full pack review in progress.** This is no longer merely a procurement-plan forecast.
+
+- Issuer: Eskom Holdings SOC Ltd.
+- Tender reference: E3957MWPEG.
+- Issued: 8 December 2026.
+- Scope: appointment of accounting and financial advisory services to design, establish and operationalise Eskom's Green Finance Function.
+- Contract period: 24 months.
+- Closing: 14 January 2027 at 10:00 SAST.
+- Clarification meeting: 15 December 2026 at 10:00 via Microsoft Teams; explicitly non-compulsory in the ITT.
+- Submission: Eskom e-Tendering portal, electronic only; no hard copies. Documents in PDF; pricing schedule in PDF and Excel.
+- ITT identifies functionality as applicable with a **70% threshold**; bidders below threshold are disqualified.
+- Proof of current CSD registration is a mandatory contractual requirement before award. The ITT says CSD registration is not mandatory at initial tender response, but must be in place before award.
+- Mandatory submission checklist includes SBD 1, SBD 4, SBD 6.1, authorisation, acknowledgement, tenderer particulars, integrity declaration, e-tendering manual acknowledgement, scope, contract and pricing schedule. Local-content declarations apply only if designated materials are included.
+- Clarification questions must be submitted in writing to the Eskom representative no later than five working days before the tender submission deadline.
+- No tender value/fee is stated in the ITT pages reviewed.
+
+**Pack limitation:** The official 60-page ITT was directly reviewed, but the other linked attachments in the eight-document tender pack (including the Scope of Work, Technical Evaluation Strategy, contract and OHS annexures) were not all independently retrieved and reviewed in this pass. Therefore, the exact technical scoring subcriteria, required team credentials, reference requirements, financial capacity requirements, and full scope deliverables remain to be extracted before this is promoted to the canonical opportunity registry.
+
+Official ITT:
+https://www.etenders.gov.za/home/Download/?blobName=ff78b1d2-58af-4177-b754-a475489a6076.pdf&downloadedFileName=Invitation+to+Tender+%28ITT%291.pdf
+
+Official submission portal:
+https://etendering.eskom.co.za
+
+Primary evidence: National Treasury eTender-hosted Eskom ITT, document identifier 240-114238630, pages 1–8 and returnables section. The live tender listing is also indexed by National Treasury's eTender data feed.
+
+## 6. OHSC — panel of attorneys forecast not yet confirmed as an advertised tender
+
+The OHSC official published-tenders page was checked. It currently lists a different new tender, **OHSC02/DECEMBER/2026**, for bespoke software development, customisation, enhancement, maintenance and support of the OHSC Information System for three years. It closes 29 January 2027 at 11:00, with a compulsory briefing on 18 January 2027 at 11:00 at the OHSC offices in Centurion. This is a separate opportunity and must not be confused with the panel-of-attorneys procurement-plan forecast.
+
+The OHSC panel-of-attorneys procurement-plan item remains an advance notice only in the evidence reviewed. No matching live panel-of-attorneys invitation or tender pack was located on the OHSC published-tenders page in this pass. Keep it as **MONITOR — NOT OPEN / NOT PUBLISHABLE** until OHSC publishes the actual bid notice and documents.
+
+Official OHSC published tenders:
+https://ohsc.org.za/ohsc-tenders/
+
+OHSC software tender contact listed by OHSC: Ms Phemelo Kgwele, pkgwele@ohsc.org.za, 012 942 7812. This contact is for the software tender; do not assume it is the panel-of-attorneys contact.
