@@ -30,7 +30,7 @@ These fields support the publishing system and need not all appear publicly.
 - **Next review due:** `[date]`
 - **Researcher / reviewer:** `[internal attribution]`
 - **Evidence record:** `[internal record location]`
-- **Publication state:** `[draft / reviewed / published / withdrawn]`
+- **Publication state:** `[draft / editorial_review / approved / published / suppressed / withdrawn]`
 
 ## 3. Public page structure
 
@@ -42,7 +42,8 @@ If the official title is unclear, use a concise descriptive title and retain the
 
 ### B. Status and key dates
 
-**Status:** `[Open / Open - closing date not stated / Upcoming / Closed / Paused / Intake unconfirmed / Status under review]`
+**Lifecycle status (internal):** `[canonical lifecycle value]`  
+**Public status label:** `[reader-facing label derived from lifecycle, verification and prerequisite evidence]`
 
 **Applications:** `[Opening date, if confirmed]`  
 **Closing date:** `[Exact date and time, time zone, if officially stated]`  
@@ -250,6 +251,8 @@ The following is a structure demonstration based on the initial research snapsho
 
 ### IDC Khoebo Innovation Promotion Programme (KIPP)
 
+<em>Historical structure example only. Do not copy its status, terms or application route into a live listing without fresh verification.</em>
+
 **Status at research snapshot:** Open - closing date not stated  
 **Opportunity type:** Innovation commercialisation support; funding may take grant, equity, quasi-equity, loan or hybrid form  
 **For:** Applicants developing locally developed innovations that are fully developed and market-ready, subject to the current programme criteria  
@@ -283,3 +286,69 @@ Confirm current availability, eligibility, instrument and terms directly with ID
 - Do not expose internal reviewer notes, private correspondence, personal applicant information or confidential application documents.
 
 A listing is ready only when it passes the opportunity verification workflow and this publication template's applicable checks.
+
+
+## 11. Displaying unconfirmed intakes and conflicting programme information
+
+This section governs public wording where a standing programme page exists but current application availability, terms or dates are not established.
+
+### 11.1 Programme information is not an open call
+
+Use **Programme information - current intake not confirmed** when the funder describes an ongoing programme or facility but the evidence does not establish that applications are currently being accepted.
+
+The page may explain the programme's purpose and clearly attributed published terms, but it must:
+- State near the top that current application availability has not been confirmed.
+- Avoid an “Apply now” button or wording that implies a live intake.
+- Link to the official programme information page only with descriptive wording such as “View the funder's programme information”.
+- Distinguish programme-level ceilings from current-round allocations and individual awards.
+- State which material details remain unconfirmed and when the information was last checked.
+- Avoid describing the programme as upcoming unless an official future opening date is published.
+
+Do not use the word **Open** solely because a programme page, application portal or “Apply Now” link exists.
+
+### 11.2 Conflicting published terms
+
+Where the funder publishes inconsistent terms in different sections or documents:
+- Describe the conflict plainly and identify the official source containing each version.
+- Attribute the terms to the funder rather than presenting an editorial interpretation as settled fact.
+- Do not silently discard the older wording or claim that it has been formally withdrawn.
+- Do not calculate a likely award or applicant share from inconsistent figures.
+- State that the administrator has been asked to clarify the current terms, if that enquiry has actually been submitted. If it has only been prepared, say it is awaiting submission.
+- Keep the listing out of actionable open discovery if the conflict affects a material applicant decision and cannot be safely qualified.
+
+### 11.3 Required reader-facing wording patterns
+
+Use only the pattern supported by the record:
+
+**Current intake confirmed**
+> The administrator's current notice confirms that applications are being accepted. Check the stated deadline and all mandatory prerequisites before applying.
+
+**Current intake not confirmed**
+> The programme is described on the funder's official website, but we have not confirmed that applications are currently being accepted. Contact the administrator before preparing or submitting an application.
+
+**Future intake confirmed**
+> The administrator has announced a future application window beginning on [officially stated date]. Applications are not yet open.
+
+**Prerequisite uncertainty**
+> The notice includes an earlier mandatory step. Its effect on applications after that step's date is unclear. Confirm directly with the administrator before treating this opportunity as actionable.
+
+**Conflicting terms**
+> The funder's published materials contain different descriptions of the programme terms. We have identified the discrepancy and have not treated either version as a confirmed applicant offer pending clarification.
+
+Do not use these statements as boilerplate where the underlying evidence does not support them. Replace bracketed dates only with dates explicitly stated by the official source.
+
+### 11.4 Public page and card restrictions
+
+- A programme-information page with an unconfirmed intake may appear in an educational programme directory only if the interface clearly separates it from active calls.
+- It must not appear in an **Open opportunities** result set.
+- Its card action should be **Programme details** or **View official programme information**, not **Apply now**.
+- A historical call should be labelled closed/expired and linked to a current replacement only when the administrator confirms that relationship.
+- If status, terms or route conflict materially, suppress the actionable listing until the conflict is resolved or can be safely explained.
+
+### 11.5 Example: SEDFA programme pages
+
+For TREP, SEMS, Peo Pele, Youth Challenge Fund and Imbali for Her, do not treat a standing SEDFA programme page or OneSEDFA portal route as proof of an open intake. Use programme-information wording where useful, state the intake as unconfirmed, and withhold an application CTA until current intake is confirmed.
+
+For TREP, disclose that SEDFA's published page contains enhanced terms alongside residual legacy wording. Do not present the inconsistency as resolved until SEDFA clarifies it.
+
+Keep Peo Pele and Youth Challenge Fund as separate programme records. Do not imply that one has replaced or reopened the other without formal confirmation.
