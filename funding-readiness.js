@@ -88,7 +88,7 @@
     var question = questions[currentIndex];
     counter.textContent = "Question " + (currentIndex + 1) + " of " + questions.length;
     var percent = Math.round(((currentIndex + 1) / questions.length) * 100);
-    progressLabel.textContent = percent + "%";
+    progressLabel.textContent = "Step " + (currentIndex + 1) + " of " + questions.length;
     progressBar.style.width = percent + "%";
     pathwayLabel.textContent = pathways[currentPathway].label;
     assessmentTitle.textContent = pathways[currentPathway].title;
