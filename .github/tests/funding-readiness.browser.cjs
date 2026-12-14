@@ -214,8 +214,24 @@ async function check(label, fn) {
 
     await page.setViewportSize({ width: 375, height: 812 });
     await check("Mobile layout has no horizontal overflow and navigation is keyboard dismissible", async () => {
+      const overflow = await page.evaluate(() => {
+        const viewport = document.documentElement.clientWidth;
+        return Array.from(document.querySelectorAll("body *")).map(node => {
+          const rect = node.getBoundingClientRect();
+          return {
+            tag: node.tagName.toLowerCase(),
+            id: node.id || "",
+            className: typeof node.className === "string" ? node.className : "",
+            left: Math.round(rect.left),
+            right: Math.round(rect.right),
+            width: Math.round(rect.width),
+            text: (node.innerText || "").replace(/\\s+/g, " ").slice(0, 65)
+          };
+        }).filter(item => item.right > viewport + 1 || item.left < -1)
+          .sort((a, b) => b.right - a.right).slice(0, 12);
+      });
       const width = await page.evaluate(() => document.documentElement.scrollWidth);
-      assert.ok(width <= 375, `Document width ${width}px exceeds the 375px viewport.`);
+      assert.ok(width <= 375, `Document width ${width}px exceeds the 375px viewport. Offenders: ${JSON.stringify(overflow)}`);
       const menu = page.locator(".menu-toggle");
       await menu.click();
       assert.equal(await menu.getAttribute("aria-expanded"), "true");
