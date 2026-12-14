@@ -8,6 +8,8 @@ on:
       - "funding-business-opportunities/**"
       - "funding-directory.css"
       - "funding-directory.js"
+      - "funding-opportunity-detail.js"
+      - "funding-opportunity-detail.css"
       - "data/funding-opportunities.json"
       - "research/test-funding-directory-ui.cjs"
       - ".github/workflows/funding-directory-ui.yml"
