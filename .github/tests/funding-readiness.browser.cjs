@@ -49,11 +49,22 @@ async function accessibilityCheck(page, label) {
             summary: node.failureSummary
           }))
         })),
-        incomplete: audit.incomplete.map(item => item.id)
+        incomplete: audit.incomplete.map(item => ({
+          id: item.id,
+          nodes: item.nodes.map(node => ({
+            target: node.target,
+            summary: node.failureSummary,
+            checks: [...node.any, ...node.all, ...node.none].map(check => check.message)
+          }))
+        }))
       };
     });
     assert.deepEqual(result.violations, [], JSON.stringify(result.violations, null, 2));
-    console.log(`Axe manual-review candidates: ${result.incomplete.join(", ") || "none"}`);
+    if (result.incomplete.length) {
+      console.log("Axe items requiring manual review: " + JSON.stringify(result.incomplete));
+    } else {
+      console.log("Axe manual-review candidates: none");
+    }
   });
 }
 
