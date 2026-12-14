@@ -1,0 +1,35 @@
+name: Funding directory UI checks
+
+on:
+  push:
+    branches:
+      - feat/funding-opportunities-directory-ui
+    paths:
+      - "funding-business-opportunities/**"
+      - "funding-directory.css"
+      - "funding-directory.js"
+      - "data/funding-opportunities.json"
+      - "research/test-funding-directory-ui.cjs"
+      - ".github/workflows/funding-directory-ui.yml"
+  pull_request:
+    paths:
+      - "funding-business-opportunities/**"
+      - "funding-directory.css"
+      - "funding-directory.js"
+      - "data/funding-opportunities.json"
+      - "research/test-funding-directory-ui.cjs"
+      - ".github/workflows/funding-directory-ui.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run directory UI smoke tests
+        run: node research/test-funding-directory-ui.cjs
