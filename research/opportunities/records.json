@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-15",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -52,7 +52,7 @@
       "mandatory_gates": [
         {
           "id": "GATE-0001-A",
-          "label": "Demonstrable technical, commercial, financial, clinical, manufacturing, regulatory or market-access capability relevant to cardiovascular medical-device commercialisation",
+          "label": "Submit a written EOI demonstrating relevant technical, commercial, financial, clinical, manufacturing, regulatory or market-access capability, and setting out the respondent's relevant experience, partnership/licensing/investment interest, technical capabilities and market reach, and proposed commercialisation approach.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -65,11 +65,19 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Prepare a written EOI using the reference 'EOI: Commercialisation of Mechanical Expander Technology'."
+          "description": "Prepare a company or organisation profile and evidence of relevant experience."
         },
         {
           "step": 2,
-          "description": "Email the EOI to Eoi.mechanicalexpander@tia.org.za by 13 January 2027."
+          "description": "Explain the proposed licensing, acquisition, joint-development, investment, manufacturing, clinical, regulatory or market-access partnership interest."
+        },
+        {
+          "step": 3,
+          "description": "Describe technical capabilities, resources, market reach and the proposed commercialisation approach; include an authorised representative's contact details."
+        },
+        {
+          "step": 4,
+          "description": "Email the written EOI with the reference 'EOI: Commercialisation of Mechanical Expander Technology' to Eoi.mechanicalexpander@tia.org.za by 13 January 2027."
         }
       ],
       "submission_method": "email",
@@ -88,7 +96,7 @@
           "source_type": "issuer_opportunity_page",
           "url": "https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/",
           "published_date": "2026-11-03",
-          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "accessed_at": "2026-12-15T00:00:00+02:00",
           "supports_fields": [
             "title",
             "closing_date",
@@ -97,18 +105,18 @@
             "applicant_types",
             "submission_method"
           ],
-          "evidence_note": "Official TIA page confirms capability areas, minimum EOI contents, submission email and 13 January 2027 deadline. Submission is not a commitment by TIA to transact."
+          "evidence_note": "Independent second review of the current official TIA EOI page confirms eligible respondent classes (medical-device and cardiovascular manufacturers, medtech companies, life-sciences investors, R&D and clinical-development organisations, universities/innovation hubs and other relevant strategic partners), required EOI contents, submission email and 13 January 2027 deadline. No funding amount is offered; submission creates no transaction commitment."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
-      "verified_at": "2026-12-14T20:00:00+02:00",
+      "verified_at": "2026-12-15T00:00:00+02:00",
       "next_review_at": "2027-01-06",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-15T00:00:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Specialist medical-device commercialisation partnership, not a general SMME grant or ordinary supplier tender.",
+      "correction_note": "Second-reviewed against the current official TIA call. This is a specialist medical-device commercialisation/strategic-partner EOI, not a grant or ordinary supplier tender. TIA expressly reserves the right not to transact.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
@@ -469,20 +477,92 @@
       "mandatory_gates": [
         {
           "id": "GATE-0010-A",
-          "label": "Accreditation for the relevant training programmes",
+          "label": "Hold valid QCTO or recognised Quality Assurance Partner accreditation for each specific occupational qualification, skills programme, learnership or apprenticeship proposed, covering the implementation period.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-B",
+          "label": "Submit a current CSD detailed report printed after the tender advert and on or before closing, together with the SARS tax PIN/tax-clearance evidence and required company registration and director/member identity documents.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-C",
+          "label": "Complete and sign all official bid pages, declarations and authority-to-sign documents; submit the completed bill of quantities/schedule of rates and required B-BBEE evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-D",
+          "label": "Provide current municipal-account/address evidence for all business and director/member addresses listed on CSD, or the specified owner account, lease and affidavit/proof-of-residence alternatives.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-E",
+          "label": "Provide a bank rating letter on the bank's letterhead dated within the preceding three months.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-F",
+          "label": "Provide appointment letters and supporting evidence of similar completed projects, including contract values/amounts.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-1004-A"
         }
       ],
-      "scored_criteria": [],
-      "preferences": [],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1004-A",
+          "label": "Technical evaluation: 100 points; minimum qualifying threshold 70",
+          "description": "Experience and expertise in training/development/apprenticeships (25); proven capacity demonstrated by completed project values (25); project leader qualifications and experience (20); project team qualifications and experience (10); company resources including training venue/infrastructure, tools/equipment/materials and administration systems (10); bank rating (5); provider location (5: outside Mpumalanga 1, within Mpumalanga 3, within Ehlanzeni 5). Bidders below 70 are disqualified before price evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1004-A",
+          "label": "Price and targeted-goal preference points (80/20)",
+          "description": "The tender document specifies 80 points for price and 20 for targeted goals after technical qualification. Specific-goal evidence and allocations must be read from the full tender schedules; do not infer the split from the generic notice.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        }
+      ],
       "exclusions": [],
       "application_steps": [
         {
           "step": 1,
-          "description": "Submit a sealed bid to the municipal bid box in accordance with the official bid pack."
+          "description": "Confirm that the organisation's accreditation covers each specific programme/qualification it intends to offer and remains valid for the implementation period."
+        },
+        {
+          "step": 2,
+          "description": "Assemble the complete official bid, including current CSD and tax evidence, company registration, director/member IDs, B-BBEE evidence, authority to sign, municipal-account/address evidence, bank rating letter, appointment/reference evidence and completed schedule of rates."
+        },
+        {
+          "step": 3,
+          "description": "Initial and sign all required pages, complete all official forms in black ink where required, and ensure all certified copies meet the stated age limits."
+        },
+        {
+          "step": 4,
+          "description": "Submit the sealed, correctly marked bid to the tender box at the Civic Centre, 9 Park Street, Malalane, by 19 January 2027 at 12:00 SAST. Fax and email submissions are not accepted."
         }
       ],
       "submission_method": "physical",
@@ -501,33 +581,48 @@
           "source_type": "official_tender_pack",
           "url": "https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
           "published_date": "2026-12-04",
-          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "accessed_at": "2026-12-15T00:10:00+02:00",
           "supports_fields": [
             "title",
             "closing_date",
             "closing_time",
             "summary",
             "mandatory_gates",
+            "scored_criteria",
+            "preferences",
             "submission_method",
-            "amount_conditions"
+            "amount_conditions",
+            "application_steps"
           ],
-          "evidence_note": "Official tender document confirms accredited providers, 36-month panel, R1,851.38 document fee, physical bid-box submission at 9 Park Street Malalane and closing 19 January 2027 at 12:00. Full evaluation and returnable schedules still require detailed review."
+          "evidence_note": "Full official eTender tender pack independently reviewed. Confirms 36-month panel of up to ten accredited providers, as-and-when-required (no guaranteed work), non-compulsory briefing held 11 December 2026, R1,851.38 document fee (download is stated to be free), sealed physical bid-box submission at Civic Centre, 9 Park Street Malalane, deadline 19 January 2027 at 12:00 SAST, detailed administrative returnables, relevant-programme QCTO/QAP accreditation, CSD/tax and municipal-address evidence, bank rating letter, prior-project evidence, 100-point technical evaluation with 70-point minimum, and 80/20 price/targeted-goal evaluation."
         }
       ],
-      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-14T20:00:00+02:00",
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-15T00:10:00+02:00",
       "next_review_at": "2027-01-12",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-15T00:10:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Panel is appointed on an as-and-when-required basis and does not guarantee work. Full evaluation and returnable schedules still require detailed review.",
+      "correction_note": "Full tender pack checked. Panel appointment is for up to ten providers over 36 months on an as-and-when-required basis; no minimum work volume is promised. Technical threshold is 70/100. Document fee is R1,851.38 if purchased at the municipality; the pack also states the document can be downloaded free.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
       "briefing_datetime": null,
-      "attendance_prequalification": false
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm QCTO/QAP accreditation for every programme offered and validity for the full implementation period",
+        "Prepare a current CSD report, SARS tax PIN/status, company registration, certified director/member IDs and signed authority-to-sign",
+        "Prepare B-BBEE evidence and all required declarations and official bid forms",
+        "Obtain current municipal accounts for all CSD business and director/member addresses; where not owned, prepare owner account, lease and affidavit alternatives",
+        "Obtain a bank rating letter on bank letterhead dated within three months",
+        "Compile stamped appointment letters, references and project evidence showing similar training contracts and their values",
+        "Prepare project-leader and project-team CVs, certified IDs and relevant qualifications",
+        "Evidence the training venue/infrastructure, tools, equipment, learning materials and administrative support systems",
+        "Complete the schedule of rates/bill of quantities and check the 70/100 technical threshold criteria",
+        "Submit the sealed bid to the correct Civic Centre tender box by 19 January 2027 at 12:00 SAST; no email or fax submission"
+      ]
     },
     {
       "id": "OPP-2026-1214-1005",
