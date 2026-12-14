@@ -96,6 +96,7 @@
     assessmentIntro.textContent = pathways[currentPathway].intro;
     questionText.textContent = question.title;
     questionHelp.textContent = question.help;
+    questionText.focus();
     validation.textContent = "";
     previous.disabled = currentIndex === 0;
     next.textContent = currentIndex === questions.length - 1 ? "View my action plan" : "Next question";
@@ -177,7 +178,8 @@
 
     scoreNode.textContent = score + " / 20";
     bandNode.textContent = band;
-    document.getElementById("results-title").textContent = heading;
+    var resultsTitle = document.getElementById("results-title");
+    resultsTitle.textContent = heading;
     summaryNode.textContent = summary;
     actionsNode.replaceChildren();
     strengthsNode.replaceChildren();
@@ -206,6 +208,7 @@
     currentPlan = planLines.join("\n");
     assessment.hidden = true;
     results.hidden = false;
+    resultsTitle.focus();
     results.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start" });
   }
 
@@ -268,6 +271,7 @@
     results.hidden = true;
     assessment.hidden = true;
     start.hidden = false;
+    document.getElementById("pathway-title").focus();
     document.querySelectorAll("[data-pathway]").forEach(function (item) { item.setAttribute("aria-pressed", "false"); });
     resultStatus.textContent = "";
     start.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block:"start" });
