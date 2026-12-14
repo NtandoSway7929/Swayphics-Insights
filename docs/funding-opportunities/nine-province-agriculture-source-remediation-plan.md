@@ -209,11 +209,11 @@ No fixed completion date is assigned. The next task depends on the availability 
 
 ## 7. Controlled exclusions and non-actions
 
-This remediation plan does not:
+This remediation plan records no external contact or applicant referral. It does not:
 - add, remove, activate, watch, suspend or promote any row in `source-monitoring-register.md`;
 - set an owner, backup, approved cadence, timestamp or next-review date;
 - assume that public-page access grants permission for automated collection;
-- send enquiries, request clarification, contact departments or municipalities, or refer applicants;
+- contact departments or municipalities, send enquiries or clarification requests, refer applicants, or submit applications;
 - create, submit or complete an application;
 - publish an opportunity, describe a closed round as open or imply funding availability;
 - change a production database, schema, migration, automation, application workflow, deployment or public listing.
