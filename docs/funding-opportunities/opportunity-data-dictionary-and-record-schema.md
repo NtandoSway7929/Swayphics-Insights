@@ -21,24 +21,39 @@ The model must:
 
 ## 2. Entity model and relationships
 
-The logical model consists of these entities:
+The logical model must distinguish a standing programme or facility from a specific application round or call. A programme may exist without an active intake, and one programme may have multiple historical, current or future rounds. Do not create a new opportunity record for every page update; create a distinct intake/call record when the administrator announces a distinct application window, round, call or materially separate route.
 
 | Entity | Purpose | Relationship |
 |---|---|---|
-| Opportunity | One identifiable call, intake, facility, tender, programme or partnership opportunity | Root record |
-| Organisation | Funder, administrator, delivery partner or issuing body | Many-to-many with opportunities through roles |
-| Source | Official page, notice, document or other source record | One-to-many with evidence items |
-| Evidence item | A dated observation supporting or contradicting a claim | Many-to-one with opportunity and source |
-| Application route | A typed application, registration, enquiry or submission route | One-to-many with opportunity |
-| Eligibility criterion | A requirement, restriction or unresolved eligibility question | One-to-many with opportunity |
-| Classification | Controlled taxonomy assignment | Many-to-many through typed joins |
-| Geographic scope | Structured national/provincial/local/project coverage | One-to-many or normalised join |
-| Status event | A time-stamped lifecycle transition and its rationale | One-to-many with opportunity |
-| Review | Researcher/reviewer sign-off and verification outcome | One-to-many with opportunity |
-| Publication | Public-facing page state and version metadata | One-to-many with opportunity |
-| Change event | Audit record of material field changes | One-to-many with opportunity |
+| Programme (logical entity) | Standing fund, facility, scheme or recurring programme description | One-to-many with opportunity/intake records; may exist when no intake is open |
+| Opportunity | One identifiable call, intake, tender, EOI, partnership opportunity or other actionable instance | Root record for verification, eligibility, dates, routes and publication |
+| Organisation | Funder, administrator, issuer or delivery partner | Many-to-many with programmes/opportunities through explicit organisation-role assignments |
+| Organisation-role assignment | Records which organisation performs which role for a programme or opportunity | Many-to-one with organisation and programme/opportunity; role and effective dates are explicit |
+| Source | Official page, notice, document or portal record | May support multiple programmes/opportunities through evidence items |
+| Evidence item | A dated observation supporting or contradicting one or more claims | Many-to-one with source; linked to the relevant programme/opportunity and claim |
+| Application route | A typed application, registration, enquiry or submission route | One-to-many with opportunity; each route has its own status and evidence |
+| Opportunity date | Opening, closing, briefing, RSVP, registration or other dated event | One-to-many with opportunity |
+| Financial term | One instrument or financial component with its own amount basis and conditions | One-to-many with opportunity |
+| Eligibility criterion | A requirement, restriction, preference or unresolved eligibility question | One-to-many with opportunity |
+| Classification assignment | Controlled class, instrument, applicant, sector, stage or focus value | Many-to-many through dimension-specific typed joins |
+| Geographic scope assignment | Structured country/province/municipality/place scope and its basis | One-to-many or many-to-many according to the scope dimension; no unstructured comma-separated lists |
+| Lifecycle event | A time-stamped lifecycle transition and its rationale | One-to-many with opportunity |
+| Review | Researcher/reviewer sign-off and verification outcome | One-to-many with opportunity; linked to the evidence reviewed |
+| Publication version | Public-facing content snapshot, approval and version metadata | One-to-many with opportunity; distinct from current internal state |
+| Change event | Audit record of material field changes | One-to-many with the changed entity and record |
 
-Do not duplicate organisation names and source URLs as the only relationship mechanism. Store stable organisation/source identifiers and retain a display-name snapshot where necessary for historical audit.
+### 2.1 Relationship and integrity rules
+
+1. A programme is not automatically an open opportunity. A programme record may have zero opportunity/intake records or only historical records.
+2. Each opportunity/intake belongs to one programme where a standing programme exists; one-off calls may have no programme parent.
+3. A distinct round or intake receives its own opportunity identifier, dates, eligibility assessment, application route, evidence trail and lifecycle history. Do not overwrite a previous round when a new round is announced.
+4. One source may support several opportunities, and one opportunity may be supported by several sources. Evidence items preserve the source-to-claim relationship and observation date.
+5. One organisation may perform multiple roles, and multiple organisations may share a role. Store each assignment separately with role, scope, effective dates and evidence where relevant; do not rely on singular funder/administrator convenience fields as the complete relationship model.
+6. Application routes, dates, financial terms, eligibility criteria, classification assignments and geographic scopes must be independently traceable to evidence. Do not assume that evidence for one field validates another.
+7. A publication version is an immutable public snapshot. Suppression or withdrawal changes current visibility but must not erase what was previously published.
+8. Lifecycle events record only lifecycle transitions. Verification decisions and publication changes must also have their own auditable events or review/publication history; do not overload lifecycle events to represent every workflow change.
+9. Programme-level facts and intake-specific facts must be distinguishable. Programme-level ceilings or general eligibility do not automatically prove the terms or eligibility of a particular round.
+10. Physical table names, foreign keys, cardinalities and implementation strategy remain subject to inspection of the existing application and database before migration.
 
 ## 3. Field conventions
 
