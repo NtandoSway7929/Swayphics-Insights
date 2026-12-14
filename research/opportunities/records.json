@@ -56,7 +56,7 @@
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-0001"
+          "source_evidence_id": "SRC-1001-A"
         }
       ],
       "scored_criteria": [],
@@ -166,7 +166,7 @@
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-0009"
+          "source_evidence_id": "SRC-1002-A"
         }
       ],
       "scored_criteria": [],
@@ -401,7 +401,7 @@
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-0010"
+          "source_evidence_id": "SRC-1004-A"
         }
       ],
       "scored_criteria": [],
@@ -507,7 +507,7 @@
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-0011",
+          "source_evidence_id": "SRC-1005-A",
           "due_at": "2027-01-12T10:00:00+02:00"
         }
       ],
