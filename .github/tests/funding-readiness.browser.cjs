@@ -203,6 +203,17 @@ async function check(label, fn) {
       assert.equal(await page.locator("#question-text").evaluate(node => document.activeElement === node), true);
     });
 
+    await check("Disabled Back control remains readable and visibly disabled", async () => {
+      const back = await page.locator("#previous-question").evaluate(node => {
+        const style = getComputedStyle(node);
+        return { disabled: node.disabled, opacity: style.opacity, background: style.backgroundColor, foreground: style.color };
+      });
+      assert.equal(back.disabled, true);
+      assert.equal(back.opacity, "1");
+      assert.equal(back.background, "rgb(244, 246, 249)");
+      assert.ok(contrastRatio(back.foreground, back.background) >= 4.5);
+    });
+
     await accessibilityCheck(page, "Funding question state passes automated WCAG A/AA checks");
 
     await check("The focused question has a visible focus indicator", async () => {
@@ -230,11 +241,13 @@ async function check(label, fn) {
         background: getComputedStyle(node).backgroundColor,
         foreground: getComputedStyle(node).color,
         backgroundImage: getComputedStyle(node).backgroundImage,
+        opacity: getComputedStyle(node).opacity,
         disabled: node.disabled
       }));
       assert.equal(back.disabled, false);
       assert.equal(back.background, "rgb(255, 255, 255)");
       assert.equal(back.backgroundImage, "none");
+      assert.equal(back.opacity, "1");
       assert.ok(contrastRatio(back.foreground, back.background) >= 4.5);
     });
 
