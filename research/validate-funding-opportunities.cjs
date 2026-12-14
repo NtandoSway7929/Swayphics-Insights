@@ -38,7 +38,7 @@ const enumFields = {
   submission_method: "submission_method"
 };
 const allowed = Object.fromEntries(Object.entries(enumFields).map(([field, group]) => [field, new Set(taxonomy[group])]));
-const isDate = value => typeof value === "string" && /^\\d{4}-\\d{2}-\\d{2}$/.test(value) && !Number.isNaN(Date.parse(value + "T00:00:00Z"));
+const isDate = value => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) && !Number.isNaN(Date.parse(value + "T00:00:00Z"));
 const isHttps = value => {
   try { const u = new URL(value); return u.protocol === "https:" && !!u.hostname; }
   catch { return false; }
