@@ -69,3 +69,72 @@ This order is a research sequence, not a ranking of funding quality or likelihoo
 This backlog identifies official-page candidates for structured follow-up. It does not establish that all programmes are accepting applications, that all candidates are legally or operationally validated, or that any candidate is suitable for every SMME.
 
 The immediate gap is not a lack of names. It is the absence of programme-level verification records that distinguish direct grants, contract-linked finance, supplier onboarding, nomination-based support and nonprofit grantmaking. The next step is to complete the blockers in section 4 and then admit only qualified source records to the canonical register.
+
+
+## 7. Record-quality audit and admission disposition
+
+**Audit performed:** 14 December 2026  
+**Audit type:** documentation and classification review of this backlog against the source-register and monitoring controls.  
+**Not performed:** fresh live-page checks, legal-entity searches, programme-status checks, application-route tests, contact confirmation, or terms-of-access review.
+
+### 7.1 Overall finding
+
+The seven rows are useful discovery leads, but none currently contains a complete source-monitoring event. The evidence-review date at the top of this document is a document-level date; it must not be interpreted as seven independently timestamped source checks.
+
+The rows currently omit, or do not consistently record:
+
+- named reviewer and accountable owner/backup;
+- exact endpoint actually opened, final URL after redirects, and access timestamp with timezone;
+- source publication/version date, or an explicit statement that none was displayed;
+- check outcome and evidence location (saved page, document, screenshot, or archived reference);
+- confirmed legal funder/programme-owner identity versus portal operator or delivery partner;
+- confirmed programme administrator and the relationship between funder, administrator, intermediary and application platform;
+- dated call status, current application route and last date that route was tested;
+- terms/robots/access review and any restriction on automated monitoring.
+
+Until these fields are completed, no row should be promoted into the canonical source-monitoring register as an active source solely on the strength of this backlog.
+
+### 7.2 Candidate-by-candidate disposition
+
+| Candidate ID | Audit disposition | Specific issue to resolve before admission |
+|---|---|---|
+| CORP-STDB-001 | Retain as a bank enterprise/supplier-development lead; not a confirmed general grant source. | Separate each Standard Bank programme stream. Establish the responsible legal entity, whether supplier status is mandatory, the instrument for each stream, current intake and tested application route. |
+| CORP-ABSA-001 | Retain as a procurement/supplier-development and possible contract-linked finance lead. | Treat marketplace registration, procurement events, supplier development and any finance facility as distinct records. Confirm the legal finance provider, whether an awarded contract/offtake is required, the terms and current access route. |
+| CORP-SASOL-001 | Retain as a nomination-based supplier-development lead, not an open application. | Verify the current programme owner, nomination authority and criteria, geographic/sector scope, Linkage's precise role, and whether the described no-open-application position remains current. |
+| PHIL-FRF-001 | Hold for legal-funder disambiguation. | The row groups FirstRand Foundation and FirstRand Empowerment Foundation under one portal. Establish the correct legal grantmaker and mandate for each call; do not merge them into one source record unless the legal and operational relationship is documented. Confirm applicant form, current call and grant conditions. |
+| PHIL-CJTF-001 | Retain as a community/philanthropic grantmaking lead; administrator and applicant eligibility unresolved. | Identify the legal fund administrator and grant decision-maker; obtain the current call pack and confirm eligible legal forms, community/geographic scope, grant terms, dates and application channel. |
+| CORP-STDB-FLAC-001 | Retain as a bank-linked technical-assistance lead; instrument wording requires correction or substantiation. | Do not call it a cash grant based only on the FAQ label. Confirm the donor/implementing partners, whether support is cash or in-kind technical assistance, qualifying bank products, current availability and selection route. |
+| PUBLIC-SETA-SERVICES-001 | Reclassify outside this corporate/philanthropic backlog. | Keep it in the public-sector/SETA source queue. Verify the official call pack, applicant eligibility, closing date and submission route there; do not count it as corporate or philanthropic coverage. |
+
+### 7.3 Classification and counting controls
+
+For coverage reporting, count a source only once under its verified legal/programme-owner identity. Do not count a portal, intermediary, corporate partner and funder as four independent funders when they are parts of one delivery chain.
+
+Keep these records distinct where applicable:
+
+1. **Funder/source:** legal entity that owns the programme or makes the funding decision.
+2. **Programme:** the named support scheme and its mandate.
+3. **Call/intake:** a dated application round with its own status and deadline.
+4. **Administrator/intermediary:** entity that screens, delivers or administers the programme.
+5. **Platform/portal:** technical channel used to register or submit an application.
+6. **Supplier/procurement route:** registration, tender, awarded contract or contract-linked finance, not automatically a grant.
+7. **Support activity:** mentorship, training or technical assistance, which must not be labelled cash funding unless a cash award is evidenced.
+
+A source can be useful for ecosystem discovery without qualifying as a funder or an actionable opportunity. Coverage dashboards must report these categories separately and must not inflate funder counts with portals, partner organisations, procurement channels or support services.
+
+### 7.4 Admission gate and next work sequence
+
+Before any candidate is admitted:
+
+- complete the source identity and authority-role fields;
+- capture an endpoint-level observation with timestamp/timezone and evidence reference;
+- identify the programme owner, administrator and portal separately;
+- classify the instrument and eligible applicant type from current primary evidence;
+- verify whether access is open, invitation-only, nomination-based, supplier-linked or tied to a contract;
+- record the current application route and material terms;
+- assign an owner, backup reviewer, review cadence and next due date;
+- review site terms and permitted monitoring method.
+
+Recommended next sequence: resolve FirstRand's legal-funder split; identify the Community Just Transition Fund administrator; then verify the Standard Bank, Absa and Sasol programme streams individually. Review the Standard Bank/AfDB technical-assistance item after its instrument and partner roles are clarified. Process Services SETA in the separate public-sector queue.
+
+**Release decision:** no candidate is promoted by this audit. No current call, intake, funding amount, application deadline or applicant eligibility is confirmed by this documentation review. The seven rows remain discovery leads, with Services SETA explicitly outside this backlog's corporate/philanthropic scope.
