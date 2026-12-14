@@ -239,3 +239,81 @@ No owner, backup, cadence, monitoring event or next-check date is assigned by th
 12. **LDARD, current Chief Directorate: Agriculture Development and Farmer Support contact directory** — directorate and five district contacts: https://www.ldard.gov.za/index.php/contact-us/chief-directorate-agriculture-development-and-farmer-support
 13. **LDARD, “Strengthens Relations with Traditional Leadership”, 12 November 2026** — dated departmental confirmation that applications for the 2027/28 Farmer Support Programme closed on 30 November 2026: https://www.ldard.gov.za/index.php/news/ldard-strengthens-relations-with-traditional-leadership
 14. **LDARD, Agro-processing Smallholder and Commercial Application Form 2027/2028** — exact 30 October–30 November 2026 application period, local-office hand delivery and non-cash support: https://www.ldard.gov.za/images/documents/Farmer%20Support%2027-28/Agro-processing%20smallholder%20and%20commecial%20aplication%20form%202027-2028.pdf
+
+
+## 10. Core Farmer Support admission-preparation validation — 14 December 2026
+
+A further primary-source review was completed against the current LDARD 2027/28 Producer Support document index, Farmer Support Programme Guideline, household producer form, smallholder/commercial/organised producer form, both agro-processing forms, the current Chief Directorate contact page, the Departmental Annual Report to Citizens 2025/26, and the standalone EPWP incentive application document.
+
+### 10.1 Current official document inventory and call status
+
+The official 2027/28 Producer Support page lists the programme guideline and five separate application documents: household producers; smallholder, commercial and organised producers; agro-processing household/subsistence producers; agro-processing smallholder/commercial/organised producers; and an EPWP incentive application.
+
+The guideline states that the 2027/28 Farmer Support Programme was open for applications and gives a closing date of **30 November 2026 at 16:30**. The smallholder/commercial/organised producer form independently says that only applications received by that time may be considered, after screening and subject to budget availability. The agro-processing smallholder/commercial/organised form specifies an application period of **30 October to 30 November 2026**, closing at 16:30. LDARD's 12 November 2026 departmental news item also told traditional leaders that applications for the 2027/28 programme close on 30 November 2026.
+
+**Status at 14 December 2026: the advertised 2027/28 main Farmer Support round is closed.** No extension or reopening was identified in the reviewed official material. The programme guideline's “NOW - OPEN FOR APPLICATIONS” wording belongs to the original call document and must not override its explicit expired deadline.
+
+The household producer and agro-processing household/subsistence forms are labelled for the 2027/28 financial year but do not state a separate later deadline in the sections reviewed. The programme guideline is the umbrella call document. Do not infer that either subsistence route remains open merely because its form is downloadable; any later or separate intake would require a dated departmental notice or updated form.
+
+### 10.2 Core applicant routes and support instruments
+
+| Route | Document-defined scope | Support and conditions | Status at review |
+|---|---|---|---|
+| Household producers | Vulnerable and subsistence household producers | Form requests household, project, land-tenure, production-readiness and beneficiary details; production inputs and mechanisation support are listed, with quantity subject to resources and production capacity | 2027/28 form; no separate later deadline identified; do not publish as open |
+| Main producer support | Smallholder, commercial and organised producers | Infrastructure, production inputs, mechanisation services and breeding stock for specified production systems; form states no cash transfer, with assessment and delivery method determined under departmental procedures | Closed 30 November 2026 at 16:30 |
+| Agro-processing household/subsistence | Household and subsistence agro-processing applicants | Separate form for training/capacity building, food-safety compliance, product testing, production inputs, marketing support and small agro-processing equipment; conditions and available quantities apply | 2027/28 form; no separate later deadline identified; do not publish as open |
+| Agro-processing smallholder/commercial/organised | Smallholder, commercial and organised agro-processors | Training, food-safety compliance, product testing, raw materials and packaging, branding/labelling/barcoding, infrastructure and equipment; form states no cash transfer | Closed 30 November 2026 at 16:30 |
+
+The main producer form requires a completed and signed application and business case, with a bankable business plan for medium and large-scale commercial producers. It requires secure tenure and, where applicable, water-use authorisation and environmental compliance. The applicant must use the turnover definitions in the actual form rather than assume one threshold applies to every category.
+
+The main producer and smallholder/commercial agro-processing forms state that no cash transfer is made to applicants. Support is determined through departmental procedures; the department may decline an application, inspect a project or request more information. Meeting minimum requirements does not guarantee an award. Do not generalise the non-cash wording beyond the form and route where it is stated.
+
+### 10.3 Submission route and district-level directory
+
+The main producer and smallholder/commercial agro-processing forms instruct applicants to **hand-deliver** the application to the Local Agricultural Office where the project is situated and to obtain acknowledgement of receipt. This is the primary receiving-route instruction. It is not an instruction to email the application to the head office or to submit to any district office chosen for convenience.
+
+The current Chief Directorate: Agriculture Development and Farmer Support contact page was rechecked. It lists the Acting Chief Director and five district Agricultural Advisory Services leads:
+- Agriculture Development and Farmer Support, Acting Chief Director: Mr Mabilo Masaka, 015 294 3181.
+- Capricorn District: Mr Madigoe Tumisho, 015 632 8600.
+- Sekhukhune District: Mr Maboa H, 015 812 3402.
+- Waterberg District: Mr Mashiane Ramagodi, 014 717 4949.
+- Mopani District: Ms Nkuna Makhanani, 015 328 3015.
+- Vhembe District: Mr Mariba ML, 015 963 2005.
+- Head office switchboard: 015 294 3000, 67/69 Biccard Street, Polokwane.
+
+The Departmental Annual Report to Citizens 2025/26 separately lists district offices and additional local/agro-ecological zone centres. These lists serve different directory purposes: the online contact page identifies Agricultural Advisory Services leads, while the annual report gives centre and office locations. Neither source, by itself, maps every project locality to the exact Local Agricultural Office currently authorised to receive an application. For a future call, the applicant's district lead is a published escalation route to identify the correct local receiving office; direct confirmation remains necessary before referral. No official was contacted for this assessment.
+
+### 10.4 EPWP kept outside the core Farmer Support intake scope
+
+The official document index also publishes an **EPWP Incentive Grant Application 2027/28**. The standalone document is a project-plan and grant-application template, not one of the ordinary producer-beneficiary application forms. It requests project identification and location, CSD reference, UIF and COIDA compliance, departmental and partner contacts, project outputs and work opportunities, budgets, schedules, governance and risk information. Its approval section includes district-office director recommendation and a Provincial Assessment Panel.
+
+The EPWP form does not show a distinct closing date or a sufficiently clear applicant/receiving-office route in the reviewed document. A separate official LDARD explanation, published 28 November 2025, says EPWP does not provide direct financial or infrastructure support to farmers; it creates temporary employment for unemployed people on eligible agricultural projects at no cost to the farmer.
+
+**Classification:** keep EPWP separate from the core Farmer Support programme and from farmer cash-grant listings. Treat the incentive form as a separate project/employment funding route requiring its own applicant-class, intake, submission and approval verification. The fact that the 2027/28 EPWP document appears beside the Farmer Support forms does not establish that it shares the main Farmer Support deadline or submission process.
+
+### 10.5 Source scope and operational gate result
+
+For the core source record, the bounded manual monitoring scope can cover:
+1. The official Producer Support page and its current 2027/28 Farmer Support document inventory.
+2. The Farmer Support Programme guideline and four beneficiary application forms.
+3. The official LDARD news/notices page for amendments, extensions and successor calls.
+4. The Chief Directorate contact page for district Agricultural Advisory Services escalation.
+5. The Departmental Annual Report to Citizens directory as supporting office-location evidence, not as a substitute for the exact receiving-office instruction.
+
+Do not include the EPWP incentive as an ordinary Farmer Support opportunity. Monitor or admit it separately only after its own terms and intake route have been resolved.
+
+**Research disposition:** LP-AGRI-001 is research-ready for a narrowly scoped core Farmer Support source record. The authority, current document inventory, closed 2027/28 round, primary applicant forms, non-cash support terms for the forms that state them, and local-office submission instruction are evidenced. Exact project-to-receiving-office mapping remains a case-level check. EPWP remains a separate unresolved route.
+
+**Operational disposition:** LP-AGRI-001 remains **not admitted** to the source-monitoring register. A named internal owner and backup, source-specific access/terms review outcome, approved cadence, genuine first monitoring event with exact endpoint and evidence, and next-review timestamp are still outstanding. The desk research recorded here is not represented as that operational monitoring event.
+
+No department or district office was contacted. No applicant was referred and no application was submitted. No monitoring-register row or status was changed. No owner, backup, cadence, timestamp or access permission was invented. No automation, public listing, database, merge or deployment was changed.
+
+### 10.6 Additional primary evidence reviewed
+
+15. **LDARD, “LDARD Strengthens Relations with Traditional Leadership,” 12 November 2026** — official confirmation that the 2027/28 Farmer Support Programme closes on 30 November 2026: https://www.ldard.gov.za/index.php/news/ldard-strengthens-relations-with-traditional-leadership
+16. **LDARD, Smallholder/Commercial/Organised Producer Application Form 2027/2028** — deadline, local-office hand-delivery route, acknowledgement, eligibility and support conditions: https://www.ldard.gov.za/images/documents/Farmer%20Support%2027-28/Smallholder%20Application%20Form%202027-2028.pdf
+17. **LDARD, Agro-processing Smallholder and Commercial Application Form 2027/2028** — exact application period, local-office route and agro-processing support terms: https://www.ldard.gov.za/images/documents/Farmer%20Support%2027-28/Agro-processing%20smallholder%20and%20commecial%20aplication%20form%202027-2028.pdf
+18. **LDARD, Agro-processing Subsistence Application Form 2027/2028** — separate household/subsistence agro-processing route and its support-request fields: https://www.ldard.gov.za/images/documents/Farmer%20Support%2027-28/Agro-Processing%20Subsistence%20Application%20Form%202027-2028.pdf
+19. **LDARD, EPWP Incentive Grant Application 2027/28** — separate project-plan and incentive application structure: https://www.ldard.gov.za/images/documents/Farmer%20Support%2027-28/EPWP%20Incentive%202027-2028.pdf
+20. **LDARD, “Landcare Awareness campaign lands at Tshikuyu village,” 28 November 2025** — official explanation that agricultural EPWP creates temporary employment and is not direct financial or infrastructure support to farmers: https://www.ldard.gov.za/index.php/news/landcare-awareness-campaign-lands-at-tshikuyu-village
+21. **LDARD, Departmental Annual Report to Citizens 2025/26** — supporting district and agro-ecological office directory, pages 32–35: https://www.ldard.gov.za/images/documents/Annual%20Reports/LDARD%20Annual%20Report%20to%20Citizens%202025-26.pdf
