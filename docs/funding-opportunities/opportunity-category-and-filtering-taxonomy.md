@@ -443,3 +443,67 @@ This dated pass reconciles the first-pass classifications in section 13 with the
 4. The IESFoF appointment and Mechanical Expander EOI are not ordinary SME funding opportunities. Their applicant audience and call mechanics must be explicit in the listing.
 5. Peo Pele and Youth Challenge Fund remain separate records until SEDFA provides authoritative programme-level clarification.
 6. This review changes documentation only. It does not update database records, public listings, application links, production filters or deployment state.
+
+
+## 18. Public filter projection and result-set integrity
+
+Filters operate on the approved public projection, not directly on internal opportunity records. Apply these rules consistently to category pages, search results, counts, facets and related-opportunity components.
+
+### 18.1 Opportunity-type filter
+
+- Use the single **primary opportunity class** as the authoritative value for the Opportunity type filter.
+- Secondary classes may support search relevance or clearly labelled supplementary discovery, but must not create duplicate cards or make one record appear as multiple independent opportunities.
+- Keep financial/support instruments as a separate filter dimension. Selecting **Grants** must not silently match a loan merely because a blended facility has a grant component; the primary class remains the opportunity-level classification, while instrument filters describe evidenced components.
+- Do not infer a primary class from a title, funder name, programme focus, instrument, search synonym or applicant type.
+- Where primary classification is unresolved, withhold the record from public opportunity-type facets until reviewed. Do not place it in **Other verified opportunities** merely to make it discoverable.
+
+### 18.2 Public status filter and eligibility gate
+
+The public status filter uses reader-facing labels derived from lifecycle, verification, publication and prerequisite evidence. It must not expose raw internal values or treat lifecycle as sufficient for publication.
+
+An **Open** result must satisfy every condition below:
+
+1. The specific intake/opportunity record, not merely its parent programme, has current official evidence confirming that applications or submissions are being accepted.
+2. Its lifecycle is open.
+3. Its verification state is verified and remains within the applicable review period.
+4. Its publication state is published.
+5. No unresolved mandatory prerequisite, material contradiction, route-integrity concern or other blocking issue prevents safe action.
+6. Its public projection contains only approved, evidence-supported claims and a confirmed official route where an application action is displayed.
+
+If any condition fails, exclude the record from **Open** results and remove any apply/submit action. Do not silently downgrade the evidence requirement to make the result set larger.
+
+### 18.3 Non-open status groups
+
+- **Upcoming:** only a distinct intake with an officially announced future opening and publication approval. A standing programme with no confirmed intake is programme information, not Upcoming.
+- **Paused:** show only where the responsible authority confirms the pause. Remove application actions.
+- **Fully subscribed:** show only where the authority confirms capacity/allocation is exhausted. Remove application actions.
+- **Closed / Expired:** retain as historical information where useful; never include in Open results.
+- **Cancelled:** show the cancellation clearly where publication remains useful; remove application actions.
+- **Archived:** keep outside default discovery and expose only through an archive/history view where appropriate.
+- **Unconfirmed, under review, rejected, draft, editorial review, approved-but-unpublished, suppressed or withdrawn:** exclude from public opportunity results. A programme-information page may be published separately only when its own publication approval and public-content checks pass; it must not masquerade as an actionable intake.
+
+Do not collapse **Paused**, **Fully subscribed**, **Cancelled** and **Closed** into one public label when the distinction is supported and useful to readers.
+
+### 18.4 Filter logic, counts and empty states
+
+- Combine different dimensions with AND and multiple selections within one dimension with OR, as specified in section 11.2.
+- Apply the public visibility and status gates before calculating facet values, result counts or pagination. Counts must describe the records the user can actually see.
+- Do not leak the existence, title, category, geography or status of suppressed, withdrawn or otherwise private records through facet counts, autocomplete, search snippets or related-item recommendations.
+- A selected filter with no matching published records must remain selected and return a truthful empty state. Never remove or broaden the user's selection automatically.
+- Search synonyms may improve text matching, but may not add eligibility tags, change the primary class, satisfy a filter, or bypass the public visibility gate.
+- A programme page and its intake records must not be counted as duplicate opportunities. Where both are public, label and present the programme as background information and each intake as a distinct application instance.
+
+### 18.5 Release tests for public discovery
+
+Before enabling or changing filters, test at minimum:
+
+- An open lifecycle record with stale or non-verified evidence is excluded from Open results.
+- A verified and published record with a blocking prerequisite is excluded from Open results.
+- An open, verified record that is approved but not yet published is not discoverable.
+- A published programme with no confirmed intake is not counted as an Open or Upcoming opportunity.
+- A blended facility retains one primary opportunity class while its grant and loan components remain separately filterable as instruments.
+- Secondary classes and search synonyms do not duplicate records or broaden eligibility.
+- Suppressed and withdrawn records do not affect public result counts, facets or search suggestions.
+- Paused, fully subscribed, cancelled, closed and expired records never display an active application action.
+
+These are product acceptance requirements. They do not authorise a schema change, production filter implementation, publication or deployment.
