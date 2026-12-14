@@ -167,8 +167,12 @@ async function exportBackup(argument) {
   const accessKeyId = requiredEnv('SUPABASE_S3_ACCESS_KEY_ID');
   const secretAccessKey = requiredEnv('SUPABASE_S3_SECRET_ACCESS_KEY');
   const endpointUrl = new URL(endpoint);
-  if (endpointUrl.protocol !== 'https:' || !endpointUrl.pathname.endsWith('/storage/v1/s3')) {
-    throw new Error('Use the HTTPS Storage S3 endpoint copied from the Supabase Dashboard.');
+  const expectedHost = 'sqifhribgsqfaxgtobsa.storage.supabase.co';
+  if (endpointUrl.protocol !== 'https:' || endpointUrl.hostname !== expectedHost || endpointUrl.pathname !== '/storage/v1/s3') {
+    throw new Error('Use the direct HTTPS Storage S3 endpoint for the Swayphics Web source project, copied from its Supabase Dashboard.');
+  }
+  if (region !== 'eu-west-1') {
+    throw new Error('The source project region must be eu-west-1.');
   }
 
   const root = resolve(argument);
