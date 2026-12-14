@@ -367,9 +367,10 @@ The initial register dated 14 December 2026 contains ten records and is a resear
 | Jobs Fund 13th Funding Round | Closed | Retain as closed; do not describe as current intake |
 | Land Bank Blended Finance Scheme | Paused for new grant-supported applications | Keep paused; distinguish broader lending from suspended grant-supported applications |
 | SEDFA TREP | Intake unconfirmed | Obtain current written or official confirmation of application availability and current terms |
-| SEDFA SEMSP | Intake unconfirmed | Obtain current written or official confirmation of application availability and current terms |
-| Peo Pele Youth Fund | Intake unconfirmed pending a new call/extension | Reconcile programme page with the expired call; do not imply reopening |
-| Imbali for Her | Upcoming/intake unconfirmed | Wait for an official application date or call; do not label open |
+| SEDFA Small Enterprise Manufacturing Support (SEMS) | Programme route available; intake unconfirmed | Use canonical name SEMS; obtain dated portal or written confirmation of current intake and terms |
+| Peo Pele Youth Fund | Historic launch intake; current intake unconfirmed | Keep separate from YCF; resolve whether the launch intake was extended/reopened or replaced by a new call |
+| Youth Challenge Fund (YCF) | Programme route available; intake unconfirmed | Keep separate from Peo Pele; verify current intake and Red/Blue channel mapping |
+| Imbali for Her | Annual programme; next intake unconfirmed | Wait for a dated official announcement; do not label open or upcoming without a confirmed date |
 
 These dispositions preserve the distinctions established during initial research. Each record must pass the complete checklist before public publication. The register itself should be updated when new official evidence is obtained.
 
@@ -424,3 +425,33 @@ The workflow is operational when:
 ## Reference
 
 South Africa's Information Regulator publishes privacy principles based on POPIA, including collecting only necessary data and protecting personal information. See the [Information Regulator eServices privacy principles](https://eservices.inforegulator.org.za/pps/principles.aspx). The workflow's privacy controls are operational safeguards and do not replace a legal assessment of the specific processing activity.
+
+
+## 20. Operational reconciliation after the 14 December 2026 source review
+
+This section applies the latest documented official-source review and SEDFA programme reconciliation to the workflow's initial register dispositions. It supersedes only the corresponding provisional descriptions in section 17; it does not replace the source evidence or create a live status feed.
+
+### 20.1 SEDFA programme controls
+
+| Programme | Current evidence-supported description | Required operational treatment |
+|---|---|---|
+| TREP | SEDFA labels enhanced terms of up to R3 million, comprising a 60% loan and grant contribution of up to 40% under its Grant Scorecard. The same page retains legacy R1 million wording elsewhere. | Describe the enhanced terms as the current published programme description and disclose the residual legacy conflict. Keep intake unconfirmed until OneSEDFA or SEDFA confirms new applications are being accepted. |
+| Small Enterprise Manufacturing Support (SEMS) | Current page describes up to R15 million, with up to 20% potentially grant-funded where necessary and the balance repayable. The page does not establish a dated or rolling intake. | Use SEMS as the canonical name. Keep intake unconfirmed. Do not describe the facility as a grant. |
+| Peo Pele Youth Fund | Government launch record says the launch intake opened on 27 June 2026 for two months. The later 23 October 2026 date in the research record remains unreconciled. A current programme page and application route do not prove extension or reopening. | Treat the launch intake as historical / requiring final reconciliation. Do not mark open or overwrite historical dates. Ask SEDFA whether an extension, reopening or replacement round exists. |
+| Youth Challenge Fund (YCF) | SEDFA maintains a separate YCF programme page with start-up and growth ceilings and Red/Blue channels. A current page does not establish live intake or resolve the authoritative channel-to-ceiling mapping. | Maintain a separate opportunity record from Peo Pele. Confirm intake, current guidelines and Red/Blue channel mapping before publication. |
+| Imbali for Her | SEDFA's 2026 publication says applications are annual and the next date will be announced in advance. The current OneSEDFA route does not establish that the next annual window is open. | Keep next intake unconfirmed. Do not use a programme route as evidence of an open or upcoming dated intake. |
+
+### 20.2 State assignment decision rules for the reviewed candidates
+
+1. **Programme page versus intake:** a standing programme description, “Apply Now” link or portal landing page is evidence of a programme/application route, not by itself evidence of an active intake.
+2. **Unconfirmed intake:** keep the verification state at the appropriate research or funder-clarification value. Do not promote the lifecycle to `open` or `verified_upcoming` without dated/current evidence that meets the source-monitoring transition rules.
+3. **Historical deadlines:** preserve the original deadline and the evidence that stated it. A later undated page must not erase a passed deadline or automatically reopen the same round.
+4. **Related programmes:** programme succession, shared eligibility wording or a shared portal does not establish programme identity. Keep Peo Pele and YCF separate unless the responsible administrator formally confirms a merger or replacement.
+5. **Conflicting terms:** preserve both the legacy and enhanced TREP wording in the evidence history. Use the clearly labelled enhanced section as SEDFA's current published description, but do not present the residual page inconsistency as resolved by editorial choice.
+6. **Classification:** use the canonical class and instrument only where the current call evidence supports them. If the current instrument is unclear, use `not_stated` or leave the classification pending review rather than inferring it from the programme name.
+
+### 20.3 Pending clarification tracking
+
+The five SEDFA questions are prepared for submission. Until the user confirms submission and SEDFA responds, record the enquiry as **prepared, not sent**. On submission, capture the actual submission date, confirmation/reference number if supplied, exact questions submitted and any response due date stated by SEDFA. Do not record an assumed submission or response.
+
+This documentation update does not change any live opportunity record, database state, public listing, application route or deployment.
