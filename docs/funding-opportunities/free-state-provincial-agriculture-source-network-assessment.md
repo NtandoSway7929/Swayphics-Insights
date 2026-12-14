@@ -3,14 +3,14 @@
 **Review date:** 14 December 2026  
 **Repository branch:** `feat/funding-business-opportunities`  
 **Proposed source ID:** `FS-AGRI-001`  
-**Assessment status:** Candidate source; not admitted to the operational monitoring register  
+**Assessment status:** Candidate source; current 2026 department-index, 2026/27 grant-terms, awards and office-routing revalidation completed 14 December 2026; not admitted to the operational monitoring register  
 **Opportunity status:** No currently open applicant opportunity verified
 
 ## 1. Executive finding
 
 The Free State Department of Agriculture, Rural Development and Environmental Affairs (ARDREA) is a relevant provincial source for farmer settlement, producer support, extension and advisory services, food security, CASP and Ilima/Letsema implementation. Its official Farmer Support and Development page describes these functions and confirms that extension and advisory services are delivered through five regional centres.
 
-The department's 2026/27 budget vote records substantial programme activity in 2025/26: 8,094 farmers on the provincial farmer register, 63 CASP-supported projects, 19 Ilima/Letsema-supported projects, and 2,218 farmers receiving extension advisory services. It also sets 2026/27 commitments for subsistence and emerging farmers, black farmer commercialisation, household producers, training and market access.
+The department's 2026/27 budget vote records substantial programme activity in 2025/26: 8,094 farmers on the provincial farmer register, 63 CASP-supported projects, 19 Ilima/Letsema-supported projects, and 2,218 farmers receiving extension advisory services. It also sets 2026/27 commitments for subsistence and emerging farmers, black farmer commercialisation, household producers, training and market access. A fresh check of the department's 2026 search index finds the 2026/27 grant application form, budget vote, Youth in Agriculture Awards 2026 and Women Entrepreneur Awards 2026/27–2028, but no visible 2027/28 general CASP/Ilima farmer-support call. The two award entries are recognition routes, not evidence of a grant-funding round.
 
 A 2025 report confirms that applications for the 2026/27 cycle opened on 9 September 2025 and closed on 9 October 2025. That is a historical cycle, not a current call. This review did not verify an official 2027/28 applicant call with current dates and complete terms. No Free State agriculture opportunity is classified as open.
 
@@ -176,5 +176,89 @@ No Free State CASP/Ilima or Comprehensive Farmer Development Support opportunity
 4. ARDREA official Service Delivery Centres directory, including five district groupings and local office contacts: https://www.ard.fs.gov.za/?page_id=543
 5. African Farming, 11 October 2025, secondary report of the 17 October extension: https://www.africanfarming.com/2025/10/11/extension-for-free-state-casp-and-ilima-letsema-grant-applications/
 6. OFM, 10 September 2025, secondary report of the 2026/27 opening and original 9 October deadline: https://www.ofm.co.za/article/news/338651/free-state-beneficiary-support-open-for-applications
+
+No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
+
+
+## 10. Current department-index, grant-terms and route revalidation — 14 December 2026
+
+This follow-up rechecked the official ARDREA 2026 site-search results, the current Farmer Support and Development page, the 2026/27 application-form landing page and PDF, the Service Delivery Centres directory, the Contact Us page, the 2026/27 Budget Vote entry and the older Commodity Farming Support Services advert still linked in the Resource Centre.
+
+### 10.1 Current 2027/28 applicant-call search
+
+The department's official search results for “2026”, crawled during this review, show:
+- Youth in Agriculture Awards (YAFF) 2026, posted 12 August 2026.
+- Women Entrepreneur Awards (WEA) 2026, posted 12 August 2026, with award categories labelled 2026/27–2028.
+- The 2026/27 Budget Vote, posted 16 April 2026.
+- The DARD Human Rights Day 2026 item.
+- The Comprehensive Farmer Development Support Grant Funding Application Form 2026/27, posted 12 September 2025.
+
+The visible result set does **not** show a 2027/28 general Comprehensive Farmer Development Support, CASP or Ilima/Letsema applicant call. The official Farmer Support and Development page continues to describe CASP, Ilima/Letsema, farmer settlement, food security and extension functions, but does not publish a dated current application window. This is a bounded search result; it does not prove that no notice exists on every district, social-media or offline channel. No current Free State general farmer-support intake is verified.
+
+### 10.2 2026/27 application terms rechecked
+
+The department's 24-page official 2026/27 form confirms:
+- Applications opened **9 September 2025**.
+- The form's printed deadline was **9 October 2025 at 12:00**.
+- Applications had to be hand-delivered to the Local Agricultural Office serving the project location.
+- Applicants were responsible for ensuring timely receipt and obtaining an acknowledgement of receipt.
+
+African Farming's 11 October 2025 report says the department extended the close to **17 October 2025** in response to lower application volumes and delays in preparing supporting documentation. The original department-hosted extension notice was not retrieved. Keep 17 October as a **secondary-reported extension**, not a primary-confirmed replacement date. The 2026/27 round is closed.
+
+The form's support menu includes on/off-farm infrastructure and equipment, production inputs, mechanisation services/subsidy, breeding stock, business development and planning, conservation works, training and mentorship. It expressly says support is not a right and depends on departmental priorities, assessment and available budget. Applicants are required to make an own contribution, which may be monetary, in kind (property, machinery, equipment or livestock) or their own labour. Evaluation prerequisites include a completed application and business case; a bankable business plan with at least two years of cash-flow projections; secure tenure; and willingness to contribute, including project designs/drawings or EIA work where applicable. Infrastructure applicants need a lease period of at least ten years. Smallholder and medium-scale commercial applicants must provide tax-compliance proof. The form limits applicants to one application and one business enterprise per applicant.
+
+The form defines vulnerable household producers, subsistence household producers (less than R50,000 annual turnover), smallholder producers (R50,001–R1 million) and medium-scale commercial producers (R1,000,001–R10 million). These are **2026/27 form definitions** and must not be represented as confirmed 2027/28 eligibility thresholds until a new-cycle form is published.
+
+### 10.3 Five-district and local-office routing rechecked
+
+The department's current Service Delivery Centres page lists five district groupings:
+- Motheo / Mangaung Metro.
+- Thabo Mofutsanyana.
+- Fezile Dabi.
+- Lejweleputswa.
+- Xhariep.
+
+It publishes town-level local-office contacts, including Bloemfontein (051 506 1592/5/8), Bethlehem (058 303 5167 / 058 303 8333), Kroonstad (056 212 3126), Welkom (057 916 6700) and Trompsburg (051 713 0488/08). The 2026/27 form's receiving instruction is more specific than the service-centre directory: hand-deliver to the Local Agricultural Office where the project is located and obtain acknowledgement. The directory does not separately certify that every listed service-delivery point is an authorised receiving counter for a future cycle. Revalidate the applicable office and contact before any live referral.
+
+The official Farmer Support page continues to describe extension, training, mentorship and advisory services through five regional centres. That is a standing support-service route and not an application-window notice.
+
+### 10.4 Current 2026 awards are separate from farmer grant funding
+
+The official 2026 search index links two award/recognition entries posted 12 August 2026:
+- **Youth in Agriculture Awards (YAFF) 2026**, with an entry form.
+- **Women Entrepreneur Awards (WEA) 2026**, with categories including best female worker, agro-processor, subsistence producer, exporter, smallholder producer and commercial producer.
+
+The linked YAFF and WEA files are Word documents, but their content could not be read through the available reader. Their eligibility, closing dates, prize/instrument and selection terms are therefore unverified. They should be retained as separate award/recognition leads, not listed as CASP/Ilima grant opportunities or assumed to provide cash prizes.
+
+### 10.5 Stale Commodity Farming Support Services advert
+
+The Resource Centre still links a “Call for Application: Commodity Farming Support Services” document. The linked image is an advert with an explicit **15 June 2019** closing date. It invited farmers to register needs with DARD district offices and described input, technical and infrastructure support. Because the closing date is in 2019, the continuing Resource Centre link is historical and must not be treated as a live or continuous application route.
+
+### 10.6 Agri-business Fund and IAEA remain separate unresolved leads
+
+The 2026/27 Budget Vote continues to invite producers interested in accessing the Agri-business Fund to work with the department and refers to a target of supporting ten agribusinesses with Black Economic Empowerment advisory services. The budget vote does not provide the Agri-business Fund's administrator, financial instrument, pricing, repayment terms, eligibility, application form or deadline. Do not classify it as a grant or live call until primary terms are located.
+
+IAEA remains a separate programme lead described in historical 2025 reporting on beneficiary appointments. No current IAEA applicant pack, 2027/28 intake or programme-administrator terms were located. Do not merge IAEA with CASP/Ilima or the Agri-business Fund without a primary programme document.
+
+### 10.7 Revised research and operational disposition
+
+**Research disposition:** FS-AGRI-001 remains a candidate with improved primary evidence for the 2026/27 historical form, exact printed deadline, applicant contribution and support conditions, current department-search inventory, five-district local-office directory and separate 2026 award leads. The 2026/27 round is closed; the 17 October extension remains secondary-reported. No 2027/28 general farmer-support pack or dated intake was visible in the official search results checked. The YAFF and WEA entries are award/recognition routes, the 2019 Commodity Farming Support Services advert is stale, and the IAEA and Agri-business Fund remain separate leads without current terms.
+
+**Operational disposition:** FS-AGRI-001 remains **not admitted** to the operational source-monitoring register. The named monitoring owner, backup reviewer, source-specific access/terms outcome, approved cadence, genuine first timestamped monitoring event and next-review timestamp remain outstanding.
+
+### 10.8 Evidence added in this follow-up
+
+1. ARDREA official 2026 search results, including YAFF 2026, WEA 2026, 2026/27 Budget Vote and 2026/27 application form: https://www.ard.fs.gov.za/?s=2026
+2. ARDREA official 2026/27 Comprehensive Farmer Development Support Grant Funding Application Form landing page, posted 12 September 2025: https://www.ard.fs.gov.za/?p=3419
+3. ARDREA official 2026/27 application form PDF (24 pages): https://www.ard.fs.gov.za/wp-content/uploads/2025/09/10-september-application.pdf
+4. African Farming, 11 October 2025, secondary report of the 17 October extension: https://www.africanfarming.com/2025/10/11/extension-for-free-state-casp-and-ilima-letsema-grant-applications/
+5. ARDREA current Farmer Support and Development page: https://www.ard.fs.gov.za/?page_id=1286
+6. ARDREA Service Delivery Centres directory: https://www.ard.fs.gov.za/?page_id=543
+7. ARDREA Contact Us page: https://www.ard.fs.gov.za/?page_id=554
+8. ARDREA YAFF 2026 entry page: https://www.ard.fs.gov.za/?p=3614
+9. ARDREA WEA 2026 entry page: https://www.ard.fs.gov.za/?p=3580
+10. ARDREA 2019 Commodity Farming Support Services advert, historical 15 June 2019 deadline: https://www.ard.fs.gov.za/wp-content/uploads/2019/05/WhatsApp-Image-2019-05-22-at-10.56.25.jpeg
+11. ARDREA 2026/27 Budget Vote page: https://www.ard.fs.gov.za/?p=3570
+12. Free State Department of Agriculture, Rural Development and Environmental Affairs, 2026/27 Budget Vote PDF, dated 23 April 2026: https://www.fsonline.fs.gov.za/wp-content/uploads/2026/04/Budget-Vote-Final-22-April-2026-1_260423_112538.pdf
 
 No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
