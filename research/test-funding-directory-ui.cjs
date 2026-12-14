@@ -36,7 +36,7 @@ assert.match(detailJs, /mandatory_gates/);
 assert.match(detailJs, /scored_criteria/);
 assert.match(detailJs, /preparation_checklist/);
 assert.match(detailJs, /noopener noreferrer/);
-assert.match(detailJs, /event.key==="Escape"/);
+assert.match(detailJs, /e.key==="Escape"/);
 assert.match(detailCss, /\.detail-facts/);
 assert.match(detailCss, /@media\(max-width:680px\)/);
 assert.match(js, /event\.key === "Escape"/);
