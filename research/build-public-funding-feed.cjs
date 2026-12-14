@@ -65,7 +65,7 @@ for (const r of records) {
   if (r.closing_date && r.closing_date < asOf) checks.push("Closing date has passed; update intake and publication status.");
   if (r.closing_date === asOf && r.closing_time) {
     const closeText = String(r.closing_time).trim();
-    const hasKnownZone = ["SAST","UTC","GMT","+02:00"].some(zone=>closeText.toUpperCase().includes(zone));
+    const hasKnownZone = ["SAST","+02:00"].some(zone=>closeText.toUpperCase().includes(zone));
     const closeMatch = /^([0-9]{1,2}):([0-9]{2})/.exec(closeText);
     if (!closeMatch || !hasKnownZone) checks.push("Closing time is missing a recognised timezone or is ambiguous; confirm the issuer deadline.");
     if (closeMatch && hasKnownZone) {
