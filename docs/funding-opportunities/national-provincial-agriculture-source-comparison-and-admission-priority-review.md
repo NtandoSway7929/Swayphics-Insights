@@ -22,6 +22,8 @@ The strongest immediate monitoring candidate is **Western Cape (WC-AGRI-001)** b
 
 No candidate is promoted to active or watch status here. No owner is assigned. No public opportunity listing is authorised.
 
+The province-by-province route and admission work is now consolidated in the [Nine-province agriculture source remediation plan](nine-province-agriculture-source-remediation-plan.md).
+
 ## 2. Nine-province comparison
 
 | Province | Candidate ID | Source and evidence position | Applicant-route / latest intake finding at 14 Dec 2026 | Monitoring priority |
@@ -345,18 +347,16 @@ The following controls remain incomplete for **all nine** provincial candidates 
 
 These are admission blockers, not clerical details. Do not backfill names, check times, outcomes, review dates or access permissions from the 14 December desk-research date. The existing source-monitoring register remains the controlled discovery/monitoring baseline; this review does not change its rows or statuses.
 
-### 17.4 Admission disposition and sequence
+### 17.4 Admission disposition and remediation sequence
 
-**Decision: zero of nine provincial agriculture candidates pass full operational admission today.** This is not a rejection of the departments as sources. It means the documented research does not yet satisfy the register's operational accountability and event-evidence requirements.
+**Decision: zero of nine provincial agriculture candidates pass full operational admission today.** This is not a rejection of the departments as sources. It means the documented research does not yet satisfy the register's operational accountability, endpoint, access/terms and event-evidence requirements.
 
-Recommended order for the next controlled admission work:
-1. **WC-AGRI-001:** first, because its official category-specific route, dated extension notice and programme contacts are now rechecked. The live “now OPEN” banner remains unresolved and district receiving contacts still need direct validation; retain the year-round route as notice-stated, not operationally confirmed.
-2. **LP-AGRI-001:** second, because its official 2027/28 guideline, category forms, deadline and district route are the most complete recently dated applicant pack; scope monitoring to the main Farmer Support endpoints and keep EPWP separate.
-3. **EC-AGRI-001 and MP-AGRI-001:** Eastern Cape's 2027/28 Farmer Support deadline is reportedly extended to 14 November 2026 on a mirrored MEC social post; its department-hosted extension notice and full general call pack remain unverified, and the separate infrastructure intake has unresolved date/backlog wording. Mpumalanga's official CASP form and Agro-Fund implementation evidence are now documented, but the CASP call advert, Agro-Fund amount/terms reconciliation, Bridge Fund identity and Hollywood Foundation grant terms remain outstanding.
-4. **KZN-AGRI-001:** revalidation records four reported programme calls with a 15 August 2026 close; retain follow-up to retrieve the primary packs and fifth-cohort host terms. **NC-AGRI-001:** current DAERL contact and service endpoints are now revalidated; the 2025/26-only form, unreadable download, expired Thusong schedules and centre/provider conflicts remain unresolved. Next in the research queue are Free State, North West and Gauteng next-cycle primary packs and receiving routes.
-5. **FS-AGRI-001:** current-index and historical application-route revalidation completed; the 2027/28 general call remains absent from the official search results checked. **NW-AGRI-001:** clarified the 4 Aug 2025 official 2026/27 call announcement and 29 Aug secondary-reported extension; current form index still lacks 2026/27 and 2027/28 packs, so the next-cycle route remains unverified. **GP-AGRI-001:** revalidation now confirms the official 2027/28 CASP poster and 30 Aug 2026 16:00 close, while the full pack and portal/municipal receiving endpoint remain outstanding. The nine-province source-discovery sequence is complete; the next phase should consolidate applicant-route gaps and operational admission blockers across the candidate set.
+The next remediation phase is governed by the [Nine-province agriculture source remediation plan](nine-province-agriculture-source-remediation-plan.md). Its work tiers are:
+- **P1:** Western Cape, Limpopo, Gauteng and Eastern Cape. Resolve the year-round category/banner issue, untimed household routes, CASP portal/municipal endpoint, and primary call/infrastructure evidence respectively.
+- **P2:** Mpumalanga, KwaZulu-Natal and Northern Cape. Resolve CASP/fund instrument terms, retrieve programme-specific application packs and close the remaining service-provider/centre-route conflicts.
+- **P3:** Free State and North West. Recheck for next-cycle applicant packs and confirm their current district/database receiving routes without reusing historical forms or deadlines.
 
-The order is a research and admission-work queue only. It does not set an operational cadence, assign people or authorise automatic source monitoring.
+These priorities rank the evidence work needed to make applicant routes accurate and source records reviewable. They are not operational registry statuses, opportunity statuses, named assignments or due dates. The shared admission gates in section 17.3 remain blockers for all nine, regardless of province-specific research priority.
 
 ### 17.5 Actions explicitly not taken
 
@@ -770,3 +770,16 @@ Updated provincial assessment:
 - [Gauteng provincial agriculture assessment](gauteng-provincial-agriculture-source-network-assessment.md)
 
 No department or municipal official was contacted; no application or referral was made; and no source-monitoring register row/status, owner, backup, access permission, cadence or event was changed or invented. No automation, production database, public listing, merge or deployment was changed.
+
+
+## 27. Consolidated nine-province remediation plan — 14 December 2026
+
+The province-specific source-discovery sequence is complete. Applicant-route, evidence-quality and operational admission remediation are now consolidated in a standalone plan:
+
+- [Nine-province agriculture source remediation plan](nine-province-agriculture-source-remediation-plan.md)
+
+The plan groups **WC-AGRI-001, LP-AGRI-001, GP-AGRI-001 and EC-AGRI-001** as P1 remediation; **MP-AGRI-001, KZN-AGRI-001 and NC-AGRI-001** as P2; and **FS-AGRI-001 and NW-AGRI-001** as P3 next-cycle discovery. It defines source-specific exit evidence and preserves category, instrument, call and application-route distinctions.
+
+The plan also consolidates the shared source-level gates: verified identity/authority and exact endpoint/scope; access/terms review; an actual named owner and backup; a genuine first monitoring event with all required evidence fields; and an approved cadence/next-review timestamp based on a completed check.
+
+**Operational status is unchanged:** zero of nine provincial agriculture candidates are admitted. None of the nine IDs was added to the source-monitoring register. No owner, backup, permission, cadence, timestamp, application or public listing was created by this consolidation.
