@@ -878,6 +878,200 @@
         "Review the post-award obligations: building compliance, maintenance, generator, IT/server-room specification, insurance and lease terms",
         "Budget for the stated R150 non-refundable document fee and physical bid-box delivery by the deadline"
       ]
+    },
+    {
+      "id": "OPP-2026-1215-1006",
+      "slug": "mogale-city-corp-cc-03-2027-website-redesign-redevelopment",
+      "title": "Mogale City CORP CC 03/2027: Official website redesign and redevelopment",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Once-off appointment to redesign and redevelop Mogale City Local Municipality's official website, excluding hosting. The scope includes a WordPress 6.8.3-or-later CMS, migration of existing content and at least five years of PDF documents, responsive design, search and filters, interactive forms, analytics, SEO, accessible archives, editable handover files, three administrator training sessions, a digital manual and three months of post-handover support. The project must be completed within three months.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No contract value or budget is stated in the tender pack. Bidders must submit an all-inclusive price for the full scope, training and manual.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-02-09",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City / Krugersdorp"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-CREATIVE-MEDIA-DESIGN"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1006-A",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Corner Commissioner and Market Street, Krugersdorp, on 20 January 2027 at 11:00 and complete the official attendance register. The tender states that bids from non-attendees will not be considered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A",
+          "due_at": "2027-01-20T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-1006-B",
+          "label": "Submit the Central Supplier Database registration report or summary report and provide the required SARS tax-compliance PIN/status evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        },
+        {
+          "id": "GATE-1006-C",
+          "label": "Provide current municipal rates and taxes/service-charge evidence for the bidding entity and its directors, not older than 90 days and not in arrears at closing; use only the specific lease, affidavit or municipal confirmation alternatives allowed by the tender where applicable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        },
+        {
+          "id": "GATE-1006-D",
+          "label": "Submit the complete original tender pack with all pages and completed official MBD forms, signed pricing schedule and signatory authority/resolution. The pack requires original forms completed by hand in black ink; electronic signatures, emailed bids and late bids are not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1006-A",
+          "label": "Company website-project experience: 50 functionality points; minimum qualifying score 25",
+          "description": "Submit at least two signed, dated and contactable reference letters on client letterhead confirming successful completion of website design/redesign and development/redevelopment projects. Letters must have been issued within the two years before the 9 February 2027 closing date. Three or more qualifying letters earn 50 points; two earn 25; one earns zero. The tender states that a zero score in any criterion/sub-criterion disqualifies the bidder, and bids below 25/50 do not proceed to price evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1006-A",
+          "label": "80/20 price and specific-goal preference points",
+          "description": "After passing the functionality threshold, the tender uses an 80/20 system. Specific goals include location (up to 10 points for Mogale City, 6 for West Rand outside Mogale City, 4 elsewhere in Gauteng, 0 outside Gauteng), women-owned enterprise (5) and youth enterprise (5). Evidence is required; the municipality states that the CSD will be used to verify women/youth ownership points.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download and review the complete official tender pack and any addenda from the National Treasury eTender portal or Mogale City website."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the organisation can deliver the full WordPress, data migration, document archive, search, forms, analytics, SEO, editable design handover, training and post-handover support scope within three months."
+        },
+        {
+          "step": 3,
+          "description": "Confirm at least two qualifying website-project reference letters are available, issued within the two years before closing; three or more qualify for the maximum functionality score."
+        },
+        {
+          "step": 4,
+          "description": "Attend the compulsory in-person briefing on 20 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Corner Commissioner and Market Street, Krugersdorp; complete the attendance register."
+        },
+        {
+          "step": 5,
+          "description": "Prepare the CSD report, SARS tax-compliance evidence, municipal account/address evidence, original handwritten MBD forms, signatory authority, full tender document and all-inclusive pricing schedule."
+        },
+        {
+          "step": 6,
+          "description": "Submit the complete sealed original bid to the Supply Chain Management bid box at Mogale City Civic Centre, Corner Commissioner and Market Streets, Krugersdorp, by 9 February 2027 at 11:00 SAST. Email and fax submissions are not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Treasury eTender full tender pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=51d4139c-ff0a-45bc-9db9-1af90da2e004.pdf&downloadedFileName=TENDER+DOCUMENT+CORP+%28CC%29+03-2027.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mogale City Local Municipality website",
+          "url": "https://www.mogalecity.gov.za/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1006-A",
+          "source_title": "Mogale City Local Municipality Tender CORP CC 03/2027 – Website Redesign and Redevelopment",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=51d4139c-ff0a-45bc-9db9-1af90da2e004.pdf&downloadedFileName=TENDER+DOCUMENT+CORP+%28CC%29+03-2027.pdf",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-15T22:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "application_steps"
+          ],
+          "evidence_note": "Full official 50-page eTender pack reviewed. Confirms once-off website redevelopment excluding hosting; compulsory in-person briefing on 20 January 2027 at 11:00; closing 9 February 2027 at 11:00 SAST; WordPress 6.8.3 or latest stable, data and five years of document migration, interactive forms, search/filtering, analytics, SEO, archives, multimedia, editable design files, three training sessions, manual and three months' support; three-month delivery; at least two recent website-project reference letters; functionality 25/50 minimum with one reference scoring zero/disqualification; 80/20 preference system; CSD, SARS, municipal-account, original handwritten MBD and physical bid-box requirements."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-15T22:00:00+02:00",
+      "next_review_at": "2027-01-12",
+      "created_at": "2026-12-15T22:00:00+02:00",
+      "updated_at": "2026-12-15T22:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Full official tender pack reviewed. This is a demanding municipal website redevelopment contract, not a small website-design job. Mandatory in-person briefing, minimum two recent contactable website-project references, handwritten original bid forms, municipal account compliance and physical bid submission apply. No contract value is disclosed; hosting is excluded. Keep unpublished until independent second review.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-20T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Confirm ability to deliver the full scope on WordPress 6.8.3 or latest stable version, excluding hosting",
+        "Prepare a migration plan for existing site content and at least five years of PDF documents",
+        "Prepare responsive design, intuitive navigation, breadcrumbs, search/filtering, interactive forms, analytics, SEO, archives, multimedia and social-link functionality",
+        "Prepare at least two signed, dated and contactable client reference letters on client letterhead for completed website projects issued within the two years before 9 February 2027; three or more letters earn the maximum 50 functionality points",
+        "Attend the compulsory in-person briefing at Mogale City Civic Centre on 20 January 2027 at 11:00 and complete the attendance register",
+        "Prepare CSD registration, SARS tax-compliance PIN/status, current municipal account/service-charge evidence for the entity and directors, and permitted address alternatives",
+        "Complete all original MBD forms and pricing schedules by hand in black ink, attach signatory authority, and retain every tender-pack page and addendum",
+        "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
+        "Deliver editable design files and export-ready assets and plan for project completion within three months",
+        "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
     }
   ]
 }
