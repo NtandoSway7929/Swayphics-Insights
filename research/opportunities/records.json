@@ -478,7 +478,7 @@
       "amount_description": null,
       "amount_conditions": "A document fee of R150 was stated in the provincial SCM bulletin; confirm payment instructions in the full bid pack.",
       "intake_status": "INTAKE-UPCOMING",
-      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "publication_status": "PUB-SECOND-REVIEW",
       "opening_date": null,
       "closing_date": "2027-01-25",
       "closing_time": "12:00 SAST",
@@ -502,17 +502,61 @@
       "target_groups": [],
       "mandatory_gates": [
         {
-          "id": "GATE-0011-A",
-          "label": "Compulsory briefing attendance",
+          "id": "GATE-1005-A",
+          "label": "Attend the compulsory briefing at the Carolina Cost Centre on 12 January 2027 at 10:00; the tender pack states failure to attend results in disqualification.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-1005-A",
+          "source_evidence_id": "SRC-1005-B",
           "due_at": "2027-01-12T10:00:00+02:00"
+        },
+        {
+          "id": "GATE-1005-B",
+          "label": "Provide proof of property ownership or the prescribed proxy and supporting title-deed evidence where bidding on behalf of the owner.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        },
+        {
+          "id": "GATE-1005-C",
+          "label": "Provide required CSD registration and tax-compliance evidence, including a valid SARS tax-compliance PIN or the permitted CSD information.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        },
+        {
+          "id": "GATE-1005-D",
+          "label": "Submit all compulsory tender forms and returnable schedules completed and signed; missing compulsory returnables may disqualify the bid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
         }
       ],
-      "scored_criteria": [],
-      "preferences": [],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1005-A",
+          "label": "Functionality assessment",
+          "description": "100-point functionality assessment covering building suitability, floor plans, fencing and accessibility. Minimum qualifying threshold: 60 points.",
+          "gate_type": "scored",
+          "applies_to": "property_and_bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1005-A",
+          "label": "Specific-goal preference points",
+          "description": "Up to 20 specific-goal points: historically disadvantaged individuals (10), youth (4), women (4) and persons with disabilities (2).",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        }
+      ],
       "exclusions": [],
       "application_steps": [
         {
@@ -523,7 +567,12 @@
       "submission_method": "physical",
       "official_links": [
         {
-          "label": "Mpumalanga Provincial SCM Bid Bulletin Volume 366 (9 December 2026)",
+          "label": "Official PWRT/2046/26/MP full tender pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a9203ca4-be4d-4758-9ba0-7ff46e5dd41a.pdf&downloadedFileName=PWRT2046+%283%29.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mpumalanga Provincial SCM Bid Bulletin Volume 366",
           "url": "https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf",
           "source_type": "official_procurement_bulletin"
         }
@@ -531,24 +580,44 @@
       "evidence_items": [
         {
           "id": "SRC-1005-A",
+          "source_title": "PWRT/2046/26/MP full tender pack",
+          "source_issuer": "Mpumalanga Department of Public Works, Roads and Transport",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a9203ca4-be4d-4758-9ba0-7ff46e5dd41a.pdf&downloadedFileName=PWRT2046+%283%29.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opportunity_identifier",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "locations",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method"
+          ],
+          "evidence_note": "Full official eTender document confirms 282 m² lettable area, five-year lease, compulsory briefing attendance, CSD and tax compliance, property ownership/proxy evidence, mandatory returnables and 60-point functionality threshold. Submission is physical."
+        },
+        {
+          "id": "SRC-1005-B",
           "source_title": "Mpumalanga Provincial SCM Bid Bulletin Volume 366 – PWRT/2046/26/MP",
-          "source_issuer": "Mpumalanga Provincial Treasury / Department of Public Works, Roads and Transport",
+          "source_issuer": "Mpumalanga Provincial Treasury",
           "source_type": "official_procurement_bulletin",
           "url": "https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf",
           "published_date": "2026-12-09",
           "accessed_at": "2026-12-14T20:00:00+02:00",
           "supports_fields": [
-            "title",
             "closing_date",
             "closing_time",
-            "locations",
             "mandatory_gates",
             "amount_conditions"
           ],
-          "evidence_note": "Official provincial bulletin page 11 confirms five-year Carolina office accommodation, R150 document fee, compulsory briefing on 12 January 2027 at 10:00 at the Carolina Cost Centre, and closing 25 January 2027 at 12:00. Full tender pack not retrieved."
+          "evidence_note": "Page 11 confirms R150 non-refundable document fee, compulsory briefing at the Cost Centre, Carolina on 12 January 2027 at 10:00, and closing 25 January 2027 at 12:00."
         }
       ],
-      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verification_level": "VER-FULL-PACK-CHECKED",
       "verified_at": "2026-12-14T20:00:00+02:00",
       "next_review_at": "2027-01-05",
       "created_at": "2026-12-14T20:00:00+02:00",
@@ -556,12 +625,21 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Do not publish as fully actionable until the full bid pack is obtained and its accommodation specification, bidder eligibility and submission requirements are reviewed.",
+      "correction_note": "Full tender pack checked. Property/landlord opportunity requiring a suitable Carolina premises; not an ordinary facilities-services tender.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
       "briefing_datetime": "2027-01-12T10:00:00+02:00",
-      "attendance_prequalification": false
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm control of a suitable property in Carolina meeting the 282 m² lettable-area specification",
+        "Attend the compulsory briefing in Carolina on 12 January 2027 at 10:00",
+        "Prepare proof of property ownership or the prescribed proxy and title deed",
+        "Prepare CSD and tax-compliance evidence",
+        "Complete all compulsory SBD forms and returnable schedules",
+        "Review functionality scoring and the 60-point minimum threshold",
+        "Obtain the full tender pack and confirm the R150 document-fee payment instructions"
+      ]
     }
   ]
 }
