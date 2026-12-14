@@ -1,0 +1,281 @@
+# National Funding Opportunity Coverage Framework
+
+**Status:** editorial and operating framework; planning only  
+**Scope:** Swayphics Insights funding-opportunity coverage across South Africa  
+**Implementation boundary:** documentation only. This document does not create database objects, publish opportunities, contact funders, or change production services.
+
+## 1. Purpose and coverage commitment
+
+Swayphics Insights will provide nationally relevant coverage of funding and business-support opportunities from launch. Coverage is national in scope, but publication is conditional on evidence quality and editorial capacity. National coverage does not mean that every opportunity is available in every province, nor that every programme is continuously open.
+
+The directory should help a business owner answer five questions:
+
+1. What is the opportunity and who provides it?
+2. Who is eligible, and which locations or sectors are included?
+3. Is it open now, upcoming, rolling, paused, or closed?
+4. What must an applicant prepare and how do they apply?
+5. Where can the original terms be checked?
+
+Insights is an information publisher, not a funder, lender, grant broker, or application agent. A listing is not an endorsement, guarantee of eligibility, promise of funding, or assurance of success.
+
+## 2. Geographic coverage model
+
+Every opportunity must carry an explicit geographic scope. Use one of these controlled values:
+
+- **National:** applicants from all South African provinces may apply, subject to programme criteria.
+- **Multi-province:** eligible applicants are limited to a named set of provinces.
+- **Provincial:** one province is explicitly covered.
+- **Municipal / district:** a named municipality, metro, district, or local area is covered.
+- **Local / site-specific:** a named community, precinct, industrial park, or programme footprint is covered.
+- **Cross-border:** South African businesses are eligible for a programme operating across multiple countries; participating countries must be named.
+- **Not confirmed:** geography is not clear in the primary source. Do not imply national availability.
+
+Record the exact eligible locations in addition to the controlled scope. Never infer eligibility from a funder's office location, a programme's name, or a previous cohort.
+
+### Coverage principles
+
+- Search and monitor opportunities across all nine provinces.
+- Include national programmes and genuinely regional/local opportunities.
+- Do not manufacture provincial balance by lowering evidence standards.
+- Identify geographic restrictions prominently in each listing.
+- Track application location separately from business registration, operating location, and project location where programme rules distinguish them.
+- Where a source is unclear, label the geography as unconfirmed and seek clarification before presenting the opportunity as open to applications.
+
+## 3. Opportunity taxonomy
+
+Use a primary opportunity type and optional secondary tags.
+
+### Primary types
+
+1. **Grant:** non-repayable financial support, subject to the funder's terms.
+2. **Loan / debt finance:** repayable capital, including concessional or development finance.
+3. **Equity / investment:** capital in exchange for ownership or an investment instrument.
+4. **Guarantee:** risk-sharing support that may enable finance from another institution.
+5. **Voucher / reimbursement:** support for specified eligible goods or services.
+6. **Incubation / acceleration:** structured business development, mentoring, market access, or investor readiness.
+7. **Procurement / supplier development:** opportunities to become a supplier, participate in enterprise or supplier development, or access procurement-linked support.
+8. **Training / skills:** funded or subsidised training, learnerships, skills development, or technical assistance.
+9. **Export / market access:** export readiness, trade missions, market development, or internationalisation support.
+10. **Award / competition:** prize-based or challenge-based support. State whether the award is cash, in-kind, or non-financial.
+11. **Other business support:** a clearly described programme that does not fit the above categories.
+
+Do not classify ordinary commercial products as funding opportunities merely because they are marketed to businesses.
+
+### Useful secondary tags
+
+- Business stage: idea, start-up, early revenue, growth, established, turnaround.
+- Entity type: registered company, co-operative, sole proprietor, non-profit, social enterprise, individual entrepreneur.
+- Sector: use a controlled sector list, with source wording retained in notes.
+- Ownership / target group: record only where the programme itself sets a criterion. Do not infer an applicant's identity.
+- Funding size: minimum, maximum, currency, and whether the amount is per applicant, project, cohort, or programme.
+- Support form: cash, equipment, services, training, guarantees, market access, or mixed.
+- Application route: direct funder, partner institution, intermediary, or portal.
+
+## 4. Source hierarchy and evidence standard
+
+Use the strongest available primary evidence. Record the source URL, source owner, page or document title, publication/update date when shown, and the date Insights checked it.
+
+### Source hierarchy
+
+1. **Primary programme source:** official funder or programme page, official application portal, official call document, official terms, or official government notice.
+2. **Official institutional source:** a government department, public entity, development finance institution, municipality, university, or recognised implementing partner speaking in an official capacity.
+3. **Direct written confirmation:** a response from a verified official programme contact. Record the contact channel and date, but do not publish private correspondence or personal contact details without permission.
+4. **Reputable secondary source:** established business-support organisation, industry body, or credible publication. Use for discovery and context, not as sole proof of current availability when a primary source should exist.
+5. **Social media / informal repost:** discovery lead only. Do not publish as open until corroborated by a primary source or direct official confirmation.
+
+A search result snippet, old PDF, social post, aggregator entry, or AI-generated summary is not sufficient evidence by itself.
+
+### Minimum evidence before publication
+
+A listing may be published only when an editor can verify:
+
+- The programme or funder is real and attributable.
+- The source is controlled by the funder or an authorised implementing partner.
+- The opportunity type and support offered are accurately described.
+- Eligibility and geographic scope are supported by the source.
+- The application route is authentic and points to the official destination.
+- The current application status and deadline (if any) are supported by current evidence.
+- Any material fees, co-funding, repayment, equity, or matching requirements are disclosed where stated.
+- The source was checked and the check date is recorded.
+
+If any material fact cannot be confirmed, do not fill the gap with an assumption. Either hold the listing for clarification or publish a clearly labelled limited-information notice only if it remains useful and cannot reasonably mislead.
+
+## 5. Verification and freshness policy
+
+Every opportunity has a verification state:
+
+- **Verified current:** primary evidence confirms the opportunity is accepting applications or is currently available on a rolling basis.
+- **Verified upcoming:** an official source confirms a future opening or announced call, but applications are not yet open.
+- **Verified closed:** an official source confirms the deadline passed or the call closed.
+- **Status unconfirmed:** the source exists, but current availability cannot be established.
+- **Under review:** evidence is incomplete, conflicting, or awaiting confirmation.
+- **Withdrawn:** the funder cancelled or withdrew the programme/call.
+- **Archived:** retained for historical reference; not presented as actionable.
+
+A listing must also have a separate application status:
+
+- Open
+- Upcoming
+- Rolling
+- Temporarily paused
+- Closed
+- Withdrawn
+- Unknown
+
+Do not use “rolling” unless the primary source explicitly says applications are accepted continuously or until funds are exhausted. “No deadline shown” is not the same as rolling.
+
+### Review intervals
+
+These are editorial service targets, not claims about funder behaviour:
+
+- Open calls with a fixed deadline: recheck at least every 7 calendar days; recheck within 2 business days of a reported change.
+- Rolling opportunities: recheck at least every 30 calendar days.
+- Upcoming opportunities: recheck at least every 14 calendar days and again near the announced opening.
+- Closed / archived listings: no routine active monitoring, but correct them if credible new evidence emerges.
+- High-impact changes (deadline, eligibility, funding amount, application portal, pause/withdrawal): update as soon as verified.
+
+If an open listing misses its review date, automatically flag it for review. Do not silently keep presenting it as verified current. If its status cannot be reconfirmed, change it to status unconfirmed or temporarily pause public promotion until checked.
+
+## 6. Required listing record
+
+The editorial record should capture the following fields. This is a content specification, not a database migration.
+
+### Identity and description
+
+- Opportunity title
+- Funder / programme owner
+- Implementing partner, if applicable
+- Primary opportunity type
+- Short plain-language summary
+- What support is offered
+- Official programme reference or call identifier, if available
+
+### Eligibility
+
+- Eligible applicant/entity types
+- Business stage
+- Sector(s)
+- Geographic scope
+- Explicit eligible provinces / municipalities / areas
+- Ownership or target-group criteria, only as specified by the funder
+- Minimum operating history / turnover / employment requirements, if stated
+- Exclusions and disqualifiers
+- Required registration or compliance status
+
+### Funding and obligations
+
+- Minimum and maximum amount, if published
+- Currency
+- Support form
+- Whether support is repayable
+- Interest / fees, if stated
+- Equity or ownership implications, if applicable
+- Matching contribution / co-funding requirements
+- Eligible and ineligible expenditure
+- Reporting, procurement, or post-award obligations
+
+### Application
+
+- Application status
+- Opening date
+- Deadline, with timezone where relevant
+- Whether deadline is fixed, rolling, or subject to funds availability
+- Official application URL
+- Application channel and named authorised intermediary, if any
+- Required documents / preparation checklist
+- Contact route from the official source
+
+### Editorial provenance
+
+- Primary source URL
+- Source title and source owner
+- Source publication/update date, if shown
+- Date first checked by Insights
+- Last verified date
+- Verification state
+- Next review date
+- Editor / reviewer identifiers in private editorial records
+- Change history and reason for each material status update
+- Public correction note, where appropriate
+
+Never collect applicant identity documents, bank statements, tax records, or other sensitive application documents through the public directory. The first release is an information directory, not an application-processing service.
+
+## 7. Editorial workflow
+
+1. **Discover:** identify a potential opportunity from a monitored primary source, partner, official bulletin, or reputable discovery source.
+2. **Capture:** create a private draft record with source URL and discovery date.
+3. **Verify:** inspect primary evidence and confirm eligibility, geography, support, status, deadline, and application route.
+4. **Classify:** apply the controlled opportunity type, geography, sector, and applicant-stage tags.
+5. **Assess usefulness:** explain who the opportunity may suit and what the business should check before applying. Do not offer a personalised eligibility determination.
+6. **Review:** a second reviewer checks material facts, source authenticity, deadline, and any repayment/equity/fee disclosures before publication.
+7. **Publish:** show the last-verified date, status, source link, geographic scope, and clear limitations.
+8. **Monitor:** recheck according to the review interval and record changes.
+9. **Close or archive:** update the status promptly when the call closes, is withdrawn, or can no longer be verified.
+10. **Correct:** preserve the change history and explain material corrections without exposing private source correspondence.
+
+Where staffing does not permit a second reviewer, label the internal review as single-reviewed and prioritise a second check for high-value, high-risk, or complex financial products before publication.
+
+## 8. Risk and reader-protection rules
+
+- Never guarantee funding, approval, eligibility, investment, or business outcomes.
+- Never imply that Insights is affiliated with a funder unless a formal relationship is documented and approved for public disclosure.
+- Never charge readers to access public programme information.
+- Do not collect an application fee on behalf of a funder.
+- Flag advance-fee requests, personal-account payment instructions, suspicious domains, impersonation, and unverifiable intermediaries for investigation. Do not publish a suspicious application route.
+- Distinguish grants from loans, equity, guarantees, vouchers, and prizes. Do not describe repayable finance as a grant.
+- State material costs, matching contributions, security, collateral, repayment, and equity obligations where the source discloses them.
+- Link to official application channels; do not mirror application forms or collect application documents in the initial release.
+- Do not publish private individuals' direct contact details unless officially published for programme enquiries and necessary for the reader.
+- Avoid unsupported “best”, “easy”, “guaranteed”, “free money”, or “government approved” claims.
+- If the funder source is unavailable or contradictory, show the listing as under review or unconfirmed rather than presenting it as actionable.
+
+## 9. Coverage operations and monitoring
+
+Maintain a source register by institution and source type. Each source entry should include:
+
+- Institution / programme owner
+- Official website and relevant funding page
+- Geographic remit
+- Sectors / applicant groups commonly served, if evidenced
+- Source type and reliability notes
+- Last checked date
+- Monitoring method and target review interval
+- Known official contact route
+- Whether the source is currently active or temporarily unavailable
+
+Monitoring should include national government departments and agencies, development finance institutions, provincial and municipal programmes, public entities, universities and research institutions, sector bodies, and verified private or philanthropic programmes. This is a discovery map, not a claim that every institution currently has an open call.
+
+Do not create automated scraping or bulk outreach until source terms, technical access, and operational capacity have been reviewed. Prefer official mailing lists, published notices, APIs, and permitted feeds where available.
+
+## 10. Launch quality indicators
+
+Track editorial quality and usefulness rather than maximising listing count.
+
+- Share of actionable listings with a primary source
+- Share of open listings within their review interval
+- Share of listings with explicit geographic scope
+- Number and age of overdue verification tasks
+- Time from confirmed source change to public correction
+- Number of expired opportunities still shown as open (target: zero)
+- Number of reader-reported inaccurate or suspicious listings
+- Share of material corrections with a recorded reason
+- Reader engagement with official source and application links, measured consistently with the site's consent and privacy rules
+
+Do not publish a target number of opportunities until a source inventory and sustainable review capacity have been established.
+
+## 11. First-release boundaries and dependencies
+
+This framework can guide editorial preparation without changing production systems. Before a public directory is implemented:
+
+- Confirm the content fields and controlled vocabularies.
+- Design the source register and editorial review queue.
+- Define who may draft, verify, approve, publish, close, and correct listings.
+- Confirm privacy and retention rules for private editorial notes.
+- Complete the existing backup and recovery gates before production database migrations.
+- Review the current database schema and migration-history drift before generating any migration.
+- Keep all feature work on the dedicated funding feature branch until reviewed.
+- Do not merge, run production migrations, or deploy without explicit approval.
+
+## 12. Editorial decision
+
+National coverage begins at launch, but trust takes precedence over volume. Insights will publish fewer well-sourced, geographically accurate and actively maintained opportunities rather than a large directory of stale or weakly verified listings.
