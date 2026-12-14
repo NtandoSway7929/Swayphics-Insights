@@ -1,0 +1,142 @@
+# Eastern Cape Provincial Agriculture Source-Network Assessment
+
+**Review date:** 14 December 2026  
+**Repository branch:** `feat/funding-business-opportunities`  
+**Proposed source ID:** `EC-AGRI-001`  
+**Assessment status:** Candidate source; not admitted to the operational monitoring register  
+**Opportunity status:** 2027/28 Farmer Support Programme round closed; no currently open applicant opportunity verified
+
+## 1. Executive finding
+
+The Eastern Cape Department of Agriculture (ECDoA) is a relevant provincial source for farmer support, production infrastructure, extension and advisory services, household food security, agricultural training, veterinary services and agribusiness development. Its official website publishes programme descriptions, programme contacts, district offerings and a 2027/28 Agriculture Production Infrastructure Support Programme application notice.
+
+A Farmer's Weekly report dated 21 October 2026, quoting the MEC for Agriculture, states that applications for the department's 2027/28 Farmer Support Programme closed on 30 October 2026. The reported support categories include livestock, crop inputs, mechanisation, household gardens and infrastructure. The round is therefore treated as closed at the review date.
+
+The department's official infrastructure-support PDF carries a 2027/28 programme title, but its page also includes a historical 10 October 2025 deadline in the advert text and says that new applications will be placed in a backlog database rather than guaranteeing support during 2027/28. Because the document's dates and cycle references require reconciliation, it is not used as proof of a currently open intake. No Eastern Cape agriculture opportunity is classified as open.
+
+## 2. Source identity and authority
+
+- **Department:** Eastern Cape Department of Agriculture (ECDoA).
+- **Official website:** https://ecagriculture.gov.za/
+- **Programmes:** https://ecagriculture.gov.za/programmes/
+- **Districts:** https://ecagriculture.gov.za/districts/
+- **Farmer Support and Development programme contact:** Chief Director Farmer Support & Development, 040 602 5039.
+- **Districts listed:** Alfred Nzo, Amathole, Chris Hani, Joe Gqabi, OR Tambo and Sarah Baartman.
+- **Relevant functions:** Farmer Support and Development; Sustainable Resource Management; Agriculture Economic Services; Structured Agricultural Education and Training; Research and Technology Development Services; Veterinary Services; Rural Development Coordination.
+
+The official programme page describes Farmer Support and Development as providing extension and advisory services to farmers and households engaged in agriculture, food-security support and farmer-development programmes. The department's district page lists district-specific commodity and service offerings, including producer support, engineering services, business planning, market access and farmer training.
+
+## 3. Programme and opportunity findings
+
+### 3.1 2027/28 Farmer Support Programme
+
+Farmer's Weekly reported on 21 October 2026 that emerging farmers had until 30 October 2026 to apply for support for the 2027/28 financial year. The article attributes the programme description to MEC Nonceba Kontsiwe and says the programme serves subsistence and smallholder farmers.
+
+The reported support categories include:
+- Livestock genetic improvement, including breeding animals.
+- Crop production inputs such as seed, fertiliser and agrochemicals.
+- Mechanisation support.
+- Household food production and homestead gardens.
+- Infrastructure such as boreholes, fencing, irrigation equipment, poultry and piggery structures, marketing infrastructure, shearing sheds and dipping tanks.
+- Commodity activity including poultry, piggery, grains, horticulture, red meat and wool.
+
+The article says applicants may apply across multiple categories, with supporting documents depending on the support requested. It mentions bank statements, business plans and proof of access to land as examples. Applications are assessed at local, district, provincial and national levels; applying does not guarantee assistance. Forms were available through departmental social-media platforms and local offices.
+
+**Intake status:** Closed. The reported deadline was 30 October 2026. This is a secondary report quoting the MEC; the original general Farmer Support Programme call notice and complete application pack were not independently retrieved in this review. Do not treat the article's examples as a complete or universally applicable eligibility checklist.
+
+### 3.2 Agriculture Production Infrastructure Support Programme 2027/28
+
+The department hosts an official PDF titled “Call for Applications to Participate in the Eastern Cape Agriculture Production Infrastructure Support Program 2027/28”. It invites subsistence, smallholder and black commercial farmers to apply for infrastructure support. The stated objectives include support for enterprises with economic-growth and job-creation potential, natural-resource management, compliance with SA and Global GAP standards, land-reform beneficiaries, and black producers who acquired land privately and are engaged in value-adding or export activity. The notice says at least 40% of beneficiaries must be women, youth and people living with disabilities.
+
+The PDF also states:
+- Applicants who applied during the previous three years for infrastructure support need not reapply, but should update information if needed, because the department is dealing with an infrastructure backlog.
+- New applications will be added to the database; this does not guarantee immediate support in 2027/28.
+- If an applicant receives no feedback within 60 days, the document says to consider the request unsuccessful.
+- It lists district officials and says forms are available at departmental offices and on the department website.
+
+**Date-control issue:** The PDF is hosted in a September 2025 upload path and contains an advert line stating a 10 October 2025 deadline, even though its title refers to the 2027/28 programme. This inconsistency means the document must be treated as a published programme document with unresolved cycle/date metadata, not as evidence of an open application window. The 2027/28 general Farmer Support Programme deadline reported by Farmer's Weekly is 30 October 2026, but that does not automatically resolve the separate infrastructure programme PDF's conflicting dates.
+
+**Intake status:** Not open on the evidence available at review. The document's 2027/28 label and database/backlog wording are not sufficient to establish that new applications are currently being accepted.
+
+### 3.3 Ilima Lokulima and household food security
+
+SAnews reported on 26 March 2026 that the department's Ilima Lokulima Programme had supported more than 33,000 households during 2025/26 and planned to expand support to 35,000 households in 2026/27, with a R65 million budget. The report also described school gardens, climate-smart tunnels, hand-held tractors and spring-water protection interventions.
+
+These figures and activities evidence programme implementation and budget commitments, not an open application round for individual households or businesses. No current application form, eligibility terms or deadline was verified for Ilima Lokulima. Keep it as a programme/service lead rather than an open funding opportunity.
+
+### 3.4 Producer Support Services and CASP
+
+The Eastern Cape 2026 People's Budget Guide records R132.202 million for Producer Support Services in 2026/27, with support directed at commercial and smallholder producers through agricultural development programmes. It separately identifies R246.442 million for food security crop and livestock production, including production inputs and mechanisation services for field crops and food-production packs for household producers.
+
+The Eastern Cape Provincial Government also reported a three-year R1 billion national-government allocation for CASP and described provincial collaboration with Land Bank to commercialise farms. These are budget and programme-level signals, not individual applicant call terms. Do not infer a live CASP application window from them.
+
+### 3.5 Extension, advisory, district services and training
+
+The official programme page provides a Farmer Support and Development contact and describes extension/advisory support. The district page lists service offerings by district, including business planning, market access, farmer training, engineering and producer support. These are useful referral and technical-support routes, but not necessarily grants or cash assistance.
+
+The department's Structured Agricultural Education and Training programme includes Fort Cox College and Tsolo Agricultural and Rural Development Institute. No current training intake or bursary call was verified as part of this assessment.
+
+### 3.6 Eastern Cape Rural Development Agency and agribusiness support
+
+The provincial budget guide describes a transfer to the Eastern Cape Rural Development Agency (ECRDA) for operations and projects, including agricultural commercialisation and market-access support. ECRDA is a distinct provincial entity and should be assessed separately as a potential source for development finance, agribusiness and enterprise support. This department assessment does not establish ECRDA programme terms, current intakes or financial instruments.
+
+## 4. District coverage and applicant routing
+
+The department's official district page lists six districts:
+- Alfred Nzo
+- Amathole
+- Chris Hani
+- Joe Gqabi
+- OR Tambo
+- Sarah Baartman
+
+The infrastructure-support PDF also lists district-specific officials for application enquiries. The published programme contact for Farmer Support and Development is 040 602 5039. The department encourages applicants to approach local departmental offices for guidance. The exact office and official should be reconfirmed against the current department directory before any external referral.
+
+## 5. Source-quality and monitoring assessment
+
+| Control | Finding |
+|---|---|
+| Source identity | Verified through official department website |
+| Authority role | Provincial agriculture department and farmer-support programme operator |
+| Canonical endpoint | Official programme, district and department pages identified |
+| Current 2027/28 Farmer Support round | Reported closed 30 October 2026 |
+| Infrastructure support document | Official PDF exists; title/date/backlog wording requires reconciliation |
+| Ilima Lokulima | Programme activity and budget evidenced; current applicant intake not verified |
+| CASP/Producer Support | Budget allocations and provincial programme activity evidenced; no current applicant call verified |
+| District routing | Six districts listed |
+| Programme contact | Farmer Support and Development contact published |
+| Monitoring feasibility | Manual monitoring feasible through official website, notices, programme and district pages |
+| Named monitoring owner / backup | Not assigned |
+| Terms and access review | Outstanding |
+| Monitoring event | Not recorded |
+
+## 6. Recommended source-network treatment
+
+Retain `EC-AGRI-001` as a **candidate provincial source** for the agriculture vertical. Do not yet add it to the active operational monitoring register. Before admission:
+1. Obtain the original general 2027/28 Farmer Support Programme advert and category-specific application forms, and reconcile the 30 October 2026 deadline.
+2. Ask for or locate an authoritative clarification of the 2027/28 Agriculture Production Infrastructure Support Programme PDF's 10 October 2025 deadline, backlog status and whether a new intake is currently being accepted.
+3. Obtain current eligibility, document checklists, support ceilings, assessment criteria and submission channels for each support category.
+4. Verify the current district-office directory and programme contact details.
+5. Assess ECRDA separately for its own programme authority, financial instruments, administrator, terms and intake status.
+6. Review monitoring/access conditions, assign an actual owner and backup, and record a dated monitoring event.
+
+For opportunity publishing:
+- Do not mark the 2027/28 Farmer Support Programme open; the reported 30 October 2026 deadline has passed.
+- Do not use the infrastructure PDF as proof of an open round until the conflicting date and backlog language are clarified.
+- Do not convert Ilima Lokulima or CASP budget allocations into individual funding calls.
+- Keep district extension, training and advisory services separate from grant listings.
+- Keep ECRDA as a separate source assessment.
+
+## 7. Research evidence
+
+1. Eastern Cape Department of Agriculture, official programmes and programme contacts: https://ecagriculture.gov.za/programmes/
+2. Eastern Cape Department of Agriculture, district directory and service offerings: https://ecagriculture.gov.za/districts/
+3. Eastern Cape Department of Agriculture, official Agriculture Production Infrastructure Support Programme 2027/28 PDF: https://ecagriculture.gov.za/wp-content/uploads/2025/09/Advert-for-farmer-support-Program-2025_26.pdf
+4. Farmer's Weekly, 21 October 2026, “Eastern Cape emerging farmers urged to apply for 2027/28 support”: https://www.farmersweekly.co.za/agri-news/south-africa/eastern-cape-emerging-farmers-urged-to-apply-for-2027-28-support/
+5. SAnews, 26 March 2026, “Over R600 million to boost Eastern Cape agricultural productivity”: https://www.sanews.gov.za/south-africa/over-r600-million-boost-eastern-cape-agricultural-productivity
+6. Eastern Cape Provincial Treasury, 2026 People's Budget Guide: https://archive.treasury.gov.za/documents/provincial%20budget/2026/5.%20Guide%20to%20the%20Budget/Eastern%20Cape/Eastern%20Cape%20People%27s%20Budget%20Guide%202026.pdf
+7. Eastern Cape Provincial Government, 5 March 2026, “Planting the seeds of inclusive agricultural growth”: https://ecprov.gov.za/MediaCenter/NewsDetail/1395
+
+## 8. Scope and limitations
+
+This is a desk-based source assessment. No department or district official was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. The 30 October 2026 general programme deadline is based on a secondary report quoting the MEC. The official infrastructure-support PDF has unresolved date/cycle metadata and is not treated as a live call. Budget allocations and programme activity do not establish current applicant intake. No production database, automation, public listing, merge or deployment was changed by this assessment.
