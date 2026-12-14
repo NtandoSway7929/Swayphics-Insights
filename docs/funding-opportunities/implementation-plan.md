@@ -41,12 +41,12 @@ The initial release should be usable without a business account. Public pages mu
 
 The following sequence is a **logical implementation order**, not an approved list of physical tables or migration names. Entity names and groupings are conceptual labels derived from the logical model and data dictionary. They must be mapped to the actual backend after the separate backend repository, hosted schema and migration ledger have been inspected.
 
-1. **Opportunity foundation:** opportunity records, organisation relationships, canonical classification and geography.
-2. **Evidence and history:** source registry, dated evidence observations, opportunity dates, lifecycle events, verification decisions, editorial reviews and change history.
-3. **Supplier directory:** supplier organisation/profile, service categories, category assignments and verification evidence, kept separate from funding-opportunity records.
-4. **Enquiry and consent:** business enquiries, purpose-specific consent records and permission-based referral/introduction records.
-5. **Governance:** complaints, administrative audit events and supporting controls.
-6. **Hardening:** indexes, constraints, grants, RLS policies, public read projections and any approved helper functions.
+1. **Programme and opportunity foundation:** standing programme/facility records where applicable, plus distinct opportunity/intake records for each call or round. A programme may have no current intake; a new round must not overwrite a prior round.
+2. **Opportunity relationships and attributes:** explicit organisation-role assignments; canonical classification assignments; structured geographic scopes; application routes; opportunity dates; financial terms; and eligibility criteria. Each material attribute must retain its own supporting evidence relationship.
+3. **Evidence and workflow history:** stable source registry, dated evidence observations linked to the relevant source, programme/opportunity and claim; lifecycle events; verification decisions; editorial reviews; immutable publication versions; and change history. Keep lifecycle, verification and publication state independent.
+4. **Supplier directory:** supplier organisation/profile, service categories, category assignments and verification evidence, kept in a separate bounded domain from funding programmes and opportunities. Public supplier profiles must not expose private application or verification records.
+5. **Enquiry and consent:** business enquiries, purpose-specific consent records and permission-based referral/introduction records.
+6. **Governance and hardening:** complaints, administrative audit events, indexes, constraints, grants, RLS policies, separate allowlisted public projections for opportunities and suppliers, and any approved helper functions.
 
 Names such as `funding_sources`, `opportunity_categories`, `funding_opportunities`, `opportunity_change_log`, `supplier_profiles`, `supplier_categories`, `supplier_category_assignments`, `supplier_verification`, `business_enquiries`, `consent_records`, `referral_records`, `platform_complaints` and `admin_audit_log` are **illustrative candidate names only**. They are not confirmed existing objects, final table names or a commitment to create one table per label. Prefer reuse of a compatible existing object where justified; otherwise document the new physical object and its purpose. Do not create duplicate or parallel structures.
 
@@ -54,7 +54,7 @@ The logical opportunity state dimensions must map independently to `lifecycle_st
 
 Migration filenames must be generated with the Supabase CLI only after the authoritative migration location and valid local configuration are established. Do not invent timestamps or migration filenames.
 
-For every exposed physical table or view, determine the required RLS, grants and public projection after inspecting existing defaults and policies. Public read access must be limited to approved public opportunity and supplier fields. Drafts, verification evidence, enquiries, consent, referrals, complaints and audit records remain private. Administrative operations must use the existing administrator identity mechanism after its current definition and grants are revalidated.
+For every exposed physical table or view, determine the required RLS, grants and public projection after inspecting existing defaults and policies. Opportunity and supplier public projections must be separate allowlisted read boundaries. Public read access must expose only approved public fields from each domain. Drafts, source/evidence records, internal verification and review history, enquiries, consent, referrals, complaints and audit records remain private. A published opportunity projection must not imply that its standing programme has a currently open intake; only the separately verified intake record may be presented as actionable. Administrative operations must use the existing administrator identity mechanism after its current definition and grants are revalidated.
 
 ## Server-side operations and provisional Edge Function names
 
@@ -77,7 +77,9 @@ Any approved server-side operation must have a documented authentication/authori
 ## Test matrix
 
 ### Public / anonymous
-- Can read published opportunities and approved public supplier profiles only.
+- Can read only separately allowlisted public opportunity/intake projections and approved public supplier profiles.
+- Cannot infer an open intake from a standing programme record or read programme/internal evidence fields not explicitly approved for public projection.
+- Sees no actionable application route unless the specific intake passes the current lifecycle, verification, publication, evidence and prerequisite gates.
 - Cannot read drafts, private contacts, supplier evidence, enquiries, consent, referrals, complaints or audit logs.
 - Can submit a valid enquiry through the Edge Function.
 - Invalid, oversized, malformed and spam submissions are rejected.
@@ -120,8 +122,8 @@ Any approved server-side operation must have a documented authentication/authori
 
 ## Current checkpoint
 
-The feature branch exists. This document is the only planned implementation artifact at this checkpoint. No production resources have been changed.
+The feature branch and supporting documentation set exist, including the national coverage framework, taxonomy, verification workflow, source-monitoring specification, data dictionary, logical relationship decisions, public listing template and conflict register. Implementation remains planning-only. No production resources have been changed.
 
 ## Revision note
 
-This revision distinguishes the logical model from physical database objects and runtime function names. All table names and Edge Function names in this plan are explicitly provisional examples pending approved backend inspection. It aligns the proposed state-field names with the data dictionary's three-axis model. This is a documentation-only change; it does not inspect or modify the separate backend repository, database, migrations, Edge Functions, production configuration or deployed site.
+This revision aligns the logical implementation sequence with the programme/intake distinction, explicit organisation-role assignments, claim-level evidence traceability, independent workflow history and separate public projections. All table names and Edge Function names remain provisional examples pending approved backend inspection. This is a documentation-only change; it does not inspect or modify the separate backend repository, database, migrations, Edge Functions, production configuration or deployed site.
