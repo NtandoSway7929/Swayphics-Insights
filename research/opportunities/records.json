@@ -144,7 +144,7 @@
       "amount_description": null,
       "amount_conditions": "The EOI does not state a universal grant amount. Do not infer an allocation; consult the applicable pathway and evaluation documents.",
       "intake_status": "INTAKE-OPEN",
-      "publication_status": "PUB-SECOND-REVIEW",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": "2026-12-03",
       "closing_date": "2027-01-17",
       "closing_time": null,
@@ -206,19 +206,53 @@
       "mandatory_gates": [
         {
           "id": "GATE-0009-A",
-          "label": "Applicant must fall within an applicant class expressly permitted by the call, including eligible colleges/public institutions, trade unions, co-operatives, small construction-sector businesses or CBO/NGO/NPO/NPC entities",
+          "label": "Submit the completed official CETA EOI and required supporting documents, with the applicant falling within one of the applicant classes expressly listed in the EOI and the proposed intervention matching a listed learning pathway.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "id": "GATE-0009-B",
+          "label": "For Group A applicants under the linked 2026/27 Special Projects and Partnerships evaluation criteria: submit the signed applicant declaration, declaration of interest for directors/members/trustees, authority-to-sign resolution/delegation and certified signatory ID, proof of legal registration, compliant CSD summary with director list, recent bank confirmation, and levy/SDL proof or qualifying SARS/accountant exemption evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "verification_required",
+          "source_evidence_id": "SRC-1002-B"
+        },
+        {
+          "id": "GATE-0009-C",
+          "label": "For Group A proposals involving credit-bearing training, provide valid QCTO or quality-council accreditation for the specific qualification/part-qualification/skills programme throughout implementation; provide proof of CETA-subsector operation and beneficiary-selection criteria or pre-identified beneficiaries with written consent.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "verification_required",
+          "source_evidence_id": "SRC-1002-B"
+        },
+        {
+          "id": "GATE-0009-D",
+          "label": "Meet the linked evaluation criteria's exclusion screening, including no insolvency/liquidation/business rescue or creditor compromise, no disqualifying CETA debt/litigation/non-performance history, and no restricted supplier/director status.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "verification_required",
+          "source_evidence_id": "SRC-1002-B"
         }
       ],
-      "scored_criteria": [],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1002-A",
+          "label": "Linked 2026/27 Special Projects and Partnerships evaluation: 100 points, 60-point qualifying threshold",
+          "description": "Strategic alignment 30; project feasibility, sustainability and budget 25; applicant track record and institutional capacity 20; transformation and inclusive development 15; risk and mitigation 10. The criteria also state that qualifying does not guarantee funding and awards depend on available funds. Applicability to this Special DG EOI remains to be confirmed because the linked criteria contain a conflicting 15 December 2026 deadline.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "verification_required",
+          "source_evidence_id": "SRC-1002-B"
+        }
+      ],
       "preferences": [
         {
           "id": "PREF-1002-A",
           "label": "Preference for construction-industry employers",
-          "description": "The EOI states preference will be given to applications received from employers in the construction industry.",
+          "description": "The EOI states preference will be given to applications from employers in the construction industry.",
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -229,11 +263,19 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Download the EOI form and supporting criteria from CETA's official website."
+          "description": "Confirm with CETA whether the linked Special Projects and Partnerships evaluation criteria and supporting policy apply to this specific Special DG EOI, given the conflicting closing dates."
         },
         {
           "step": 2,
-          "description": "Email the completed EOI and required documents to ssp@ceta.co.za with the subject '2026/27 Special DG Expression of Interest' by 17 January 2027."
+          "description": "Select the relevant learning pathway and confirm that the applicant class is eligible under the EOI."
+        },
+        {
+          "step": 3,
+          "description": "Download the official EOI template and required declarations from CETA's call page; assemble supporting documents only after CETA confirms the applicable evaluation pack."
+        },
+        {
+          "step": 4,
+          "description": "Submit the completed EOI and required documents to ssp@ceta.co.za with subject '2026/27 Special DG Expression of Interest' by the deadline confirmed in writing by CETA."
         }
       ],
       "submission_method": "email",
@@ -268,22 +310,48 @@
             "submission_method"
           ],
           "evidence_note": "Official EOI states application window 3 December 2026 to 17 January 2027, permitted applicant classes, construction skills-development purpose and email submission address."
+        },
+        {
+          "id": "SRC-1002-B",
+          "source_title": "CETA Special Projects and Partnerships Funding Window 2026/27 – Evaluation Criteria, Compliance Requirements and Funding Conditions",
+          "source_issuer": "Construction Education and Training Authority",
+          "source_type": "official_evaluation_criteria",
+          "url": "https://www.ceta.org.za/files/files/Strategic-Projects-Evaluation-Criteria.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-15T00:30:00+02:00",
+          "supports_fields": [
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "applicant_types"
+          ],
+          "evidence_note": "The official call page links this 26-page evaluation document and the Special Projects and Partnerships Policy alongside the Special DG EOI. The criteria set out Group A/Group B applicant pathways, required compliance documents, exclusions, a 100-point scoring framework and 60-point threshold. However, section 5.5 says applications open 1 December 2026 and close 15 December 2026, while the specific Special DG EOI says 3 December 2026 to 17 January 2027. Applicability and deadline alignment require written confirmation from CETA; criteria must not be treated as definitively governing the EOI until clarified."
         }
       ],
-      "verification_level": "VER-FULL-PACK-CHECKED",
-      "verified_at": "2026-12-14T20:00:00+02:00",
-      "next_review_at": "2027-01-10",
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-15T00:30:00+02:00",
+      "next_review_at": "2026-12-16",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-15T00:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Skills-development funding call, not general-purpose business finance. No award amount inferred.",
+      "correction_note": "Do not publish as fully verified. CETA's call page links the 2026/27 Special Projects and Partnerships evaluation criteria, but those criteria state a 15 December 2026 closing date while the specific 2026/27 Special DG EOI states 17 January 2027. CETA confirmation is required on whether the linked criteria and associated requirements govern this EOI. No funding amount should be inferred for the EOI from indicative per-unit figures in the linked criteria.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
       "briefing_datetime": null,
-      "attendance_prequalification": false
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm in writing with CETA whether the linked Special Projects and Partnerships evaluation criteria apply to this Special DG EOI",
+        "Resolve the conflicting 15 December 2026 and 17 January 2027 closing dates before relying on the opportunity status",
+        "Identify the correct applicant group and one of the specific learning pathways",
+        "If Group A criteria apply, prepare legal registration, compliant CSD, bank confirmation, levy/SDL or exemption evidence, declarations, authority to sign and certified signatory ID",
+        "If Group A credit-bearing training applies, prepare current qualification-specific QCTO/quality-council accreditation and evidence of operation in a CETA sub-sector",
+        "Prepare beneficiary selection criteria, written beneficiary consent where applicable, and project-specific implementation/budget materials required by CETA",
+        "Do not use the linked criteria's unit amounts or scoring framework as confirmed EOI terms until CETA confirms applicability"
+      ]
     },
     {
       "id": "OPP-2026-1214-1003",
