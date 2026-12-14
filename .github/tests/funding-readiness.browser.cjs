@@ -168,6 +168,29 @@ async function check(label, fn) {
         contrastRatio(consentSecondary.foreground, consentSecondary.background) >= 4.5,
         `Cookie preference secondary action text must meet 4.5:1 contrast. Rendered colours: ${JSON.stringify(consentSecondary)}`
       );
+
+      const navigationLinks = await page.locator(".primary-navigation a").evaluateAll(nodes => nodes.map(node => {
+        const style = getComputedStyle(node);
+        return {
+          label: node.textContent.trim(),
+          foreground: style.webkitTextFillColor && style.webkitTextFillColor !== "currentcolor" ? style.webkitTextFillColor : style.color,
+          background: "rgb(255, 255, 255)"
+        };
+      }));
+      navigationLinks.forEach(link => {
+        assert.ok(contrastRatio(link.foreground, link.background) >= 4.5, `Navigation link "${link.label}" must meet 4.5:1 contrast. Colours: ${JSON.stringify(link)}`);
+      });
+
+      const activeNavigation = page.locator(".primary-navigation a[aria-current='page']");
+      await activeNavigation.hover();
+      const activeColors = await activeNavigation.evaluate(node => {
+        const style = getComputedStyle(node);
+        return {
+          foreground: style.webkitTextFillColor && style.webkitTextFillColor !== "currentcolor" ? style.webkitTextFillColor : style.color,
+          background: "rgb(255, 255, 255)"
+        };
+      });
+      assert.ok(contrastRatio(activeColors.foreground, activeColors.background) >= 4.5, `Active/hovered navigation link must meet 4.5:1 contrast. Colours: ${JSON.stringify(activeColors)}`);
     });
 
     await accessibilityCheck(page, "Initial publication and cookie-consent state pass automated WCAG A/AA checks");
