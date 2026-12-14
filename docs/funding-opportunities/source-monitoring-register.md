@@ -113,3 +113,73 @@ These are actions for the next monitoring cycle, not claims that the sources hav
 - [National funder and programme source register](national-funder-source-register.md)
 - [Priority 1 national source validation](priority-1-national-source-validation.md)
 - [Funding opportunity source-monitoring specification](source-monitoring-specification.md)
+
+
+## 7. Register audit: operational readiness and record-level gaps
+
+This audit reconciles the current register with the source-authority and monitoring controls in the national source register. It is a documentation review only. The entries below have not been freshly checked against their live websites as part of this update.
+
+### 7.1 What the current register establishes
+
+The register provides a useful dated baseline: source identifiers, institution/source labels, source class, URL, geographic coverage, monitoring focus, registry status, proposed method/cadence, baseline check date, next review target and an editorial evidence note.
+
+It also correctly distinguishes several important source functions, including discovery indexes, programme pages, application portals, procurement portals, compliance/incentive authorities, municipal support channels and SEZ operators. The queue and outstanding-action table provide a practical starting order for manual review.
+
+### 7.2 Fields not yet sufficient for operational accountability
+
+The current table does not record, for each source:
+
+- the accountable monitoring owner and backup reviewer;
+- the specific authority role of the source (policy/oversight, programme owner, implementer, application platform, discovery index or corroborating source);
+- the exact endpoint actually checked when the listed URL is only an institutional root or broad index;
+- the precise check timestamp and timezone, distinct from a date-only baseline;
+- the source publication/version date, where available, separately from the access timestamp;
+- the outcome of the latest check (successful, inaccessible, redirected, conflicting, login-gated, not checked, or other defined result);
+- the evidence reference for the check and the material claims it supports;
+- the next review due timestamp and whether the due check was completed;
+- the source's access/terms review outcome where the source may later be considered for automation.
+
+The existing date 2026-12-14 must therefore be interpreted only as the recorded baseline date. It is not a timestamped audit trail and does not prove that every endpoint in a row was successfully checked on that date. Do not backfill exact times, owners, evidence references or source roles from assumptions.
+
+### 7.3 Status and cadence reconciliation
+
+- Preserve active, watch and other existing registry labels as the recorded baseline values; do not silently promote or demote sources during this documentation audit.
+- For the next operational cycle, treat all baseline check dates as historical until a reviewer performs and records a new check. A calculated next-review target is a due-date target, not proof of a completed review.
+- A source with a future-looking target date is not necessarily current. Recalculate due dates from the actual successful check timestamp after each review.
+- A source marked active still requires endpoint-specific confirmation before it can support an opportunity claim. This is especially important where the row points to an institutional homepage, broad programme index, portal gateway or intermediary.
+- Keep watchlist items excluded from sole reliance until their named validation condition is satisfied. Do not resolve them merely by finding a functioning homepage.
+- Keep procurement, vendor onboarding, tax incentives, general business support, SEZ ecosystem channels and funding sources distinguishable in reporting and public presentation.
+
+### 7.4 Required monitoring event for each review
+
+Every new source check must create a dated observation containing, at minimum:
+
+1. Source ID and canonical source identity.
+2. Reviewer/owner role and, where applicable, second reviewer.
+3. Exact endpoint checked and final URL after redirects.
+4. Access timestamp with timezone and check outcome.
+5. Source title and publication/version date, if present.
+6. Evidence reference or retained document/page excerpt.
+7. Authority role and whether the endpoint is primary, implementing, portal, discovery or corroborating evidence.
+8. Claims supported, contradicted or not established.
+9. Material change detected, or an explicit statement that no material change was observed at that endpoint.
+10. Next review due date, rationale for cadence and any unresolved action.
+
+“No change observed” is valid only for the exact endpoint and claims actually reviewed. It must not be generalized to every programme operated by the institution.
+
+### 7.5 Admission and escalation rules
+
+- A new source remains candidate until its identity, official domain, mandate/function, source role and relevant route have been established.
+- A source with an unresolved identity, administrator, domain, redirect or legitimacy concern remains watch or suspended according to the applicable control; it cannot support an actionable public route.
+- A broad discovery index may identify leads but does not become the authoritative source for a downstream programme's status, eligibility, terms or deadline.
+- An application portal is a route endpoint, not proof of programme ownership or an open intake. Link it to the responsible programme owner and the current call evidence.
+- Where the source is an intermediary, record the actual funder and obtain primary evidence for the opportunity's terms and application route.
+- Escalate conflicting official evidence, suspected impersonation, material legal/mandate changes, and deadline or application-route changes for independent review.
+
+### 7.6 Current readiness decision
+
+**Readiness: baseline populated; operational ownership and event-level evidence not yet demonstrated.**
+
+The current register is suitable as a controlled discovery queue and historical baseline. It is not yet evidence of a staffed, timestamped monitoring operation. Before operational use, the record-level gaps in section 7.2 must be completed, the watchlist conditions resolved, and the monitoring event requirements in section 7.4 adopted.
+
+No monitoring owner or backup has been assigned by this documentation change. No live source status, programme status, deadline or application route has been revalidated. No automation, outreach, integration, database change or public publication is authorised by this section.
