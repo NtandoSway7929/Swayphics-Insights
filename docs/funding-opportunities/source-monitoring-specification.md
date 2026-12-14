@@ -107,8 +107,10 @@ Each distinct opportunity or programme instance must have its own record. Do not
 - `source_published_at`: date published by the source, if available.
 - `verified_at`: last human verification timestamp.
 - `verification_due_at`: next required review timestamp.
-- `status`: controlled lifecycle value from section 6.
-- `status_reason`: concise explanation for current status.
+- `lifecycle_status`: controlled lifecycle value from section 6.
+- `verification_state`: controlled verification value from the data dictionary (`unverified`, `in_research`, `awaiting_funder_clarification`, `verified`, `verification_expired`, `rejected`).
+- `publication_state`: controlled editorial state from the data dictionary (`draft`, `editorial_review`, `approved`, `published`, `suppressed`, `withdrawn`).
+- `status_reason`: concise explanation for the lifecycle and any reader-facing caveat.
 - `evidence_refs`: exact source references supporting eligibility, dates, value, status, and route.
 - `editorial_notes`: internal uncertainty, conflicts, and follow-up actions.
 - `public_updated_at`: last material public update.
@@ -147,7 +149,7 @@ Allowed statuses:
 | `needs_verification` | Material details missing or conflicting. | Never public. |
 | `verified_upcoming` | Official evidence confirms a future opening or announced call, but applications are not yet open. | May publish as upcoming after editorial approval. |
 | `open` | Current official evidence confirms the intake or procurement window is open. | May display open after editorial approval. |
-| `paused` | Authority has paused the process or access is temporarily unavailable. | Display paused only if useful and clearly explained; suppress application prompts. |
+| `paused` | The responsible authority has paused the opportunity or intake. A technical access failure alone does not prove an authority pause. | Display paused only when authority evidence supports it; suppress application prompts. |
 | `closed` | Authority confirms the window has closed, or the published deadline has passed. | Do not display as open. |
 | `expired` | The recorded deadline passed and no extension or new intake is verified. | Suppress from open listings; retain in archive/history. |
 | `fully_subscribed` | Authority confirms capacity or allocation is exhausted. | Do not display as open. |
@@ -166,7 +168,7 @@ Allowed statuses:
 - Any status → `rejected` where legitimacy or material evidence fails.
 - Any terminal status → `archived` under the retention policy.
 
-No status is reopened solely because a page remains online, a portal login page is available, or an old programme description says applications are accepted.
+No status is reopened solely because a page remains online, a portal login page is available, or an old programme description says applications are accepted. A failed source check is not evidence that an authority has paused, closed or cancelled the opportunity. Preserve the last evidence-supported lifecycle value while updating verification and publication controls as appropriate.
 
 ## 7. Evidence and verification standard
 
@@ -199,7 +201,7 @@ For each material verification, record the source title, exact URL, source date 
 
 - Do not choose the more convenient date or interpretation.
 - Prefer a later official amendment over an earlier notice only when the amendment clearly applies to the same opportunity.
-- If two official sources conflict and the conflict cannot be resolved, set `needs_verification` or `paused`, explain the conflict internally, and do not label the opportunity open.
+- If two official sources conflict and the conflict cannot be resolved, retain the last evidence-supported lifecycle value where possible, set verification to `awaiting_funder_clarification` or `in_research`, suppress actionable public promotion, and explain the conflict internally. Use lifecycle `paused` only when the authority has paused the opportunity.
 - Record the clarification request and response where the responsible authority is contacted.
 
 ## 8. Deadline and date handling
@@ -230,7 +232,7 @@ The following are proposed editorial service levels, not claims about source upd
 | SEZ operator/site/incentive information | Quarterly, plus event-triggered checks for designation, operator, legal, or programme changes. |
 | Suspended or conflicting source | Review at the next documented follow-up date; do not silently return it to active. |
 
-A missed check does not mean a source is unchanged. Mark monitoring overdue and downgrade confidence where the missed review affects a public claim.
+A missed check does not mean a source is unchanged. Mark monitoring overdue and update the verification state to reflect the evidence age. Do not automatically change lifecycle to `paused` or `closed` solely because a check was missed. Suppress actionable public promotion when current availability can no longer be supported. The more specific intervals in this source-monitoring specification govern operational checks; the broader intervals in the national coverage framework are minimum editorial planning targets and must not be used to lengthen a stricter interval here.
 
 ## 10. Monitoring workflow
 
@@ -400,3 +402,49 @@ Relevant official privacy references for any future enquiry/referral data flow:
 - Information Regulator, [eServices and POPIA services](https://eservices.inforegulator.org.za/services.aspx).
 
 Reassess legal and regulatory references at implementation time; this document does not determine whether a specific processing activity requires consent, prior authorisation, or another lawful basis.
+
+
+## 19. Independent state-axis and stale-evidence controls
+
+Lifecycle, verification and publication are separate dimensions. They must be stored and evaluated independently.
+
+### Lifecycle (lifecycle_status)
+
+Use only the values in section 6. Lifecycle describes the authority-supported real-world state of the opportunity. It must not encode evidence quality, editorial review, source-fetch failure or public visibility.
+
+### Verification (verification_state)
+
+Use only the canonical values:
+- unverified: no substantive verification has been completed.
+- in_research: evidence is being checked or material claims remain under investigation.
+- awaiting_funder_clarification: a material question has been referred to the responsible authority and remains unanswered.
+- verified: current authoritative evidence supports the material claims being published.
+- verification_expired: evidence has passed its review point or can no longer support a current claim without a fresh check.
+- rejected: the lead or claim failed legitimacy or evidence requirements.
+
+A verification state of verification_expired does not mean the opportunity itself has expired or closed. Likewise, awaiting_funder_clarification does not mean the authority has paused the intake.
+
+### Publication (publication_state)
+
+Use only draft, editorial_review, approved, published, suppressed and withdrawn. Publication controls editorial approval and public visibility. An opportunity may remain historically published in the audit record while its current public projection is suppressed.
+
+### Staleness and source failures
+
+- A failed fetch, broken link, login wall, timeout or inaccessible page is a monitoring failure, not proof of a lifecycle transition.
+- When the verification due time passes, mark the verification overdue and determine whether the affected claims remain supportable.
+- If current intake cannot be reconfirmed, set verification to verification_expired or in_research as appropriate and suppress the actionable public presentation.
+- Do not change lifecycle to expired unless the deadline has passed and no extension/reopening is verified, or authoritative evidence establishes expiry.
+- Do not change lifecycle to paused without evidence that the authority paused the opportunity.
+- Do not show an application CTA while the route, intake or mandatory prerequisite is materially uncertain.
+- Record each change, source observation, reviewer, timestamp and rationale.
+
+### Public discovery gate
+
+A record may appear in active/open public discovery only when:
+1. Lifecycle is open on current authoritative evidence.
+2. Verification is verified for all material public claims.
+3. Publication is approved and currently published.
+4. Eligibility, geography, instrument, terms and official application route are supported.
+5. No unresolved mandatory prerequisite or material source conflict prevents safe action.
+
+A standing programme page with an unconfirmed intake may be shown only as programme information, clearly separated from active opportunities, with no application CTA. Follow the public listing template for reader-facing wording.
