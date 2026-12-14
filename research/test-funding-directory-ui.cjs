@@ -114,6 +114,6 @@ const publishedRecord = {
   const invalid = await runDetail(publishedRecord, "?slug=..%2Fprivate");
   assert.equal(invalid.fetchCalls, 0);
   assert.match(invalid.html, /reference is missing or invalid/i);
-  console.log("Funding directory UI and detail-page tests: 41 passed.");
+  console.log("Funding directory UI and detail-page tests: 44 passed.");
 })().catch(error => { console.error(error); process.exitCode = 1; });
 
