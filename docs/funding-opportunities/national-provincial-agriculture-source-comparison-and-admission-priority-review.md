@@ -324,7 +324,7 @@ A closed or currently unverified applicant call does not, by itself, prevent mon
 | Western Cape / WC-AGRI-001 | Department and provincial CASP programme-owner role evidenced | Live Grants and Financial Aid page, 2027/28 notice, dated extension notice, APSD service page, programme contacts and notice-published district route rechecked | Community/household route still expressly stated year-round in the linked notice; general 2027/28 round closed 15 May 2026. Undated “now OPEN” banner remains unexplained; district contacts are published in the notice but not directly revalidated. | **Strongest; research-ready for scoped candidate record; route conditions remain** | **Not admitted.** Owner/backup, access/terms outcome, approved cadence, precise first monitoring event and next-review timestamp remain outstanding. |
 | Limpopo / LP-AGRI-001 | Department and Farmer Support / Agriculture Development authority evidenced | Current Producer Support document index, 2027/28 guideline and four beneficiary forms, current Agricultural Advisory Services district leads, plus district/zone-centre directory in the 2025/26 citizens' report | Main 2027/28 call closed 30 Nov 2026 at 16:30; main producer and agro-processing forms specify hand-delivery to the Local Agricultural Office where the project is situated. Household/subsistence forms show no separate later window. EPWP is a separate 2027/28 project-plan/incentive form; no distinct deadline or receiving route verified. Exact project-to-local-office mapping still needs case-level confirmation. | **Strong; research-ready for bounded core Farmer Support scope; EPWP separate** | **Not admitted.** Owner/backup, access/terms outcome, approved cadence, first timestamped monitoring event and next-review timestamp remain outstanding. |
 | Eastern Cape / EC-AGRI-001 | Department, districts and relevant programme functions evidenced | Official department, applications/document endpoints, district and programme pages; infrastructure PDF located | General 2027/28 close is secondary-reported; original general call pack not retrieved. Infrastructure PDF repeats a 2025 deadline and backlog wording; current infrastructure intake unconfirmed. | **Partial; material call conflict** | **Not admitted.** Obtain primary general-call pack if available, resolve infrastructure status, and validate current district routing before finalising scope. Operational controls also outstanding. |
-| Mpumalanga / MP-AGRI-001 | DARDLEA identity and provincial programme role evidenced | Official forms library, 2027/28 CASP form and four-district contacts | Form confirms procurement-delivered non-cash support but no deadline. 11 Sep 2026 close is secondary-reported. Bridge Fund, R400m Agro-Fund and national BFS relationship/terms unresolved. | **Partial; instrument and call gaps** | **Not admitted.** Retrieve primary CASP notice and current route; obtain Bridge Fund terms/administrator only if that instrument is separately monitored. Operational controls also outstanding. |
+| Mpumalanga / MP-AGRI-001 | DARDLEA identity, Programme 3, official CASP form, four-district contacts and official Agro-Fund implementation references evidenced | Forms Library, 2027/28 CASP form, official Farming Opportunities archive, Programme 3, provincial directory, Premier's 25 Feb 2026 speech and 27 Oct 2026 MIFM update | CASP form has no deadline; official archive shows older adverts only; 11 Sep 2026 CASP/Bridge Fund close is secondary-reported. R400m Agro-Fund announcement and R300m NEF agreement (R120m grant/R180m soft loan at 2%) are separately stated and unreconciled; no public applicant terms found. Hollywood Foundation/NEF/DARDLEA grant lead is secondary-reported, with forms said to be pending district distribution. National BFS pause is separate; Bridge Fund connection to either provincial Agro-Fund or national BFS is unproven. | **Partial; primary CASP form and Agro-Fund implementation available, but current call and instrument terms unresolved** | **Not admitted.** Retain as candidate; obtain the primary CASP advert, reconcile Agro-Fund structure/amounts and terms, and verify Bridge Fund and Hollywood Foundation terms before treating them as actionable. Operational controls also outstanding. |
 | KwaZulu-Natal / KZN-AGRI-001 | Department and relevant support/graduate/procurement functions evidenced | Official notice archive and graduate portal identified | 29 Jul 2026 farmer-support and planting notices are incomplete in accessible content; graduate portal under maintenance; host cohort terms unresolved; 2025/26 graduate grant is closed. | **Partial; primary notices incomplete** | **Not admitted.** Retrieve full current beneficiary and host notices, verify current district route and separate procurement/graduate routes. Operational controls also outstanding. |
 | Northern Cape / NC-AGRI-001 | DAERL identity and producer-support authority evidenced | Official department/contact pages and Thusong application-service route | Standing route to request forms is described, but no continuous intake, current pack or deadline is verified; only 2025/26 form located; agriculture-specific centre schedules need confirmation. | **Partial; standing route only** | **Not admitted.** Establish current intake model, obtain current applicant pack and validate district/centre routing. Operational controls also outstanding. |
 | Free State / FS-AGRI-001 | ARDREA identity and Farmer Support function evidenced | Official 2026/27 24-page application form, Farmer Support page and five regional/district groupings | 2026/27 round closed; printed 9 Oct 2025 deadline and secondary-reported 17 Oct extension reconciled. No 2027/28 general applicant call verified. | **Partial; historical applicant route verified** | **Not admitted.** Obtain next-cycle primary call/pack and revalidate receiving offices. IAEA/Agri-business Fund remain separate unverified leads. Operational controls also outstanding. |
@@ -350,8 +350,8 @@ These are admission blockers, not clerical details. Do not backfill names, check
 Recommended order for the next controlled admission work:
 1. **WC-AGRI-001:** first, because its official category-specific route, dated extension notice and programme contacts are now rechecked. The live “now OPEN” banner remains unresolved and district receiving contacts still need direct validation; retain the year-round route as notice-stated, not operationally confirmed.
 2. **LP-AGRI-001:** second, because its official 2027/28 guideline, category forms, deadline and district route are the most complete recently dated applicant pack; scope monitoring to the main Farmer Support endpoints and keep EPWP separate.
-3. **EC-AGRI-001 and MP-AGRI-001:** Eastern Cape's 2027/28 Farmer Support deadline is now recorded as reportedly extended to 14 November 2026, based on a mirrored MEC social post; the department-hosted extension notice and full general call pack remain unverified, while the separate infrastructure intake still has unresolved date/backlog wording. Continue with Mpumalanga's primary-call and instrument gaps next.
-4. **KZN-AGRI-001 and NC-AGRI-001:** retrieve complete beneficiary notices and establish current intake/route semantics.
+3. **EC-AGRI-001 and MP-AGRI-001:** Eastern Cape's 2027/28 Farmer Support deadline is reportedly extended to 14 November 2026 on a mirrored MEC social post; its department-hosted extension notice and full general call pack remain unverified, and the separate infrastructure intake has unresolved date/backlog wording. Mpumalanga's official CASP form and Agro-Fund implementation evidence are now documented, but the CASP call advert, Agro-Fund amount/terms reconciliation, Bridge Fund identity and Hollywood Foundation grant terms remain outstanding.
+4. **KZN-AGRI-001:** next, retrieve complete beneficiary notices and establish current intake and route semantics. Then proceed to **NC-AGRI-001** for its current applicant pack and agriculture-specific service-centre routing.
 5. **FS-AGRI-001, NW-AGRI-001 and GP-AGRI-001:** obtain the next-cycle primary packs and receiving-route evidence before source-scope approval.
 
 The order is a research and admission-work queue only. It does not set an operational cadence, assign people or authorise automatic source monitoring.
@@ -477,3 +477,81 @@ Updated provincial assessment:
 - [Eastern Cape provincial agriculture assessment](eastern-cape-provincial-agriculture-source-network-assessment.md)
 
 No change was made to the operational source-monitoring register. No department or district official was contacted; no application was submitted; and no monitoring owner, backup, permission, cadence, event or timestamp was invented. No automation, production database, public listing, merge or deployment was changed.
+
+
+## 21. Mpumalanga CASP, Agro-Fund and emerging grant-lead revalidation — 14 December 2026
+
+The Mpumalanga candidate received a further evidence review across DARDLEA's Forms Library and Farming Opportunities archive, its 2027/28 CASP form, Programme 3, the provincial DARDLEA directory, official Premier and departmental statements on the Agro-Fund, the national Blended Finance Scheme position, and a separately reported Hollywood Foundation/NEF/DARDLEA grant initiative.
+
+### 21.1 CASP 2027/28: official form, no verified current intake
+
+DARDLEA's official Forms Library links an eight-page 2027/28 CASP application form. It covers vulnerable-household, smallholder, distressed-commercial and subsistence farmer categories; livestock, horticulture, grain and aquaculture value chains; and infrastructure, mechanisation/equipment, inputs, irrigation, capacity building, business development/marketing, storage and agro-processing.
+
+The form states that no direct cash transfer is made; approved support is delivered through departmental procurement procedures. It excludes public servants and lists a signed form, business plan, proof of market, identity documents, water-right and land-use evidence, and relevant legal-entity and regulatory documents among its returnables.
+
+The public Forms Library does not provide a current dated call advertisement with a 2027/28 application window. Its visible advert links are historical, including CASP 2022 and MESP 2021. The separate official Farming Opportunities archive lists older CASP and programme notices, with the latest visible CASP advert relating to 2024/25. The 2027/28 form itself has no opening date, closing date or submission window. Secondary reports give 11 September 2026 as the closing date for the CASP call, but the original DARDLEA notice and complete official pack were not located. Record the deadline as secondary-reported historical information only; no live CASP intake is verified.
+
+### 21.2 Mpumalanga Agro-Fund: official activity and unreconciled scale figures
+
+DARDLEA's 2025/26 Policy and Budget Speech announced a **R400 million Mpumalanga Agro-Fund** as a blended-finance partnership involving DARDLEA and the National Empowerment Fund (NEF), with Land Bank identified as a strategic partner. Sanlam insurance/risk mitigation was also described.
+
+Premier Mandla Ndlovu's 25 February 2026 speech records a more specific three-year NEF agreement signed in September 2025, totalling **R300 million**: R120 million (40%) in government grant funding and R180 million (60%) in NEF soft loans at 2% interest. The Premier said more than R100 million had been approved for six finalised deals. The source documents do not reconcile the earlier R400 million programme announcement with the R300 million NEF agreement. Do not add these figures or present either as the amount available to a new applicant.
+
+A 27 October 2026 official provincial update says that 1,153 jobs had been created through SMMEs benefiting from the Agro-Fund programme. This is evidence of implementation activity, not proof of an open intake. No current applicant prospectus, complete eligibility terms, funding ceilings or application route was found.
+
+### 21.3 Mpumalanga Bridge Fund remains distinct and unresolved
+
+The 2026/27 Mpumalanga Bridge Fund is described in secondary reporting as blended finance for commercially promising farmers, with a reported 11 September 2026 deadline. No official Bridge Fund application form, complete terms, named administrator, agreement, pricing, security, repayment conditions or grant/loan split was located.
+
+The available sources do not establish whether the Bridge Fund is the same as the Mpumalanga Agro-Fund, a window under that fund, or connected to the national Land Bank Blended Finance Scheme. Keep all three as separate records until an official programme or agreement document establishes their relationship. The reported Bridge Fund deadline is historical and elapsed; no current intake is verified.
+
+### 21.4 National Blended Finance Scheme: separate instrument and pause status
+
+Land Bank's September 2026 lender communication said that new BFS applications requiring the grant component would be suspended for the remainder of FY2026/27 or until additional grant funding became available, while ordinary agricultural lending continued. The Ministry of Agriculture's 2 October 2026 statement said the national BFS had not been discontinued and recorded an additional R150 million commitment on top of R325 million already transferred.
+
+The latest government update located, published by SAnews on 9 December 2026, said BFS application processing remained paused. It described an estimated R770.9 million FY2026/27 funding shortfall and said the additional R150 million was insufficient to meet demand. The correct distinction is that the national BFS had not been discontinued, but new applications requiring its grant component remained paused in the latest update located. This status must not be attributed to the Mpumalanga Bridge Fund without evidence that it is administered under the national scheme.
+
+### 21.5 Separate Hollywood Foundation/NEF/DARDLEA grant lead
+
+A Farmers Mag report dated 19 November 2026 describes farm visits involving the Hollywood Foundation, NEF and DARDLEA, aimed at identifying primary producers able to supply regional agricultural hubs. It reports a separate Hollywood Foundation grant initiative for farmers entering supply arrangements with the hubs and states that application forms would be distributed through DARDLEA district offices once ready.
+
+The report mentions possible support needs such as compliance, production inputs, infrastructure, irrigation, capital requirements, packhouses, storage, solar panels and tractors. It does not publish a grant amount, final eligibility rules, application pack, funding ceilings, matching contribution or closing date. The official Hollywood Foundation Mpumalanga page and the DARDLEA media pages reviewed did not expose a matching agriculture grant prospectus or downloadable application form. Treat this as a **secondary-reported emerging grant lead, not an open call**. Keep it separate from CASP, the Mpumalanga Agro-Fund, the Bridge Fund and the national BFS until official terms confirm any relationship.
+
+### 21.6 District routing and contact evidence
+
+The official Mpumalanga Provincial Government DARDLEA directory publishes the central contact as **013 766 6067/8** and **dardlea@mpg.gov.za**, and lists four district offices:
+- Bohlabela: 013 759 4000.
+- Ehlanzeni: 013 759 4039.
+- Gert Sibande: 017 819 2076.
+- Nkangala: 013 947 2551.
+
+These are official department-routing contacts. They do not establish that a specific new funding form is currently available at a district office. Although the secondary Hollywood Foundation report says forms will be distributed through district offices once ready, no official distribution notice or live receiving-office workflow was located.
+
+### 21.7 Revised research and operational disposition
+
+**Research disposition:** MP-AGRI-001 remains a candidate provincial agriculture source. Its institutional identity, Programme 3 remit, official CASP form, district directory and Agro-Fund implementation evidence are documented. The 2027/28 CASP call advert and primary deadline remain unverified. The R400 million Agro-Fund announcement and R300 million NEF agreement are distinct official statements that have not been reconciled; no current public applicant terms or intake were located. The Bridge Fund remains secondary-only and its relationship to the Agro-Fund and national BFS is unresolved. The Hollywood Foundation/NEF/DARDLEA grant remains a separate secondary-reported lead with forms reported as pending distribution. The national BFS pause is evidenced but is not attributed to the provincial Bridge Fund.
+
+**Operational disposition:** MP-AGRI-001 remains **not admitted** to the operational source-monitoring register. A named monitoring owner, backup reviewer, source-specific access/terms outcome, approved cadence, genuine first timestamped monitoring event and next-review timestamp remain outstanding. This research update does not satisfy those controls.
+
+### 21.8 Evidence and linked provincial assessment
+
+1. DARDLEA Forms Library: https://dardlea.mpg.gov.za/forms.html
+2. DARDLEA Farming Opportunities archive: https://dardlea.mpg.gov.za/farming_opportunities.html
+3. DARDLEA 2027/28 CASP application form: https://dardlea.mpg.gov.za/documents/publications/forms/Casp_Application_%202027_28.pdf
+4. DARDLEA Programme 3: Farmer Support and Development Service: https://dardlea.mpg.gov.za/prog3.html
+5. Mpumalanga Provincial Government DARDLEA directory: https://www.mpg.gov.za/department/dardlea
+6. Premier Mandla Ndlovu's 25 February 2026 remarks on the NEF agreement and Agro-Fund: https://www.mpg.gov.za/media/premier-ndlovus-remarks-signing-mou-between-mpg-and-ump
+7. DARDLEA 2025/26 Policy and Budget Speech, R400 million Agro-Fund announcement: https://dardlea.mpg.gov.za/documents/budget_speeches/Budget_speech_2025_2026.pdf
+8. Mpumalanga Provincial Government, 27 October 2026, MIFM operations and Agro-Fund implementation update: https://www.mpg.gov.za/media/mifm-commences-operations-creating-economic-opportunities
+9. G-Cover Magazine, 9 August 2026, secondary CASP/Bridge Fund call and reported deadline: https://gcovermag.co.za/mpumalanga-farmers-urged-to-apply-for-casp-and-bridge-fund-support/
+10. Land Bank, September 2026 lender communication on the national BFS pause: https://landbank.co.za/Investor-Portal/Shared%20Documents/Lender%20Communication%20Update%20_%20Blended%20Finance%20Scheme.pdf
+11. Ministry of Agriculture, 2 October 2026, statement on the national BFS pause and additional allocation: https://nda.gov.za/images/Newsroom/Media%20Releases/2026/media-statement-minister-aucamp-department-of-land-reform-and-rural-development-treasury-and-land-ba_p32099.pdf
+12. SAnews, 9 December 2026, “Support for emerging farmers”, national BFS pause and funding-shortfall context: https://www.sanews.gov.za/south-africa/support-emerging-farmers
+13. Farmers Mag, 19 November 2026, secondary report on Hollywood Foundation, NEF and DARDLEA farm visits and reported grant-form distribution: https://farmersmag.co.za/2026/11/hollywood-foundation-nef-and-dardlea-conclude-provincial-farm-visits-to-unlock-funding-opportunities-for-primary-producers/
+14. Hollywood Foundation, Mpumalanga regional page: https://hollywoodfoundation.co.za/regions/mpumalanga/
+15. Mpumalanga Provincial Government, DARDLEA media releases: https://www.mpg.gov.za/Departments/DARDLEA/media
+
+Updated provincial assessment:
+- [Mpumalanga provincial agriculture assessment](mpumalanga-provincial-agriculture-source-network-assessment.md)
+
+No DARDLEA, district official, fund administrator, NEF, Land Bank or Hollywood Foundation representative was contacted. No application or referral was made. No monitoring-register row/status was changed; no owner, backup, access permission, cadence or monitoring event was invented. No automation, production database, public listing, merge or deployment was changed.
