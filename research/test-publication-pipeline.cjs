@@ -18,7 +18,7 @@ const base={
 };
 const run=(records,extra=[])=>{
  fs.writeFileSync(input,JSON.stringify({records}));
- return spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14",...extra],{encoding:"utf8"});
+ return spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14","--as-of-time","10:00",...extra],{encoding:"utf8"});
 };
 try {
  let r=run([base]);assert.equal(r.status,0,r.stderr);let feed=JSON.parse(fs.readFileSync(output,"utf8"));
@@ -33,6 +33,12 @@ try {
  assert.equal(r.status,1);assert.match(r.stdout,/Second independent review is required/);
  r=run([{...base,id:"OPP-TEST-0006",slug:"unsafe-link",official_links:[{label:"bad",url:"http://issuer.example"}]}]);
  assert.equal(r.status,1);assert.match(r.stdout,/official HTTPS opportunity link/);
+ r=run([{...base,id:"OPP-TEST-0007",slug:"same-day-expired",closing_date:"2026-12-14",closing_time:"09:00 SAST"}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/Closing time has passed today/);
+ r=run([{...base,id:"OPP-TEST-0009",slug:"same-day-future",closing_date:"2026-12-14",closing_time:"11:00 SAST"}]);
+ assert.equal(r.status,0);
+ r=run([{...base,id:"OPP-TEST-0010",slug:"same-day-ambiguous",closing_date:"2026-12-14",closing_time:"12:00 AM"}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/cannot be compared automatically/);
  r=run([{...base,id:"OPP-TEST-0007",slug:"closed-intake",intake_status:"INTAKE-CLOSED"}]);
  assert.equal(r.status,1);assert.match(r.stdout,/Closed intake cannot remain published/);
  r=run([{...base,id:"OPP-TEST-0008",slug:"withdrawn-record",publication_status:"PUB-WITHDRAWN",publicly_publishable:false}]);
@@ -43,5 +49,5 @@ try {
  fs.writeFileSync(output,"{}\n");
  const mismatch=spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14","--check"],{encoding:"utf8"});
  assert.equal(mismatch.status,1);assert.match(mismatch.stdout,/out of date/);
- console.log("Publication pipeline tests: 12 passed.");
+ console.log("Publication pipeline tests: 15 passed.");
 } finally { fs.rmSync(temp,{recursive:true,force:true}); }
