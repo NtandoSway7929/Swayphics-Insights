@@ -82,7 +82,7 @@ Sources:
 
 ## 5. Eskom E3957MWPEG — Green Finance Function advisory tender (formal invitation verified)
 
-**Status: live official invitation found; full pack review in progress.** This is no longer merely a procurement-plan forecast.
+**Status: live official invitation found; ITT reviewed, specialist attachments still outstanding.** This is no longer merely a procurement-plan forecast.
 
 - Issuer: Eskom Holdings SOC Ltd.
 - Tender reference: E3957MWPEG.
@@ -118,3 +118,62 @@ Official OHSC published tenders:
 https://ohsc.org.za/ohsc-tenders/
 
 OHSC software tender contact listed by OHSC: Ms Phemelo Kgwele, pkgwele@ohsc.org.za, 012 942 7812. This contact is for the software tender; do not assume it is the panel-of-attorneys contact.
+
+
+## 7. Eskom E3957MWPEG — preliminary bidder-fit assessment
+
+The official ITT was read directly from the National Treasury eTender document. It confirms:
+
+- Functionality threshold: **70%**; below-threshold bidders are disqualified.
+- The tender is for the whole 24-month contract; alternative tenders are not allowed.
+- A bidder may not subcontract 100% of the scope.
+- Tender submission is electronic through Eskom e-Tendering; no hard copies or ZIP/condensed files. The portal requires the submission status to show complete.
+- The tender requires a complete technical, commercial and financial submission. The technical evaluation strategy is a separate attachment and remains to be reviewed.
+- CSD registration is not required at initial response but is mandatory before award.
+- Clarification queries must be sent to the named Eskom representative at least five working days before closing.
+- The ITT includes a financial-statements returnable and a technical-evaluation returnable; exact scoring subcriteria and team/reference requirements are in the outstanding technical strategy and scope documents.
+
+### Swayphics fit
+
+**Disposition: NOT A DIRECT-BID PRIORITY.**
+
+The scope is specialist accounting and financial advisory work to establish an enterprise Green Finance Function. Swayphics is positioned as a creative and digital services studio; there is no verified evidence in the current project record of the specialist green-finance advisory track record, senior financial expertise, or comparable institutional delivery references this engagement is likely to require. This is a capability mismatch, not merely a paperwork gap.
+
+A consortium or subcontracting role could only be considered if a qualified lead firm already has the relevant credentials and has a defined, material work package that matches Swayphics' proven services. The ITT expressly prohibits subcontracting 100% of the scope. No partner or work package has been identified, so do not treat this as an actionable bid lead.
+
+### Remaining evidence required
+
+Before the directory record can be considered fully verified, retrieve and review the official Scope of Work, Technical Evaluation Strategy, PSC3 contract and OHS annexures. Do not infer the technical score breakdown, team composition, reference thresholds or deliverables from the ITT alone.
+
+Primary source:
+https://www.etenders.gov.za/home/Download/?blobName=ff78b1d2-58af-4177-b754-a475489a6076.pdf&downloadedFileName=Invitation+to+Tender+%28ITT%291.pdf
+
+## 8. OHSC02/DECEMBER/2026 — official notice confirmed; technical bid-fit review pending
+
+National Treasury's official OCDS release confirms the notice was published on **14 December 2026**, identifies the issuing entity as OHSC, gives reference **OHSC02/DECEMBER/2026**, and links the official bid document. The notice data records a closing time of **29 January 2027 at 11:00**. The advertised notice and the linked bid document must be treated as the authority, not the procurement-plan forecast.
+
+The tender is for bespoke software development, customisation, enhancement, maintenance and support of OHSC's Information System for three years. The discovery page reports a compulsory in-person briefing on **18 January 2027 at 11:00** at 70 Ribbon Grass Street, Eco-Glades Office Park 1, Block B, Highveld, Centurion, and hand delivery to the same address. These operational details are corroborated by multiple tender listings but still need direct confirmation from the complete current bid document and any addenda.
+
+Official National Treasury release:
+https://ocds-api.etenders.gov.za/api/OCDSReleases/release/ocds-9t57fa-182235
+
+Official bid document URL from the release:
+https://www.etenders.gov.za/home/Download?blobName=da545047-f337-4f1e-bd47-c2c4e4067865.pdf&downloadedFileName=BID%20DOCUMENT%20FOR%20BESPOKE%20SOFTWARE%20DEVELOPMENT%20FOR%20PERIOD%20OF%203%20YEARS.pdf
+
+### Preliminary Swayphics fit
+
+**Disposition: NOT A DIRECT-BID PRIORITY; full bid document review required before final classification.**
+
+This is an enterprise health-regulatory information-system engagement, not a standard website redesign. Secondary tender summaries describe a broad custom-software scope, health-sector domain expertise, an experienced multidisciplinary team and multiple comparable references. Those details are not yet independently confirmed against the newly issued official pack, so they must not be presented as verified requirements.
+
+Given the scale and domain-specific nature of the work, Swayphics should not pursue this as prime contractor without demonstrable enterprise software delivery capability, relevant health-sector experience, the required specialists and qualifying references. A narrowly defined subcontract could be assessed only if an established prime contractor seeks Swayphics for a deliverable within its proven creative/digital capability.
+
+### Next verification step
+
+Obtain and read the complete official PDF directly. Confirm the exact technical specifications, experience/reference thresholds, required personnel, compulsory briefing proof, bid validity, hand-delivery rules, evaluation threshold and any extension option. Until then, do not create a publishable opportunity record or state a verified budget. The official notice reports no tender value.
+
+Primary notice evidence:
+https://ocds-api.etenders.gov.za/api/OCDSReleases/release/ocds-9t57fa-182235
+
+Secondary discovery only (not the issuer):
+https://connect.calltech.co.za/tenders/treasury-ocds-182235
