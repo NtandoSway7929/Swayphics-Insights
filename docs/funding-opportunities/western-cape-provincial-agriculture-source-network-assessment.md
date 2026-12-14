@@ -229,3 +229,38 @@ The dated news post is the latest specific deadline evidence found for the adver
 The official contact page lists general enquiries at 021 808 5111 and DOA.Info@westerncape.gov.za. This is a published contact route, not evidence that the department was contacted. No enquiry was sent as part of this assessment.
 
 **Monitoring implication:** Add a specific reconciliation check to the source's first manual monitoring event: determine whether the “now OPEN” banner is an uncorrected carry-over, whether a new intake has been announced, and whether the year-round category route remains operational. Preserve a screenshot or dated page capture and the exact notice version in the monitoring evidence record.
+
+
+## 10. Admission-preparation revalidation — 14 December 2026
+
+A further primary-source recheck was completed against the live Grants and Financial Aid page, the official 2027/28 CASP notice, the dated departmental extension notice, the APSD service page and the department's general contact page.
+
+### 10.1 What the current primary pages establish
+
+- The live Grants and Financial Aid page still displays the unqualified banner **“Applications for the 2027/2028 CASP funding are now OPEN!”** and links to the same 2027/28 notice and business-plan format. The page does not explain the category distinction or show a dated banner update.
+- The official CASP notice continues to state that community and household project producers may apply throughout the year through the closest agricultural office in the respective district. It also directs applicants to obtain the business-plan format, contact the nearest extension office for guidance, submit the completed plan and compliance documents to the nearest office within the required time frame, and register on the Producer/Farmer Register.
+- The notice's printed general closing date is 30 April 2026. The department's dated 8 May 2026 notice confirms the extension to 15 May 2026. No later dated reopening or successor 2027/28 call was identified in the reviewed official pages.
+- The APSD service page still describes eight regional offices and publishes programme-level contacts for Producer Support Services (021 808 5100), Extension and Advisory Services (021 808 5103) and Food Security (021 808 5226). It confirms the broad service remit and CASIDRA's project-implementation role. These are programme contacts, not confirmation that any named district receiving officer is currently available or that a particular application has been accepted.
+- The department's general contact page continues to publish 021 808 5111 and DOA.Info@westerncape.gov.za for enquiries.
+
+### 10.2 Current route assessment
+
+The year-round community/household route remains explicitly present in the official notice currently linked by the department. That establishes a published category-specific route, but not live confirmation of remaining budget, current processing capacity, applicant eligibility, or the continued accuracy of each named district contact. The eight district names and telephone numbers in the notice are therefore retained as **notice-published routing details pending direct revalidation**, not independently verified current staff contacts.
+
+The dated extension notice resolves the closing date for the advertised 2027/28 general round: 15 May 2026. It does not resolve the live landing-page banner. The correct status treatment remains:
+1. Community and household projects: year-round route stated in the notice; current operational availability and case-specific fit require confirmation.
+2. Smallholder/commercial land-reform and agri-processing categories: advertised 2027/28 round closed 15 May 2026; no later reopening found.
+3. Landing-page banner: unresolved content/status inconsistency. Do not interpret it as a fresh call.
+
+### 10.3 Evidence and operational gate result
+
+Official pages rechecked:
+1. Grants and Financial Aid: https://www.elsenburg.com/grants-and-financial-aid/
+2. CASP 2027/28 notice: https://www.elsenburg.com/wp-content/uploads/2026/03/APSD-WCG-CASP-2027-28.pdf
+3. Dated extension notice, 8 May 2026: https://www.elsenburg.com/applications-for-casp-funding-2027-28-is-now-open/
+4. APSD service page: https://www.westerncape.gov.za/agriculture/service/agricultural-producer-support-and-development
+5. Department contact page: https://www.westerncape.gov.za/agriculture/department-agriculture-contact-us
+
+**Research disposition:** The category-specific published route, application instructions, extension date and programme contact channels are sufficiently evidenced for a narrowly scoped candidate source record. The undated banner remains unresolved, and the district contact list has not been directly revalidated.
+
+**Operational disposition:** WC-AGRI-001 remains **not admitted**. No named monitoring owner or backup, access/terms review outcome, approved cadence, precise first monitoring-event record or next-review timestamp has been supplied. No official was contacted. No enquiry, application or applicant referral was made. No monitoring register row or status was changed, and no automation, public listing, database, merge or deployment was changed.
