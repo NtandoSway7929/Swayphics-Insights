@@ -1,0 +1,43 @@
+#!/usr/bin/env node
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const os=require("node:os");
+const path=require("node:path");
+const {spawnSync}=require("node:child_process");
+const script=path.join(__dirname,"build-public-funding-feed.cjs");
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),"swayphics-publication-"));
+const input=path.join(temp,"records.json"),output=path.join(temp,"feed.json");
+const base={
+ id:"OPP-TEST-0001",slug:"test-open-call",title:"Test open call",issuer_name:"Test issuer",summary:"Verified test opportunity.",
+ opportunity_type:"TYPE-FUNDING-CALL",primary_instrument:"FIN-GRANT",intake_status:"INTAKE-OPEN",
+ publication_status:"PUB-PUBLISHED",publicly_publishable:true,verification_level:"VER-SECOND-REVIEWED",
+ verified_at:"2026-12-14T09:00:00+02:00",next_review_at:"2026-12-20",closing_date:"2027-01-15",
+ official_links:[{label:"Official call",url:"https://issuer.example/call"}],
+ evidence_items:[{id:"SRC-1",source_title:"Official call notice",source_issuer:"Test issuer",url:"https://issuer.example/notice"}],
+ sample_fixture:false,internal_notes:"Do not publish this note."
+};
+const run=(records,extra=[])=>{
+ fs.writeFileSync(input,JSON.stringify({records}));
+ return spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14",...extra],{encoding:"utf8"});
+};
+try {
+ let r=run([base]);assert.equal(r.status,0,r.stderr);let feed=JSON.parse(fs.readFileSync(output,"utf8"));
+ assert.equal(feed.records.length,1);assert.equal(feed.records[0].slug,"test-open-call");assert.equal("internal_notes" in feed.records[0],false);
+ r=run([{...base,id:"OPP-TEST-0002",slug:"expired-call",closing_date:"2026-12-13"}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/Closing date has passed/);assert.equal(JSON.parse(fs.readFileSync(output,"utf8")).records.length,0);
+ r=run([{...base,id:"OPP-TEST-0003",slug:"overdue-review",next_review_at:"2026-12-13"}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/Verification review is overdue/);
+ r=run([{...base,id:"OPP-TEST-0004",slug:"withdrawn-call",publication_status:"PUB-WITHDRAWN"}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/must agree/);
+ r=run([{...base,id:"OPP-TEST-0005",slug:"unreviewed-call",verification_level:"VER-FULL-PACK-CHECKED"}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/Second independent review is required/);
+ r=run([{...base,id:"OPP-TEST-0006",slug:"unsafe-link",official_links:[{label:"bad",url:"http://issuer.example"}]}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/official HTTPS opportunity link/);
+ r=run([base]);assert.equal(r.status,0);
+ const check=spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14","--check"],{encoding:"utf8"});
+ assert.equal(check.status,0,check.stderr);
+ fs.writeFileSync(output,"{}\n");
+ const mismatch=spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14","--check"],{encoding:"utf8"});
+ assert.equal(mismatch.status,1);assert.match(mismatch.stdout,/out of date/);
+ console.log("Publication pipeline tests: 10 passed.");
+} finally { fs.rmSync(temp,{recursive:true,force:true}); }
