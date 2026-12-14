@@ -524,7 +524,7 @@ The builder is deliberately fail-closed. A record is eligible for the feed only 
 
 The builder excludes all non-published records. If a record is marked published but fails any publication gate, the build exits unsuccessfully and lists the blockers. It never silently repairs, promotes, archives or changes a canonical record.
 
-Use `--as-of YYYY-MM-DD` for reproducible checks and `--check` in CI to confirm the committed public feed exactly matches the canonical registry. The CI pipeline also runs the structural validator and publication-pipeline regression tests.
+Use `--as-of YYYY-MM-DD` for reproducible checks and `--check` in CI to confirm the committed public feed exactly matches the canonical registry. The CI pipeline also runs the structural validator and publication-pipeline regression tests. A daily scheduled workflow on the default branch repeats the freshness and feed-consistency checks at 06:00 UTC (08:00 South African time).
 
 ### Review and status handling
 
