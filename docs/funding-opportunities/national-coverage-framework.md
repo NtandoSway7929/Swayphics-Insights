@@ -41,35 +41,40 @@ Record the exact eligible locations in addition to the controlled scope. Never i
 - Track application location separately from business registration, operating location, and project location where programme rules distinguish them.
 - Where a source is unclear, label the geography as unconfirmed and seek clarification before presenting the opportunity as open to applications.
 
-## 3. Opportunity taxonomy
+## 3. Opportunity classification and taxonomy
 
-Use a primary opportunity type and optional secondary tags.
+Use the canonical controlled vocabularies maintained in the dedicated taxonomy and source-monitoring specifications. This framework does not define a parallel set of machine values.
 
-### Primary types
+### Opportunity class
 
-1. **Grant:** non-repayable financial support, subject to the funder's terms.
-2. **Loan / debt finance:** repayable capital, including concessional or development finance.
-3. **Equity / investment:** capital in exchange for ownership or an investment instrument.
-4. **Guarantee:** risk-sharing support that may enable finance from another institution.
-5. **Voucher / reimbursement:** support for specified eligible goods or services.
-6. **Incubation / acceleration:** structured business development, mentoring, market access, or investor readiness.
-7. **Procurement / supplier development:** opportunities to become a supplier, participate in enterprise or supplier development, or access procurement-linked support.
-8. **Training / skills:** funded or subsidised training, learnerships, skills development, or technical assistance.
-9. **Export / market access:** export readiness, trade missions, market development, or internationalisation support.
-10. **Award / competition:** prize-based or challenge-based support. State whether the award is cash, in-kind, or non-financial.
-11. **Other business support:** a clearly described programme that does not fit the above categories.
+Assign one canonical primary opportunity class using the list in `source-monitoring-specification.md`, section 5, and the definitions in `opportunity-category-and-filtering-taxonomy.md`, section 2. Use secondary classifications only where the source evidence supports them.
 
-Do not classify ordinary commercial products as funding opportunities merely because they are marketed to businesses.
+Do not use the broad editorial categories in earlier versions of this framework as database enum values or filter identifiers. In particular, do not infer that every programme described as “business support” is a funding call.
 
-### Useful secondary tags
+### Financial and non-financial instrument
 
-- Business stage: idea, start-up, early revenue, growth, established, turnaround.
-- Entity type: registered company, co-operative, sole proprietor, non-profit, social enterprise, individual entrepreneur.
-- Sector: use a controlled sector list, with source wording retained in notes.
-- Ownership / target group: record only where the programme itself sets a criterion. Do not infer an applicant's identity.
-- Funding size: minimum, maximum, currency, and whether the amount is per applicant, project, cohort, or programme.
-- Support form: cash, equipment, services, training, guarantees, market access, or mixed.
-- Application route: direct funder, partner institution, intermediary, or portal.
+Classify the actual form of support separately using the canonical instrument vocabulary in `opportunity-category-and-filtering-taxonomy.md`, section 4. Opportunity class and instrument answer different questions and must not be collapsed into one field.
+
+Where a programme combines instruments, record each evidenced component and its terms. Distinguish grants, recoverable or conditional grants, loans, credit or asset finance, blended finance, equity, quasi-equity, guarantees, procurement, tax relief, in-kind support, training/advisory, incubation, market access and commercial partnerships. Do not call repayable finance a grant.
+
+### Applicant and programme filters
+
+Use the taxonomy document as the authority for controlled applicant/entity types, business stages, sectors, focus areas, ownership/target-group descriptors and other filter vocabularies. Preserve source wording and the evidence supporting each assignment. Do not infer a person's identity or eligibility from a broad target-group label.
+
+### Geography
+
+Use the controlled geographic scope and structured eligible-place values in `opportunity-category-and-filtering-taxonomy.md`, section 9, together with the data dictionary's geography model. Record the kind of location rule separately where the programme distinguishes applicant location, business registration, operating location, project location or delivery site.
+
+The geographic coverage model in section 2 of this framework defines the editorial coverage principles; it does not create an alternative geography enum.
+
+### Classification control
+
+- Store one evidence-backed primary opportunity class.
+- Store instrument(s) separately from opportunity class.
+- Use only canonical taxonomy values for structured filters.
+- Preserve source wording and classification rationale in the editorial/evidence record.
+- Use “not stated”, “not applicable” or an unknown/unconfirmed state only where the canonical taxonomy explicitly permits it.
+- If the source does not support a reliable classification, hold the record for review rather than guessing.
 
 ## 4. Source hierarchy and evidence standard
 
@@ -77,13 +82,16 @@ Use the strongest available primary evidence. Record the source URL, source owne
 
 ### Source hierarchy
 
-1. **Primary programme source:** official funder or programme page, official application portal, official call document, official terms, or official government notice.
-2. **Official institutional source:** a government department, public entity, development finance institution, municipality, university, or recognised implementing partner speaking in an official capacity.
-3. **Direct written confirmation:** a response from a verified official programme contact. Record the contact channel and date, but do not publish private correspondence or personal contact details without permission.
-4. **Reputable secondary source:** established business-support organisation, industry body, or credible publication. Use for discovery and context, not as sole proof of current availability when a primary source should exist.
-5. **Social media / informal repost:** discovery lead only. Do not publish as open until corroborated by a primary source or direct official confirmation.
+Apply the following evidence precedence when claims conflict. The source hierarchy is claim-specific: a general institutional page does not override a current call document on that call's eligibility or deadline.
 
-A search result snippet, old PDF, social post, aggregator entry, or AI-generated summary is not sufficient evidence by itself.
+1. **Current formal call instrument:** current call document, official programme terms, formal notice, official amendment or government notice that governs the specific opportunity.
+2. **Current official programme or application source:** the funder's or authorised administrator's specific programme page, official application portal and current application pack. These establish the current route and operational instructions where they are authoritative for the claim.
+3. **Direct written clarification from an authorised official:** use to resolve a defined ambiguity. Record the verified official role, channel, date, question and response in the private evidence record. Clarification does not silently amend or override a formal call instrument; if it appears to conflict, seek a formal amendment or escalate for editorial review.
+4. **Other official institutional source:** a government department, public entity, development finance institution, municipality, university or recognised implementing partner speaking in an official capacity. Use for institutional context and discovery, not as a substitute for call-specific terms.
+5. **Reputable secondary source:** an established business-support organisation, industry body or credible publication. Use for discovery and context, not as sole proof of current availability when primary evidence should exist.
+6. **Social media, informal repost or search result:** discovery lead only. Do not use as proof of eligibility, terms, status, deadline or application route.
+
+A search-result snippet, old PDF, social post, aggregator entry or AI-generated summary is not sufficient evidence by itself. Retain the source title, owner, URL, version/publication date where shown, access/check timestamp and the specific claims it supports. If two official sources conflict, retain both observations, identify which claim is affected and hold or qualify the listing until the conflict is resolved.
 
 ### Minimum evidence before publication
 
@@ -100,29 +108,43 @@ A listing may be published only when an editor can verify:
 
 If any material fact cannot be confirmed, do not fill the gap with an assumption. Either hold the listing for clarification or publish a clearly labelled limited-information notice only if it remains useful and cannot reasonably mislead.
 
-## 5. Verification and freshness policy
+## 5. Lifecycle, verification and publication controls
 
-Every opportunity has a verification state:
+Every opportunity must maintain three independent state dimensions. They answer different questions and must not be combined into one status field.
 
-- **Verified current:** primary evidence confirms the opportunity is accepting applications or is currently available on a rolling basis.
-- **Verified upcoming:** an official source confirms a future opening or announced call, but applications are not yet open.
-- **Verified closed:** an official source confirms the deadline passed or the call closed.
-- **Status unconfirmed:** the source exists, but current availability cannot be established.
-- **Under review:** evidence is incomplete, conflicting, or awaiting confirmation.
-- **Withdrawn:** the funder cancelled or withdrew the programme/call.
-- **Archived:** retained for historical reference; not presented as actionable.
+### 5.1 Lifecycle
 
-A listing must also have a separate application status:
+Lifecycle records the opportunity's real-world intake or programme state. Use exactly the 11 canonical values defined in `source-monitoring-specification.md`, section 6:
 
-- Open
-- Upcoming
-- Rolling
-- Temporarily paused
-- Closed
-- Withdrawn
-- Unknown
+- `discovered`
+- `needs_verification`
+- `verified_upcoming`
+- `open`
+- `paused`
+- `closed`
+- `expired`
+- `fully_subscribed`
+- `cancelled`
+- `rejected`
+- `archived`
 
-Do not use “rolling” unless the primary source explicitly says applications are accepted continuously or until funds are exhausted. “No deadline shown” is not the same as rolling.
+Do not add editorial phrases, display labels or verification outcomes to this lifecycle vocabulary. Do not infer `open` or `verified_upcoming` from the absence of a deadline or from a general programme page.
+
+### 5.2 Verification
+
+Verification records whether the available evidence is sufficient, attributable and current for the material claims being made. Follow `opportunity-verification-workflow.md` and the verification fields and relationships in `opportunity-data-dictionary-and-record-schema.md`.
+
+Verification is not lifecycle. For example, a call may be formally open while its application route or a compulsory prerequisite remains unconfirmed. Record the lifecycle supported by the authority evidence, the separate verification outcome, the unresolved issue and the next review action. Human-readable workflow labels such as “Intake unconfirmed”, “Unverified” or “Open - prerequisite clarification required” are editorial/display descriptions, not additional lifecycle values.
+
+### 5.3 Publication
+
+Publication records editorial approval and public visibility independently of lifecycle and verification. Follow the publication-state model in the data dictionary and logical model. Only an approved, published public projection that passes the verification and public-data controls may appear in public discovery.
+
+A lifecycle value of `open` does not by itself authorise publication or an application action. The evidence, eligibility, prerequisites, route, editorial approval and public projection must also pass their respective gates.
+
+### 5.4 Rolling intake and dates
+
+Do not use “rolling” as a substitute lifecycle value. A public description may say applications are accepted on a rolling basis only when the primary source explicitly confirms continuous intake or intake until funds are exhausted. “No deadline shown” is not the same as rolling. Preserve the source's date wording and timezone; do not invent a closing time or timezone.
 
 ### Review intervals
 
@@ -279,3 +301,19 @@ This framework can guide editorial preparation without changing production syste
 ## 12. Editorial decision
 
 National coverage begins at launch, but trust takes precedence over volume. Insights will publish fewer well-sourced, geographically accurate and actively maintained opportunities rather than a large directory of stale or weakly verified listings.
+
+## 13. Governing specifications and precedence
+
+This framework establishes national coverage intent and editorial operating principles. It is not the authority for machine enums, physical schema or backend behaviour.
+
+For implementation preparation, use the following governing documents:
+
+- `source-monitoring-specification.md`: canonical lifecycle and opportunity-class vocabularies, source-monitoring controls and review cadence.
+- `opportunity-category-and-filtering-taxonomy.md`: canonical opportunity-class definitions, financial/support instruments, applicant and programme filters, and geographic taxonomy.
+- `opportunity-data-dictionary-and-record-schema.md`: logical field definitions and data requirements.
+- `opportunity-verification-workflow.md`: evidence collection, verification decisions and review gates.
+- `opportunity-logical-model-and-relationship-decisions.md`: logical entities, relationships and state-axis separation.
+- `public-opportunity-listing-template.md`: reader-facing presentation and caveats.
+- `editorial-to-data-traceability-matrix.md`: traceability from source evidence through approval and public projection.
+
+Where older wording in this framework conflicts with those controlled specifications, the canonical vocabulary and state model in the named governing document take precedence. Any normative change must be made in the governing document and its dependent documents, not by silently introducing a local variant here.
