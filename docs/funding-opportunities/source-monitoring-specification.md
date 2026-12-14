@@ -93,7 +93,7 @@ Each distinct opportunity or programme instance must have its own record. Do not
 - `funder_or_buyer`: responsible institution, buyer, or operator.
 - `source_ids`: one or more registry references.
 - `opportunity_class`: controlled classification from section 5.
-- `instrument_type`: grant, loan, blended_finance, equity, debt, tax_incentive, procurement_contract, quotation, supplier_registration, business_support, referral, investment_site, other.
+- `instrument_types`: one or more controlled values from the canonical financial and support instrument taxonomy in `opportunity-category-and-filtering-taxonomy.md`, section 4. This is separate from `opportunity_class`; preserve distinct components for blended facilities and do not use opportunity classes as instrument values.
 - `geography`: eligible location, not merely the funder's location.
 - `sector_focus`: source-supported sector criteria; use unknown where not stated.
 - `applicant_types`: source-supported eligible applicant categories.
