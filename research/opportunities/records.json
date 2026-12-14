@@ -158,7 +158,43 @@
         "SEC-EDUCATION-TRAINING",
         "SEC-CONSTRUCTION"
       ],
-      "target_groups": [],
+      "target_groups": [
+        {
+          "group": "rural_and_township_development",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "The EOI asks applicants to take cognisance of rural and township development.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "youth",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "women",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "persons_with_disabilities",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "military_veterans",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        }
+      ],
       "mandatory_gates": [
         {
           "id": "GATE-0009-A",
@@ -170,7 +206,17 @@
         }
       ],
       "scored_criteria": [],
-      "preferences": [],
+      "preferences": [
+        {
+          "id": "PREF-1002-A",
+          "label": "Preference for construction-industry employers",
+          "description": "The EOI states preference will be given to applications received from employers in the construction industry.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1002-A"
+        }
+      ],
       "exclusions": [],
       "application_steps": [
         {
