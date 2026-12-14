@@ -3,14 +3,14 @@
 **Review date:** 14 December 2026  
 **Repository branch:** `feat/funding-business-opportunities`  
 **Proposed source ID:** `NC-AGRI-001`  
-**Assessment status:** Candidate source; not admitted to the operational monitoring register  
+**Assessment status:** Candidate source; latest primary-source, application-route and centre-availability revalidation completed 14 December 2026; not admitted to the operational monitoring register  
 **Opportunity status:** No currently open applicant opportunity verified
 
 ## 1. Executive finding
 
 The Northern Cape Department of Agriculture, Environmental Affairs, Rural Development and Land Reform (DAERL) is a relevant provincial source for farmer development, agricultural production, CASP and Ilima/Letsema implementation, infrastructure, extension and advisory services, food security, rural development and environmental management.
 
-The department's official website is active and carries current December 2026 CASP farmer-graduation news. The Northern Cape Provincial Government's 2026 State of the Province Address reports R205.444 million invested in small-scale farmer support through CASP and Ilima/Letsema in the current financial year, including R75.19 million earmarked for infrastructure projects expected to benefit 435 smallholder farmers. It states a further R226 million allocation for the new financial year, including R100 million for infrastructure and an expected 550 smallholder beneficiaries. These are budget and programme commitments, not an individual applicant call.
+The department's official website is active and its latest visible news and media-statement entries are dated 3–4 December 2026, including CASP farmer-graduation reporting. The Northern Cape Provincial Government's 2026 State of the Province Address reports R205.444 million invested in small-scale farmer support through CASP and Ilima/Letsema in the current financial year, including R75.19 million earmarked for infrastructure projects expected to benefit 435 smallholder farmers. It states a further R226 million allocation for the new financial year, including R100 million for infrastructure and an expected 550 smallholder beneficiaries. These are budget and programme commitments, not an individual applicant call.
 
 A Northern Cape Government Thusong service page describes application-based CASP and Ilima/Letsema support and says farmers can request forms through district agriculture offices or selected Thusong centres. The published service page does not provide a current province-wide application window or closing date. No current Northern Cape applicant call with complete primary terms and a verifiable open deadline was located in this review. No opportunity is classified as open.
 
@@ -190,3 +190,58 @@ No Northern Cape CASP/Ilima opportunity is classified as currently open on the e
 5. OECD, Agricultural Policy Monitoring and Evaluation 2026, South Africa (CASP/Ilima merger and provincial implementation): https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2026_2c7f3be1-en/full-report/south-africa_6f0ebaae.html
 
 No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
+
+
+## 9. Fresh primary-source and application-route revalidation — 14 December 2026
+
+This follow-up rechecked DAERL's current homepage and news archive, its current contact page, the CASP/Ilima application-form landing page, the two current Northern Cape Thusong agricultural-support service pages and the general Thusong service directory.
+
+### 9.1 Current department news and applicant-call status
+
+DAERL's current homepage and News archive show the latest visible news entries dated **3–4 December 2026**. They include the CASP farmer-graduation programme in Pixley ka Seme and a media statement calling for continued support beyond training. The 3 December article describes the close of the provincial graduation programme and reports CASP-funded agricultural training delivered during 2024/25; it describes mentorship, extension, business-development guidance and market-linkage support after training. These are programme implementation and beneficiary-development signals, not a new CASP/Ilima application notice.
+
+The official public pages checked did not expose a current 2026/27 or 2027/28 CASP/Ilima applicant pack, a dated province-wide intake notice, a closing date or a reopening/extension notice. The current department homepage's visible Opportunities panel directs users to vacancies, bursaries and tenders; it does not display a current farmer-funding call. This is a bounded result for the pages reviewed and is not proof that no local/district or offline call exists.
+
+### 9.2 Application form: only prior-cycle form located
+
+The only CASP/Ilima application-form landing page located on the official DAERL website remains titled **“DAERL CASP & ILLIMA/LETSEMA GRANTS APPLICATION FORM 2025_26”**, posted **7 June 2024**. The download link routes to a resource-centre file endpoint that could not be opened through the available reader during this recheck. Its contents, version metadata, closing date, eligibility conditions and annexures therefore remain uninspected. Do not reuse this prior-cycle form or its title as evidence of a 2026/27 or 2027/28 call.
+
+### 9.3 Current departmental contact route and stale directory caution
+
+DAERL's own current Contact Us page publishes the provincial contact centre as **087 630 0387**, operating Monday to Friday, **07:30–16:00**, and the physical address as **162 George Street, West End, Kimberley**. The page does not publish an email address or a district agriculture office contact directory.
+
+The national government contact directory contains named provincial officeholders and contact records that should not be assumed current without direct confirmation. For example, the DAERL news archive identifies HOD Zolile Monakali in its 3 December 2026 CASP graduation report, while the national directory's current-rendered HOD listing shows a different name. This discrepancy is a further reason to use DAERL's own contact centre for current routing rather than reproduce older named-official contacts as verified application contacts.
+
+### 9.4 Thusong portal: two services and centre-availability conflicts
+
+The Northern Cape Thusong portal describes two different agricultural services:
+- **Application-Based Agricultural Support (Service ID 10035):** formal applications for CASP and Ilima/Letsema, with assessment and approval. The detail page says to visit a Thusong Centre or district agriculture office, request forms, submit the required documents and await review. It lists ID, proof of residence, proof of land access and a farming/business plan; it describes applications as free.
+- **Service-Based Agricultural Support (Service ID 10135):** extension/advisory, training, farm visits, management guidance, pest/disease guidance, help with preparing CASP applications and support understanding Ilima/Letsema. The page says no formal application is required and describes these services as free.
+
+The detail pages contain centre-availability limitations:
+- Manne Dipico and Augrabies are marked **“Not yet available”** on the application-based agricultural service page.
+- Loeriesfontein displays only monthly service dates for March, April, May and June 2026; all are historical by this review date.
+- The service-based page repeats the “Not yet available” labels for Manne Dipico and Augrabies and the same historical Loeriesfontein schedule.
+
+There is also a portal attribution inconsistency: the general Thusong home-page service card attributes Application-Based Agricultural Support to “Batho Pele NGO”, while the service detail page names DAERL as its service provider. The detailed page is useful for understanding the stated government route, but the attribution and current receiving-centre arrangements require confirmation before a specific centre is recommended. Do not treat the general home-page list of centres as proof that an agricultural officer is present or receiving applications at each location.
+
+### 9.5 Revised research and operational disposition
+
+**Research disposition:** NC-AGRI-001 remains a candidate with a better defined official source scope: DAERL homepage/news archive, DAERL contact page, 2025/26 application-form landing page, and both Thusong agriculture service records. The department's current contact centre is verified at 087 630 0387. The only application form located remains 2025/26; the file could not be inspected. No current 2026/27 or 2027/28 CASP/Ilima application pack, province-wide deadline or open intake was found on the official pages checked. The application and service-based support routes are now distinguished, but the Thusong provider attribution and local-centre availability are inconsistent or stale. District agriculture-office contacts remain unverified.
+
+**Operational disposition:** NC-AGRI-001 remains **not admitted** to the operational source-monitoring register. A named monitoring owner, backup reviewer, source-specific access/terms outcome, approved cadence, genuine first timestamped monitoring event and next-review timestamp remain outstanding.
+
+### 9.6 Evidence added in this follow-up
+
+1. DAERL current homepage and latest visible news: https://www.northerncape.gov.za/daerl/
+2. DAERL News archive: https://www.northerncape.gov.za/daerl/category/news/
+3. DAERL 3 December 2026 CASP graduation and programme-implementation report: https://www.northerncape.gov.za/daerl/2026/12/03/mec-klaaste-celebrates-casp-farmers-graduation-in-pixley-ka-seme/
+4. DAERL 4 December 2026 CASP graduation media statement: https://www.northerncape.gov.za/daerl/2026/12/04/mec-klaaste-celebrates-casp-farmers-graduation-and-calls-for-continued-support-beyond-training/
+5. DAERL current contact page: https://www.northerncape.gov.za/daerl/contact-us/
+6. DAERL 2025/26 CASP and Ilima/Letsema application-form landing page, posted 7 June 2024: https://www.northerncape.gov.za/daerl/2024/06/07/daerl-casp-illima-letsema-grants-application-form-2025_26/
+7. Northern Cape Government Thusong, Application-Based Agricultural Support: https://thusong.ncpg.gov.za/service/application-based-agricultural-support
+8. Northern Cape Government Thusong, Service-Based Agricultural Support: https://thusong.ncpg.gov.za/service/service-based-agricultural-support
+9. Northern Cape Government Thusong directory: https://thusong.ncpg.gov.za/
+10. South African Government Northern Cape provincial directory (named officer records require direct currency checks): https://www.gov.za/about-government/contact-directory/provincial-gov/northern-cape-provincial-government
+
+No DAERL, district or Thusong official was contacted. No application or referral was made. No source was admitted to the operational monitoring register, and no owner, backup, permission, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
