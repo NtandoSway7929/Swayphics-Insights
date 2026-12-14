@@ -4,7 +4,7 @@
 **Repository branch:** `feat/funding-business-opportunities`  
 **Proposed source ID:** `KZN-AGRI-001`  
 **Assessment status:** Candidate source; source-remediation and 2027/28 call-history revalidation updated 14 December 2026; not admitted to the operational monitoring register  
-**Opportunity status:** No currently open farmer-support intake verified. The 2026/27 DARD Project Funding call is reported closed in January 2026. Four 2027/28 programme routes were reported with a 15 August 2026 deadline; original application packs remain unavailable for independent inspection. The graduate portal still displays technical maintenance.
+**Opportunity status:** No currently open farmer-support intake verified. The 2026/27 DARD Project Funding call is reported closed in January 2026. Four programme routes spanning 2026/27 and 2027/28 were reported with a 15 August 2026 deadline; original application packs remain unavailable for independent inspection. The graduate portal still displays technical maintenance.
 
 ## 1. Executive finding
 
@@ -200,7 +200,7 @@ No department or district official was contacted. No application was submitted. 
 
 ## 9. 2027/28 KZN funding-round reconciliation — 14 December 2026
 
-### 9.1 Four separate programme calls reported for the cycle
+### 9.1 Four separate programme calls reported across the 2026/27–2027/28 cycles
 
 The KZNDARD Latest News & Events archive lists relevant 29 July / 2 August 2026 notice records:
 - Emerging/subsistence farmer-support application notice (29 July 2026).
