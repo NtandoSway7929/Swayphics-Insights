@@ -143,7 +143,7 @@ For opportunity publishing:
 
 ## 7. Scope and limitations
 
-This is a desk-based source assessment. No department was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. Official indexed notice titles are treated as leads where full advert documents could not be retrieved. The reported January 2026 project-funding closure is secondary evidence. Budget allocations do not establish an applicant intake. No production database, automation, public listing, merge or deployment was changed by this assessment.
+This is a desk-based source assessment. No department was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. Official indexed notice titles are treated as primary-source leads where full advert documents could not be retrieved. The 15 August 2026 closing date for the four programme routes is secondary-reported. The reported 15 January 2026 close for the separate DARD Project Funding call is also secondary evidence. Budget allocations do not establish an applicant intake. No production database, automation, public listing, merge or deployment was changed by this assessment.
 
 
 ## 8. Source-remediation follow-up — 14 December 2026
@@ -173,10 +173,10 @@ The separate “Unlock your potential” funding advert recovered from the offic
 ### 8.4 Admission decision and status
 
 `KZN-AGRI-001` remains a candidate and is **not yet admission-ready**. The source-remediation work has improved route separation and identified a stale graduate funding document that could otherwise be mistaken for a current call. The following remain outstanding:
-1. Retrieve the full official emerging/subsistence farmer notice and application form; verify instrument, applicant categories, deadline and current status.
-2. Retrieve the land-preparation and 2026/27 to 2027/28 planting-programme notices; distinguish beneficiary support from mechanisation procurement and verify the selection/application route.
-3. Retrieve the fifth-cohort host advert/form; verify host terms, deadline and whether submissions are open.
-4. Search for a newer graduate project-funding call; do not reuse the closed 2025/26 advert as current.
+1. Retrieve the full official 2027/28 emerging/subsistence and smallholder farmer-support pack; independently confirm the reported 15 August 2026 deadline, applicant categories, support instrument and receiving route.
+2. Retrieve the 2027/28 LandCare and land-preparation notices/forms and the Multi-Planting Season pack; reconcile their scope and the reported 15 August close, and distinguish farmer support from mechanisation procurement.
+3. Retrieve the fifth-cohort host advert/form; verify host eligibility, obligations, placement/stipend terms, deadline and submission status.
+4. Retrieve the separate 2026/27 graduate project-funding notice/form reported with a 15 August 2026 close. Do not reuse the closed 2025/26 R1.5m grant advert as a substitute.
 5. Revalidate programme contacts and district routing for each separate route.
 6. Complete access/terms review, assign an actual monitoring owner and backup, and record a dated manual monitoring event before operational admission.
 
@@ -192,6 +192,8 @@ No KZN farmer-support opportunity is classified as currently open on the evidenc
 6. KZNDARD DARD 23/2026 mechanisation service-provider terms of reference for the Multi-Planting Season Programme: https://www.kzndard.gov.za/wp-content/uploads/2026/11/DARD23_2026.pdf
 7. African Farming, 24 September 2026, Multi-Planting Season Programme implementation context: https://www.africanfarming.com/2026/09/24/extension-practitioner-for-every-ward-and-planting-inputs-kzn-mecs-promise-to-farmers/
 8. KZNDARD Invitation Adverts archive: https://www.kzndard.gov.za/?filedeck_category=invitation-adverts
+9. Farmers Mag, 4 August 2026, 2027/28 funding opportunities and reported 15 August closing date: https://farmersmag.co.za/2026/08/kwazulu-natal-department-of-agriculture-opens-2027-2028-funding-opportunities-for-farmers-and-agricultural-graduates/
+10. KZNDARD Agricultural Development Policy, reviewed May 2025, vulnerable-household registration and producer application processes: https://www.kzndard.gov.za/images/Documents/PolicyDocuments/Agricultural-Development-Policy-Reviewed-May-2025.pdf
 
 No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
 
