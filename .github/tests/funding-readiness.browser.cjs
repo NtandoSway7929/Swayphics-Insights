@@ -135,6 +135,18 @@ async function check(label, fn) {
         foreground: getComputedStyle(node).color
       }));
       assert.ok(contrastRatio(action.foreground, action.background) >= 4.5, "Primary action text must meet 4.5:1 contrast.");
+
+      const consentAction = await page.locator("#insights-cookie-accept").evaluate(node => ({
+        background: getComputedStyle(node).backgroundColor,
+        foreground: getComputedStyle(node).color
+      }));
+      assert.ok(contrastRatio(consentAction.foreground, consentAction.background) >= 4.5, "Cookie consent action text must meet 4.5:1 contrast.");
+
+      const consentSecondary = await page.locator("#insights-cookie-reject").evaluate(node => ({
+        background: getComputedStyle(node).backgroundColor,
+        foreground: getComputedStyle(node).color
+      }));
+      assert.ok(contrastRatio(consentSecondary.foreground, consentSecondary.background) >= 4.5, "Cookie preference secondary action text must meet 4.5:1 contrast.");
     });
 
     await accessibilityCheck(page, "Initial publication and cookie-consent state pass automated WCAG A/AA checks");
