@@ -476,3 +476,27 @@ The architecture is ready for implementation planning only when:
 8. No Supabase schema changes or user-data collection are included in the first release.
 
 **Implementation status:** Not started. This document is a design specification only; no website, database or production configuration has been changed.
+
+
+## 13. Controlled codes and automated validation
+
+The machine-readable code registry is `research/funding-directory-taxonomy-v1.json`. Public display labels are maintained separately from stable codes. Do not introduce new codes in records without updating the registry and documenting the change.
+
+Run the dependency-free validator from the repository root:
+
+```sh
+node research/validate-funding-opportunities.cjs research/fixtures/funding-opportunities-sample-v0.1.json
+```
+
+Structural validation checks required fields, controlled codes, unique IDs/slugs, dates, source references, gate types, HTTPS evidence and tender-specific briefing fields. Publication-readiness blockers are reported separately so a structurally valid internal fixture can remain non-publishable. Use `--require-publishable` when a release process must fail if any record is not ready for public publication.
+
+The GitHub Actions workflow `.github/workflows/funding-directory-data-validation.yml` runs the structural check on relevant pushes and pull requests. This workflow does not publish records or deploy the website.
+
+### Tender-specific briefing fields
+
+Every public-procurement record must explicitly carry:
+- `briefing_required`: boolean.
+- `briefing_datetime`: ISO 8601 datetime or null when not required / not stated.
+- `attendance_prequalification`: boolean.
+
+The closing date and briefing date are separate fields. A deadline extension does not change briefing attendance eligibility unless the issuer explicitly says so.
