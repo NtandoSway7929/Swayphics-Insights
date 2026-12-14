@@ -27,7 +27,7 @@ No candidate is promoted to active or watch status here. No owner is assigned. N
 | Province | Candidate ID | Source and evidence position | Applicant-route / latest intake finding at 14 Dec 2026 | Monitoring priority |
 |---|---|---|---|---|
 | Western Cape | WC-AGRI-001 | Strong official department and Elsenburg grant portal; detailed 2027/28 CASP notice, business-plan format, district contacts and APSD service page | Community and household projects: year-round route stated in official notice. Smallholder/commercial land-reform and agri-processing 2027/28 round closed 15 May 2026. | **P1 - strongest immediate route** |
-| Limpopo | LP-AGRI-001 | Strong official producer-support page, 2027/28 programme guideline and separate applicant forms by category | 2027/28 Farmer Support Programme closed 30 Nov 2026 at 16:30. Distinct forms cover household, smallholder/organised, agro-processing and EPWP routes. | **P1 - next-cycle monitoring** |
+| Limpopo | LP-AGRI-001 | Strong official producer-support page, 2027/28 programme guideline, category forms and current five-district contact directory | 2027/28 round closed 30 Nov 2026 at 16:30. Main producer and agro-processing routes are non-cash support with local-office hand delivery. Source research remediation complete; EPWP document terms remain unresolved. | **P1 - ready for admission review** |
 | Eastern Cape | EC-AGRI-001 | Official department, district and programme pages; official infrastructure PDF; general Farmer Support close supported by Farmer's Weekly quoting MEC | 2027/28 Farmer Support Programme reportedly closed 30 Oct 2026. Infrastructure PDF has 2027/28 title but 10 Oct 2025 advert date and backlog wording; current intake unresolved. | **P1 - resolve notice conflict** |
 | Mpumalanga | MP-AGRI-001 | Official department forms library and 2027/28 CASP form; district routing and programme leads | Official form contains no deadline. Secondary source reports CASP and Bridge Fund calls closed 11 Sep 2026; primary call and full terms not independently retrieved. | **P1 - obtain primary notice** |
 | KwaZulu-Natal | KZN-AGRI-001 | Official KZNDARD website, news archive, invitation-adverts archive, graduate portal and tenders endpoint | 2026/27 project-funding call reported closed 15 Jan 2026 by secondary directory. July 2026 notices refer to emerging/subsistence support and planting activity, but complete terms and application status were not verified. | **P2 - resolve July 2026 notices** |
@@ -110,7 +110,7 @@ The nine candidates should not be added to the active monitoring register as a b
 | Sequence | Candidate | Work required before admission |
 |---|---|---|
 | 1 | WC-AGRI-001 | Verify that the year-round community/household route remains operative; revalidate district contacts and current form; record closed 2027/28 category rounds separately. |
-| 2 | LP-AGRI-001 | Capture exact official guideline, all category forms, submission instructions and archive endpoint; record 30 Nov 2026 round as closed and establish a next-cycle check. |
+| 2 | LP-AGRI-001 | Research remediation completed: official guideline, category-form inventory, main producer/agro-processing terms, local-office submission route and five-district contact directory captured. Before admission, assign owner/backup, complete terms/access review, and record the first manual monitoring event. Keep EPWP unresolved and separate. |
 | 3 | EC-AGRI-001 | Retrieve original general Farmer Support notice and full forms; resolve infrastructure PDF's 2025 deadline and backlog wording; validate current district directory. |
 | 4 | MP-AGRI-001 | Retrieve primary 2027/28 CASP and Bridge Fund advertisements; verify deadline, financial instrument, eligibility, forms and submission route. |
 | 5 | KZN-AGRI-001 | Retrieve full July 2026 emerging/subsistence and planting notices, graduate portal forms and current application status; separate host-farmer, graduate, grant and procurement streams. |
@@ -172,3 +172,23 @@ National context:
 This is a comparative desk review of the nine provincial assessment files and national policy/timetable evidence. It does not replace the underlying source assessments. It does not establish that every programme mentioned is currently funded, open or accepting applications. Some provincial call dates rely on secondary reporting where the original notice was not retrieved; those are explicitly marked in the underlying assessments and must not be upgraded to confirmed primary evidence.
 
 No provincial source is admitted to the operational monitoring register by this document. No monitoring owner or backup is assigned, no monitoring event is fabricated, and no opportunity is published. No external enquiry or application was made. No database, schema, automation, public listing, merge or deployment was changed.
+
+
+## 9. Limpopo admission-remediation update — 14 December 2026
+
+The Limpopo source-specific follow-up has now been completed and documented in the updated provincial assessment. The official producer-support page and current 2027/28 guideline were rechecked; the page lists the programme guide and five category documents. The guideline and main producer/agro-processing forms establish the 30 November 2026, 16:30 deadline, now passed. A dated 12 November 2026 departmental news item independently confirms that applications were due by 30 November.
+
+The follow-up also captured the five-district contact directory, the local agricultural office hand-delivery route, acknowledgement-of-receipt requirement, main producer and agro-processing support menus, non-cash funding method, and key assessment/approval conditions.
+
+**Revised status:** LP-AGRI-001 is research-remediated and ready for operational admission review. It is not admitted automatically. Named owner and backup, terms/access review, first manual monitoring event and next-check cadence remain operational decisions. The EPWP incentive document remains unreviewed at document level and must remain a separate unresolved route; it does not prevent monitoring the verified Farmer Support Programme endpoints.
+
+Updated provincial assessment:
+- [Limpopo provincial agriculture source-network assessment](limpopo-provincial-agriculture-source-network-assessment.md)
+
+Primary follow-up evidence:
+- [LDARD 2027/28 Farmer Support page](https://www.ldard.gov.za/index.php/producer-support)
+- [LDARD 2027/28 Farmer Support guideline](https://www.ldard.gov.za/images/documents/Farmer%20Support%2027-28/Farmer%20Support%20Guideline.pdf)
+- [LDARD Agriculture Development and Farmer Support district contact directory](https://www.ldard.gov.za/index.php/contact-us/chief-directorate-agriculture-development-and-farmer-support)
+- [LDARD 12 November 2026 departmental news item](https://www.ldard.gov.za/index.php/news/ldard-strengthens-relations-with-traditional-leadership)
+
+No source status was changed in the operational monitoring register. No owner, backup, cadence or monitoring event was invented. No external contact, application, database change, automation, public listing, merge or deployment was made.
