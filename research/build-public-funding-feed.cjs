@@ -13,7 +13,11 @@ const has = name => args.includes(name);
 const root = path.resolve(__dirname, "..");
 const input = path.resolve(arg("--input") || path.join(root,"research/opportunities/records.json"));
 const output = path.resolve(arg("--output") || path.join(root,"data/funding-opportunities.json"));
-const asOf = arg("--as-of") || new Date().toISOString().slice(0,10);
+const now = new Date();
+const localParts = new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Johannesburg",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(now);
+const part = type => localParts.find(x=>x.type===type)?.value;
+const asOf = arg("--as-of") || [part("year"),part("month"),part("day")].join("-");
+const asOfTime = arg("--as-of-time") || [part("hour"),part("minute")].join(":");
 if (!/^\d{4}-\d{2}-\d{2}$/.test(asOf) || Number.isNaN(Date.parse(asOf+"T00:00:00Z"))) {
   throw new Error("--as-of must be a valid YYYY-MM-DD date.");
 }
@@ -59,6 +63,15 @@ for (const r of records) {
   if (!r.next_review_at || !/^\d{4}-\d{2}-\d{2}$/.test(r.next_review_at)) checks.push("Missing or invalid next review date.");
   else if (r.next_review_at < asOf) checks.push("Verification review is overdue.");
   if (r.closing_date && r.closing_date < asOf) checks.push("Closing date has passed; update intake and publication status.");
+  if (r.closing_date === asOf && r.closing_time) {
+    const closeMatch = String(r.closing_time).match(/(\\d{1,2}):(\\d{2})/);
+    if (!closeMatch) checks.push("Closing time cannot be compared automatically; confirm the issuer deadline.");
+    else {
+      const closeMinutes = Number(closeMatch[1])*60+Number(closeMatch[2]);
+      const nowMinutes = Number(asOfTime.slice(0,2))*60+Number(asOfTime.slice(3,5));
+      if (closeMinutes < nowMinutes) checks.push("Closing time has passed today; update intake and publication status.");
+    }
+  }
   if (r.intake_status === "INTAKE-CLOSED") checks.push("Closed intake cannot remain published in the active feed.");
   if (["PUB-WITHDRAWN","PUB-SUPERSEDED","PUB-ARCHIVED"].includes(r.publication_status)) checks.push("Withdrawn, superseded or archived records cannot be in the active feed.");
   if (!Array.isArray(r.official_links) || !r.official_links.some(x=>x?.label && https(x.url))) checks.push("At least one labelled official HTTPS opportunity link is required.");
