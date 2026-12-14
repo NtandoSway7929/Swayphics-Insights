@@ -81,10 +81,10 @@ The following fields belong on the root `opportunities` record.
 | `display_title` | String | Yes for publication | Clear neutral public title; never promises approval |
 | `summary` | Text | No | Editorial summary supported by evidence |
 | `description` | Text | No | Public explanation of purpose, support and restrictions |
-| `funder_org_id` | UUID | No at intake; required before publication where identifiable | Organisation providing funding/benefit |
-| `administrator_org_id` | UUID | No | Organisation managing the application process |
-| `issuer_org_id` | UUID | No | Organisation issuing the notice |
-| `delivery_partner_org_id` | UUID | No | Separate delivery partner, where relevant |
+| `funder_org_id` | UUID | No | Optional derived compatibility/query projection of the authoritative organisation-role assignments; never an independent source of truth |
+| `administrator_org_id` | UUID | No | Optional derived compatibility/query projection of the authoritative organisation-role assignments; never an independent source of truth |
+| `issuer_org_id` | UUID | No | Optional derived compatibility/query projection of the authoritative organisation-role assignments; never an independent source of truth |
+| `delivery_partner_org_id` | UUID | No | Optional derived compatibility/query projection of the authoritative organisation-role assignments; never an independent source of truth |
 | `primary_class` | Enum | Yes before verification | Exactly one canonical opportunity class |
 | `lifecycle_status` | Enum | Yes | Exactly one current canonical lifecycle value; governed by the source-monitoring specification |
 | `verification_state` | Enum | Yes | Internal evidence sufficiency, not public lifecycle |
