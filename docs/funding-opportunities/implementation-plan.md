@@ -37,30 +37,42 @@ The current site is a root-hosted static site, so new routes should follow the e
 
 The initial release should be usable without a business account. Public pages must consume only approved, public fields. All writes must go through dedicated server-side Edge Functions.
 
-## Proposed database migration sequence
+## Logical data domains and provisional physical design
 
-Migration filenames must be generated with the Supabase CLI after the repository has a valid local Supabase configuration. Do not invent timestamps or migration filenames.
+The following sequence is a **logical implementation order**, not an approved list of physical tables or migration names. Entity names and groupings are conceptual labels derived from the logical model and data dictionary. They must be mapped to the actual backend after the separate backend repository, hosted schema and migration ledger have been inspected.
 
-1. Foundation: funding_sources, opportunity_categories, funding_opportunities.
-2. Evidence and history: opportunity_change_log and verification metadata.
-3. Supplier directory: supplier_profiles, supplier_categories, supplier_category_assignments, supplier_verification.
-4. Enquiry and consent: business_enquiries, consent_records, referral_records.
-5. Governance: platform_complaints and admin_audit_log.
-6. Hardening: indexes, constraints, grants, RLS policies and any approved helper functions.
+1. **Opportunity foundation:** opportunity records, organisation relationships, canonical classification and geography.
+2. **Evidence and history:** source registry, dated evidence observations, opportunity dates, lifecycle events, verification decisions, editorial reviews and change history.
+3. **Supplier directory:** supplier organisation/profile, service categories, category assignments and verification evidence, kept separate from funding-opportunity records.
+4. **Enquiry and consent:** business enquiries, purpose-specific consent records and permission-based referral/introduction records.
+5. **Governance:** complaints, administrative audit events and supporting controls.
+6. **Hardening:** indexes, constraints, grants, RLS policies, public read projections and any approved helper functions.
 
-For every exposed table, enable RLS and explicitly grant only the required operations. Public read access should be limited to approved/published opportunity and supplier fields. Drafts, verification evidence, enquiries, consent, referrals, complaints and audit records remain private. Administrative operations must use the existing administrator identity mechanism after its current definition and grants are revalidated.
+Names such as `funding_sources`, `opportunity_categories`, `funding_opportunities`, `opportunity_change_log`, `supplier_profiles`, `supplier_categories`, `supplier_category_assignments`, `supplier_verification`, `business_enquiries`, `consent_records`, `referral_records`, `platform_complaints` and `admin_audit_log` are **illustrative candidate names only**. They are not confirmed existing objects, final table names or a commitment to create one table per label. Prefer reuse of a compatible existing object where justified; otherwise document the new physical object and its purpose. Do not create duplicate or parallel structures.
 
-## Proposed Edge Functions
+The logical opportunity state dimensions must map independently to `lifecycle_status`, `verification_state` and `publication_state` in the approved data contract. These are proposed field names, not evidence that matching database columns already exist.
 
-- submit-business-enquiry
-- submit-supplier-application
-- supplier-introduction
-- admin-opportunity-publish
-- admin-opportunity-update
-- admin-supplier-review
-- admin-enquiry-management
+Migration filenames must be generated with the Supabase CLI only after the authoritative migration location and valid local configuration are established. Do not invent timestamps or migration filenames.
 
-Each function must have a documented authentication model, strict request schema, size limits, safe error responses, abuse controls and audit behaviour. Anonymous submission endpoints require durable server-side rate limiting and consent validation. No function may trust client-supplied administrator or supplier-verification flags.
+For every exposed physical table or view, determine the required RLS, grants and public projection after inspecting existing defaults and policies. Public read access must be limited to approved public opportunity and supplier fields. Drafts, verification evidence, enquiries, consent, referrals, complaints and audit records remain private. Administrative operations must use the existing administrator identity mechanism after its current definition and grants are revalidated.
+
+## Server-side operations and provisional Edge Function names
+
+Server-side handling is an architectural requirement for privileged writes and sensitive submissions. The exact runtime, deployment location, function boundaries and function names remain unconfirmed until the backend architecture and existing Edge Function conventions have been inspected.
+
+The following are **illustrative capability labels and candidate function names only**, not approved deployment artefacts:
+
+- `submit-business-enquiry` — receive and validate a business enquiry.
+- `submit-supplier-application` — receive a supplier application.
+- `supplier-introduction` — create a permission-based supplier introduction.
+- `admin-opportunity-publish` — perform an authorised publication action.
+- `admin-opportunity-update` — perform authorised opportunity changes.
+- `admin-supplier-review` — record an authorised supplier review.
+- `admin-enquiry-management` — manage enquiries under the approved access model.
+
+Backend inspection may establish that an existing function can safely fulfil a capability, that several capabilities belong in one function, or that a different server-side mechanism is appropriate. Do not create these names as functions merely because they appear in this plan.
+
+Any approved server-side operation must have a documented authentication/authorisation model, strict request schema, size limits, safe error responses, abuse controls and audit behaviour. Anonymous submission endpoints require durable server-side rate limiting and consent validation. No function may trust client-supplied administrator or supplier-verification flags.
 
 ## Test matrix
 
@@ -96,14 +108,20 @@ Each function must have a documented authentication model, strict request schema
 ## Release gates
 
 1. Confirm plan, backup/export and restoration procedure.
-2. Complete security review of existing public SECURITY DEFINER functions and table grants.
-3. Establish local Supabase CLI configuration and generate migrations using the CLI.
-4. Review SQL and policies before any execution.
-5. Test database and Edge Functions in a safe environment.
-6. Implement public pages on this feature branch.
-7. Run all new tests and existing Insights regression tests.
-8. Obtain explicit approval before production migrations and public deployment.
+2. Obtain explicit approval for read-only inspection of the separate backend repository, hosted schema, migration ledger, existing Edge Functions, roles, grants and RLS conventions.
+3. Complete security review of relevant existing public SECURITY DEFINER functions and table grants.
+4. Decide and document physical object reuse/new-object mapping and the authoritative migration location.
+5. Establish local Supabase CLI configuration only in the approved repository and generate migration files using the CLI.
+6. Review SQL and policies before any execution.
+7. Test database and server-side operations in a safe environment.
+8. Implement public pages on this feature branch.
+9. Run all new tests and existing Insights regression tests.
+10. Obtain explicit approval before production migrations and public deployment.
 
 ## Current checkpoint
 
 The feature branch exists. This document is the only planned implementation artifact at this checkpoint. No production resources have been changed.
+
+## Revision note
+
+This revision distinguishes the logical model from physical database objects and runtime function names. All table names and Edge Function names in this plan are explicitly provisional examples pending approved backend inspection. It aligns the proposed state-field names with the data dictionary's three-axis model. This is a documentation-only change; it does not inspect or modify the separate backend repository, database, migrations, Edge Functions, production configuration or deployed site.
