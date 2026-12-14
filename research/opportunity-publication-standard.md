@@ -466,7 +466,7 @@ The canonical registry at `research/opportunities/records.json` is the internal 
 - Never assume that a tender extension reopens a compulsory briefing or site-visit gate.
 - Keep the old evidence and correction history in the internal record/repository history; do not silently erase material changes.
 - Paused, restricted and unknown intake states must be clearly labelled; do not present them as open.
-- The build process does not itself decide whether an opportunity remains open. It detects dates/status inconsistencies and requires a human to resolve them.
+- The build process does not itself decide whether an opportunity remains open. It detects dates/status inconsistencies and requires a human to resolve them. The daily scheduled check catches overdue review dates and recorded deadline/status conflicts; it cannot independently discover a new cancellation or withdrawal notice unless the issuer source is separately reviewed. External-source monitoring is not claimed.
 
 ### Operational commands
 
