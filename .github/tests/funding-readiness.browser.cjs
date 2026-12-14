@@ -9,7 +9,7 @@ let passed = 0;
 
 
 function getRgbChannels(color) {
-  const values = color.match(/\\d+(?:\\.\\d+)?/g);
+  const values = color.match(/\d+(?:\.\d+)?/g);
   assert.ok(values && values.length >= 3, `Unable to parse computed colour: ${color}`);
   return values.slice(0, 3).map(value => Number(value) / 255);
 }
@@ -174,6 +174,7 @@ async function check(label, fn) {
 
     await page.locator("#copy-results").click();
     await check("The action plan copies through the browser clipboard", async () => {
+      await page.waitForFunction(() => /copied/i.test(document.getElementById("results-status")?.innerText || ""), null, { timeout: 5000 });
       assert.match(await page.locator("#results-status").innerText(), /copied/i);
       const copied = await page.evaluate(() => navigator.clipboard.readText());
       assert.match(copied, /Preparation indicator: 3 \/ 20/);
