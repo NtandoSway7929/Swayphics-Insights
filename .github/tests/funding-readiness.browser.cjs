@@ -215,8 +215,26 @@ async function check(label, fn) {
     await page.setViewportSize({ width: 375, height: 812 });
     await check("Mobile layout has no horizontal overflow and navigation is keyboard dismissible", async () => {
       const overflow = await page.evaluate(() => {
+        const measure = selector => {
+          const node = document.querySelector(selector);
+          if (!node) return null;
+          const rect = node.getBoundingClientRect();
+          const style = getComputedStyle(node);
+          return {
+            selector,
+            left: Math.round(rect.left),
+            right: Math.round(rect.right),
+            width: Math.round(rect.width),
+            cssWidth: style.width,
+            display: style.display,
+            position: style.position,
+            padding: style.padding,
+            gap: style.gap,
+            margin: style.margin
+          };
+        };
         const viewport = document.documentElement.clientWidth;
-        return Array.from(document.querySelectorAll("body *")).map(node => {
+        const offenders = Array.from(document.querySelectorAll("body *")).map(node => {
           const rect = node.getBoundingClientRect();
           return {
             tag: node.tagName.toLowerCase(),
@@ -229,9 +247,18 @@ async function check(label, fn) {
           };
         }).filter(item => item.right > viewport + 1 || item.left < -1)
           .sort((a, b) => b.right - a.right).slice(0, 12);
+        return {
+          viewport,
+          header: measure(".insights-header"),
+          brand: measure(".insights-brand"),
+          logo: measure(".insights-brand img"),
+          navigation: measure(".primary-navigation"),
+          menuButton: measure(".menu-toggle"),
+          offenders
+        };
       });
       const width = await page.evaluate(() => document.documentElement.scrollWidth);
-      assert.ok(width <= 375, `Document width ${width}px exceeds the 375px viewport. Offenders: ${JSON.stringify(overflow)}`);
+      assert.ok(width <= 375, `Document width ${width}px exceeds the 375px viewport. Diagnostics: ${JSON.stringify(overflow)}`);
       const menu = page.locator(".menu-toggle");
       await menu.click();
       assert.equal(await menu.getAttribute("aria-expanded"), "true");
