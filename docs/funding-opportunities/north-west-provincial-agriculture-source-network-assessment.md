@@ -3,14 +3,14 @@
 **Review date:** 14 December 2026  
 **Repository branch:** `feat/funding-business-opportunities`  
 **Proposed source ID:** `NW-AGRI-001`  
-**Assessment status:** Candidate source; not admitted to the operational monitoring register  
+**Assessment status:** Candidate source; 2026/27 call chronology, official pack inventory, current budget and contact-route revalidation completed 14 December 2026; not admitted to the operational monitoring register  
 **Opportunity status:** No currently open applicant opportunity verified
 
 ## 1. Executive finding
 
 The North West Department of Agriculture and Rural Development (NWDARD) is a relevant provincial source for agricultural producer support, farmer development, training, extension and rural development. Its official website identifies Programme 3, Agricultural Producer Support and Development, and publishes central programme contacts and district/local agricultural office contacts.
 
-The department's 2026/27 budget announcements identify CASP production-input and infrastructure support, farmer training, mentorship and agricultural graduate development. These are evidence of funded programme activity and budget priorities, not proof of an open applicant call. This review did not locate an official 2027/28 CASP or Ilima/Letsema farmer application notice with a current submission window and complete terms. Accordingly, no North West agriculture opportunity is classified as open.
+The department's official 4 August 2025 announcement confirms a historical 2026/27 CASP and Ilima/Letsema application round. It said applications were open and that the window would close in two weeks; African Farming reported on 15 August 2025 that the deadline was extended to 29 August 2025. The department's current Application Forms index still lists the 2025/26 form posted in July 2024 and older forms, not a complete 2026/27 pack or a 2027/28 call. Its 30 June 2026 Budget Vote gives current-cycle programme allocations, but those allocations are not an applicant notice. No current 2027/28 CASP/Ilima call or currently open North West agriculture opportunity is verified.
 
 ## 2. Source identity and authority
 
@@ -42,9 +42,9 @@ SAnews separately reported these 2026/27 budget allocations on 27 July 2026. The
 
 ### 3.2 CASP and Ilima/Letsema previous application round
 
-African Farming reported on 15 August 2025 that the department extended the 2026/27 CASP and Ilima/Letsema application deadline to 29 August 2025. It reported requirements including access to land and water, a comprehensive business plan, proof of market access, and registration on the North West Provincial Farmer Database. It also reported that applications had to be submitted in person at the nearest Local Agricultural Office, not by email or fax.
+The department's own news article **DARD Backs Farmers with R252 Million to Drive Food, Jobs, and Growth**, dated **4 August 2025**, says that applications for the 2026/27 financial year were open and urged farmers and agricultural enterprises to apply before the window closed “in two weeks”. The article does not state a precise calendar closing date. African Farming reported on **15 August 2025** that the department had extended the 2026/27 CASP and Ilima/Letsema closing date to **29 August 2025**. That revised date remains secondary-reported; the department-hosted extension notice was not located.
 
-This is historical secondary reporting about a previous cycle. It is useful as a lead for the department's prior application process, but it is not a current call notice and must not be used to infer that the same eligibility rules, delivery channel or dates apply to 2027/28.
+The secondary report describes requirements including access to land and water, a comprehensive business plan, proof of market access and registration on the North West Provincial Farmer Database. It says applications had to be submitted in person at the nearest Local Agricultural Office, not by email or fax, and that a reference number was issued on receipt. These are historical 2026/27 conditions reported by a secondary source, not verified current requirements. The 2026/27 round is closed.
 
 **Intake status:** Historical round; not open.
 
@@ -121,7 +121,7 @@ The North West Department of Agriculture and Rural Development's official news a
 
 The department's official news archive includes a notice titled **DARD Backs Farmers with R252 Million to Drive Food, Jobs, and Growth**. It reports that 2025/26 CASP and Ilima/Letsema allocations totalled R252.090 million (R185.227 million CASP and R66.863 million Ilima/Letsema), with more than 1,900 smallholder and emerging farmers expected to benefit through infrastructure, production inputs, mechanisation and training. The same notice says applications for 2026/27 were open and urged farmers to apply before the window closed in two weeks. The accessible archive extract does not show the publication date or exact opening/closing dates for that specific notice. Do not infer an exact deadline from the phrase two weeks.
 
-The official Application Forms index has not been updated with a visible 2026/27 or 2027/28 farmer funding form. African Farming's 15 August 2025 report says the 2026/27 CASP/Ilima deadline was extended to 29 August 2025. It reports requirements of access to land and water, a comprehensive business plan, proof of market access and registration on the North West Provincial Farmer Database; hand delivery at the nearest Local Agricultural Office; and no email or fax submissions. These are secondary-reported historical terms, not confirmed current requirements. The 2026/27 round is historical and closed.
+The official Application Forms index lists **Call For Funding APPLICATION FORM 2025–2026**, posted **29 July 2024**, and a 2023/24 form posted 18 May 2022; no separate 2026/27 or 2027/28 farmer-support application pack is visible. The 2025/26 PDF itself has a closing date of **31 August 2024**. It is a prior-cycle form and must not be presented as the application pack for the 2026/27 announcement. The 4 August 2025 news article confirms that a 2026/27 call was announced, but the actual 2026/27 application form and full terms were not located in the current forms index. The 15 August 2025 secondary report supplies the reported 29 August 2025 extended deadline and historical application-process details.
 
 ### 9.2 Current 2027/28 intake finding
 
@@ -135,7 +135,7 @@ The official contact directory identifies four district offices and local agricu
 - **Dr Ruth Segomotsi Mompati:** district 053 299 6500; Naledi, Kagisano Molopo, Mamusa, Greater Taung and Lekwa-Teemane local offices.
 - **Ngaka Modiri Molema:** district 018 389 5943/5936; Mahikeng, Ditsobotla, Ratlou, Ramotshere Moiloa and Tswaing local offices.
 
-The same directory lists Agricultural Support Services at 018 392 5615 and Agricultural Extension Services at 018 384 3123. The department's Programme 3, Agricultural Producer Support and Development, publishes 018 389 5620 as its programme contact. These are official published contacts; the reviewed pages do not explicitly confirm which desk receives the next CASP/Ilima application cycle. Revalidate the appropriate office and contact before directing an applicant to submit.
+The same directory lists Agricultural Support Services at **018 392 5615** and Agricultural Extension Services at **018 384 3123**. The department's Programme 3, Agricultural Producer Support and Development, publishes **018 389 5620** as its programme contact. Supply Chain Management is separately listed at **018 384 6080**. These are official published routes, but the pages do not explicitly confirm which desk will receive the next CASP/Ilima application cycle. Revalidate the appropriate office and contact before directing an applicant to submit.
 
 ### 9.4 Separate blended-finance and agro-energy routes
 
@@ -143,7 +143,7 @@ A 16 July 2025 departmental roadshow notice describes the national Blended Finan
 
 ### 9.5 Budget and programme activity versus applicant opportunity
 
-The department's 30 June 2026 budget-vote release records R153.1 million for 2026/27 CASP production support, R35.5 million for extension/advisory services, R8.327 million for farmer training, R10.649 million for mentorship and R12.054 million for unemployed agricultural graduate training/stipends. These allocations are programme activity and service commitments, not standalone public application windows. Training, mentorship, graduate placements/stipends, extension, supplier procurement and farmer beneficiary grants must be recorded as distinct routes with their own terms and notices.
+The department's 30 June 2026 Budget Vote release records **R153.1 million** for 2026/27 CASP production support, **R35.5 million** for extension/advisory services, **R8.327 million** for farmer training, **R10.649 million** for mentorship and **R12.053923 million** for unemployed agricultural graduate training/stipends. These are programme allocations and service commitments, not applicant-level awards or standalone application windows. Training, mentorship, graduate placements/stipends, extension, supplier procurement and farmer-beneficiary grants must be recorded as distinct routes with their own terms and notices.
 
 ### 9.6 Admission decision
 
@@ -165,3 +165,74 @@ The department's 30 June 2026 budget-vote release records R153.1 million for 202
 7. African Farming, 15 August 2025, secondary report on 2026/27 CASP/Ilima extension and historical applicant route: https://www.africanfarming.com/2025/08/15/extension-for-north-west-casp-and-ilima-letsema-grant-applications/
 
 No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
+
+
+## 10. 2026/27 call chronology, current form inventory and district-route revalidation — 14 December 2026
+
+This follow-up rechecked the dated 2026/27 application announcement, the 2025/26 application PDF, the current Application Forms index, the 30 June 2026 Budget Vote release, Programme 3, the contact/district directory, the national Farmer Database statement and the 2025 national Blended Finance Scheme / Agro-Energy Fund roadshow record.
+
+### 10.1 Primary 2026/27 application announcement and reported extension
+
+The NWDARD article **DARD Backs Farmers with R252 Million to Drive Food, Jobs, and Growth** is dated **4 August 2025**. It reports R252.090 million allocated in the 2025/26 financial year (R185.227 million CASP and R66.863 million Ilima/Letsema), and more than 1,900 smallholder and emerging farmers expected to benefit through infrastructure, inputs, mechanisation and training. Its final call-to-action says applications for the **2026/27 financial year** were open and the window would close in two weeks. The department article does not provide a precise closing date.
+
+African Farming's **15 August 2025** report says the department extended the 2026/27 CASP and Ilima/Letsema closing date to **29 August 2025**. This is the best available dated evidence for the revised deadline, but the extension notice itself was not found on an accessible department-hosted page. Record the chronology as:
+- 4 August 2025: official NWDARD announcement that 2026/27 applications were open; the article says the window would close in two weeks but does not state a calendar date.
+- 15 August 2025: secondary report of an extension to 29 August 2025.
+- 14 December 2026: the 2026/27 application round is historical and closed.
+
+Do not claim that the exact original deadline was 18 August 2025: that is only an arithmetic inference from the article's “two weeks” wording, not a printed department deadline.
+
+### 10.2 Current public application-form inventory and cycle separation
+
+The official NWDARD Application Forms page, checked during this review, lists:
+- **Call For Funding APPLICATION FORM 2025–2026**, posted 29 July 2024, with no closing date shown in the index.
+- **2023–24 Funding Application Forms**, posted 18 May 2022.
+- Other older college/training forms.
+
+The department-hosted 2025/26 funding PDF is explicitly headed “Call for 2025/2026 Programme/Projects Applications for Funding”. It sets a closing date of **31 August 2024**, requires submission to Local Agricultural Offices and says no late, faxed or emailed applications would be accepted. It lists subsistence, smallholder and commercial categories, support for on/off-farm infrastructure, production inputs, enterprise/business development and training, and conditions including provincial farmer-database registration, secure land access, water access where relevant, a business plan, proof of market access, job-creation capacity, relevant approvals, South African ID and ineligibility of government employees/political officeholders.
+
+This 2025/26 PDF is not the 2026/27 call pack announced on 4 August 2025. The visible forms index does not provide a separate 2026/27 application form or a 2027/28 form. The 2026/27 call announcement and 2025/26 form must therefore remain separate records. Do not transfer the 2025/26 printed 31 August 2024 deadline or all of its checklist as confirmed 2026/27 terms.
+
+### 10.3 Provincial Farmer Database: distinguish registration from grant application
+
+The South African Government published a 14 May 2025 statement encouraging North West farmers to register their farming enterprises on the departmental Farmer Database. The statement explains that the database supports farmer profiling and identifies registered farms as potential practical training sites for agricultural graduates in the 2025/26 internship programme. It says registration could be completed online through the departmental website and assistance was available from the nearest agricultural office.
+
+The 15 August 2025 African Farming report separately says registration on the North West Provincial Farmer Database was a requirement for the 2026/27 CASP/Ilima application. This is secondary-reported for that cycle. The 2025/26 department-hosted form also requires database registration by the closing date. These sources support the historical relevance of farmer registration, but the current status, exact process, data fields and any 2027/28 requirement must be confirmed against the live departmental registration form and new application pack. Database registration is not itself a grant application or proof of funding approval.
+
+### 10.4 2026/27 budget allocations are not an applicant call
+
+NWDARD's official **30 June 2026** Budget Vote release records R153.1 million for 2026/27 CASP production support (including seeds, fertiliser and infrastructure), R35.5 million for extension/advisory services, R8.3271 million for farmer training, R10.6491 million for farmer mentorship and R12.053923 million for unemployed agricultural graduate training/stipends. These amounts describe programme budgets and services. They do not create an individual grant award, confirm a current application window or substitute for a 2027/28 applicant pack.
+
+### 10.5 National Blended Finance Scheme and Agro-Energy Fund remain distinct
+
+NWDARD's **16 July 2025** roadshow notice states that the national Blended Finance Scheme is a collaboration between the National Department of Agriculture, Land Bank, IDC and ABSA and combines grant and loan funding for qualifying farmers. The same announcement discusses the Agro-Energy Fund separately. The roadshow was an information-sharing event; it does not establish a live intake, current administrator terms or a North West provincial grant. Keep the national BFS and Agro-Energy Fund as separate national financing leads from the provincial CASP/Ilima call. The BFS's later national status is governed by current national programme communications and should not be inferred from this historical roadshow.
+
+### 10.6 Current district and programme contacts
+
+The current-rendered official Contact Us page lists four districts: Bojanala Platinum, Dr Kenneth Kaunda, Dr Ruth Segomotsi Mompati and Ngaka Modiri Molema, with district and local agricultural offices. It publishes:
+- Programme 3, Agricultural Producer Support and Development: **018 389 5620**.
+- Agricultural Support Services: **018 392 5615**.
+- Agricultural Extension Services: **018 384 3123**.
+- Supply Chain Management: **018 384 6080**.
+
+The directory provides a more granular local-office pathway than the general Programme 3 page. However, neither page expressly confirms which local office will receive the next CASP/Ilima cycle's application or whether the historical hand-delivery procedure will continue. Verify the correct project-area Local Agricultural Office and the new-cycle receiving instructions before an applicant referral. Local-office names and contacts are directory entries, not proof of current funding intake.
+
+### 10.7 Revised research and operational disposition
+
+**Research disposition:** NW-AGRI-001 remains a candidate source. The historical 2026/27 call chronology is now more precise: official announcement 4 August 2025, followed by a secondary-reported extension to 29 August 2025. The current forms index still shows the 2025/26 form and older records, not a 2026/27 or 2027/28 pack. The 2025/26 form's 31 August 2024 deadline belongs to its own prior cycle and must not be confused with the 2026/27 call. The official 30 June 2026 budget confirms CASP and related service allocations, not an open applicant intake. Four district/local-office contacts and programme contacts are published; the new-cycle receiving route remains to be confirmed. The Provincial Farmer Database, national BFS and Agro-Energy Fund remain distinct supporting or financing routes.
+
+**Operational disposition:** NW-AGRI-001 remains **not admitted** to the operational source-monitoring register. The named monitoring owner, backup reviewer, source-specific access/terms outcome, approved cadence, genuine first timestamped monitoring event and next-review timestamp remain outstanding.
+
+### 10.8 Evidence added in this follow-up
+
+1. NWDARD, **DARD Backs Farmers with R252 Million to Drive Food, Jobs, and Growth**, 4 August 2025, official 2026/27 call announcement: https://dard.nwpg.gov.za/index.php/news/dard-backs-farmers-with-r252-million-to-drive-food-jobs-and-growth/
+2. African Farming, 15 August 2025, secondary report of 2026/27 CASP/Ilima extension to 29 August 2025: https://www.africanfarming.com/2025/08/15/extension-for-north-west-casp-and-ilima-letsema-grant-applications/
+3. NWDARD, Application Forms index, including the 2025/26 form posted 29 July 2024: https://dard.nwpg.gov.za/index.php/training-2/
+4. NWDARD official 2025/26 funding application PDF, printed 31 August 2024 closing date: https://dard.nwpg.gov.za/wp-content/uploads/2024/07/CAll-for-funding_FINAL-1-1.pdf
+5. NWDARD, 30 June 2026 Budget Vote release and 2026/27 allocations: https://dard.nwpg.gov.za/index.php/news/mec-madoda-sambathas-r1-2-billion-budget-sparks-new-hope-for-farmers-and-rural-areas/
+6. NWDARD Programme 3, Agricultural Producer Support and Development: https://dard.nwpg.gov.za/index.php/programmes/
+7. NWDARD Contact Us and current-rendered four-district/local agricultural office directory: https://dard.nwpg.gov.za/index.php/contact-us/
+8. South African Government, 14 May 2025, MEC urges farmers to register on the departmental database: https://www.gov.za/news/media-statements/mec-madoda-sambatha-urges-farmers-register-department%E2%80%99s-database-14-may-2025
+9. NWDARD, 16 July 2025, Blended Finance Scheme and Agro-Energy Fund roadshow: https://dard.nwpg.gov.za/index.php/news/roadshow-empowers-farmers-with-knowledge-on-access-to-blended-finance-scheme-and-agro-energy-fund/
+
+No NWDARD, district or programme official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, permission, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
