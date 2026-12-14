@@ -170,3 +170,42 @@ Keep `NAT-TOURISM-001` as a proposed candidate until owner/backup assignment, fo
 The highest-value programme lead surfaced in this assessment is TTF: the Department's current page states applications are open and NEF is the application administrator. This is a programme-level observation, not a general claim that every Tourism Incentive Programme component is open. The MASP WTM call is closed; ATI call details remain unverified; GTIP and TEF are closed to new applications; TGSP is a grading-fee discount route.
 
 No application has been made, no external party has been contacted, and no public opportunity has been published.
+
+
+## 9. Follow-up review: ATI 2027 call document retrieval
+
+**Follow-up review date:** 14 December 2026  
+**Official page re-opened:** [Department of Tourism - Market Access Support Programme](https://www.tourism.gov.za/CurrentProjects/TIP/Market_Access_Support_Programme/Pages/Market_Access_Support_Programme.aspx)
+
+The Department's MASP page was successfully re-opened and its current-call section reconfirmed:
+- WTM Africa 2027, published 18 November 2026;
+- CALL FOR APPLICATIONS - AFRICA TRAVEL INDABA (ATI) 2027, published 10 December 2026.
+
+The ATI call's direct official PDF endpoint was followed from the Department page. The endpoint returned an inaccessible/internal-error response in the available research environment. A direct open attempt also failed. Search-engine indexing returned the MASP landing page and its publication date, but no independently accessible copy of the ATI call PDF or reliable extract of its closing date and eligibility terms.
+
+**Result:** the document's existence and the Department page's stated publication date are confirmed; the ATI call's application deadline, applicant eligibility, supported costs, required documents, submission method and present intake state remain unverified. Do not publish an “open” status or deadline. Do not substitute Africa's Travel Indaba event exhibitor registration for the Department's MASP support application.
+
+### Additional MASP programme rules confirmed from the accessible official page
+
+The page states that:
+- IMASP group support is for qualifying tourism EMEs and QSEs participating in selected international platforms where the Department or South African Tourism is directly involved through a South African pavilion or roadshow.
+- For IMASP group support, the Department pays specified airfare, accommodation and participation costs directly to service providers; other qualifying costs may be reimbursed after the event.
+- IMASP individual support is for qualifying EMEs and QSEs participating in international platforms where the Department and South African Tourism are not directly involved in hosting a pavilion or roadshow. The approved applicant initially bears qualifying costs and claims reimbursement after returning. Dedicated application windows are stated to open quarterly.
+- DMASP group support is for groups of tourism-sector EMEs at domestic trade platforms, with preference for majority black-, youth- and woman-owned EMEs. Most qualifying costs are paid by the Department directly to service providers.
+- Applications are accepted only in response to a specific call for a particular trade platform. The call and programme guidelines govern the required documents and submission route.
+
+These are programme-level rules, not proof that a particular ATI 2027 intake is open or that an individual enterprise qualifies. The exact ATI call document remains the controlling source for that intake.
+
+### Follow-up disposition
+
+| Item | Follow-up result |
+|---|---|
+| Official MASP page and ATI listing | Reconfirmed; publication date shown as 10 December 2026. |
+| ATI PDF direct endpoint | Attempted; inaccessible through available retrieval route. |
+| ATI closing date | Not confirmed. |
+| ATI eligibility and qualifying costs | Not confirmed from the specific call. |
+| ATI application route | General MASP page says calls prescribe the route; specific ATI route not confirmed. |
+| Public opportunity status | Keep unverified; do not publish as open. |
+| Next evidence action | Obtain the call PDF through a working official Department channel or written clarification from the Department. No enquiry has been sent. |
+
+This follow-up does not change the proposed source's admission status and does not create a verified ATI opportunity record.
