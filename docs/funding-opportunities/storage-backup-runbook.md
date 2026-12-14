@@ -130,7 +130,7 @@ Run this PowerShell block from the tool folder:
 
     Get-FileHash (Join-Path $backupRoot "manifest.jsonl") -Algorithm SHA256
 
-The script checks bucket names and object counts/total byte sizes against the 14 December snapshot before downloading. It downloads objects sequentially to limit memory use. Each file is SHA-256 hashed while streamed to disk. Verification re-reads each local file, checks its size and SHA-256 against the manifest, and validates the manifest checksum.
+The script checks bucket names and object counts/total byte sizes against the 14 December snapshot before downloading. It downloads objects sequentially to limit memory use. Each file is SHA-256 hashed while streamed to disk. The downloader compares the returned ETag and byte length with the listing, then re-lists each bucket after downloading and compares every key, size, ETag and last-modified timestamp to detect concurrent changes. Verification re-reads each local file, checks its size and SHA-256 against the manifest, and validates the manifest checksum.
 
 A successful run against the current snapshot should report 6 buckets, 20 objects and 34,020,013 object bytes. If the source inventory legitimately changed, re-query and review it before updating the expected inventory. Do not override an unexplained difference.
 
