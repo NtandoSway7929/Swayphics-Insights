@@ -1,0 +1,174 @@
+# National Provincial Agriculture Source Comparison and Admission-Priority Review
+
+**Review date:** 14 December 2026  
+**Repository branch:** `feat/funding-business-opportunities`  
+**Coverage:** All nine South African provincial agriculture departments  
+**Assessment status:** Comparative review; no provincial source admitted to the active monitoring register by this document  
+**Opportunity status:** Only the Western Cape community/household CASP route is explicitly described as year-round in the reviewed evidence. No blanket provincial farmer-funding intake is established.
+
+## 1. Executive conclusion
+
+Nine province-specific source-network assessments have now been completed for Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape, North West and Western Cape.
+
+The work establishes a useful provincial discovery network, but it does not yet establish nine operationally ready monitoring records. The assessments differ materially in primary-source quality, applicant-route specificity, current call evidence, district routing and unresolved programme terms. Every source remains a candidate pending the formal admission controls, including current endpoint validation, access/terms review, named owner and backup, and an actual first monitoring event.
+
+The strongest immediate monitoring candidate is **Western Cape (WC-AGRI-001)** because the official CASP notice contains category-specific eligibility, documents and district submission routes, and explicitly states that community and household projects may apply throughout the year. This standing route must remain narrowly labelled; the 2027/28 round for other categories closed in May 2026.
+
+**Limpopo (LP-AGRI-001)** has the strongest recently dated, primary applicant-pack evidence: its official 2027/28 programme guideline and category-specific forms specified a closing date of 30 November 2026 at 16:30. That intake is closed at the review date, but the source is a strong monitoring candidate for the next cycle.
+
+**Eastern Cape (EC-AGRI-001)** and **Mpumalanga (MP-AGRI-001)** have relevant current-cycle programme leads, but their call-status evidence has material limitations: the Eastern Cape general deadline is supported by a secondary report quoting the MEC and its infrastructure PDF has conflicting date metadata; Mpumalanga's official form does not state a deadline and the reported 11 September 2026 close is secondary evidence.
+
+**Gauteng (GP-AGRI-001)** requires further primary-source work before it should receive a high monitoring priority. The provincial department's identity and farmer-support function are evidenced, but the reviewed material did not establish an authoritative current call pack, submission route and complete terms.
+
+No candidate is promoted to active or watch status here. No owner is assigned. No public opportunity listing is authorised.
+
+## 2. Nine-province comparison
+
+| Province | Candidate ID | Source and evidence position | Applicant-route / latest intake finding at 14 Dec 2026 | Monitoring priority |
+|---|---|---|---|---|
+| Western Cape | WC-AGRI-001 | Strong official department and Elsenburg grant portal; detailed 2027/28 CASP notice, business-plan format, district contacts and APSD service page | Community and household projects: year-round route stated in official notice. Smallholder/commercial land-reform and agri-processing 2027/28 round closed 15 May 2026. | **P1 - strongest immediate route** |
+| Limpopo | LP-AGRI-001 | Strong official producer-support page, 2027/28 programme guideline and separate applicant forms by category | 2027/28 Farmer Support Programme closed 30 Nov 2026 at 16:30. Distinct forms cover household, smallholder/organised, agro-processing and EPWP routes. | **P1 - next-cycle monitoring** |
+| Eastern Cape | EC-AGRI-001 | Official department, district and programme pages; official infrastructure PDF; general Farmer Support close supported by Farmer's Weekly quoting MEC | 2027/28 Farmer Support Programme reportedly closed 30 Oct 2026. Infrastructure PDF has 2027/28 title but 10 Oct 2025 advert date and backlog wording; current intake unresolved. | **P1 - resolve notice conflict** |
+| Mpumalanga | MP-AGRI-001 | Official department forms library and 2027/28 CASP form; district routing and programme leads | Official form contains no deadline. Secondary source reports CASP and Bridge Fund calls closed 11 Sep 2026; primary call and full terms not independently retrieved. | **P1 - obtain primary notice** |
+| KwaZulu-Natal | KZN-AGRI-001 | Official KZNDARD website, news archive, invitation-adverts archive, graduate portal and tenders endpoint | 2026/27 project-funding call reported closed 15 Jan 2026 by secondary directory. July 2026 notices refer to emerging/subsistence support and planting activity, but complete terms and application status were not verified. | **P2 - resolve July 2026 notices** |
+| Northern Cape | NC-AGRI-001 | Official department, contact page, Thusong service pages, provincial budget/SOPA and current programme news | CASP/Ilima application route described through district offices/Thusong centres; no current province-wide deadline or current call pack verified. Budget and farmer-graduation news are programme evidence, not open calls. | **P2 - obtain current applicant pack** |
+| Free State | FS-AGRI-001 | Official ARDREA site and 2026/27 Budget Vote; Farmer Support page and five regional centres | Previous 2026/27 round closed 9 Oct 2025, based on secondary report. No official 2027/28 call with current dates and complete terms verified. | **P2 - next-cycle discovery** |
+| North West | NW-AGRI-001 | Official department programme and district contacts; 2026/27 budget announcements | CASP/Ilima programme and allocations evidenced; historical 2026/27 application round closed 29 Aug 2025 in secondary reporting. No official 2027/28 applicant call verified. | **P2 - next-cycle discovery** |
+| Gauteng | GP-AGRI-001 | Provincial department identity and Farmer Support and Development function evidenced; historical calls and secondary 2027/28 date lead | No current provincial intake verified from an accessible official call document; application forms, full terms and submission route remain unconfirmed. | **P3 - primary-source remediation** |
+
+**Priority meaning**
+- **P1:** High-value source for immediate manual monitoring or resolution of a material applicant-route/call-status question.
+- **P2:** Relevant source, but current call evidence or route specificity needs improvement before active monitoring.
+- **P3:** Identity is relevant, but primary-source endpoint and applicant process need more work before admission.
+- These are research-work priorities only. They are not monitoring statuses and do not imply source admission.
+
+## 3. Cross-province findings
+
+### 3.1 Applicant routes are not uniform
+
+The reviewed provinces use materially different applicant processes:
+- Western Cape publishes a category-specific CASP notice and explicitly allows year-round community and household applications.
+- Limpopo uses a central 2027/28 Farmer Support pack with separate forms by producer scale and activity, and a fixed deadline.
+- Eastern Cape's general support deadline is known through a secondary report quoting the MEC; its infrastructure notice requires date/backlog clarification.
+- Mpumalanga publishes a 2027/28 CASP form, but the form itself does not establish an open window.
+- Northern Cape describes an application route through district agriculture offices and selected Thusong centres, but does not publish a verified current general deadline in the reviewed evidence.
+- KwaZulu-Natal publishes multiple programme and invitation-advert endpoints, but the full July 2026 farmer-support notice and forms remain to be retrieved and reconciled.
+- Free State and North West have programme and budget evidence, but a current 2027/28 applicant pack was not verified.
+- Gauteng needs the strongest primary-source remediation before a reliable applicant route can be described.
+
+A common “provincial agriculture grant” label would therefore mislead applicants. Each opportunity must be represented by its own applicant category, instrument, terms, deadline, route and evidence.
+
+### 3.2 Budget allocations are not applicant opportunities
+
+Provincial budget votes, CASP allocations, Ilima/Letsema allocations, programme output counts, farmer graduations, infrastructure commitments and beneficiary targets are important source-discovery evidence. They do not establish:
+- that an application window is open;
+- that the allocation is available for direct awards to individual applicants;
+- that a specific applicant is eligible;
+- that a grant rather than in-kind support, infrastructure or procured services will be provided;
+- the award ceiling or matching contribution; or
+- that approval or funding is guaranteed.
+
+The same rule applies to national conditional-grant schedules. A provincial allocation is not a direct grant to a farmer.
+
+### 3.3 National CASP / Ilima-Letsema grant-framework change
+
+The OECD's 2026 Agricultural Policy Monitoring and Evaluation report describes the CASP grant programme as merged with the Ilima/Letsema grant programme in 2026 and states that the National Policy on Comprehensive Producer Development Support is being implemented through provinces. The Division of Revenue Bill's 2027/28 CASP business-plan timetable separately describes provincial business-plan submission and national assessment milestones.
+
+The operational implication is to monitor both the current official provincial applicant-facing programme names and the national grant-framework transition. Do not assume that a national business-plan deadline is a farmer application deadline. Do not silently merge programme records or infer that a provincial form is invalid solely because the national grant framework is changing. Confirm the operative provincial applicant instructions and national allocation/transfer arrangements before publishing.
+
+### 3.4 Distinguish support instruments
+
+The nine assessments identify several kinds of support that must not be collapsed into a cash-grant category:
+- direct or conditional grant assistance;
+- production inputs and equipment;
+- infrastructure support;
+- extension and advisory services;
+- training and mentorship;
+- household food-security interventions;
+- agri-processing support;
+- blended finance or loan routes;
+- graduate placement or host-farmer opportunities;
+- procurement and supplier tenders; and
+- market-access or business-development services.
+
+For example, Western Cape's CASP notice routes enterprises above a stated turnover threshold to blended funding with Land Bank. Northern Cape and several other provinces describe extension services separately from funding. KwaZulu-Natal's unemployed agricultural graduate portal includes host-farmer and graduate-related routes that must not be treated as an ordinary farmer grant. Procurement notices remain separate from all of these.
+
+### 3.5 Evidence quality and source maturity
+
+The strongest primary-source maturity is currently Western Cape and Limpopo. Eastern Cape, Mpumalanga and KwaZulu-Natal have relevant leads but need call-level reconciliation. Northern Cape has a clear standing service/application route but lacks a current, complete applicant pack. Free State and North West have stronger programme/budget evidence than current applicant-call evidence. Gauteng has the largest current applicant-route evidence gap.
+
+This is a maturity assessment of the reviewed records, not a judgement about the underlying departments' capability or the amount of funding available.
+
+## 4. Admission recommendation
+
+### 4.1 Do not bulk-admit all nine
+
+The nine candidates should not be added to the active monitoring register as a batch. Each needs its own exact canonical endpoint, authority role, review method, access/terms review, named owner and backup, and first timestamped monitoring event. A provincial homepage alone is not a sufficient operational endpoint where a specific programme page or notice archive exists.
+
+### 4.2 Recommended staged admission sequence
+
+| Sequence | Candidate | Work required before admission |
+|---|---|---|
+| 1 | WC-AGRI-001 | Verify that the year-round community/household route remains operative; revalidate district contacts and current form; record closed 2027/28 category rounds separately. |
+| 2 | LP-AGRI-001 | Capture exact official guideline, all category forms, submission instructions and archive endpoint; record 30 Nov 2026 round as closed and establish a next-cycle check. |
+| 3 | EC-AGRI-001 | Retrieve original general Farmer Support notice and full forms; resolve infrastructure PDF's 2025 deadline and backlog wording; validate current district directory. |
+| 4 | MP-AGRI-001 | Retrieve primary 2027/28 CASP and Bridge Fund advertisements; verify deadline, financial instrument, eligibility, forms and submission route. |
+| 5 | KZN-AGRI-001 | Retrieve full July 2026 emerging/subsistence and planting notices, graduate portal forms and current application status; separate host-farmer, graduate, grant and procurement streams. |
+| 6 | NC-AGRI-001 | Obtain current CASP/Ilima forms and category guide; confirm whether the standing route is open to the relevant applicant type; revalidate district and Thusong schedules. |
+| 7 | FS-AGRI-001 | Obtain current 2027/28 Farmer Support call, application pack and district submission details; confirm whether the prior annual process will repeat. |
+| 8 | NW-AGRI-001 | Obtain current 2027/28 CASP/Ilima applicant notice, forms and terms; confirm programme contacts and district submission route. |
+| 9 | GP-AGRI-001 | Identify current official department programme endpoint and retrieve current Farmer Support/CASP call, forms, eligibility, deadlines and submission route before admission consideration. |
+
+This sequence prioritises a usable applicant route and the value of resolving a live or recent call-status question. It does not imply that lower-ranked provinces have less need or less funding.
+
+## 5. Opportunity-publication controls
+
+Before an agriculture opportunity is published to Swayphics Insights, the opportunity record should capture at least:
+1. Official programme owner and implementing/administrating body.
+2. Province and eligible project location.
+3. Exact applicant category: household, subsistence, smallholder, commercial, land-reform beneficiary, cooperative, agri-processor, graduate, host farmer or other.
+4. Instrument: grant, blended finance, loan, in-kind inputs, infrastructure, training, advisory service, wage/placement support or procurement.
+5. Eligible costs and excluded activities.
+6. Eligibility, land tenure, water rights, regulatory compliance and registration requirements.
+7. Application pack version/date and exact official notice.
+8. Opening and closing date/time, timezone, submission route and receiving office.
+9. Whether applications are open, closed, year-round, paused, backlog-only, unknown or awaiting confirmation.
+10. Evidence date, reviewer, next check and last verified source.
+11. Clear statement that submission does not guarantee approval or award where the source says so.
+
+Use “year-round applications stated by the department” only where the official source expressly says so and only for the specified applicant category. Use “current status unconfirmed” when the source does not provide a reliable date or current intake status. Never infer openness from an available PDF, an undated form, budget allocation, programme activity or a generic enquiry contact.
+
+## 6. Operational next steps
+
+1. Complete the nine source-specific remediation tasks in the staged sequence.
+2. Reconcile source identity, exact endpoint, redirect/final URL and department/administrator roles.
+3. Record each provincial department as a candidate until admission fields are complete.
+4. Decide monitoring cadence only after considering each source's actual notice frequency and application cycle.
+5. Assign owner and backup only through an explicit operational decision.
+6. Record the first actual manual monitoring event and next review due date.
+7. Add source records to the canonical register only after all admission gates pass.
+8. Create opportunity records only from a dated primary call with complete enough terms to support an accurate applicant-facing summary.
+
+## 7. Evidence base
+
+The nine detailed assessments are the underlying evidence records and contain province-specific primary/secondary source links, contact routes, limitations and programme findings:
+
+1. [Eastern Cape provincial agriculture assessment](eastern-cape-provincial-agriculture-source-network-assessment.md)
+2. [Free State provincial agriculture assessment](free-state-provincial-agriculture-source-network-assessment.md)
+3. [Gauteng provincial agriculture assessment](gauteng-provincial-agriculture-source-network-assessment.md)
+4. [KwaZulu-Natal provincial agriculture assessment](kwazulu-natal-provincial-agriculture-source-network-assessment.md)
+5. [Limpopo provincial agriculture assessment](limpopo-provincial-agriculture-source-network-assessment.md)
+6. [Mpumalanga provincial agriculture assessment](mpumalanga-provincial-agriculture-source-network-assessment.md)
+7. [Northern Cape provincial agriculture assessment](northern-cape-provincial-agriculture-source-network-assessment.md)
+8. [North West provincial agriculture assessment](north-west-provincial-agriculture-source-network-assessment.md)
+9. [Western Cape provincial agriculture assessment](western-cape-provincial-agriculture-source-network-assessment.md)
+
+National context:
+- [Division of Revenue Bill B5-2026, Schedule/process for 2027/28 CASP business-plan approval](https://www.gov.za/sites/default/files/gcis_document/202602/division-revenue-bill-b5-2026.pdf#page=137).
+- [OECD, Agricultural Policy Monitoring and Evaluation 2026: South Africa](https://www.oecd.org/en/publications/agricultural-policy-monitoring-and-evaluation-2026_2c7f3be1-en/full-report/south-africa_6f0ebaae.html).
+
+## 8. Scope and limitations
+
+This is a comparative desk review of the nine provincial assessment files and national policy/timetable evidence. It does not replace the underlying source assessments. It does not establish that every programme mentioned is currently funded, open or accepting applications. Some provincial call dates rely on secondary reporting where the original notice was not retrieved; those are explicitly marked in the underlying assessments and must not be upgraded to confirmed primary evidence.
+
+No provincial source is admitted to the operational monitoring register by this document. No monitoring owner or backup is assigned, no monitoring event is fabricated, and no opportunity is published. No external enquiry or application was made. No database, schema, automation, public listing, merge or deployment was changed.
