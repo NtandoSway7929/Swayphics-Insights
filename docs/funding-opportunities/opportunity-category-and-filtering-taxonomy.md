@@ -6,7 +6,7 @@
 
 ## 1. Purpose and governing rule
 
-This document defines how verified opportunities are classified and how readers can filter them. It makes the existing taxonomy operational without replacing the canonical opportunity classes and lifecycle statuses in `source-monitoring-specification.md`.
+This document is the canonical authority for financial/support instruments and the controlled applicant, business-stage, sector, programme-focus and geography vocabularies. The opportunity-class list and lifecycle values are governed by `source-monitoring-specification.md`; this document defines their public labels and filtering use. The data dictionary governs field-level workflow values, including the independent verification and publication states.
 
 The taxonomy is an internal controlled vocabulary for consistent discovery. It is not a claim that every label is an official South African government classification. Preserve the funder's original wording in the evidence record and map it to the closest supported internal term.
 
@@ -68,6 +68,12 @@ Choose the class that best describes the actual application or transaction. Exam
 - A corporate programme that awards a grant: retain `private_or_corporate_call` as the primary class when the defining feature is the corporate programme, and record grant as the instrument. Do not duplicate the same record solely to appear in multiple categories.
 
 If two classes appear equally plausible, record the rationale and have an editor resolve it before publication.
+
+### 3.2 Canonical class governance
+
+The 14 values in this section must match the controlled opportunity-class list in `source-monitoring-specification.md`, section 5. That specification is the single authority for adding, removing or changing a machine class. This taxonomy supplies the reader-facing labels and classification guidance only.
+
+A class describes the nature of the opportunity, not the financial mechanism used to deliver value. Record the latter under section 4. Do not create additional class values from public display phrases, source wording, applicant groups or instrument types. A proposed class change requires documented rationale, impact assessment, versioning and approval before implementation.
 
 ## 4. Financial and support instrument
 
@@ -247,7 +253,9 @@ For local restrictions, record the official district, metropolitan municipality,
 
 ## 10. Lifecycle status and public display
 
-The machine status values remain those defined in the source-monitoring specification. Public labels may follow the public listing template, with these mappings:
+### 10.1 Lifecycle display mapping
+
+The machine lifecycle values remain exactly those defined in `source-monitoring-specification.md`, section 6. Public labels may follow the public listing template, with these mappings:
 
 | Internal lifecycle value | Public label |
 |---|---|
@@ -263,7 +271,13 @@ The machine status values remain those defined in the source-monitoring specific
 | `rejected` | Not displayed |
 | `archived` | Archive only |
 
-Special editorial qualifiers such as “Open - closing date not stated” and “Open - prerequisite clarification required” are display qualifiers, not new lifecycle machine states. The underlying lifecycle status must remain `open` only if the workflow's evidence and prerequisite rules permit it. If a prerequisite blocks action or remains unresolved, use the appropriate non-actionable state defined by the workflow and explain it.
+Special editorial qualifiers such as “Open - closing date not stated” and “Open - prerequisite clarification required” are display qualifiers, not new lifecycle machine states. The underlying lifecycle status may remain `open` only where the workflow's evidence and prerequisite rules permit it. If a prerequisite blocks action or remains unresolved, use the appropriate non-actionable lifecycle value and explain the limitation.
+
+### 10.2 Verification and publication are independent controls
+
+Lifecycle must not be used as a substitute for verification or publication. Use the exact verification-state and publication-state values defined in `opportunity-data-dictionary-and-record-schema.md`, section 5. Do not add verification or publication values to the lifecycle enum, and do not derive a verification outcome solely from a lifecycle label.
+
+A record is eligible for public discovery only when its publication state is `published`, its verification state is current and approved under the verification workflow, and the public projection requirements are met. A record with lifecycle `open` is not automatically verified, approved or publicly actionable. Keep draft, review, approved-but-unpublished, suppressed and withdrawn records out of public discovery as required by the data dictionary and logical model.
 
 ## 11. Filter design and user experience
 
@@ -331,7 +345,7 @@ Suggested conceptual fields (adapt names to the existing implementation rather t
 Validation:
 
 - Reject unsupported enum values.
-- Reject a public record with no primary class, lifecycle status, verified source, last-verified timestamp or reviewer approval.
+- Reject a public record with no primary class, lifecycle status, current verification, published publication state, verified source, last-verified timestamp or required reviewer approval.
 - Do not populate a geography or sector from the source institution's location or identity.
 - Empty arrays mean “not assigned”; do not treat them as “all”.
 - Store unknown explicitly where the interface or data contract needs to distinguish unknown from not applicable.
