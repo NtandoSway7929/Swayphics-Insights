@@ -1,5 +1,6 @@
 import { GetObjectCommand, ListBucketsCommand, ListObjectsV2Command, S3Client } from '@aws-sdk/client-s3';
 import { createHash } from 'node:crypto';
+import { verifyBackup as verifyBackupDirectory } from './storage-object-backup-verifier.mjs';
 import { createReadStream, createWriteStream } from 'node:fs';
 import { mkdir, readFile, stat, unlink, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
@@ -109,109 +110,7 @@ async function downloadObject(client, bucketName, listed, objectsDir) {
 }
 
 async function verifyBackup(argument) {
-  const root = resolve(argument);
-  const marker = join(root, 'BACKUP_INCOMPLETE.txt');
-  const manifestPath = join(root, 'manifest.jsonl');
-  const summaryPath = join(root, 'backup-summary.json');
-
-  await stat(root);
-  await stat(manifestPath);
-  await stat(summaryPath);
-  try {
-    await stat(marker);
-    throw new Error('BACKUP_INCOMPLETE.txt exists. The export did not complete.');
-  } catch (error) {
-    if (error?.code !== 'ENOENT') throw error;
-  }
-
-  const summary = JSON.parse(await readFile(summaryPath, 'utf8'));
-  if (
-    summary.backupFormatVersion !== 1 ||
-    typeof summary.scriptVersion !== 'string' ||
-    summary.projectRegion !== 'eu-west-1' ||
-    summary.manifestFile !== 'manifest.jsonl' ||
-    !Number.isSafeInteger(summary.bucketCount) ||
-    !Number.isSafeInteger(summary.objectCount) ||
-    !Number.isSafeInteger(summary.totalObjectBytes) ||
-    !Array.isArray(summary.buckets)
-  ) {
-    throw new Error('Backup summary is missing valid format, source, or inventory metadata.');
-  }
-
-  const expectedByName = new Map(EXPECTED_BUCKETS.map((bucket) => [bucket.name, bucket]));
-  if (summary.bucketCount !== EXPECTED_BUCKETS.length || summary.buckets.length !== EXPECTED_BUCKETS.length) {
-    throw new Error('Backup summary does not contain the complete expected bucket inventory.');
-  }
-  const summaryBucketNames = new Set();
-  for (const bucket of summary.buckets) {
-    const expected = expectedByName.get(bucket.name);
-    if (!expected || summaryBucketNames.has(bucket.name)) {
-      throw new Error('Backup summary contains an unknown or duplicate bucket.');
-    }
-    summaryBucketNames.add(bucket.name);
-    if (
-      bucket.public !== expected.public ||
-      bucket.objectCount !== expected.objectCount ||
-      bucket.totalBytes !== expected.totalBytes ||
-      bucket.actualObjectCount !== expected.objectCount ||
-      bucket.actualTotalBytes !== expected.totalBytes ||
-      bucket.fileSizeLimit !== expected.fileSizeLimit ||
-      JSON.stringify(bucket.allowedMimeTypes) !== JSON.stringify(expected.allowedMimeTypes)
-    ) {
-      throw new Error('Backup summary inventory does not match the approved snapshot for ' + bucket.name + '.');
-    }
-  }
-
-  const manifestHash = await hashFile(manifestPath);
-  if (manifestHash !== summary.manifestSha256) throw new Error('Manifest SHA-256 does not match the summary.');
-
-  const lines = (await readFile(manifestPath, 'utf8')).split(/\r?\n/).filter(Boolean);
-  const records = lines.map((line) => JSON.parse(line));
-  if (records.length !== summary.objectCount) throw new Error('Manifest object count does not match the summary.');
-
-  if (records.length !== summary.objectCount) throw new Error('Backup summary object count is inconsistent.');
-
-  const knownBuckets = new Set(EXPECTED_BUCKETS.map((bucket) => bucket.name));
-  const seen = new Set();
-  const bucketCounts = new Map(EXPECTED_BUCKETS.map((bucket) => [bucket.name, 0]));
-  const bucketBytes = new Map(EXPECTED_BUCKETS.map((bucket) => [bucket.name, 0]));
-  let verifiedBytes = 0;
-  for (const record of records) {
-    if (!knownBuckets.has(record.bucket) || typeof record.key !== 'string' || !record.key) {
-      throw new Error('Manifest contains an invalid bucket or key.');
-    }
-    if (!Number.isSafeInteger(record.sizeBytes) || record.sizeBytes < 0 || !/^[a-f0-9]{64}$/.test(record.sha256)) {
-      throw new Error('Manifest contains invalid size or checksum metadata.');
-    }
-    const identity = record.bucket + '\0' + record.key;
-    if (seen.has(identity)) throw new Error('Manifest contains a duplicate bucket/key pair.');
-    seen.add(identity);
-    bucketCounts.set(record.bucket, bucketCounts.get(record.bucket) + 1);
-    bucketBytes.set(record.bucket, bucketBytes.get(record.bucket) + record.sizeBytes);
-    const expectedName = sha256(identity) + '.bin';
-    if (record.storageFile !== expectedName) throw new Error('Manifest filename does not match its bucket/key identity.');
-
-    const filePath = join(root, 'objects', record.bucket, record.storageFile);
-    const info = await stat(filePath);
-    if (!info.isFile()) throw new Error('Stored object is not a regular file in bucket ' + record.bucket + '.');
-    if (info.size !== record.sizeBytes) throw new Error('Stored file size mismatch in bucket ' + record.bucket + '.');
-    if (await hashFile(filePath) !== record.sha256) throw new Error('Stored file SHA-256 mismatch in bucket ' + record.bucket + '.');
-    verifiedBytes += info.size;
-  }
-
-  for (const expected of EXPECTED_BUCKETS) {
-    if (bucketCounts.get(expected.name) !== expected.objectCount || bucketBytes.get(expected.name) !== expected.totalBytes) {
-      throw new Error('Manifest coverage does not match the approved object inventory for ' + expected.name + '.');
-    }
-  }
-  const expectedTotalBytes = EXPECTED_BUCKETS.reduce((sum, bucket) => sum + bucket.totalBytes, 0);
-  const expectedTotalObjects = EXPECTED_BUCKETS.reduce((sum, bucket) => sum + bucket.objectCount, 0);
-  if (records.length !== expectedTotalObjects || verifiedBytes !== expectedTotalBytes || summary.totalObjectBytes !== expectedTotalBytes) {
-    throw new Error('Verified object totals do not match the approved inventory snapshot.');
-  }
-  console.log('Verification passed: ' + records.length + ' objects, ' + verifiedBytes + ' bytes, ' + summary.bucketCount + ' buckets.');
-  console.log('Manifest SHA-256: ' + manifestHash);
-  console.log('Encryption is not checked by this verifier.');
+  return verifyBackupDirectory(argument, EXPECTED_BUCKETS);
 }
 
 async function exportBackup(argument) {
