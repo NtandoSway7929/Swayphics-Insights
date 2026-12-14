@@ -406,7 +406,7 @@ This is illustrative structure only, not a live database payload or a claim that
   "official_title": "Example Innovation Call",
   "display_title": "Example Innovation Call",
   "primary_class": "research_or_innovation_call",
-  "status": "intake_unconfirmed",
+  "status": "needs_verification",
   "verification_state": "in_research",
   "publication_state": "draft",
   "discovered_at": "2026-12-14T10:00:00Z",
