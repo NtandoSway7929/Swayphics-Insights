@@ -225,6 +225,22 @@ async function check(label, fn) {
       assert.equal(await page.locator("#question-text").evaluate(node => document.activeElement === node), true);
     });
 
+    await check("Enabled Back button retains solid WCAG AA contrast", async () => {
+      const back = await page.locator("#previous-question").evaluate(node => ({
+        background: getComputedStyle(node).backgroundColor,
+        foreground: getComputedStyle(node).color,
+        backgroundImage: getComputedStyle(node).backgroundImage,
+        disabled: node.disabled
+      }));
+      assert.equal(back.disabled, false);
+      assert.equal(back.background, "rgb(255, 255, 255)");
+      assert.equal(back.backgroundImage, "none");
+      assert.ok(contrastRatio(back.foreground, back.background) >= 4.5);
+    });
+
+    await accessibilityCheck(page, "Funding question state with enabled Back button passes automated WCAG A/AA checks");
+
+
     await page.getByLabel("In progress").check();
     await page.locator("#previous-question").click();
 
