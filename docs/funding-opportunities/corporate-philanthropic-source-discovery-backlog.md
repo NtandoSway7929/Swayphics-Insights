@@ -197,3 +197,77 @@ Official sources:
 | PHIL-CJTF-001 | Fund identity, NPC/PBO registration, published eligibility framework, grant ranges and an advertised open call confirmed from official CJTF pages. | Retain and inspect the full call pack; confirm all detailed eligibility and submission requirements, deadline timezone and amendments before public listing. |
 
 **No application was submitted.** No applicant eligibility decision was made. The FirstRand records remain programme-source leads rather than confirmed open calls; CJTF has a dated open call advertised by the official fund, but public listing remains subject to the call-pack review and the normal editorial release gate.
+
+
+## 9. Official-source verification update: Standard Bank, Absa and Sasol
+
+**Checked:** 14 December 2026 (South Africa time; exact access time was not retained in this research note).  
+**Method:** official bank/corporate programme pages and official supplier-development portals surfaced in the source review. This is a page-level verification, not a legal-register search, application submission, account-specific eligibility decision, or confirmation that a particular supplier will be selected.
+
+### 9.1 Standard Bank: distinguish enterprise development from supplier development and procurement
+
+The official Enterprise Development FAQs describe eligibility conditions that vary by programme stream. The page states that a supplier-development participant must be an active supplier on Standard Bank's procurement database (Tier 1), or a supplier to a Standard Bank supplier (Tier 2). The same page describes a transactional-business-account condition for enterprise-development clients, alongside turnover and applicant-role requirements. These conditions must not be collapsed into one universal eligibility rule: the relevant stream and its own criteria control.
+
+The official Supplier Marketplace page explains that registration places a business in a supplier database; it does not guarantee a contract. Suppliers may be considered for tenders when opportunities arise and when pre-qualification criteria and procurement policy are met. The page also describes a Procurement Readiness Programme with training, mentoring and financing support, particularly for small businesses awarded contracts.
+
+The bank's 2025 Sustainability Disclosures Report provides corroborating historical programme context: supplier development participants were suppliers with active Standard Bank spend or suppliers to Standard Bank suppliers, and support included access to finance, business development and procurement opportunities. The report is not evidence of a currently open application round.
+
+**Record decision:** retain Standard Bank as a bank-linked enterprise/supplier-development and procurement source. Create distinct programme and procurement-route records. Do not describe supplier-database registration as a grant application, and do not publish a general funding call from these evergreen pages. Current stream-specific intake, exact finance products/rates/repayment terms, selection route and any dated call remain unverified.
+
+Official sources:
+- Enterprise Development FAQs: https://www.standardbank.co.za/southafrica/business/products-and-services/business-solutions/industry/enterprise-development-solutions-frequently-asked-questions
+- Supplier Marketplace: https://www.standardbank.co.za/southafrica/personal/products-and-services/ways-to-bank/supplier-marketplace
+- 2025 Sustainability Disclosures Report: https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/RTS/2025/SBG_SustainabilityDisclosuresReport2025.pdf
+
+### 9.2 Absa: procurement marketplace, supplier development and contract-linked finance
+
+Absa's official Procurement Marketplace page states that prospective SMMEs can create supplier profiles, upload value propositions and identify procurement categories. Qualifying SMMEs may be eligible for Absa's Supplier Development Programme, which provides business support, training, mentoring and advisory support.
+
+The page explicitly ties access to funding to an offtake agreement or a business/contract awarded through Group Procurement. It also directs suppliers to use the marketplace to enquire about tenders, requests for proposals and quotations. Accordingly, profile registration, a procurement opportunity, selection into supplier development and contract-backed finance are separate stages, not one open funding application.
+
+Absa's Enterprise Development page separately describes business-development support, funding-readiness assistance and access to markets for emerging Black-owned SMMEs. It directs enquiries to Absa's Enterprise Development contact channels. The page does not, by itself, establish a dated open grant call, a universal funding entitlement or the detailed terms of a finance product.
+
+**Record decision:** retain Absa as a procurement and enterprise/supplier-development source. Model the marketplace as a supplier/procurement channel, the ESD programme as a support programme, and any contract-linked finance as a separate finance instrument/provider record once its legal provider and terms are established. Do not label marketplace registration as funding or infer that every registered supplier qualifies for finance. Current programme intake, selection criteria beyond the published summary, finance provider/terms and any dated open call remain unverified.
+
+Official sources:
+- Absa Procurement Marketplace: https://www.absa.co.za/business/procurement-marketplace/
+- Absa Enterprise and Supplier Development: https://www.absa.co.za/business/starting-my-business/setting-up-my-business/enterprise-and-supplier-development/
+
+### 9.3 Sasol: nomination pathway, Linkage, current programme states and supplier onboarding
+
+Sasol's official ESD Supplier Development page states that the programme is ongoing but participation is through internal nomination. There is no open application for this programme. Linkage registration creates a business profile and helps Sasol identify potential matches; registration does not confirm programme selection.
+
+The page's general ESD requirements include at least 51% Black ownership, South African registration and location with South African citizen owners, owner-managed for-profit operation, SARS tax compliance, and annual turnover above R250,000 and below R50 million. It also states that meeting the general requirements does not guarantee selection, funding or a procurement contract. Programme-specific criteria still apply.
+
+Sasol's official Transporter Development page describes its current cohort as in progress and directs businesses to Linkage for future opportunities. This is evidence of an ongoing programme with no presently advertised open intake on that page, not an open application.
+
+Sasol's official "Become a Supplier" page states that SAP Ariba self-registration for new prospective suppliers is temporarily closed until further notice. It identifies Linkage as the future relevant SMME entry point and provides interim contact routes for prospective suppliers. Existing suppliers are directed to a formal invitation process for Ariba.
+
+A separate Sasol Enterprise and Supplier Development page still contains a Business Accelerator notice with a historical closing date of 22 September 2021. That notice is stale and must not be represented as a current opportunity. The historical page can remain a discovery clue for the Sasol Business Incubator, but a new dated intake must be independently evidenced before publication.
+
+**Record decision:** retain Sasol as a multi-stream ESD source, but split its records by programme and route:
+- Supplier Development: ongoing, internal nomination; not open for direct application.
+- Transporter Development: current cohort in progress; future opportunities via Linkage.
+- Linkage: business-profile and opportunity-discovery platform; registration is not programme selection.
+- New-supplier Ariba onboarding: self-registration temporarily closed; interim enquiry route published.
+- Business Accelerator notice dated 2021: historical/closed evidence only; do not list as current.
+
+Do not infer that Linkage registration is an application for every programme or that general ESD eligibility guarantees funding, procurement or selection. Exact programme-specific intake dates, funding instruments and terms must be verified individually.
+
+Official sources:
+- Supplier Development: https://esd.sasol.com/programme/supplier-development/
+- Transporter Development: https://esd.sasol.com/programme/transporter-development/
+- Sasol ESD contact and Linkage: https://esd.sasol.com/resource-hub/contact-us/
+- Become a Supplier / Ariba status: https://www.sasol.com/suppliers/become-a-supplier
+- Historical Business Accelerator page: https://www.sasol.com/enterprise-and-supplier-development
+
+### 9.4 Updated candidate disposition
+
+| Candidate | Source-review finding | Disposition and remaining gate |
+|---|---|---|
+| CORP-STDB-001 | Official FAQs confirm distinct enterprise- and supplier-development conditions; Supplier Marketplace registration does not guarantee a contract. | Retain as separate enterprise-development, supplier-development and procurement pathways. Verify current intake, stream-specific instrument, finance terms and tested application route. |
+| CORP-ABSA-001 | Official marketplace confirms supplier profiles, procurement enquiries and supplier-development support; funding is linked to an awarded offtake agreement/contract. | Retain as procurement/ESD lead. Verify programme selection, legal finance provider, contract-linked finance terms and current intake. |
+| CORP-SASOL-001 | Official Supplier Development page confirms nomination-only participation; Linkage is profile/discovery, not selection. | Retain as nomination-based programme. Keep Transporter Development, Linkage and Ariba onboarding separate. Verify future cohort dates and programme-specific instruments. |
+| SASOL-ACCELERATOR-HIST-001 (discovery note only) | Official corporate page contains a Business Accelerator application notice with a 22 September 2021 deadline. | Treat as historical/closed. Do not create a current opportunity or infer that the old application route remains operational. |
+
+**Publication decision:** no Standard Bank or Absa open funding call was established by these pages. Sasol's Supplier Development programme is nomination-only; its Transporter Development cohort is in progress; its Ariba self-registration is temporarily closed; and the surfaced Accelerator deadline is historical. No candidate is promoted to the canonical source-monitoring register by this update. No application was submitted, no finance terms were quoted, and no applicant-specific eligibility decision was made.
