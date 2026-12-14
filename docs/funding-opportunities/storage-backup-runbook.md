@@ -84,7 +84,7 @@ The install creates package.json and package-lock.json in the tool folder. Do no
 
 ## 5. Run the object export
 
-Copy the exact endpoint and region from Storage > Configuration > S3. The script expects the HTTPS S3 endpoint to end in /storage/v1/s3.
+Copy the endpoint and region from Storage > Configuration > S3. The script requires the direct HTTPS host `https://sqifhribgsqfaxgtobsa.storage.supabase.co/storage/v1/s3` and region `eu-west-1`, matching Supabase's documented direct storage hostname pattern. If the Dashboard displays a different endpoint, stop and reconcile it before changing the script; do not bypass this source-project guard.
 
 Run this PowerShell block from the tool folder:
 
