@@ -350,7 +350,7 @@ These are admission blockers, not clerical details. Do not backfill names, check
 Recommended order for the next controlled admission work:
 1. **WC-AGRI-001:** first, because its official category-specific route, dated extension notice and programme contacts are now rechecked. The live “now OPEN” banner remains unresolved and district receiving contacts still need direct validation; retain the year-round route as notice-stated, not operationally confirmed.
 2. **LP-AGRI-001:** second, because its official 2027/28 guideline, category forms, deadline and district route are the most complete recently dated applicant pack; scope monitoring to the main Farmer Support endpoints and keep EPWP separate.
-3. **EC-AGRI-001 and MP-AGRI-001:** resolve the material primary-call and programme/instrument gaps before final source-scope approval.
+3. **EC-AGRI-001 and MP-AGRI-001:** Eastern Cape's 2027/28 Farmer Support deadline is now recorded as reportedly extended to 14 November 2026, based on a mirrored MEC social post; the department-hosted extension notice and full general call pack remain unverified, while the separate infrastructure intake still has unresolved date/backlog wording. Continue with Mpumalanga's primary-call and instrument gaps next.
 4. **KZN-AGRI-001 and NC-AGRI-001:** retrieve complete beneficiary notices and establish current intake/route semantics.
 5. **FS-AGRI-001, NW-AGRI-001 and GP-AGRI-001:** obtain the next-cycle primary packs and receiving-route evidence before source-scope approval.
 
@@ -428,4 +428,52 @@ No official was contacted; no application or referral was made; no register row/
 Updated provincial assessment:
 - [Limpopo provincial agriculture assessment](limpopo-provincial-agriculture-source-network-assessment.md)
 
-**Next research queue:** proceed to the Eastern Cape and Mpumalanga primary-call and instrument gaps. Keep the operational admission controls as a separate workstream; completion of source research does not automatically admit either candidate.
+**Next research queue:** proceed to Mpumalanga's primary-call and instrument gaps. Retain an Eastern Cape follow-up for a department-hosted extension notice, the complete general call pack and infrastructure intake clarification. Keep operational admission controls as a separate workstream; completion of source research does not automatically admit either candidate.
+
+
+## 20. Eastern Cape Farmer Support deadline and route revalidation — 14 December 2026
+
+The Eastern Cape candidate received a further review of its 2027/28 general Farmer Support deadline, public application endpoints, programme contacts, district directory and separate infrastructure-support document.
+
+### 20.1 Corrected general Farmer Support deadline
+
+Farmer's Weekly reported on 21 October 2026 that the initial deadline was **30 October 2026**. A post dated 3 November 2026 on the MEC Nonceba Kontsiwe page reproduced by Govserv states in isiXhosa that the closing date for farmer-support applications was extended to **14 November 2026**. The same mirrored post still displays the original English call text with 30 October, making the date history visible but requiring careful interpretation.
+
+Record the deadline as **reported extended to 14 November 2026**, with the following evidence limitation: the extension is available as a mirrored MEC social post, not as an accessible dated notice on the department's own website or an authenticated original social-platform record. Both the original and revised dates had elapsed by 14 December 2026. No currently open 2027/28 general Farmer Support round was verified.
+
+### 20.2 Official application and programme endpoints
+
+The department's Applications index, showing Monday 14 December 2026, visibly lists only an Internal Bursary Application Form. The separate Farmer-Support-Application-Form page is marked last updated 14 October 2026 but exposes no visible application attachment or call terms in its accessible page body. These pages do not establish that forms were unavailable at local offices or through department social channels; they show that the full call pack and route could not be independently reconstructed from the reviewed official website pages.
+
+The official programmes page describes Farmer Support and Development as providing extension and advisory services, support to households engaged in agriculture, food security and farmer-support programmes. It publishes the Chief Director Farmer Support & Development contact as **040 602 5039**. This is a departmental programme contact, not confirmation that the 2027/28 intake remains open or that this office was the receiving office for every application.
+
+### 20.3 District routing
+
+The official Districts page, checked 14 December 2026, lists Alfred Nzo, Amathole, Chris Hani, Joe Gqabi, OR Tambo and Sarah Baartman, and names district directors. The page does not provide a complete, consistently populated set of telephone and email details for all six districts. The exact local office that receives an application for a specific project location remains to be confirmed. No office was contacted and no external applicant referral was made.
+
+### 20.4 Separate 2027/28 infrastructure route
+
+The department-hosted compiled farmer-support PDF contains a section titled Agriculture Production Infrastructure Support Programme 2027/28. The document also carries 10 October 2025 deadlines in its 2026/27 crop and livestock notices and repeats that date in the infrastructure section. It refers to an infrastructure backlog and says new applications may be added to a database without guaranteeing immediate support during 2027/28. Its date/cycle conflict means the PDF does not establish an open 2027/28 infrastructure intake. This route must not be merged with the general Farmer Support Programme or assigned the latter's reported 14 November 2026 deadline.
+
+The PDF's extracted text was available, but the web screenshot renderer could not access its pages during this recheck; the visual layout was not independently validated in this pass.
+
+### 20.5 Revised candidate and operational disposition
+
+**Research disposition:** EC-AGRI-001 remains a candidate provincial agriculture source. The general 2027/28 Farmer Support round is reported closed after an extension to 14 November 2026. The original call pack and department-hosted extension notice remain unverified; the infrastructure intake remains unresolved; and district-level receiving-office mapping is incomplete.
+
+**Operational disposition:** EC-AGRI-001 remains **not admitted**. The source-specific access/terms review, named owner, backup reviewer, approved cadence, first genuine timestamped monitoring event and next-review timestamp are still outstanding. The research update does not satisfy those admission gates.
+
+### 20.6 Evidence and linked assessment
+
+1. Farmer's Weekly, 21 October 2026, initial 30 October deadline and call categories: https://www.farmersweekly.co.za/agri-news/south-africa/eastern-cape-emerging-farmers-urged-to-apply-for-2027-28-support/
+2. MEC Nonceba Kontsiwe page on Govserv, 3 November 2026 mirrored post reporting extension to 14 November 2026: https://www.govserv.org/ZA/Unknown/102794822580613/MEC-Nonceba-Kontsiwe
+3. Eastern Cape Department of Agriculture Applications index: https://ecagriculture.gov.za/application/
+4. Eastern Cape Department of Agriculture Farmer-Support-Application-Form page: https://ecagriculture.gov.za/documents/farmer-support-application-form/
+5. Eastern Cape Department of Agriculture programmes and Farmer Support contact: https://ecagriculture.gov.za/programmes/
+6. Eastern Cape Department of Agriculture district directory: https://ecagriculture.gov.za/districts/
+7. Eastern Cape Department of Agriculture compiled farmer-support PDF: https://ecagriculture.gov.za/wp-content/uploads/2025/09/Advert-for-farmer-support-Program-2025_26.pdf
+
+Updated provincial assessment:
+- [Eastern Cape provincial agriculture assessment](eastern-cape-provincial-agriculture-source-network-assessment.md)
+
+No change was made to the operational source-monitoring register. No department or district official was contacted; no application was submitted; and no monitoring owner, backup, permission, cadence, event or timestamp was invented. No automation, production database, public listing, merge or deployment was changed.
