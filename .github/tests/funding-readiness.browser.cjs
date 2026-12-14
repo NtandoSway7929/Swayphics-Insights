@@ -352,9 +352,11 @@ async function check(label, fn) {
       assert.equal(await mobileMenu.getAttribute("aria-expanded"), "true");
     });
     await accessibilityCheck(page, "Expanded mobile navigation passes automated WCAG A/AA checks");
+    await page.locator(".primary-navigation a").first().focus();
     await page.keyboard.press("Escape");
-    await check("Escape closes the mobile navigation", async () => {
+    await check("Escape closes the mobile navigation and returns focus to its toggle", async () => {
       assert.equal(await mobileMenu.getAttribute("aria-expanded"), "false");
+      assert.equal(await mobileMenu.evaluate(node => document.activeElement === node), true);
     });
 
     await check("Mobile pathway cards and answer options use a single column", async () => {
