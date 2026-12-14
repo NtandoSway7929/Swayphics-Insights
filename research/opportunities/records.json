@@ -1,4 +1,567 @@
 {
   "schema_version": "1.0.0",
-  "records": []
+  "snapshot_date": "2026-12-14",
+  "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
+  "records": [
+    {
+      "id": "OPP-2026-1214-1001",
+      "slug": "tia-mechanical-expander-technology-commercialisation-eoi",
+      "title": "Mechanical Expander Technology commercialisation EOI",
+      "issuer_name": "Technology Innovation Agency",
+      "issuer_aliases": [
+        "TIA"
+      ],
+      "opportunity_type": "TYPE-STRATEGIC-PARTNERSHIP-EOI",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TECHNICAL",
+        "SUP-MARKET-ACCESS",
+        "SUP-RESEARCH-COMMERCIALISATION"
+      ],
+      "summary": "TIA seeks strategic partners with technical, clinical, regulatory, manufacturing, investment or market-access capabilities to advance a patented catheter-based heart-valve delivery technology towards commercialisation.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": "No grant amount is offered in this EOI. It seeks strategic partnership, licensing, investment or commercialisation proposals.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": null,
+      "closing_date": "2027-01-13",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-INSTITUTION",
+        "APP-CORPORATE-ASSOCIATION",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-HEALTH",
+        "SEC-MANUFACTURING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0001-A",
+          "label": "Demonstrable technical, commercial, financial, clinical, manufacturing, regulatory or market-access capability relevant to cardiovascular medical-device commercialisation",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0001"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Prepare a written EOI using the reference 'EOI: Commercialisation of Mechanical Expander Technology'."
+        },
+        {
+          "step": 2,
+          "description": "Email the EOI to Eoi.mechanicalexpander@tia.org.za by 13 January 2027."
+        }
+      ],
+      "submission_method": "email",
+      "official_links": [
+        {
+          "label": "TIA official EOI and submission instructions",
+          "url": "https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/",
+          "source_type": "issuer_opportunity_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1001-A",
+          "source_title": "Expression of Interest – Commercialisation Opportunity: Mechanical Expander Technology",
+          "source_issuer": "Technology Innovation Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/",
+          "published_date": "2026-11-03",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "summary",
+            "mandatory_gates",
+            "applicant_types",
+            "submission_method"
+          ],
+          "evidence_note": "Official TIA page confirms capability areas, minimum EOI contents, submission email and 13 January 2027 deadline. Submission is not a commitment by TIA to transact."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T20:00:00+02:00",
+      "next_review_at": "2027-01-06",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-14T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Specialist medical-device commercialisation partnership, not a general SMME grant or ordinary supplier tender.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-1002",
+      "slug": "ceta-2026-27-special-discretionary-grant-eoi",
+      "title": "CETA 2026/27 Special Discretionary Grant EOI",
+      "issuer_name": "Construction Education and Training Authority",
+      "issuer_aliases": [
+        "CETA"
+      ],
+      "opportunity_type": "TYPE-SKILLS-DEVELOPMENT-CALL",
+      "primary_instrument": "FIN-GRANT",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TRAINING"
+      ],
+      "summary": "Expression of interest for defined skills-development interventions in the construction sector; not a general-purpose business grant.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "The EOI does not state a universal grant amount. Do not infer an allocation; consult the applicable pathway and evaluation documents.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-01-17",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PUBLIC-INSTITUTION",
+        "APP-COOPERATIVE",
+        "APP-PRIVATE-COMPANY",
+        "APP-NONPROFIT",
+        "APP-CORPORATE-ASSOCIATION"
+      ],
+      "business_stages": [
+        "STG-ANY"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING",
+        "SEC-CONSTRUCTION"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0009-A",
+          "label": "Applicant must fall within an applicant class expressly permitted by the call, including eligible colleges/public institutions, trade unions, co-operatives, small construction-sector businesses or CBO/NGO/NPO/NPC entities",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0009"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the EOI form and supporting criteria from CETA's official website."
+        },
+        {
+          "step": 2,
+          "description": "Email the completed EOI and required documents to ssp@ceta.co.za with the subject '2026/27 Special DG Expression of Interest' by 17 January 2027."
+        }
+      ],
+      "submission_method": "email",
+      "official_links": [
+        {
+          "label": "Official CETA EOI document",
+          "url": "https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf",
+          "source_type": "official_call_document"
+        },
+        {
+          "label": "CETA official press and notices page",
+          "url": "https://www.ceta.org.za/media/press-news",
+          "source_type": "issuer_call_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1002-A",
+          "source_title": "CETA 2026/27 Special Discretionary Grant Expression of Interest",
+          "source_issuer": "Construction Education and Training Authority",
+          "source_type": "official_call_document",
+          "url": "https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "applicant_types",
+            "support_modalities",
+            "target_groups",
+            "submission_method"
+          ],
+          "evidence_note": "Official EOI states application window 3 December 2026 to 17 January 2027, permitted applicant classes, construction skills-development purpose and email submission address."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T20:00:00+02:00",
+      "next_review_at": "2027-01-10",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-14T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Skills-development funding call, not general-purpose business finance. No award amount inferred.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-1003",
+      "slug": "dbsa-rfp225-2026-gauteng-cogta-professional-secondment",
+      "title": "DBSA RFP225/2026: Professional secondment services for Gauteng CoGTA",
+      "issuer_name": "Development Bank of Southern Africa",
+      "issuer_aliases": [
+        "DBSA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "DBSA seeks suitable service provider(s) to perform professional secondment services for its client, the Gauteng Department of Cooperative Governance, for three years.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": null,
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": null,
+      "closing_date": "2027-01-28",
+      "closing_time": "23:55 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0002-A",
+          "label": "Register for and attend the compulsory online briefing; DBSA states attendance may not be recognised and the bidder may be disqualified if registration/attendance evidence is not recorded",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0002",
+          "due_at": "2027-01-15T11:00:00+02:00"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Register for the compulsory Microsoft Teams briefing before 15 January 2027 at 11:00."
+        },
+        {
+          "step": 2,
+          "description": "Submit consolidated clarification questions by 19 January 2027 if required."
+        },
+        {
+          "step": 3,
+          "description": "Request the tender submission link and submit electronically before 28 January 2027 at 23:55 SAST."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Official DBSA tender document",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP225-2026%20Tender%20Document.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DBSA procurement index",
+          "url": "https://www.dbsa.org/procurement",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0002",
+          "source_title": "RFP225/2026 Tender Document",
+          "source_issuer": "Development Bank of Southern Africa",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP225-2026%20Tender%20Document.pdf",
+          "published_date": "2026-12-08",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "summary",
+            "submission_method"
+          ],
+          "evidence_note": "Official tender pack identifies the 15 January 2027 11:00 compulsory online briefing, 19 January consolidated query deadline, 28 January 2027 23:55 closing and electronic submission-link process. Annexure J describes registration/attendance proof and possible disqualification."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T20:00:00+02:00",
+      "next_review_at": "2027-01-08",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-14T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Procurement opportunity for an organisation capable of managing professional secondments, not an employment vacancy.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-15T11:00:00+02:00",
+      "attendance_prequalification": true
+    },
+    {
+      "id": "OPP-2026-1214-1004",
+      "slug": "nkomazi-nko-61-2026-skills-programme-provider-panel",
+      "title": "Nkomazi Local Municipality NKO 61/2026: Skills programme provider panel",
+      "issuer_name": "Nkomazi Local Municipality",
+      "issuer_aliases": [
+        "Nkomazi"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Panel of accredited providers for skills programmes, learnerships and apprenticeships over 36 months, on an as-and-when-required basis.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "Tender document fee stated in the notice is R1,851.38. This is not the contract value. No minimum work volume is promised.",
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-19",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-COOPERATIVE"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Mpumalanga"
+      ],
+      "locations": [
+        "Nkomazi Local Municipality"
+      ],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0010-A",
+          "label": "Accreditation for the relevant training programmes",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0010"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Submit a sealed bid to the municipal bid box in accordance with the official bid pack."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official NKO 61/2026 tender document on National Treasury eTender",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+          "source_type": "official_tender_pack"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1004-A",
+          "source_title": "NKO 61/2026 – Skills programme training, learnerships and apprenticeship tender document",
+          "source_issuer": "Nkomazi Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+          "published_date": "2026-12-04",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "mandatory_gates",
+            "submission_method",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official tender document confirms accredited providers, 36-month panel, R1,851.38 document fee, physical bid-box submission at 9 Park Street Malalane and closing 19 January 2027 at 12:00. Full evaluation and returnable schedules still require detailed review."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-14T20:00:00+02:00",
+      "next_review_at": "2027-01-12",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-14T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Panel is as-and-when-required and does not guarantee work. Non-compulsory briefing held 11 December 2026.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-1005",
+      "slug": "mpumalanga-pwrt-2046-26-mp-carolina-office-accommodation",
+      "title": "Mpumalanga PWRT/2046/26/MP: Office accommodation in Carolina",
+      "issuer_name": "Mpumalanga Department of Public Works, Roads and Transport",
+      "issuer_aliases": [
+        "PWRT"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Procurement of office accommodation in Carolina for a five-year period.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "A document fee of R150 was stated in the provincial SCM bulletin; confirm payment instructions in the full bid pack.",
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-25",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Mpumalanga"
+      ],
+      "locations": [
+        "Carolina"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0011-A",
+          "label": "Compulsory briefing attendance",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0011",
+          "due_at": "2027-01-12T10:00:00+02:00"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Attend the compulsory briefing and follow the official bid pack's submission process."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Mpumalanga Provincial SCM Bid Bulletin Volume 366 (9 December 2026)",
+          "url": "https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf",
+          "source_type": "official_procurement_bulletin"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1005-A",
+          "source_title": "Mpumalanga Provincial SCM Bid Bulletin Volume 366 – PWRT/2046/26/MP",
+          "source_issuer": "Mpumalanga Provincial Treasury / Department of Public Works, Roads and Transport",
+          "source_type": "official_procurement_bulletin",
+          "url": "https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "locations",
+            "mandatory_gates",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official provincial bulletin page 11 confirms five-year Carolina office accommodation, R150 document fee, compulsory briefing on 12 January 2027 at 10:00 at the Carolina Cost Centre, and closing 25 January 2027 at 12:00. Full tender pack not retrieved."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-14T20:00:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-14T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Do not publish as fully actionable until the full bid pack is obtained and its accommodation specification, bidder eligibility and submission requirements are reviewed.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-12T10:00:00+02:00",
+      "attendance_prequalification": false
+    }
+  ]
 }
