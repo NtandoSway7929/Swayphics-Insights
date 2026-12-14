@@ -22,6 +22,19 @@ const records = Array.isArray(payload) ? payload : payload.records;
 if (!Array.isArray(records)) throw new Error("Canonical registry must be an array or contain a records array.");
 const report = { as_of: asOf, source_records: records.length, published: 0, excluded: [], blockers: [], warnings: [] };
 const publicRecords = [];
+const publicFields = [
+  "id","slug","title","issuer_name","issuer_aliases","opportunity_identifier",
+  "opportunity_type","primary_instrument","secondary_instruments","support_modalities","summary",
+  "amount_min","amount_max","amount_currency","amount_description","amount_conditions","funding_purpose",
+  "intake_status","opening_date","closing_date","closing_time","no_fixed_deadline",
+  "applicant_types","business_stages","geography_scope","provinces","locations","sectors","target_groups",
+  "mandatory_gates","scored_criteria","preferences","exclusions","preparation_checklist","compulsory_returnables",
+  "application_steps","submission_method","official_links","evidence_items","verification_level",
+  "verified_at","next_review_at","published_at","updated_at","correction_note"
+];
+const projectArray = (items, fields) => Array.isArray(items) ? items.map(item =>
+  item && typeof item === "object" ? Object.fromEntries(fields.filter(key=>item[key]!==undefined).map(key=>[key,item[key]])) : item
+) : items;
 const ids = new Set(), slugs = new Set();
 const https = value => { try { const u=new URL(value); return u.protocol==="https:" && !!u.hostname; } catch { return false; } };
 for (const r of records) {
@@ -56,12 +69,12 @@ for (const r of records) {
     report.excluded.push({id,reason:"Publication checks failed."});
     continue;
   }
-  const copy = {...r};
-  delete copy.sample_fixture;
-  delete copy.internal_notes;
-  delete copy.reviewer_notes;
-  delete copy.internal_contacts;
-  delete copy.source_risk_notes;
+  const copy = Object.fromEntries(publicFields.filter(key=>r[key]!==undefined).map(key=>[key,r[key]]));
+  for (const field of ["official_links"]) copy[field]=projectArray(r[field],["label","url","source_type"]);
+  for (const field of ["evidence_items"]) copy[field]=projectArray(r[field],["id","source_title","source_issuer","source_type","url","published_date","accessed_at","supports_fields","evidence_note"]);
+  for (const field of ["mandatory_gates","scored_criteria","preferences"]) copy[field]=projectArray(r[field],["id","label","description","gate_type","applies_to","status","source_evidence_id","due_at"]);
+  for (const field of ["target_groups"]) copy[field]=projectArray(r[field],["group","condition_type","threshold","description","source_evidence_id"]);
+  for (const field of ["application_steps"]) copy[field]=projectArray(r[field],["step","description","label"]);
   publicRecords.push(copy);
 }
 publicRecords.sort((a,b)=>String(b.verified_at).localeCompare(String(a.verified_at)) || a.title.localeCompare(b.title));
