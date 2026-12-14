@@ -38,7 +38,7 @@ try {
  r=run([{...base,id:"OPP-TEST-0009",slug:"same-day-future",closing_date:"2026-12-14",closing_time:"11:00 SAST"}]);
  assert.equal(r.status,0);
  r=run([{...base,id:"OPP-TEST-0010",slug:"same-day-ambiguous",closing_date:"2026-12-14",closing_time:"12:00 AM"}]);
- assert.equal(r.status,1);assert.match(r.stdout,/cannot be compared automatically/);
+ assert.equal(r.status,1);assert.match(r.stdout,/missing a recognised timezone/);
  r=run([{...base,id:"OPP-TEST-0007",slug:"closed-intake",intake_status:"INTAKE-CLOSED"}]);
  assert.equal(r.status,1);assert.match(r.stdout,/Closed intake cannot remain published/);
  r=run([{...base,id:"OPP-TEST-0008",slug:"withdrawn-record",publication_status:"PUB-WITHDRAWN",publicly_publishable:false}]);
