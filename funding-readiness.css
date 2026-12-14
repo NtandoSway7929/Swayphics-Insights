@@ -75,15 +75,22 @@
 
 /* Keep interactive navigation and secondary actions on this tool at solid,
    independently measurable WCAG AA colours rather than gradient text/fills. */
+.insights-header::before{
+  content:none!important;
+}
+.insights-header{
+  border-top:3px solid #3156b8;
+}
 .insights-header .primary-navigation a:hover,
 .insights-header .primary-navigation a[aria-current="page"]{
   background-image:none!important;
   color:#3156b8!important;
   -webkit-text-fill-color:#3156b8!important;
 }
-.readiness-results .presence-secondary-button{
+body.insights-site .readiness-results .presence-secondary-button{
   border:1px solid #c8ced8!important;
   background:#fff!important;
+  background-image:none!important;
   color:#303744!important;
   -webkit-text-fill-color:#303744!important;
   box-shadow:none!important;
