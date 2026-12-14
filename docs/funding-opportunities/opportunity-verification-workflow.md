@@ -36,7 +36,8 @@ Minimum intake fields:
 - Original opportunity title and a neutral working title.
 - Discovery channel and researcher.
 - Candidate class and intended geography.
-- Initial lifecycle: `discovered` or `needs_verification`, as applicable under the canonical lifecycle rules.\n- Initial verification state: `unverified`.\n- Initial publication state: `draft`.\n- “Unverified - not for publication” may be used as an internal human-readable description, not as a machine status.
+- Initial lifecycle: `discovered` or `needs_verification`, as applicable under the canonical lifecycle rules.
+- Initial verification state: `unverified`.\n- Initial publication state: `draft`.\n- “Unverified - not for publication” may be used as an internal human-readable description, not as a machine status.
 - Evidence files/URLs and date/time accessed.
 - Next verification action and owner.
 
@@ -350,7 +351,7 @@ For every check, record:
 - Reviewer approval for material changes.
 - Next review date.
 
-Material changes include status, deadlines, eligibility, award size, instrument, application route, geographic scope and mandatory prerequisites. Update the listing promptly after verification. If the change cannot be verified, mark it under review or suppress it.
+Material changes include status, deadlines, eligibility, award size, instrument, application route, geographic scope and mandatory prerequisites. Update the listing promptly after verification. If the change cannot be verified, update the verification state only when the evidence supports that transition, and suppress the affected public projection where continued publication could mislead. “Under review” is an editorial description, not a lifecycle value.
 
 Keep prior versions or a concise change log so an editor can explain what was published at a particular time.
 
@@ -455,3 +456,20 @@ This section applies the latest documented official-source review and SEDFA prog
 The five SEDFA questions are prepared for submission. Until the user confirms submission and SEDFA responds, record the enquiry as **prepared, not sent**. On submission, capture the actual submission date, confirmation/reference number if supplied, exact questions submitted and any response due date stated by SEDFA. Do not record an assumed submission or response.
 
 This documentation update does not change any live opportunity record, database state, public listing, application route or deployment.
+
+
+## 21. Evidence, claim and review-record integrity
+
+Apply the following controls to the logical Opportunity, Programme, Source, Evidence item and Review records:
+
+1. **One evidence observation, explicit subject:** each evidence item must identify its source, observation/access timestamp, relevant programme and/or opportunity, source publication/version date where available, and the specific claim or claims it supports or contradicts. A source URL or document attachment alone is not a verification record.
+2. **Claim-level traceability:** status, dates, prerequisites, eligibility, geography, financial terms and application routes must each be traceable to the evidence that actually establishes them. Do not treat one evidence item as blanket proof of unrelated fields.
+3. **Preserve contrary evidence:** retain superseded, conflicting and contradictory observations with their original dates and references. Record the resolution and rationale; do not overwrite the earlier observation or erase a material conflict.
+4. **Review is a decision record:** each review must identify the reviewer role, decision timestamp, outcome, evidence considered, affected claims, unresolved issues and any conditions or follow-up actions. A completed checklist without linked evidence and a recorded decision is insufficient.
+5. **Independent approval:** the researcher who assembles the evidence must not be treated as the independent reviewer merely because the same person completed the checklist. Apply the second-reviewer rule in section 10; if the required reviewer is unavailable, hold publication.
+6. **Separate state histories:** lifecycle transitions, verification decisions and publication decisions must be recorded independently. A review outcome may inform a verification-state change; it must not silently change lifecycle or publication state.
+7. **Reverification:** a new observation creates a new dated evidence item. It does not rewrite the previous review or publication snapshot. Material public changes require a new review decision and, where applicable, a new publication version.
+8. **Programme versus intake:** programme-level evidence may support programme-level claims only. An intake-specific deadline, eligibility rule, amount or route requires evidence tied to that opportunity/intake or an explicit source statement that unambiguously applies to it.
+9. **Missing or inaccessible evidence:** a failed fetch, broken link, login wall or unavailable document is a monitoring/access result, not proof that the funder paused, closed or cancelled an intake. Reassess verification sufficiency and public actionability without inventing a lifecycle transition.
+10. **Physical implementation remains unapproved:** these are logical and editorial requirements. They do not establish table names, foreign keys, immutable storage mechanisms, RLS policies or existing backend capabilities.
+
