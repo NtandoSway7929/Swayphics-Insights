@@ -91,7 +91,7 @@ for (const r of records) {
   if (r.intake_status === "INTAKE-RESTRICTED" && !(r.mandatory_gates || []).length) add(errors,id,"Restricted intake must identify at least one material gate.");
   if (r.opportunity_type === "TYPE-PUBLIC-PROCUREMENT") {
     for (const field of ["briefing_required","attendance_prequalification"]) if (typeof r[field] !== "boolean") add(errors,id,`Tender record requires boolean ${field}.`);
-    if (r.briefing_required && !r.briefing_datetime && r.attendance_prequalification) add(blockers,id,"Compulsory briefing attendance prequalification has no briefing date/time.");
+    if (r.briefing_required && !r.briefing_datetime) add(blockers,id,"Compulsory briefing has no recorded date/time; confirm and populate it before publication.");
   }
   if (r.sample_fixture === true || r.publicly_publishable === false) add(blockers,id,"Record is marked internal-only / non-publishable.");
   if (r.publicly_publishable === true && r.publication_status !== "PUB-PUBLISHED") add(errors,id,"Publicly publishable record must have PUB-PUBLISHED status.");
