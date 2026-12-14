@@ -71,7 +71,7 @@ The following fields belong on the root `opportunities` record.
 | `issuer_org_id` | UUID | No | Organisation issuing the notice |
 | `delivery_partner_org_id` | UUID | No | Separate delivery partner, where relevant |
 | `primary_class` | Enum | Yes before verification | Exactly one canonical opportunity class |
-| `status` | Enum | Yes | Exactly one current lifecycle status |
+| `lifecycle_status` | Enum | Yes | Exactly one current canonical lifecycle value; governed by the source-monitoring specification |
 | `verification_state` | Enum | Yes | Internal evidence sufficiency, not public lifecycle |
 | `publication_state` | Enum | Yes | Draft/review/published/withdrawn workflow |
 | `discovered_at` | Timestamp | Yes | When candidate entered the system |
@@ -86,7 +86,7 @@ The following fields belong on the root `opportunities` record.
 | `updated_at` | Timestamp | Yes | Last update time |
 | `deleted_at` | Timestamp | No | Prefer soft deletion only where justified; never erase audit history |
 
-The opportunity root must not contain a single overloaded `category`, `tags`, `eligibility_text` or `source_url` field as a substitute for the related entities below.
+The opportunity root must not contain a single overloaded `category`, `tags`, `eligibility_text` or `source_url` field as a substitute for the related entities below. The three independent state fields are named `lifecycle_status`, `verification_state` and `publication_state`; do not introduce a generic root `status` field.
 
 ## 5. Controlled lifecycle and workflow values
 
@@ -326,8 +326,8 @@ A `reviews` record should include:
 - `reviewer_id`, `reviewed_at`, `outcome` (`pass`, `pass_with_caveat`, `hold`, `fail`);
 - `findings`, `unresolved_items`, `evidence_ids`, `next_action`, `next_review_at`.
 
-A `status_events` record must preserve:
-- prior status and new status;
+A `lifecycle_status_events` record must preserve:
+- prior `lifecycle_status` and new `lifecycle_status`;
 - event timestamp and actor;
 - reason and supporting evidence;
 - whether the change affects public visibility;
@@ -338,7 +338,7 @@ A `change_events` record should preserve the entity, field changed, previous val
 ## 14. Public publication fields
 
 Public display fields should be generated from verified structured data plus reviewed editorial copy. Minimum publication fields:
-- `opportunity_id`, `slug`, `display_title`, `public_summary`, `primary_class`, `status`;
+- `opportunity_id`, `slug`, `display_title`, `public_summary`, `primary_class`, `lifecycle_status`;
 - confirmed dates and prerequisite caveats;
 - applicant types, eligibility criteria and geographic scope;
 - financial/support terms with their basis and limitations;
@@ -353,7 +353,7 @@ Internal-only fields include researcher notes, risk flags, private correspondenc
 
 Enforce these rules in the application and, where supported, at database level:
 
-1. Every opportunity has one primary class, one lifecycle status, one verification state and one publication state.
+1. Every opportunity has one primary class, one `lifecycle_status`, one `verification_state` and one `publication_state`.
 2. Published records must be verified, have a current official evidence item, have an identifiable issuer/funder where applicable, and pass editorial review.
 3. `published` cannot coexist with `unverified`, `rejected` or `verification_expired`.
 4. A public application action requires a confirmed active route. An enquiry-only route must be labelled as an enquiry.
@@ -362,7 +362,7 @@ Enforce these rules in the application and, where supported, at database level:
 7. A percentage must be between 0 and 100; amount minimum cannot exceed maximum.
 8. A geography filter value must be evidence-backed.
 9. Unknown/null taxonomy values must not be treated as universal eligibility.
-10. Every status transition must create an immutable status event.
+10. Every `lifecycle_status` transition must create an immutable lifecycle-status event.
 11. Every material correction to a published record must create a change event and increment publication version.
 12. A withdrawn or cancelled opportunity must not retain an active application action.
 13. Stable IDs and slugs must not be recycled for a different opportunity.
@@ -386,7 +386,7 @@ Use least privilege, audit administrative changes and protect private notes and 
 Public read endpoints should return only records where `publication_state = published` and verification remains current. Internal endpoints must enforce role permissions server-side; hiding fields in the interface is not access control.
 
 Recommended query behaviour:
-- Filter by canonical class, instrument, applicant type, sector, business stage, geography and lifecycle status.
+- Filter by canonical class, instrument, applicant type, sector, business stage, geography and `lifecycle_status`.
 - Support multi-select within a dimension and AND logic across dimensions, unless product research establishes a different accessible interaction.
 - Exclude null/unknown values from positive filter matches.
 - Sort by relevance or verified recency, not by undisclosed commercial relationship.
@@ -406,7 +406,7 @@ This is illustrative structure only, not a live database payload or a claim that
   "official_title": "Example Innovation Call",
   "display_title": "Example Innovation Call",
   "primary_class": "research_or_innovation_call",
-  "status": "needs_verification",
+  "lifecycle_status": "needs_verification",
   "verification_state": "in_research",
   "publication_state": "draft",
   "discovered_at": "2026-12-14T10:00:00Z",
@@ -475,4 +475,4 @@ Do not guess these answers from this document. Inspect the current application a
 
 ## Revision note
 
-This revision aligns lifecycle status, financial/support instrument values, geographic scope and classification references with the canonical companion specifications. It is a documentation-only correction; it does not alter application code, database objects, records, production configuration or publication state.
+This documentation-only revision renames the opportunity lifecycle field from the ambiguous `status` to `lifecycle_status` and aligns the root record, public projection, example record, filtering guidance and audit-event wording with the three-axis model. `verification_state` and `publication_state` remain separate fields. This does not rename or modify any live database column, API, application code or production data; implementation naming remains subject to backend inspection and an approved migration plan.
