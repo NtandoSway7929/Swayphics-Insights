@@ -26,9 +26,10 @@ Each record should carry the following dimensions where evidence supports them:
 | Sector | Zero or more | Eligible or targeted industries |
 | Geography | One structured scope plus applicable region tags | Where the applicant/project must be based or operate |
 | Programme focus | Zero or more | Thematic target such as youth, women-owned businesses or innovation, only where explicitly stated |
-| Lifecycle status | Exactly one | Current verified state |
+| Lifecycle status | Exactly one | Real-world intake or programme state; canonical values are governed by the source-monitoring specification |
+| Verification state | Exactly one | Internal evidence sufficiency and currency; values are governed by the data dictionary |
+| Publication state | Exactly one | Editorial visibility and approval; values are governed by the data dictionary |
 | Application route | One or more typed routes | Where and how to apply |
-| Verification confidence | Exactly one internal value | Whether the record is sufficiently evidenced |
 
 Do not make a filter mandatory merely because a field exists in the data model. Unknown information must remain unknown, not become an inferred tag.
 
