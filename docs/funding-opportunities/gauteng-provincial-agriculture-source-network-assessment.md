@@ -33,7 +33,7 @@ The strongest accessible evidence establishes:
 | Department communications contact shown in directory | Andrew Mathabathe (Acting), 011 240 3089 |
 | Department email shown in directory | izak.mofokeng@gauteng.gov.za (directory contact listing; verify recipient/role before use) |
 | Proposed monitoring method | Manual review of official Gauteng department announcements, provincial programme/call documents, official application endpoints and dated amendments |
-| Proposed cadence | Weekly during a confirmed intake; monthly outside active calls. Proposed only. |
+| Monitoring cadence | Not assigned; set only after the current notice frequency and operational review are established. |
 
 The Gauteng Premier's 17 July 2025 budget-vote speech explains that the former combined Agriculture, Rural Development and Environment portfolio was split into the standalone Agriculture and Rural Development Department and a separate Environment Department. Therefore, historical pages and notices using the combined name should be treated as predecessor-name evidence, not automatically as a different institution.
 
@@ -161,3 +161,56 @@ This national Department provincial office is not the same entity as the Gauteng
 - AgriGauteng: stakeholder network, not a funder.
 
 No source has been admitted to the operational source-monitoring register. No opportunity has been marked open. No external enquiry has been sent, and no database, automation, application or public listing has been created by this assessment.
+
+
+## 9. Source-remediation follow-up — 14 December 2026
+
+The Gauteng follow-up rechecked the official departmental PAIA manual, the Gauteng Government Professional Job Centre, the official 2024/25 CASP application PDF, the South African Government provincial contact directory and the national CASP planning timetable. The review also rechecked the secondary 2027/28 application-date lead.
+
+### 9.1 Current 2027/28 call status
+
+A LinkedIn post by an individual account states that a Gauteng 2027/28 Agriculture Support Programme application round was open and that applications closed on **30 August 2026**. It describes CASP support for production inputs, infrastructure, equipment, agro-processing and marketing, and says forms were available at GDARD regional offices with submission to the nearest regional office. The post attributes the date to information from a Chief Director, but it is not the department's own notice.
+
+No matching official 2027/28 advertisement, application pack, guideline, extension/reopening notice or applicant-facing programme page was located in this review. The stated date is past. It is therefore recorded as a secondary-reported historical deadline only. The current 2027/28 opportunity status remains **not independently verified from primary call documentation**; it must not be listed as open or treated as a confirmed closed call without the original notice.
+
+### 9.2 Historical primary application evidence
+
+The department's official document repository exposes a **2024/25 Comprehensive Agricultural Support Programme application form**. The form is explicitly for 2024/25 and is not a current application pack. Its first-page checklist requests certified identity documents, a signed and verified form, legal-entity/constitution documents where relevant, tenure proof, recent municipal rates, EIA evidence, zoning certificate, approved building plans for existing infrastructure, water-rights information and tax-clearance documentation. The form records project region, municipality and ward and captures project/enterprise information.
+
+SAnews' 4 March 2024 report describes the matching historical CASP call, including a signed application, farmer-register business registration, South African ID, proof of land tenure (including a lease of at least five years), an existing farming operation, job-creation potential and EIA evidence where required. It says applications were accepted by email at the then-published departmental address and forms could be collected from Germiston, Vereeniging, Temba and Bronkhorstspruit offices. The report said the call closed that Friday. These conditions, the email address and office collection points are historical only and must not be reused as current requirements or contacts.
+
+### 9.3 Department identity, Farmer Support function and service geography
+
+The department's PAIA manual identifies GDARD, gives its Johannesburg head-office address and switchboard, and describes two regional offices in Germiston and Randfontein. It identifies Farmer Support and Development as a core Agriculture branch, and says the regional offices serve veterinary services, household food security and farmer settlement programmes. This establishes the department's programme function and a documented service footprint, but the manual's office details must be reconfirmed before live applicant routing.
+
+A Gauteng Government Professional Job Centre vacancy for Agricultural Advisor, indexed with a 2025 closing date, identifies the Farmer Support and Development directorate. Its duties include farmer extension/advisory services, training and participation in CASP and Ilima/Letsema programmes. This is corroborative evidence of the department's function, not evidence of a live funding intake.
+
+The current South African Government provincial contact directory lists the Gauteng Department of Agriculture and Rural Development at 56 Eloff Street, Umnotho House, Johannesburg, with switchboard numbers 011 240 2500 and 011 240 3457. The department PAIA manual gives 011 240 2500. These are institutional contacts, not confirmed application-receiving contacts.
+
+### 9.4 National CASP timetable is not an applicant deadline
+
+The Division of Revenue Bill B5-2026 sets out the national 2027/28 CASP business-plan timetable: provincial business-plan submissions by 28 August 2026, engagement during October/November 2026, national assessment between November 2026 and February 2027, and provincial funding agreements/approvals thereafter. These milestones concern provincial business-plan approval and intergovernmental funding administration. They do not confirm the Gauteng farmer-facing call date, and must not be used to validate or replace the secondary-reported 30 August 2026 date.
+
+### 9.5 Admission decision
+
+GP-AGRI-001 remains a candidate and is **not admission-ready**. The department's identity, Farmer Support and Development function, historical CASP application materials and high-level service geography are better evidenced. The current 2027/28 primary advertisement, complete terms, current submission channel and current receiving-office directory remain unverified.
+
+Outstanding before admission:
+1. Obtain the original official 2027/28 GDARD advertisement and every category-specific form/annexure, guideline and dated amendment.
+2. Confirm the 30 August 2026 date, exact closing time, any extension/reopening and the final call status from a primary source.
+3. Verify eligible applicant types, provincial farmer-register requirements, tenure/water/environmental requirements, project maturity, job-creation criteria, support instrument, award limits and any co-contribution from current documents.
+4. Verify the current regional/local office list, receiving office for each applicant geography, and whether the next cycle uses email, hand delivery, an online portal or another route.
+5. Keep food-security, subsistence/community, commercial farmer, agro-processing, graduate placement, awards, extension and procurement routes distinct unless a current primary programme guide explicitly combines them.
+6. Complete terms/access review, assign an actual owner and backup, and record a dated first manual monitoring event. No cadence is assigned in this assessment.
+
+### 9.6 Evidence added in this follow-up
+
+1. GDARD, official 2024/25 CASP application form: https://cmbinary.gauteng.gov.za/Media?Item=1626&Location=%2Fardev&Type=Documents&path=ardev%2FDocuments%2FAgriculture%2FAgroprocessing%2FApplications%2FComprehensive+Agricultural+Support+Programme+2024+-%2C2025+Application+Forms.pdf
+2. GDARD, PAIA manual and department structure/contact details: https://cmbinary.gauteng.gov.za/Media?Item=1541&Location=%2Fardev&Type=Documents&path=ardev%2FDocuments%2FLegislation%2FGauteng+Department+of+Agriculture+and+Rural+Development++PAIA+English+manual.pdf
+3. Gauteng Government Professional Job Centre, Agricultural Advisor - Extension and Advisory Services: https://jobs.gauteng.gov.za/public/ViewJob.aspx?u=nSruPul5LzMYhtJVG5LY%2FOQ%3D%3D
+4. South African Government, Gauteng provincial contact directory: https://www.gov.za/about-government/contact-directory/provincial-gov/gauteng-provincial-government
+5. SAnews, 4 March 2024, historical Gauteng emerging-farmer CASP call: https://www.sanews.gov.za/south-africa/gauteng-emerging-farmers-urged-apply-funding
+6. LinkedIn, secondary 2027/28 call and 30 August 2026 deadline lead: https://www.linkedin.com/posts/lolo-mhaga-414753114_gdard-advertisments-activity-7487816988627644177-M9yJ
+7. National Treasury / South African Government, Division of Revenue Bill B5-2026, CASP 2027/28 business-plan timetable: https://www.gov.za/sites/default/files/gcis_document/202602/division-revenue-bill-b5-2026.pdf#page=137
+
+No department official was contacted. No application was submitted. No source was admitted to the operational monitoring register. No owner, backup, cadence or monitoring event was invented. No opportunity was published and no database, automation, merge or deployment was changed.
