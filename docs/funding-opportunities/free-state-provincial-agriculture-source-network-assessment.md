@@ -1,0 +1,127 @@
+# Free State Provincial Agriculture Source-Network Assessment
+
+**Review date:** 14 December 2026  
+**Repository branch:** `feat/funding-business-opportunities`  
+**Proposed source ID:** `FS-AGRI-001`  
+**Assessment status:** Candidate source; not admitted to the operational monitoring register  
+**Opportunity status:** No currently open applicant opportunity verified
+
+## 1. Executive finding
+
+The Free State Department of Agriculture, Rural Development and Environmental Affairs (ARDREA) is a relevant provincial source for farmer settlement, producer support, extension and advisory services, food security, CASP and Ilima/Letsema implementation. Its official Farmer Support and Development page describes these functions and confirms that extension and advisory services are delivered through five regional centres.
+
+The department's 2026/27 budget vote records substantial programme activity in 2025/26: 8,094 farmers on the provincial farmer register, 63 CASP-supported projects, 19 Ilima/Letsema-supported projects, and 2,218 farmers receiving extension advisory services. It also sets 2026/27 commitments for subsistence and emerging farmers, black farmer commercialisation, household producers, training and market access.
+
+A 2025 report confirms that applications for the 2026/27 cycle opened on 9 September 2025 and closed on 9 October 2025. That is a historical cycle, not a current call. This review did not verify an official 2027/28 applicant call with current dates and complete terms. No Free State agriculture opportunity is classified as open.
+
+## 2. Source identity and authority
+
+- **Department:** Free State Department of Agriculture, Rural Development and Environmental Affairs (ARDREA).
+- **Official departmental website:** https://www.ard.fs.gov.za/
+- **Farmer Support and Development:** https://www.ard.fs.gov.za/?page_id=1286
+- **Strategic Documents:** https://www.ard.fs.gov.za/?page_id=2654
+- **2026/27 Budget Vote:** https://www.fsonline.fs.gov.za/wp-content/uploads/2026/04/Budget-Vote-Final-22-April-2026-1_260423_112538.pdf
+- **Departmental identity confirmation:** The 2026/27 Budget Vote identifies the department as the Free State Department of Agriculture, Rural Development and Environmental Affairs, Vote 11.
+- **Service delivery model:** Farmer Support and Development describes five regional centres for extension and advisory services.
+- **Published public contact on Farmer Support page:** Office of the MEC, Main Building, Gielie Joubert Street, Glen, Bloemfontein, 9360; Director Communications telephone +27 (0)51 861 8515. This is a communications contact, not a verified programme application contact.
+
+The department's Farmer Support and Development page identifies farmer settlement and CASP conditional-grant management, extension and advisory services, and food-security support including Ilima/Letsema. It is therefore a provincial programme delivery source. The national Department of Agriculture remains the national grant/policy authority for conditional-grant frameworks and provincial business-plan approval.
+
+## 3. Programme and opportunity findings
+
+### 3.1 CASP and Ilima/Letsema
+
+The department's 2026/27 Budget Vote reports that during 2025/26:
+- 8,094 farmers were registered on the Provincial Farmer Register;
+- CASP supported 63 projects;
+- Ilima/Letsema supported 19 projects;
+- combined funding supported 25 women-led and 24 youth-led projects across grains, fodder, horticulture, sunflower, soya beans, red meat and agro-processing; and
+- 46 individual farmers in grains, oilseeds and horticulture received comprehensive producer support.
+
+The same Budget Vote records the department's 2026/27 commitments to support subsistence and emerging farmers, including black farmer commercialisation, through CASP. Identified focus areas include grains, horticulture, livestock, communal livestock census, veterinary services, commonages and livestock improvement.
+
+These are official performance and forward-plan statements, not a current application notice. The 2026/27 Budget Vote does not itself establish an open application window or applicant-specific award ceiling.
+
+**Intake status:** No current 2027/28 applicant call verified.
+
+### 3.2 Historical 2026/27 application round
+
+OFM reported on 10 September 2025 that the MEC had opened applications for the 2026/27 financial year on 9 September, with a closing date of 9 October 2025. The report described support across commodity groups, including financial assistance, production inputs, training, capacity building and marketing assistance. It also described unique applicant reference numbers and district roadshows across the province.
+
+This is a dated secondary report of the previous cycle. The underlying primary advertisement, full application pack, detailed eligibility and submission rules were not independently retrieved for this assessment. Do not carry forward the previous cycle's dates or requirements as current terms.
+
+**Intake status:** Closed historical round.
+
+### 3.3 Integrated Agricultural Enterprise Assistance (IAEA)
+
+The OFM report describes the Integrated Agricultural Enterprise Assistance (IAEA) programme and says the department had begun appointing 2025/26 beneficiaries, initially including sunflower and maize producers. The report describes this as a beneficiary implementation/appointment process alongside the separate 2026/27 application round.
+
+No current IAEA application form, 2027/28 intake notice, eligibility criteria or administrator details were verified. Keep IAEA as a programme lead, not an open funding opportunity.
+
+### 3.4 Extension, advisory services and training
+
+The official Farmer Support and Development page describes training, mentorship, coordination, research transfer and advice to commercial and emerging farmers, delivered through five regional centres. The 2026/27 Budget Vote records 2,218 farmers receiving extension advisory services in 2025/26 and additional skills-development activity.
+
+These are support services, not necessarily grant awards. Keep them as referral and producer-support routes, separate from funding opportunities. Current registration requirements or intake dates for particular training cohorts were not verified.
+
+### 3.5 Food security and household producers
+
+The department's official page places food-security support and Ilima/Letsema within its Farmer Support and Development function. The 2026/27 Budget Vote states a commitment to support 2,500 household producers in 2026/27.
+
+This commitment does not establish a public application window, selection criteria or cash grant. Treat household-producer support as a programme lead pending a dated primary notice and clear beneficiary route.
+
+### 3.6 Agri-business Fund and market access
+
+The 2026/27 Budget Vote invites producers interested in accessing the Agri-business Fund to work with the department, and sets a commitment to support 10 agribusinesses with Black Economic Empowerment advisory services. It also describes market-access support for agribusinesses.
+
+The Budget Vote does not provide a current application pack, deadline, fund administrator, detailed instrument terms, eligibility rules or whether the Agri-business Fund support is a grant, loan, blended-finance product or another instrument. Do not classify it as a confirmed grant or open opportunity until those details are verified from primary programme terms.
+
+## 4. Distinguish provincial programme activity from national grant planning
+
+The 2026 Division of Revenue Bill describes the national process for approval of provincial 2027/28 CASP business plans, including provincial submissions, national assessment and funding agreements. This is an intergovernmental planning and approval timetable. It is not a farmer application deadline and cannot be used to infer that the Free State applicant intake is open.
+
+## 5. Source-quality and monitoring assessment
+
+| Control | Finding |
+|---|---|
+| Source identity | Verified in the 2026/27 Budget Vote and official departmental website |
+| Authority role | Provincial department with farmer settlement, producer support, CASP, Ilima/Letsema and extension functions |
+| Canonical endpoint | Official Farmer Support page and departmental website identified |
+| Programme evidence | Official Farmer Support page and 2026/27 Budget Vote |
+| Historical applicant intake | 2026/27 round reported open 9 September and closed 9 October 2025 |
+| Current applicant intake | No 2027/28 call verified |
+| Full current eligibility and terms | Not verified |
+| District/regional routing | Five regional centres confirmed for extension; current application-office directory not retrieved |
+| Programme contact | Communications contact published; programme application contact not confirmed |
+| Monitoring feasibility | Manual monitoring feasible through official website, media room, budget documents and provincial announcements |
+| Named monitoring owner / backup | Not assigned |
+| Terms and access review | Outstanding |
+| Monitoring event | Not recorded |
+
+## 6. Recommended source-network treatment
+
+Retain `FS-AGRI-001` as a **candidate provincial source** for the agriculture vertical. Do not yet add it to the active operational monitoring register. Before admission:
+1. Obtain the department's current 2027/28 CASP and Ilima/Letsema applicant notice, if issued.
+2. Retrieve the complete current application pack, eligibility rules, required supporting documents, submission channel and closing date.
+3. Verify current Provincial Farmer Register requirements and how applicants register or update records.
+4. Obtain primary terms and administrator details for IAEA and the Agri-business Fund, including the precise financial instrument and repayment obligations, if any.
+5. Verify household-producer intake and the current application/referral route for regional centres.
+6. Establish the actual programme contact, review monitoring/access conditions, assign an actual owner and backup, and record a dated monitoring event.
+
+For opportunity publishing:
+- Do not mark CASP or Ilima/Letsema open based on budget commitments or past beneficiary counts.
+- Do not reuse the 2025 application dates as current.
+- Keep IAEA, household-producer support, extension/training and the Agri-business Fund as separate leads until primary intake terms are obtained.
+- Do not describe the Agri-business Fund as a grant until its instrument is confirmed.
+
+## 7. Research evidence
+
+1. Free State Department of Agriculture, Rural Development and Environmental Affairs, Farmer Support and Development: https://www.ard.fs.gov.za/?page_id=1286
+2. Free State Department of Agriculture, Rural Development and Environmental Affairs, Strategic Documents: https://www.ard.fs.gov.za/?page_id=2654
+3. Free State Department of Agriculture, Rural Development and Environmental Affairs, 2026/27 Budget Vote, dated 23 April 2026: https://www.fsonline.fs.gov.za/wp-content/uploads/2026/04/Budget-Vote-Final-22-April-2026-1_260423_112538.pdf
+4. OFM, 10 September 2025, “Free State beneficiary support open for applications”: https://www.ofm.co.za/article/news/338651/free-state-beneficiary-support-open-for-applications
+5. National Treasury, Division of Revenue Bill B5-2026, CASP 2027/28 provincial business-plan approval timetable: https://www.gov.za/sites/default/files/gcis_document/202602/division-revenue-bill-b5-2026.pdf
+
+## 8. Scope and limitations
+
+This is a desk-based source assessment. No department was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. The 2026/27 application dates are from a secondary historical report. Budget commitments and beneficiary counts are not evidence of a live application window. No production database, automation, public listing, merge or deployment was changed by this assessment.
