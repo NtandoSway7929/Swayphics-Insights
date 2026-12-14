@@ -345,3 +345,58 @@ Before an opportunity is placed in an active public discovery view, confirm all 
 7. The page displays the last-verified date, status caveats and official source links.
 
 If any condition fails, do not classify the listing as actionable/open in public discovery. A programme-information page may still be useful if its unconfirmed intake is stated prominently and it is clearly separated from active calls.
+
+
+## 12. National source-tranche coverage and classification audit
+
+**Audit basis:** the five validation tranches in `priority-1-national-source-validation.md`, checked against this framework and the canonical opportunity taxonomy. This is a documentation crosswalk, not a fresh source check or a claim of complete national coverage.
+
+### 12.1 Source archetypes represented in the validation evidence
+
+| Source / example in the validation tranches | What the source evidence describes | Correct treatment in Insights | Control |
+|---|---|---|---|
+| SEDFA / OneSEDFA | Consolidated development-finance institution and a separate application platform | Provider/programme discovery plus programme-specific opportunity records | Keep institution, programme owner and application portal distinct. A live portal does not prove an intake is open. |
+| DSBD TREP and Land Bank facilities | Blended support and repayable agricultural finance, respectively | Classify by the actual grant/loan/blended instrument and programme criteria | Do not label all finance as a grant; distinguish general product pages from dated calls. |
+| Jobs Fund funding rounds | Competitive rounds that may target experienced intermediaries and require matched funding | Record the actual eligible applicant class, intermediary role and matching obligation | Do not assume an ordinary SMME can apply directly because the fund supports job creation. |
+| TIA open calls | A mix of funding opportunities, fund-manager appointments, expressions of interest and other calls | Classify each notice by its transaction and eligible applicant; use procurement class only where the notice is genuinely a procurement process | Do not route every notice to TIA's general funding portal or classify every EOI as an SMME grant. |
+| DSTI R&D Tax Incentive and the dtic / SEZ incentive material | Statutory tax or customs relief subject to legislation and eligibility | `tax_or_customs_incentive` opportunity class and `tax_or_customs_relief` instrument where applicable; SEZ site/investment opportunities remain separately classified | Explain that relief is conditional and not equivalent to a cash grant. Confirm legal criteria with the responsible authority. |
+| National Treasury eTenders and municipal tender portals | Tender notices, RFQs, addenda, awards and cancellations | Separate procurement stream using `public_tender` or `public_quotation` as appropriate | Capture buyer, tender/quotation reference, briefing, closing timestamp, submission route, addenda and outcome. Do not mix with funding calls. |
+| Municipal vendor portals, including Tshwane and Ekurhuleni | Supplier onboarding and access to procurement notices | `supplier_registration` where registration is the actual offer | Registration is not a tender award, contract, funding allocation or guarantee of work. |
+| Northern Cape DEDAT / Finfind | Funding navigation or matching/referral route | `funding_referral_service` | Identify the actual funder separately. Explain any intermediary role and verify destination, privacy terms and data-sharing before referral. |
+| Gauteng SMME Digital Portal | A gateway to potential funding, procurement and business-support services | Treat the gateway as a discovery/referral source; create distinct downstream records for each verified funding, procurement or support programme | Do not publish the multi-service portal as if registration itself were a funding award. |
+| Provincial development agencies and SEZ operators | Mixed finance, enterprise support, investment facilitation, site/tenant opportunities and supplier channels | Classify each product or notice independently; use `sez_investment_opportunity` only for a genuine zone investment/site opportunity | Do not infer a grant from an agency mandate or an incentive from proximity to a zone. Confirm the actual operator and application route. |
+
+### 12.2 Coverage conclusions
+
+The existing canonical taxonomy already contains distinct classes for grants, repayable finance, blended finance, tax/customs incentives, tenders, quotations, supplier registration, business support, funding referrals, SEZ investment opportunities, corporate/private programmes and research/innovation calls. No new canonical class is justified by these five tranches.
+
+The validation evidence demonstrates why a single undifferentiated “funding opportunities” feed would be misleading. The public product should preserve separate discovery paths or clearly labelled filters for:
+
+- Funding awards and finance (grants, loans/credit, blended finance, equity/investment).
+- Tax and customs incentives.
+- Public procurement (tenders and quotations).
+- Supplier registration and procurement-readiness gateways.
+- Business support, training, incubation and market access.
+- Funding navigation and referral services.
+- SEZ investment, site and tenant opportunities.
+- Research, innovation, corporate and other defined calls.
+
+These are reader-facing groupings, not new machine values. The canonical primary class and instrument remain separate fields.
+
+### 12.3 Specific gaps and safeguards
+
+1. **Corporate and philanthropic coverage is not yet validated.** Their mention in the national source inventory is not evidence of a checked source, current programme or open call. Keep them as discovery work until primary sources, administrator identity and application routes are verified.
+2. **Municipal coverage is selective, not comprehensive.** The validation tranches include selected Gauteng municipal portals and procurement routes. Do not describe them as a complete national municipal inventory. Expand municipality-by-municipality using official portals and the same evidence standard.
+3. **Provincial coverage is uneven.** Some agencies have programme/service evidence while others remain watch or unresolved. National reach is a coverage commitment, not a claim that all nine provinces have equal source depth or a verified open opportunity.
+4. **Multi-service gateways require decomposition.** A portal that links funding, supplier registration, tenders and business support is a discovery source. Each downstream opportunity must have its own owner, class, instrument, applicant type, geography, evidence and application route.
+5. **EOI and intermediary calls require applicant-level classification.** Record whether the eligible applicant is an SMME, research institution, public entity, fund manager, consortium, service provider or intermediary. The word “funding” in a call title does not establish that an ordinary business is eligible to apply.
+6. **Procurement has distinct operational fields.** The opportunity record must retain the tender/quotation reference, buyer, submission method, briefing requirements, addenda, closing date/time and award/cancellation state. A general supplier portal cannot substitute for the live tender documents.
+7. **Tax and SEZ claims require legal-source control.** Record the specific statutory incentive, qualifying activity, location/designation condition and responsible authority. Do not convert tax relief into a cash-value grant or imply automatic eligibility.
+
+### 12.4 Audit outcome and remaining work
+
+**Outcome:** taxonomy coverage is adequate for the source archetypes evidenced in the five tranches. The principal issue is not a missing canonical category; it is consistent implementation of separate streams, record decomposition and applicant-level classification.
+
+**Not established by this audit:** complete source coverage across all provinces and municipalities; validated corporate or philanthropic funder coverage; current availability of any specific call; or a staffed monitoring operation.
+
+Before expanding public listings, maintain separate coverage backlogs for (a) corporate and philanthropic sources, (b) the remaining municipal portals, (c) provincial agency gaps, and (d) research/innovation and SEZ operator notices. Prioritise each source by reader usefulness, evidence quality and sustainable review capacity. Do not lower the verification threshold to make geographic or category coverage appear balanced.
