@@ -167,3 +167,86 @@ Official RFQ page: https://joburg.org.za/joburg-for-business/tenders-and-quotati
 7. Expand the batch with current NEF, dtic, SEDFA, NYDA, Gauteng and municipal notices only when primary documents confirm exact dates and routes.
 
 **No applications are being made, no issuer has been contacted, and no applicant or supplier information has been collected as part of this research.**
+
+
+---
+
+## 7. Second-review correction and addendum — 14 December 2026
+
+This section supersedes earlier status statements in this document where noted. The second review compared DBSA's live procurement index with the actual tender volumes and formal extension notices. The index alone is not sufficient evidence of bidder eligibility.
+
+### 7.1 Corrected status — DBSA RFP213/2026 Online Declaration System
+
+- **Closing date:** Extended by DBSA notice dated 7 December 2026 from 9 December to **17 December 2026 at 23:55**.
+- **Official extension notice:** https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP213_2026%20Notice%20of%20Extension.pdf
+- **Tender volume:** https://www.dbsa.org/sites/default/files/media/documents/2026-11/RFP213-2026%20Appointment%20of%20Service%20Provider%20for%20Online%20Disclosures%20161126.pdf
+- **Compulsory briefing:** 26 November 2026 at 10:00, already held.
+- **Eligibility caveat:** The tender volume makes the attendance register for the compulsory briefing a pre-qualifying criterion. The extension notice changes only the closing date; it does not waive the attendance requirement.
+- **Editorial status:** **Restricted / briefing-attendee-only; do not promote as generally actionable.** A bidder that did not attend and appear on the register should not assume it can qualify.
+
+The prior entry in Section 4 that called RFP213 closed based on its original 9 December deadline is superseded. The corrected record is an extended tender with a closed compulsory-briefing gate.
+
+### 7.2 Corrected status — DBSA RFP222/2026 SAP Support and Maintenance
+
+- **Closing date:** Extended by DBSA notice dated 9 December 2026 from 14 December to **13 January 2027 at 23:55**.
+- **Official extension notice:** https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP222_2026%20Notice%20of%20Extension.pdf
+- **Tender volume:** https://www.dbsa.org/sites/default/files/media/documents/2026-11/RFP222_2026%20SAP%20Support%20and%20Maintenance%20Services201126.pdf
+- **Compulsory briefing:** 30 November 2026 at 10:00, already held.
+- **Eligibility caveat:** The attendance register for the compulsory briefing is a pre-qualifying criterion. The tender also requires an SAP-certified partner and SAP-certified resources. The extension notice does not waive those requirements.
+- **Editorial status:** **Restricted / briefing-attendee-only and specialist SAP capability required.** Do not promote as generally actionable. If listed at all, the audience restriction must be prominent.
+
+The earlier Section 4 statement that RFP222's closing date was 14 December is superseded. It is not a generally open opportunity simply because the closing date was extended.
+
+### 7.3 Corrected status — DBSA RFP213 and RFP222 publication treatment
+
+A closing-date extension does not reopen a compulsory briefing or remove an attendance-register pre-qualification criterion. The directory must separately display:
+1. bid closing date;
+2. compulsory briefing date and whether it has passed;
+3. whether attendance is a pre-qualifier; and
+4. any additional mandatory technical capability requirements.
+
+If the compulsory briefing has passed and attendance is a pre-qualifier, use a restricted status such as **Open — eligible briefing attendees only**, not an unqualified **Open** label.
+
+### 7.4 Additional current candidate — VO 037-2026/2027 VOCMA water-quality laboratory services
+
+| Field | Verified detail |
+|---|---|
+| Issuer | Vaal-Orange Catchment Management Agency (VOCMA) |
+| Type | Public procurement; Request for Bid |
+| Bid reference | VO 037-2026/2027 |
+| Scope | Laboratory services to conduct water-quality analysis of samples for VOCMA for 36 months |
+| Closing date and time | 17 December 2026 at 11:00 |
+| Compulsory briefing | 8 December 2026; already held |
+| Submission route | e-Tender Portal |
+| Official tender document | https://www.etenders.gov.za/home/Download/?blobName=a02cbe7e-e286-41d4-91a6-35067a72a12b.pdf&downloadedFileName=Lab+Services+36+Months+Contract+VO+037+20262027.pdf |
+| Date verified | 14 December 2026 |
+
+**Editorial status: Hold pending briefing eligibility confirmation.** The tender pack identifies a compulsory briefing on 8 December. Before presenting this as actionable, inspect the pre-qualification schedule and confirm whether attendance is recorded as a pass/fail requirement. Do not promote to suppliers who may be ineligible because the briefing has passed.
+
+### 7.5 Additional current candidate — DBSA RFP213/2026
+
+This is not a new unrestricted listing. It is retained as a restricted candidate under Section 7.1 only. The official DBSA procurement page displays the extension, and the formal notice confirms 17 December 2026 at 23:55. The tender volume separately confirms the compulsory briefing and attendance-register pre-qualification.
+
+### 7.6 Additional programme/tender discovery leads — not yet publishable
+
+The following were discovered during the second review but are **not approved listings**:
+
+- **TIA Stakeholder Satisfaction Survey and Brand Equity RFP:** A secondary tender index reports a 17 December 2026 closing date. An official TIA tender pack and exact submission conditions have not yet been retrieved. Hold pending primary-source confirmation.
+- **DBSA EOI/RamotswaWaterSupply/2026:** DBSA's procurement index shows a consulting-services EOI with a stated closing date of 8 February 2027 at 10:00 UTC. The tender volume and any eligibility/briefing conditions must be checked before listing.
+- **DBSA RFP068/2026 Tzaneen Dam works:** DBSA's index shows a 26 January 2027 closing date, but the compulsory onsite briefing was listed for 9 December 2026. Hold pending tender-pack check of the attendance pre-qualifier.
+- **DBSA RFP189/2026 Johannesburg Water pressure-reducing valve works:** DBSA's index shows a 19 January 2027 closing date, but the compulsory onsite briefing was listed for 10 December 2026. Hold pending tender-pack check of the attendance pre-qualifier.
+- **DBSA RFP224/2026 balance-sheet optimisation support:** DBSA's index shows a 14 December 2026 closing date, with a compulsory briefing on 1 December. Treat as briefing-gated and recheck exact deadline/status; do not present as generally actionable.
+- **DWS VO 037-2026/2027 laboratory services:** See Section 7.4; briefing eligibility is unresolved and the deadline is imminent.
+
+### 7.7 Review findings that change the publication process
+
+The second review identified a recurring procurement-data problem: portals may show an extended closing date while the tender pack still contains mandatory gates that closed earlier. For each procurement record, the editorial checklist must therefore extract and validate:
+- compulsory briefing or site-visit date;
+- whether attendance is mandatory;
+- whether attendance is a pre-qualifier or pass/fail criterion;
+- whether a formal extension changes only the deadline or also changes other conditions;
+- minimum technical certifications, licences or accreditations;
+- mandatory CSD/tax documents;
+- submission route and link-request cutoffs.
+
+**No bidder eligibility is inferred from a future closing date alone.**
