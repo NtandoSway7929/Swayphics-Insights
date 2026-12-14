@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A free browser-based funding and procurement readiness self-check for South African businesses. Identify preparation gaps and practical next steps.">
+  <meta name="author" content="Swayphics Insights">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_ZA">
+  <meta property="og:site_name" content="Swayphics Insights">
+  <meta property="og:title" content="Funding & Procurement Readiness Check | Swayphics Insights">
+  <meta property="og:description" content="Review your business preparation before exploring funding or procurement opportunities.">
+  <meta property="og:url" content="https://insights.swayphics.co.za/funding-procurement-readiness-check/">
+  <meta property="og:image" content="https://insights.swayphics.co.za/assets/swayphics-insights-logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Funding & Procurement Readiness Check | Swayphics Insights</title>
+  <link rel="canonical" href="https://insights.swayphics.co.za/funding-procurement-readiness-check/">
+  <link rel="icon" type="image/webp" sizes="48x48" href="/assets/swayphics-insights-logo.webp?v=20260926">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/insights.css?v=20261210-5">
+  <link rel="stylesheet" href="/funding-readiness.css?v=20261214-1">
+  <link rel="stylesheet" href="/brand-gradient.css?v=20261213-2">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebPage",
+    "name":"Funding and Procurement Readiness Check",
+    "description":"A browser-based self-assessment to help South African businesses identify funding or procurement preparation gaps.",
+    "url":"https://insights.swayphics.co.za/funding-procurement-readiness-check/",
+    "isPartOf":{"@type":"WebSite","name":"Swayphics Insights","url":"https://insights.swayphics.co.za/"}
+  }
+  </script>
+</head>
+<body class="insights-site">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="insights-header">
+    <a class="brand insights-brand" href="/" aria-label="Swayphics Insights home">
+      <img src="/assets/swayphics-insights-logo.webp" alt="Swayphics Insights" width="460" height="158">
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+      <a href="/#latest">Latest articles</a>
+      <a href="/#topics">Topics</a>
+      <a href="/business-presence-check/">Business Presence Check</a>
+      <a href="/funding-procurement-readiness-check/" aria-current="page">Funding &amp; Procurement Check</a>
+      <a class="studio-link" href="https://swayphics.co.za/">Swayphics Studio</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="article-shell readiness-shell">
+    <a class="article-back" href="/">All Insights resources</a>
+    <header class="readiness-header">
+      <p class="readiness-eyebrow">Free business tool · South Africa</p>
+      <h1>Is your business prepared to pursue funding or procurement opportunities?</h1>
+      <p class="article-deck">Review the practical foundations before investing time in an application, tender or supplier registration. Choose one pathway and receive an action plan based on your answers.</p>
+      <p class="readiness-privacy">Your answers are assessed in this browser. They are not sent to Swayphics, saved to an account or used to contact you. Do not enter personal, banking or confidential business information.</p>
+    </header>
+
+    <section class="readiness-start" aria-labelledby="pathway-title">
+      <h2 id="pathway-title">Choose your assessment</h2>
+      <div class="readiness-pathways">
+        <button type="button" class="readiness-pathway" data-pathway="funding" aria-pressed="false">
+          <span class="pathway-title">Funding readiness</span>
+          <span>Review your preparation for grants, loans, incentives and other business finance.</span>
+          <span class="pathway-action">Start funding check</span>
+        </button>
+        <button type="button" class="readiness-pathway" data-pathway="procurement" aria-pressed="false">
+          <span class="pathway-title">Procurement readiness</span>
+          <span>Review your preparation for tenders, RFQs, supplier registration and contract delivery.</span>
+          <span class="pathway-action">Start procurement check</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="readiness-assessment" class="readiness-assessment" hidden aria-labelledby="assessment-title">
+      <div class="readiness-progress">
+        <span id="assessment-counter">Question 1 of 10</span>
+        <span id="assessment-progress-label">10% complete</span>
+        <div class="readiness-progress-track"><span id="assessment-progress-bar"></span></div>
+      </div>
+      <div class="readiness-assessment-heading">
+        <p id="assessment-pathway-label" class="readiness-eyebrow"></p>
+        <h2 id="assessment-title"></h2>
+        <p id="assessment-intro"></p>
+      </div>
+      <form id="readiness-form" novalidate>
+        <fieldset class="readiness-question">
+          <legend id="question-text"></legend>
+          <p id="question-help" class="question-help"></p>
+          <div id="question-options" class="readiness-options">
+            <label><input type="radio" name="readiness-answer" value="2"><span>In place</span></label>
+            <label><input type="radio" name="readiness-answer" value="1"><span>In progress</span></label>
+            <label><input type="radio" name="readiness-answer" value="0"><span>Not yet</span></label>
+            <label><input type="radio" name="readiness-answer" value="0"><span>Not sure</span></label>
+          </div>
+        </fieldset>
+        <p id="readiness-validation" class="readiness-validation" role="alert"></p>
+        <div class="readiness-controls">
+          <button type="button" id="previous-question" class="presence-secondary-button">Back</button>
+          <button type="submit" id="next-question" class="presence-primary-button">Next question</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="readiness-results" class="readiness-results" hidden aria-labelledby="results-title" aria-live="polite">
+      <p class="readiness-eyebrow">Your self-assessment result</p>
+      <h2 id="results-title"></h2>
+      <p id="results-summary" class="results-summary"></p>
+      <div class="readiness-score">
+        <span id="results-score">0 / 20</span>
+        <span id="results-band"></span>
+      </div>
+      <p class="score-caveat">This score reflects the preparation steps you reported. It is not an eligibility decision, funding-success probability, credit assessment, tender evaluation or endorsement by any funder or procuring institution.</p>
+      <div class="results-columns">
+        <section>
+          <h3>Prioritise these actions</h3>
+          <ol id="results-actions"></ol>
+        </section>
+        <section>
+          <h3>Preparation areas to maintain</h3>
+          <ul id="results-strengths"></ul>
+        </section>
+      </div>
+      <div class="readiness-related">
+        <h3>Useful guidance</h3>
+        <div id="results-guides" class="results-guide-list"></div>
+      </div>
+      <div class="readiness-controls results-controls">
+        <button type="button" id="copy-results" class="presence-primary-button">Copy my action plan</button>
+        <button type="button" id="restart-assessment" class="presence-secondary-button">Start another assessment</button>
+      </div>
+      <p id="results-status" class="readiness-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="readiness-disclaimer">
+      <h2>What this check can and cannot tell you</h2>
+      <p>This is an educational preparation tool. It does not determine whether you qualify for a particular programme. Eligibility depends on the funder's or procuring institution's current rules, the applicant's circumstances and supporting evidence.</p>
+      <p>Always check the latest official guidelines, application documents, tender specifications and written clarifications. A high readiness score does not guarantee approval, funding, an invitation to quote or a contract.</p>
+    </section>
+
+    <section class="article-related" aria-labelledby="related-title">
+      <h2 id="related-title">Continue learning</h2>
+      <div class="related-list">
+        <div class="related-item">
+          <p class="related-category">Funding preparation</p>
+          <a href="/prepare-small-business-for-funding-south-africa/">How to prepare your small business for funding in South Africa</a>
+        </div>
+        <div class="related-item">
+          <p class="related-category">Funding decisions</p>
+          <a href="/assess-business-funding-opportunity-south-africa/">How to assess whether a funding opportunity is right for your business</a>
+        </div>
+        <div class="related-item">
+          <p class="related-category">Financial records</p>
+          <a href="/funding-documents-small-business-south-africa/">Documents a small business may need when applying for funding</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="insights-cookie-banner" id="insights-cookie-banner" aria-label="Cookie preferences" aria-hidden="true" hidden>
+    <div class="insights-cookie-copy">
+      <h2>Cookies on Swayphics Insights</h2>
+      <p>Essential storage keeps this resource working. With your permission, analytics helps us understand which guides and tools are useful. Read our <a href="https://swayphics.co.za/cookie-policy/">Cookie Policy</a>.</p>
+    </div>
+    <div class="insights-cookie-actions">
+      <button type="button" id="insights-cookie-reject">Only necessary</button>
+      <button type="button" id="insights-cookie-accept">Allow analytics</button>
+    </div>
+  </aside>
+
+  <footer class="insights-footer">
+    <div class="footer-main">
+      <a class="footer-brand" href="/">Swayphics Insights</a>
+      <p>Swayphics Insights is the knowledge and practical-resource publication within the wider Swayphics ecosystem. Its editorial content is developed to inform business decisions and is distinct from Swayphics Studio’s creative and design services.</p>
+    </div>
+    <nav class="footer-links" aria-label="Publication links">
+      <a href="/">Insights home</a>
+      <a href="/editorial-standards/">Editorial standards</a>
+      <a href="https://swayphics.co.za/privacy-policy/">Privacy policy</a>
+      <a href="https://swayphics.co.za/cookie-policy/">Cookie policy</a>
+      <button type="button" id="insights-cookie-preferences">Cookie preferences</button>
+      <a href="https://swayphics.co.za/terms-and-conditions/">Terms and conditions</a>
+      <a href="https://swayphics.co.za/data-deletion/">Data deletion</a>
+      <a href="https://swayphics.co.za/">Swayphics Studio</a>
+    </nav>
+  </footer>
+
+  <script>
+    (function () {
+      var header = document.querySelector(".insights-header");
+      var toggle = document.querySelector(".menu-toggle");
+      var navigation = document.querySelector(".primary-navigation");
+      if (!header || !toggle || !navigation) return;
+      function closeMenu() {
+        header.classList.remove("menu-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "Open navigation");
+      }
+      toggle.addEventListener("click", function () {
+        var open = header.classList.toggle("menu-open");
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+      });
+      navigation.querySelectorAll("a").forEach(function (link) { link.addEventListener("click", closeMenu); });
+      document.addEventListener("keydown", function (event) { if (event.key === "Escape") closeMenu(); });
+      document.addEventListener("click", function (event) { if (!header.contains(event.target)) closeMenu(); });
+    })();
+  </script>
+  <script src="/analytics.js?v=20261210-1" defer></script>
+  <script src="/experience.js?v=20261210-2" defer></script>
+  <script src="/funding-readiness.js?v=20261214-1" defer></script>
+</body>
+</html>
