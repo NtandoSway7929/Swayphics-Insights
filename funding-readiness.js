@@ -186,7 +186,7 @@
       actions.forEach(function (action) {
         var item = element("li", action.title + " (" + action.status + ")");
         actionsNode.appendChild(item);
-        planLines.push((planLines.length - 4) + ". " + action.title + " [" + action.status + "]");
+        planLines.push((planLines.length - 3) + ". " + action.title + " [" + action.status + "]");
       });
     }
     if (!strengths.length) {
