@@ -27,19 +27,21 @@ If implementation reveals a conflict, record it and resolve it through an explic
 
 | Logical entity | Relationship | Decision |
 |---|---|---|
-| Opportunity | Root of the opportunity domain | One record represents one identifiable call, intake, facility, tender or partnership opportunity. Separate distinct intakes where dates, eligibility or terms materially differ. |
-| Organisation | Opportunity-to-organisation role assignment | Many-to-many. An organisation may fund one opportunity, administer another and issue a third. Store the role on the relationship, not as a single organisation type. |
-| Source | Source-to-evidence | One source may support many evidence observations. Keep a stable source identity separate from the time-stamped observation. |
-| Evidence item | Opportunity-to-evidence | An opportunity has many evidence items; an evidence item is linked to the opportunity and the source it supports. Evidence can support or contradict individual claims. |
-| Application route | Opportunity-to-route | One opportunity may have multiple typed routes, such as application, registration, tender submission or enquiry. Each route has its own confirmation and active state. |
+| Programme | Programme-to-opportunity/intake | A standing fund, facility, scheme or recurring programme may have zero or many distinct opportunity/intake records. It may exist without a current intake. Programme-level facts must not establish that an intake is open. |
+| Opportunity | Root of an actionable opportunity/intake | One record represents one identifiable call, round, intake, tender, EOI or partnership opportunity. A one-off call may have no programme parent. Create a distinct record when an administrator announces a materially distinct round, window, eligibility set or route; do not overwrite historical rounds. |
+| Organisation | Programme/opportunity-to-organisation role assignment | Many-to-many. An organisation may perform multiple roles, and multiple organisations may share a role. Store role, scope and effective dates on each assignment, not as a single organisation type. |
+| Source | Source-to-evidence | One source may support many evidence observations across programmes and opportunities. Keep stable source identity separate from each dated observation. |
+| Evidence item | Evidence-to-claim and subject | Each dated evidence item identifies its source, relevant programme and/or opportunity, observation time and the specific claim or claims supported or contradicted. One opportunity may have many evidence items; evidence must not be treated as blanket proof of every field. |
+| Application route | Opportunity-to-route | One opportunity may have multiple typed routes, such as application, registration, tender submission or enquiry. Each route has its own confirmation, evidence and active state for that intake. |
+| Opportunity date | Opportunity-to-date | One opportunity may have multiple typed dates, including opening, closing, briefing, RSVP, registration and other material events. Preserve precision, timezone and source evidence; do not infer missing times. |
 | Eligibility criterion | Opportunity-to-criterion | One opportunity has many structured criteria. Preserve criterion type, exact source wording, interpretation, evidence and whether it is mandatory, preferred or unresolved. |
-| Financial term | Opportunity-to-financial-term | One opportunity may have multiple separately evidenced components. Do not collapse grant and repayable portions of blended finance into one amount or one ambiguous instrument. |
+| Financial term | Opportunity-to-financial-term | One opportunity may have multiple separately evidenced components. Do not collapse grant and repayable portions of blended finance into one amount or one ambiguous instrument. Programme-level ceilings must not be copied to an intake without evidence. |
 | Taxonomy assignment | Opportunity-to-taxonomy value | Many-to-many for multi-valued dimensions. The primary opportunity class remains exactly one value; instruments, applicants, stages, sectors and programme-focus tags may have multiple evidence-backed values. |
 | Geographic scope | Opportunity-to-geography | One opportunity may cover multiple provinces/places. Store scope level, eligible place and whether the restriction concerns applicant location, operating location, project location or delivery site. |
-| Status event | Opportunity-to-status-event | One opportunity has an append-only sequence of lifecycle transitions, each with actor, timestamp, previous value, new value, reason and supporting evidence where applicable. |
-| Review | Opportunity-to-review | One opportunity has one or more review records. Reviews capture reviewer, outcome, timestamp, evidence considered and unresolved issues. |
-| Publication version | Opportunity-to-publication-version | One opportunity may have multiple public versions. Keep approval and publication history; do not overwrite the audit trail. |
-| Change event | Opportunity-to-change-event | One opportunity has an append-only history of material field changes, actor, timestamp and rationale. |
+| Lifecycle event | Opportunity-to-lifecycle-event | One opportunity has an append-only sequence of lifecycle transitions, each with actor, timestamp, previous value, new value, reason and supporting evidence where applicable. |
+| Verification/review event | Programme/opportunity-to-review | One programme or opportunity may have one or more verification/review records. Capture reviewer, outcome, timestamp, evidence considered, affected claims and unresolved issues. |
+| Publication version | Opportunity-to-publication-version | One opportunity may have multiple immutable public snapshots. Keep approval, publication, suppression and withdrawal history; do not overwrite prior public versions. |
+| Change event | Subject-to-change-event | Material changes to programme or opportunity records have an append-only history with actor, timestamp, affected fields and rationale. |
 
 ## 4. Organisation-role model
 
@@ -56,7 +58,7 @@ Only assign roles supported by source evidence. A role assignment should retain 
 
 ## 5. Evidence and source model
 
-Keep the source registry distinct from evidence observations:
+Keep the source registry distinct from evidence observations. Sources may be reused across multiple programme and opportunity records; evidence observations are not interchangeable with source records:
 
 - **Source:** canonical URL or source identifier, issuing organisation, source type, authority level, monitoring cadence, access notes and current source status.
 - **Evidence item:** observed claim or document, capture/verification timestamp, exact URL or document reference, relevant excerpt/locator, claim supported, verification outcome, reviewer and confidence/limitations.
@@ -84,7 +86,7 @@ Maintain three independent state dimensions:
 
 Do not combine these into a single overloaded status. Public discovery must be constrained to records that are published, currently verified and otherwise eligible under the publication gate. A public listing must not become actionable merely because its lifecycle value is `open`.
 
-Every lifecycle transition and publication-version change must be auditable. A closed, expired, cancelled or withdrawn item must not retain an active application action.
+Every lifecycle transition, verification decision and publication-version change must be independently auditable. Lifecycle events record lifecycle transitions only; verification/review history records evidence sufficiency decisions; publication history records approval, publication, suppression and withdrawal. A closed, expired, cancelled or withdrawn intake must not retain an active application action. A programme's standing existence does not confer an actionable state on any intake.
 
 ## 8. Public read boundary
 
@@ -124,12 +126,13 @@ Any referral relationship requires its own consent, disclosure, access, retentio
 
 ## 10. Invariants to preserve during physical design
 
-- One immutable internal identifier per opportunity.
+- One immutable internal identifier per programme and per distinct opportunity/intake record where those entities apply.
+- A programme may have zero or many opportunity/intake records; distinct rounds are never overwritten.
 - One primary opportunity class and one current lifecycle value per opportunity.
 - Separate lifecycle, verification and publication states.
 - Evidence-backed claims for status, dates, eligibility, amounts and routes.
 - Multiple financial components and multiple application routes where evidenced.
-- Append-only status and material-change history.
+- Append-only lifecycle-transition and material-change history, with separate verification/review and publication histories.
 - No public visibility without current verification and editorial approval.
 - No implicit “all sectors”, “all provinces” or universal applicant eligibility from null fields.
 - No deletion that destroys evidence, review or publication history.
@@ -164,10 +167,11 @@ Before producing a physical schema or migration proposal:
 
 ## 13. Acceptance checklist
 
+- [ ] Programme and distinct opportunity/intake records are separate, with historical rounds preserved.
 - [ ] Logical entities and relationship cardinalities are documented.
 - [ ] Organisation roles are modelled independently of the organisation itself.
-- [ ] Source records are distinct from time-stamped evidence observations.
-- [ ] Lifecycle, verification and publication remain separate.
+- [ ] Source records are distinct from time-stamped evidence observations, and each observation is linked to its relevant subject and claim.
+- [ ] Lifecycle, verification and publication remain separate, with independent histories.
 - [ ] Opportunity class and financial instrument remain separate.
 - [ ] Applicant type and programme focus remain separate.
 - [ ] Geographic eligibility distinguishes applicant and project location.
