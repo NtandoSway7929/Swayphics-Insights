@@ -3,7 +3,7 @@
 **Review date:** 14 December 2026  
 **Repository branch:** `feat/funding-business-opportunities`  
 **Proposed source ID:** `KZN-AGRI-001`  
-**Assessment status:** Candidate source; not admitted to the operational monitoring register  
+**Assessment status:** Candidate source; source remediation completed 14 December 2026; not admitted to the operational monitoring register  
 **Opportunity status:** 2026/27 project-funding round reported closed; no currently open general farmer-support intake verified
 
 ## 1. Executive finding
@@ -63,7 +63,7 @@ The official Unemployed Agricultural Graduates Portal lists:
 
 The portal states that it is under technical maintenance and publishes a programme contact, Vuyani Dlamini, 033 355 9214. The fifth-cohort hosting opportunity is distinct from a grant application by an unemployed graduate: it is a call for eligible farmers or agricultural enterprises to host a graduate. The separate graduate funding opportunity must be assessed on its own terms.
 
-The full downloadable advert/form contents, closing dates, host eligibility, stipend/placement terms and funding conditions were not independently verified. The portal's maintenance status means the existence of links should not be interpreted as proof that submissions are currently accepted.
+The portal lists a fifth-cohort host call for a two-year period from June 2027/28 to 2028/29. The full advert/form contents, host eligibility, stipend/placement terms, obligations and closing date were not independently verified. The portal's maintenance status means the existence of links should not be interpreted as proof that submissions are currently accepted. The separate graduate funding PDF recovered during this review is explicitly a **2025/26** call, with a maximum non-repayable grant of R1.5 million and a stated application period of March to 30 April 2025. Its placement under a November 2026 upload path does not make it a new or currently open call.
 
 **Intake status:** Current status unconfirmed; not classified as open.
 
@@ -95,10 +95,10 @@ The department's Invitation Adverts page is a separate category and may include 
 | Authority role | Provincial agriculture department with farmer-support and rural-development mandate |
 | Canonical endpoints | News archive, invitation adverts, tenders and graduate portal identified |
 | 2026/27 DARD Project Funding | Secondary source reports closed 15 January 2026; primary call terms not retrieved |
-| Emerging/subsistence notices | Official 29 July 2026 notice titles indexed; full terms and deadlines not verified |
-| Planting programme | Official 29 July 2026 notice title indexed; instrument and intake status unverified |
-| Graduate fifth-cohort host call | Official portal lists advert/form; portal under maintenance; full terms not verified |
-| Graduate funding opportunity | Separate official portal listing; current terms and deadline unverified |
+| Emerging/subsistence notices | Official 29 July 2026 notice titles indexed and linked from graduate portal; full terms and deadlines not verified; portal under maintenance |
+| Planting programme | Official 29 July 2026 notice title indexed and linked from graduate portal; instrument and intake status unverified; September 2026 reporting describes implementation rather than an open call |
+| Graduate fifth-cohort host call | Official portal lists advert/form for June 2027/28 to 2028/29; portal under maintenance; deadline and full host terms not verified |
+| Graduate funding opportunity | Recovered official advert is explicitly for 2025/26, max R1.5m non-repayable grant, application period March to 30 April 2025; closed historical call, not current funding |
 | CASP | 2026/27 infrastructure allocation evidenced; not an individual call |
 | Procurement | Separate tender and invitation-advert categories maintained |
 | Programme contact | General MEC office and graduate-programme contact identified; project-funding contact not confirmed |
@@ -114,7 +114,7 @@ Retain `KZN-AGRI-001` as a **candidate provincial source** for the agriculture v
 2. Retrieve the 29 July 2026 land-preparation support notice and classify it separately.
 3. Retrieve the 2026/27 to 2027/28 planting-programme notice and establish whether it is input support, a subsidy, a production programme or another service.
 4. Obtain the original 2026/27 DARD Project Funding call and establish its financial instrument, administrator, eligibility and any current successor call.
-5. Retrieve the fifth-cohort graduate-host advert/form and the separate graduate funding advert; verify each one's applicant type, closing date, terms and submission status.
+5. Retrieve the fifth-cohort graduate-host advert/form and verify host eligibility, obligations, stipend/placement terms, closing date and submission status. Keep the separate graduate funding call classified as a historical 2025/26 non-repayable grant unless a newer dated call is found.
 6. Recheck the graduate portal after maintenance and confirm the correct programme contact.
 7. Review monitoring/access conditions, assign an actual owner and backup, and record a dated monitoring event.
 
@@ -129,7 +129,7 @@ For opportunity publishing:
 
 1. KwaZulu-Natal Department of Agriculture and Rural Development, official website and department identity: https://www.kzndard.gov.za/
 2. KZNDARD, Latest News & Events archive, including 29 July 2026 farmer-support, land-preparation and planting-programme notice titles: https://www.kzndard.gov.za/?page_id=4943
-3. KZNDARD, Unemployed Agricultural Graduates Portal, including fifth-cohort host advert/form and graduate funding links: https://ugp.kzndard.gov.za/
+3. KZNDARD, Unemployed Agricultural Graduates Portal, including fifth-cohort host advert/form and graduate funding links (portal displayed technical maintenance at review): https://ugp.kzndard.gov.za/
 4. KZNDARD, Invitation Adverts archive: https://www.kzndard.gov.za/?filedeck_category=invitation-adverts
 5. KZNDARD, Tenders and procurement notices: https://www.kzndard.gov.za/?page_id=52
 6. KZNDARD, 2026/27 Budget Speech Vote 03: https://www.kzndard.gov.za/?p=6147
@@ -142,3 +142,49 @@ For opportunity publishing:
 ## 7. Scope and limitations
 
 This is a desk-based source assessment. No department was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. Official indexed notice titles are treated as leads where full advert documents could not be retrieved. The reported January 2026 project-funding closure is secondary evidence. Budget allocations do not establish an applicant intake. No production database, automation, public listing, merge or deployment was changed by this assessment.
+
+
+## 8. Source-remediation follow-up — 14 December 2026
+
+The official July 2026 notice index, Invitation Adverts archive and Unemployed Agricultural Graduates Portal were rechecked. The follow-up distinguishes four applicant/service streams that must not be combined.
+
+### 8.1 Emerging and subsistence farmer support
+
+The KZNDARD Latest News & Events archive lists the isiZulu notice “Isimemezelo sokufakwa kwezicelo zoxhaso kubalimi abasafufusa kanye nalabo abaziphilisa ngokulima” on 29 July 2026. The same notice is linked from the official graduate portal. The accessible indexed content does not expose the complete advert, application form, eligible categories, instrument, closing date or submission instructions. The portal reports technical maintenance. This is a primary-source notice lead, but no current application status can be confirmed. Do not infer that the notice remains open because its link remains visible.
+
+### 8.2 Land preparation and multi-planting season programme
+
+The department's 29 July 2026 archive separately lists a land-preparation support notice and an invitation to participate in the planting programme for 2026/27 to 2027/28. The graduate portal also links both items. The September 2026 African Farming report describes the Multi-Planting Season Programme as a household/community food-production and mechanisation intervention, with support being assessed or planned for particular farmers and more than 7,000 hectares targeted. This is implementation context, not evidence of a generally open application window. The exact farmer selection process, support instrument, area thresholds, commodities, closing date and submission route remain unverified from the full official notice.
+
+An official KZNDARD procurement terms-of-reference document for service providers with tractors and implements describes the programme as targeting poor-resource farmers with 0.5 to 5 hectares, supporting household/community food production and smallholder commercialisation. That is a procurement route for mechanisation service providers, not a farmer grant application. Keep the supplier tender separate from beneficiary support.
+
+### 8.3 Unemployed Agricultural Graduates Programme: host cohort versus graduate project funding
+
+The official portal lists a fifth-cohort call for farmers/agricultural enterprises to host unemployed agricultural graduates for two years, June 2027/28 to 2028/29. The portal is under technical maintenance, and the full host advert/form was not retrievable. The deadline, host criteria, placement conditions, payment/stipend arrangements and responsibilities are therefore unconfirmed. This is a **host-farmer/agricultural-enterprise placement route**, not a grant to the host or graduate.
+
+The separate “Unlock your potential” funding advert recovered from the official department website is explicitly titled for **2025/26 applications**. It provides a non-repayable project-development grant capped at R1.5 million to individuals or associations/cooperatives of graduates who completed the two-year KZNDARD Unemployed Agricultural Graduates Programme. It requires a comprehensive business plan, legal land access, long lease periods for leased land, legal irrigation-water access or recycled water, and submission at local/district offices. The advert states applications were open from March 2025 to 30 April 2025. Despite the PDF being hosted in a November 2026 upload path and still linked by the portal, the stated call period is historical and closed. It is not a 2026/27 or 2027/28 open funding opportunity.
+
+### 8.4 Admission decision and status
+
+`KZN-AGRI-001` remains a candidate and is **not yet admission-ready**. The source-remediation work has improved route separation and identified a stale graduate funding document that could otherwise be mistaken for a current call. The following remain outstanding:
+1. Retrieve the full official emerging/subsistence farmer notice and application form; verify instrument, applicant categories, deadline and current status.
+2. Retrieve the land-preparation and 2026/27 to 2027/28 planting-programme notices; distinguish beneficiary support from mechanisation procurement and verify the selection/application route.
+3. Retrieve the fifth-cohort host advert/form; verify host terms, deadline and whether submissions are open.
+4. Search for a newer graduate project-funding call; do not reuse the closed 2025/26 advert as current.
+5. Revalidate programme contacts and district routing for each separate route.
+6. Complete access/terms review, assign an actual monitoring owner and backup, and record a dated manual monitoring event before operational admission.
+
+No KZN farmer-support opportunity is classified as currently open on the evidence retrieved. Do not add an active monitoring record or publish an open opportunity from a notice title, portal link, budget allocation or implementation report alone.
+
+### 8.5 Evidence added in this follow-up
+
+1. KZNDARD Latest News & Events archive, dated 29 July 2026 notices: https://www.kzndard.gov.za/?page_id=4943&paged1=2
+2. KZNDARD official emerging/subsistence farmer-support notice landing page: https://www.kzndard.gov.za/?p=6061
+3. KZNDARD Unemployed Agricultural Graduates Portal (displayed under technical maintenance): https://ugp.kzndard.gov.za/
+4. KZNDARD fifth-cohort host and related programme links, as listed on the portal above.
+5. KZNDARD graduate project-funding advert, explicitly 2025/26, March to 30 April 2025, non-repayable grant up to R1.5 million: https://www.kzndard.gov.za/wp-content/uploads/2026/11/Advert-Unemployed-Agricultural-Graduates-Funding-Opportunity.pdf
+6. KZNDARD DARD 23/2026 mechanisation service-provider terms of reference for the Multi-Planting Season Programme: https://www.kzndard.gov.za/wp-content/uploads/2026/11/DARD23_2026.pdf
+7. African Farming, 24 September 2026, Multi-Planting Season Programme implementation context: https://www.africanfarming.com/2026/09/24/extension-practitioner-for-every-ward-and-planting-inputs-kzn-mecs-promise-to-farmers/
+8. KZNDARD Invitation Adverts archive: https://www.kzndard.gov.za/?filedeck_category=invitation-adverts
+
+No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
