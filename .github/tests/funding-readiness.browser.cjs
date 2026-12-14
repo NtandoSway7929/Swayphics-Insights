@@ -30,6 +30,33 @@ function contrastRatio(foreground, background) {
   return (values[0] + 0.05) / (values[1] + 0.05);
 }
 
+async function accessibilityCheck(page, label) {
+  await check(label, async () => {
+    const result = await page.evaluate(async () => {
+      const audit = await window.axe.run(document, {
+        runOnly: {
+          type: "tag",
+          values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]
+        }
+      });
+      return {
+        violations: audit.violations.map(item => ({
+          id: item.id,
+          impact: item.impact,
+          description: item.description,
+          nodes: item.nodes.map(node => ({
+            target: node.target,
+            summary: node.failureSummary
+          }))
+        })),
+        incomplete: audit.incomplete.map(item => item.id)
+      };
+    });
+    assert.deepEqual(result.violations, [], JSON.stringify(result.violations, null, 2));
+    console.log(`Axe manual-review candidates: ${result.incomplete.join(", ") || "none"}`);
+  });
+}
+
 async function check(label, fn) {
   await fn();
   passed += 1;
@@ -64,6 +91,7 @@ async function check(label, fn) {
   try {
     await page.goto(pageURL, { waitUntil: "domcontentloaded" });
     await page.locator("[data-pathway='funding']").waitFor();
+    await page.addScriptTag({ path: require.resolve("axe-core/axe.min.js") });
 
     await check("Page title and main heading render", async () => {
       assert.match(await page.title(), /Funding & Procurement Readiness Check/);
@@ -109,6 +137,8 @@ async function check(label, fn) {
       assert.ok(contrastRatio(action.foreground, action.background) >= 4.5, "Primary action text must meet 4.5:1 contrast.");
     });
 
+    await accessibilityCheck(page, "Initial publication and cookie-consent state pass automated WCAG A/AA checks");
+
     await page.locator("[data-pathway='funding']").click();
 
     await check("Funding starts on question one with an accessible progress value", async () => {
@@ -116,6 +146,8 @@ async function check(label, fn) {
       assert.equal(await page.locator(".readiness-progress-track").getAttribute("aria-valuenow"), "1");
       assert.equal(await page.locator("#question-text").evaluate(node => document.activeElement === node), true);
     });
+
+    await accessibilityCheck(page, "Funding question state passes automated WCAG A/AA checks");
 
     await check("The focused question has a visible focus indicator", async () => {
       const outline = await page.locator("#question-text").evaluate(node => getComputedStyle(node).outlineStyle);
@@ -166,6 +198,8 @@ async function check(label, fn) {
       assert.equal(await page.locator("#results-strengths li").count(), 1);
       assert.equal(await page.locator("#results-title").evaluate(node => document.activeElement === node), true);
     });
+
+    await accessibilityCheck(page, "Funding results state passes automated WCAG A/AA checks");
 
     await check("Funding guidance links point to the expected resources", async () => {
       const links = await page.locator("#results-guides a").evaluateAll(nodes => nodes.map(node => node.getAttribute("href")));
