@@ -105,3 +105,18 @@ body.insights-site .insights-header .primary-navigation a[aria-current="page"]{
   color:#3156b8!important;
   -webkit-text-fill-color:#3156b8!important;
 }
+
+/* A disabled Back control remains visibly disabled without fading its text
+   below the normal-text contrast threshold. */
+body.insights-site .readiness-assessment #previous-question{
+  opacity:1!important;
+}
+body.insights-site .readiness-assessment #previous-question:disabled{
+  border:1px solid #c8ced8!important;
+  background:#f4f6f9!important;
+  background-image:none!important;
+  color:#535b67!important;
+  -webkit-text-fill-color:#535b67!important;
+  box-shadow:none!important;
+  cursor:not-allowed;
+}
