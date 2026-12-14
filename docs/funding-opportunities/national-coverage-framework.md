@@ -156,7 +156,7 @@ These are editorial service targets, not claims about funder behaviour:
 - Closed / archived listings: no routine active monitoring, but correct them if credible new evidence emerges.
 - High-impact changes (deadline, eligibility, funding amount, application portal, pause/withdrawal): update as soon as verified.
 
-If an open listing misses its review date, automatically flag it for review. Do not silently keep presenting it as verified current. If its status cannot be reconfirmed, change it to status unconfirmed or temporarily pause public promotion until checked.
+If an open listing misses its review date, automatically flag it for review. Do not silently keep presenting it as verified current. If its current intake cannot be reconfirmed, do not invent a lifecycle value such as `status_unconfirmed`. Preserve the last evidence-supported lifecycle value, update the verification state to the applicable canonical value (for example, `verification_expired` or `awaiting_funder_clarification`), and suppress or pause actionable public promotion until the intake is rechecked.
 
 ## 6. Required listing record
 
@@ -317,3 +317,31 @@ For implementation preparation, use the following governing documents:
 - `editorial-to-data-traceability-matrix.md`: traceability from source evidence through approval and public projection.
 
 Where older wording in this framework conflicts with those controlled specifications, the canonical vocabulary and state model in the named governing document take precedence. Any normative change must be made in the governing document and its dependent documents, not by silently introducing a local variant here.
+
+
+## 14. Reconciliation with the public listing and verification standards
+
+Apply the following rules when converting internal records into public-facing listings:
+
+- **Lifecycle is not a public label.** Store only the canonical lifecycle values in section 5.1. Derive reader-facing wording from lifecycle, verification, prerequisites and publication approval. Do not create values such as `intake_unconfirmed`, `status_under_review` or `open_prerequisite_clarification_required` in the lifecycle field.
+- **Verification is a separate axis.** Use only the canonical verification values: `unverified`, `in_research`, `awaiting_funder_clarification`, `verified`, `verification_expired` and `rejected`. An expired verification does not itself prove that the real-world intake has closed.
+- **Publication is a separate axis.** Use only `draft`, `editorial_review`, `approved`, `published`, `suppressed` and `withdrawn`. A record must not be publicly discoverable merely because its lifecycle is `open`.
+- **Programme existence is not intake evidence.** A standing programme page, portal login or generic application link does not establish that applications are currently accepted. Where intake is unconfirmed, present programme information separately from open opportunities and withhold an application CTA.
+- **Prerequisite ambiguity is material.** If a mandatory briefing, registration or pre-qualification step has passed and the funder's position is unclear, do not present the call as ordinarily actionable. Record the unresolved point, seek authoritative clarification and apply the publication safeguards in the public listing template.
+- **Conflicting terms must remain visible internally.** Preserve each official observation with its source and date. Do not select the more attractive amount or infer which version controls without authoritative resolution.
+
+The public listing template governs page structure and reader-facing caveats. This framework governs coverage and editorial operations. The verification workflow governs evidence decisions. The data dictionary and source-monitoring specification govern the canonical state values. These roles are complementary, not competing.
+
+### Publication readiness cross-check
+
+Before an opportunity is placed in an active public discovery view, confirm all of the following:
+
+1. Current intake is supported by current authoritative evidence.
+2. No unresolved prerequisite prevents a reader from acting on the stated route.
+3. Eligibility, geographic scope, instrument and material terms are supported and accurately qualified.
+4. The official application route has been checked and is appropriate for this intake.
+5. Verification is current for the claims being published.
+6. Publication is approved and the public projection excludes private editorial or applicant data.
+7. The page displays the last-verified date, status caveats and official source links.
+
+If any condition fails, do not classify the listing as actionable/open in public discovery. A programme-information page may still be useful if its unconfirmed intake is stated prominently and it is clearly separated from active calls.
