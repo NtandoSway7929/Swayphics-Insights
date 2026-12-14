@@ -213,6 +213,7 @@ async function check(label, fn) {
     });
 
     await page.setViewportSize({ width: 375, height: 812 });
+    await page.reload({ waitUntil: "domcontentloaded" });
     await check("Mobile layout has no horizontal overflow and navigation is keyboard dismissible", async () => {
       const overflow = await page.evaluate(() => {
         const measure = selector => {
@@ -249,6 +250,9 @@ async function check(label, fn) {
           .sort((a, b) => b.right - a.right).slice(0, 12);
         return {
           viewport,
+          innerWidth: window.innerWidth,
+          media680: window.matchMedia("(max-width: 680px)").matches,
+          media620: window.matchMedia("(max-width: 620px)").matches,
           header: measure(".insights-header"),
           brand: measure(".insights-brand"),
           logo: measure(".insights-brand img"),
@@ -265,7 +269,6 @@ async function check(label, fn) {
       await page.keyboard.press("Escape");
       assert.equal(await menu.getAttribute("aria-expanded"), "false");
     });
-    await page.locator("#restart-assessment").click();
 
     await check("Mobile pathway cards and answer options use a single column", async () => {
       await page.locator("[data-pathway='funding']").click();
