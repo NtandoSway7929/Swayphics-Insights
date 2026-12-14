@@ -142,11 +142,21 @@ async function check(label, fn) {
       }));
       assert.ok(contrastRatio(consentAction.foreground, consentAction.background) >= 4.5, "Cookie consent action text must meet 4.5:1 contrast.");
 
-      const consentSecondary = await page.locator("#insights-cookie-reject").evaluate(node => ({
-        background: getComputedStyle(node).backgroundColor,
-        foreground: getComputedStyle(node).color
-      }));
-      assert.ok(contrastRatio(consentSecondary.foreground, consentSecondary.background) >= 4.5, "Cookie preference secondary action text must meet 4.5:1 contrast.");
+      const consentSecondary = await page.locator("#insights-cookie-reject").evaluate(node => {
+        const style = getComputedStyle(node);
+        const layeredWhiteFill = style.backgroundImage.startsWith("linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255))");
+        return {
+          background: layeredWhiteFill ? "rgb(255, 255, 255)" : style.backgroundColor,
+          foreground: style.webkitTextFillColor && style.webkitTextFillColor !== "currentcolor"
+            ? style.webkitTextFillColor
+            : style.color,
+          backgroundImage: style.backgroundImage
+        };
+      });
+      assert.ok(
+        contrastRatio(consentSecondary.foreground, consentSecondary.background) >= 4.5,
+        `Cookie preference secondary action text must meet 4.5:1 contrast. Rendered colours: ${JSON.stringify(consentSecondary)}`
+      );
     });
 
     await accessibilityCheck(page, "Initial publication and cookie-consent state pass automated WCAG A/AA checks");
