@@ -6,9 +6,9 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const root = path.resolve(__dirname, "..");
-const feedPath = path.join(root, "data/funding-opportunities.json");
+const feedPath = path.resolve(process.argv[2] || path.join(root, "data/funding-opportunities.json"));
 const templatePath = path.join(__dirname, "templates/opportunity-detail.html");
-const outputRoot = path.join(root, "funding-business-opportunities/opportunities");
+const outputRoot = path.resolve(process.argv[3] || path.join(root, "funding-business-opportunities/opportunities"));
 const feed = JSON.parse(fs.readFileSync(feedPath, "utf8"));
 const records = Array.isArray(feed) ? feed : feed.records;
 if (!Array.isArray(records)) throw new Error("Public feed must contain a records array.");
