@@ -28,7 +28,7 @@ No candidate is promoted to active or watch status here. No owner is assigned. N
 |---|---|---|---|---|
 | Western Cape | WC-AGRI-001 | Strong official department and Elsenburg grant portal; detailed 2027/28 CASP notice, business-plan format, district contacts and APSD service page | Community and household projects: year-round route stated in official notice. Smallholder/commercial land-reform and agri-processing 2027/28 round closed 15 May 2026. | **P1 - strongest immediate route** |
 | Limpopo | LP-AGRI-001 | Strong official producer-support page, 2027/28 programme guideline, category forms and current five-district contact directory | 2027/28 round closed 30 Nov 2026 at 16:30. Main producer and agro-processing routes are non-cash support with local-office hand delivery. Source research remediation complete; EPWP document terms remain unresolved. | **P1 - ready for admission review** |
-| Eastern Cape | EC-AGRI-001 | Official department, district and programme pages; official infrastructure PDF; general Farmer Support close supported by Farmer's Weekly quoting MEC | 2027/28 Farmer Support Programme reportedly closed 30 Oct 2026. Infrastructure PDF has 2027/28 title but 10 Oct 2025 advert date and backlog wording; current intake unresolved. | **P1 - resolve notice conflict** |
+| Eastern Cape | EC-AGRI-001 | Official department, district and programme pages; official infrastructure PDF; general Farmer Support close supported by Farmer's Weekly quoting MEC | 2027/28 general Farmer Support round reported closed 30 Oct 2026 (secondary report quoting MEC; primary notice and full pack not retrieved). Infrastructure PDF contains 2027/28 programme terms but repeats 10 Oct 2025 deadline and backlog caveat; current infrastructure intake unconfirmed. | **P1 - resolve notice conflict** |
 | Mpumalanga | MP-AGRI-001 | Official department forms library and 2027/28 CASP form; district routing and programme leads | Official form contains no deadline. Secondary source reports CASP and Bridge Fund calls closed 11 Sep 2026; primary call and full terms not independently retrieved. | **P1 - obtain primary notice** |
 | KwaZulu-Natal | KZN-AGRI-001 | Official KZNDARD website, news archive, invitation-adverts archive, graduate portal and tenders endpoint | 2026/27 project-funding call reported closed 15 Jan 2026 by secondary directory. July 2026 notices refer to emerging/subsistence support and planting activity, but complete terms and application status were not verified. | **P2 - resolve July 2026 notices** |
 | Northern Cape | NC-AGRI-001 | Official department, contact page, Thusong service pages, provincial budget/SOPA and current programme news | CASP/Ilima application route described through district offices/Thusong centres; no current province-wide deadline or current call pack verified. Budget and farmer-graduation news are programme evidence, not open calls. | **P2 - obtain current applicant pack** |
@@ -111,7 +111,7 @@ The nine candidates should not be added to the active monitoring register as a b
 |---|---|---|
 | 1 | WC-AGRI-001 | Verify that the year-round community/household route remains operative; revalidate district contacts and current form; record closed 2027/28 category rounds separately. |
 | 2 | LP-AGRI-001 | Research remediation completed: official guideline, category-form inventory, main producer/agro-processing terms, local-office submission route and five-district contact directory captured. Before admission, assign owner/backup, complete terms/access review, and record the first manual monitoring event. Keep EPWP unresolved and separate. |
-| 3 | EC-AGRI-001 | Retrieve original general Farmer Support notice and full forms; resolve infrastructure PDF's 2025 deadline and backlog wording; validate current district directory. |
+| 3 | EC-AGRI-001 | Remediation completed 14 Dec 2026: separated the reported closed general round from the infrastructure backlog route; checked current Applications and document landing pages; recorded missing primary pack and unresolved infrastructure intake. Before admission, retrieve primary general-call pack if available, confirm infrastructure intake directly from an authoritative current notice, and revalidate district contacts. |
 | 4 | MP-AGRI-001 | Retrieve primary 2027/28 CASP and Bridge Fund advertisements; verify deadline, financial instrument, eligibility, forms and submission route. |
 | 5 | KZN-AGRI-001 | Retrieve full July 2026 emerging/subsistence and planting notices, graduate portal forms and current application status; separate host-farmer, graduate, grant and procurement streams. |
 | 6 | NC-AGRI-001 | Obtain current CASP/Ilima forms and category guide; confirm whether the standing route is open to the relevant applicant type; revalidate district and Thusong schedules. |
@@ -192,3 +192,20 @@ Primary follow-up evidence:
 - [LDARD 12 November 2026 departmental news item](https://www.ldard.gov.za/index.php/news/ldard-strengthens-relations-with-traditional-leadership)
 
 No source status was changed in the operational monitoring register. No owner, backup, cadence or monitoring event was invented. No external contact, application, database change, automation, public listing, merge or deployment was made.
+
+
+## 10. Eastern Cape source-remediation update — 14 December 2026
+
+The Eastern Cape follow-up has been completed and recorded in the provincial assessment. The key correction is to keep two applicant routes separate:
+
+- **General Farmer Support Programme 2027/28:** Farmer's Weekly reported a 30 October 2026 closing date, quoting the MEC. The round is treated as reported closed, but the original general-call notice and full category-specific application pack were not independently retrieved from an accessible official department page.
+- **Agriculture Production Infrastructure Support Programme 2027/28:** The official compiled PDF describes the programme and its eligibility/document requirements, but is hosted under a September 2025 upload path, includes 2026/27 crop and livestock calls, repeats a 10 October 2025 deadline after the infrastructure section, and says new requests enter a backlog without guaranteed 2027/28 support. No distinct current 2027/28 infrastructure intake deadline was verified. Its status remains current intake unconfirmed / backlog route described.
+
+The department's Applications index, checked 14 December 2026, visibly exposed an internal bursary form only. The Farmer-Support-Application-Form and infrastructure-advert landing pages are marked updated 14 October 2026, but their accessible page content did not expose the expected farmer-support application pack or terms. This is an evidence gap, not proof that forms are unavailable elsewhere on the department's website or social channels.
+
+**Revised status:** EC-AGRI-001 remains a candidate and is not admission-ready. The original general call pack, current infrastructure intake status and current district contact details remain unresolved. Owner/backup, access/terms review, first manual monitoring event and cadence are still operational gates. No operational register status changed.
+
+Updated provincial assessment:
+- [Eastern Cape provincial agriculture assessment](eastern-cape-provincial-agriculture-source-network-assessment.md)
+
+No external enquiry or application was made. No owner, monitoring event or cadence was invented. No opportunity was published and no database, automation, merge or deployment was changed.
