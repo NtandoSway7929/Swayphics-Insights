@@ -69,6 +69,9 @@ async function downloadObject(client, bucketName, listed, objectsDir) {
   const filePath = join(objectsDir, storageFile);
   const response = await client.send(new GetObjectCommand({ Bucket: bucketName, Key: listed.key }));
   if (!response.Body) throw new Error('No content stream returned for an object in ' + bucketName + '.');
+  if (listed.etag && response.ETag && listed.etag !== response.ETag) {
+    throw new Error('Object changed between listing and download in ' + bucketName + '.');
+  }
   if (Number.isSafeInteger(response.ContentLength) && response.ContentLength !== listed.size) {
     throw new Error('Object size changed between listing and download in ' + bucketName + '.');
   }
@@ -220,6 +223,15 @@ async function exportBackup(argument) {
         completed += 1;
       }
       console.log(bucket.name + ': ' + completed + ' of ' + bucket.objects.length + ' objects downloaded.');
+
+      // Re-list after download to detect concurrent inserts, deletes, renames, or updates.
+      const afterDownload = await listBucketObjects(client, bucket.name);
+      const fingerprint = (items) => items
+        .map(({ key, size, etag, lastModified }) => ({ key, size, etag, lastModified }))
+        .sort((a, b) => a.key.localeCompare(b.key));
+      if (JSON.stringify(fingerprint(bucket.objects)) !== JSON.stringify(fingerprint(afterDownload))) {
+        throw new Error('Object inventory changed while backing up ' + bucket.name + '. Discard this incomplete output and retry during a quiet period.');
+      }
     }
 
     const manifestSha256 = await hashFile(manifestPath);
