@@ -42,8 +42,10 @@ If the official title is unclear, use a concise descriptive title and retain the
 
 ### B. Status and key dates
 
-**Lifecycle status (internal):** `[canonical lifecycle value]`  
-**Public status label:** `[reader-facing label derived from lifecycle, verification and prerequisite evidence]`
+**Internal lifecycle status:** `[canonical lifecycle value; never expose as a raw public field]`  
+**Internal verification state:** `[canonical verification value; never expose as a raw public field]`  
+**Internal publication state:** `[canonical publication value; never expose as a raw public field]`  
+**Public status label:** `[reader-facing wording derived from the three independent states and current evidence]`
 
 **Applications:** `[Opening date, if confirmed]`  
 **Closing date:** `[Exact date and time, time zone, if officially stated]`  
@@ -158,8 +160,8 @@ Use an additional instrument-specific explanation where necessary, for example t
 | Paused | Administrator says intake is suspended | Remove application CTA; show pause explanation |
 | Closed | Deadline passed or administrator confirms closure | Remove application CTA; show closed date if verified |
 | Cancelled | Official cancellation | Remove application CTA; link to cancellation notice |
-| Status under review | New evidence conflicts with published status | Temporarily suppress from active/open discovery and investigate |
-| Withdrawn | Editorially removed due to invalid, unsafe or unreliable information | Do not show in active listings |
+| Status under review | Reader-facing explanation that new evidence conflicts with a previously published claim; not a lifecycle, verification or publication machine value | Suppress from active/open discovery, remove actionable prompts and investigate; retain the independently recorded canonical state values |
+| Withdrawn | Publication state `withdrawn`; not a lifecycle value | Do not show in active listings; retain the independent lifecycle and verification history |
 
 Never rely on colour alone to communicate status. Display the written status text. Status must be understandable without badges, icons or colour.
 
@@ -281,7 +283,7 @@ Confirm current availability, eligibility, instrument and terms directly with ID
 - Update the public status only after new evidence is reviewed.
 - Record changes to status, dates, eligibility, amounts, instrument or application route.
 - Remove stale application actions immediately when a call closes, pauses or becomes uncertain.
-- If a source disappears or becomes unreliable, set the listing to **Status under review** and investigate.
+- If a source disappears or becomes unreliable, suppress the affected actionable public projection, remove application prompts and investigate. **Status under review** may be used as reader-facing explanatory wording where appropriate; it must not be stored as a machine state.
 - Do not delete historical evidence needed to explain previous editorial decisions.
 - Do not expose internal reviewer notes, private correspondence, personal applicant information or confidential application documents.
 
@@ -352,3 +354,20 @@ For TREP, SEMS, Peo Pele, Youth Challenge Fund and Imbali for Her, do not treat 
 For TREP, disclose that SEDFA's published page contains enhanced terms alongside residual legacy wording. Do not present the inconsistency as resolved until SEDFA clarifies it.
 
 Keep Peo Pele and Youth Challenge Fund as separate programme records. Do not imply that one has replaced or reopened the other without formal confirmation.
+
+
+## 12. Claim-level public disclosure and state projection
+
+The public page is a controlled projection of the internal records, not a direct rendering of internal workflow fields.
+
+1. **Independent internal axes:** retain lifecycle, verification and publication as three separately recorded canonical values. Never collapse them into one stored status or expose raw internal values as the reader-facing status.
+2. **Reader-facing status:** derive the wording from the current evidence-supported lifecycle, verification sufficiency, publication approval and prerequisite checks. A public label must not imply a stronger state than the evidence supports.
+3. **Claim-level uncertainty:** place a caveat beside the affected amount, date, eligibility condition, prerequisite or application route. A general disclaimer at the bottom of the page does not cure a misleading claim above it.
+4. **Partial suppression:** where one claim is uncertain but the rest of the programme information remains useful and safe, omit or qualify that claim. Do not display an unsupported amount, deadline, eligibility statement or application action.
+5. **Whole-listing suppression:** suppress the actionable listing from public discovery where uncertainty affects whether the opportunity is open, whether a mandatory prerequisite blocks access, whether the route is legitimate, or another material decision that cannot be safely qualified.
+6. **No public internal notes:** do not expose reviewer identities, private correspondence, internal risk flags, unresolved investigation notes, applicant data, evidence-storage paths or internal record identifiers.
+7. **Evidence-linked rendering:** every displayed material claim must be traceable to its supporting evidence and last review. The public page may link to official source material, but must not expose private evidence records.
+8. **Historical accuracy:** a published snapshot must preserve what was displayed and when. A later correction must create an auditable revision; it must not rewrite the historical record of the earlier publication.
+9. **Programme/intake separation:** programme-level descriptions and terms must be visibly distinguished from intake-specific dates, eligibility and application routes. Programme information with an unconfirmed intake must not enter open-opportunity results or display an application CTA.
+10. **Status-under-review wording:** this is explanatory display text only. It must be paired with suppression of active/open discovery and removal of actionable prompts; it is not a fourth state axis or a replacement for canonical values.
+
