@@ -303,3 +303,65 @@ Updated provincial assessment:
 - [Gauteng provincial agriculture assessment](gauteng-provincial-agriculture-source-network-assessment.md)
 
 No external enquiry or application was made. No owner, backup, cadence or monitoring event was invented. No source status changed in the operational monitoring register. No opportunity was published and no database, automation, merge or deployment was changed.
+
+
+## 17. Formal nine-province source-admission gate review — 14 December 2026
+
+### 17.1 Decision standard
+
+This review applies the operational source-monitoring register's admission controls, especially sections 7.2, 7.4 and 7.5. A provincial source must have a verified institutional identity and authority role, an exact usable official endpoint, a defined source-monitoring scope, endpoint-specific evidence, an access/terms outcome, a named accountable owner and backup, and a genuine timestamped first monitoring event with a next-review decision. A date-only desk-research assessment is not an operational monitoring event.
+
+The review separates two decisions:
+- **Research readiness:** whether the provincial source and its programme discovery routes are sufficiently evidenced to prepare an operational monitoring record.
+- **Operational admission:** whether all accountability, endpoint, access/terms and event-level controls have actually been completed.
+
+A closed or currently unverified applicant call does not, by itself, prevent monitoring the responsible department for future notices. Conversely, a year-round application statement does not remove the need to revalidate the precise category route and its current operation.
+
+### 17.2 Nine-province gate matrix
+
+| Province / candidate | Identity and authority role | Official endpoint and route evidence | Applicant-call evidence / unresolved issue | Research readiness | Operational admission decision |
+|---|---|---|---|---|---|
+| Western Cape / WC-AGRI-001 | Department and provincial CASP programme-owner role evidenced | Strong Grants and Financial Aid endpoint, 2027/28 notice, business-plan format, APSD service page and district submission route | Community/household route expressly stated year-round; reconcile the undated “now OPEN” banner, revalidate current category route and district contacts. Other 2027/28 categories closed 15 May 2026. | **Strongest; conditional** | **Not admitted.** Terms/access outcome, named owner and backup, precise endpoint check and first timestamped monitoring event remain unrecorded. |
+| Limpopo / LP-AGRI-001 | Department, Farmer Support function and programme authority evidenced | Official producer-support page, 2027/28 guideline, category forms, local-office hand-delivery route and five-district contact directory | Main 2027/28 Farmer Support round closed 30 Nov 2026 at 16:30. EPWP incentive document remains a separate unresolved route and must not be bundled into the main source scope without review. | **Strong; research-remediated** | **Not admitted.** Main programme is sufficiently evidenced for a focused source record; terms/access outcome, named owner and backup, precise endpoint check and first timestamped monitoring event remain outstanding. |
+| Eastern Cape / EC-AGRI-001 | Department, districts and relevant programme functions evidenced | Official department, applications/document endpoints, district and programme pages; infrastructure PDF located | General 2027/28 close is secondary-reported; original general call pack not retrieved. Infrastructure PDF repeats a 2025 deadline and backlog wording; current infrastructure intake unconfirmed. | **Partial; material call conflict** | **Not admitted.** Obtain primary general-call pack if available, resolve infrastructure status, and validate current district routing before finalising scope. Operational controls also outstanding. |
+| Mpumalanga / MP-AGRI-001 | DARDLEA identity and provincial programme role evidenced | Official forms library, 2027/28 CASP form and four-district contacts | Form confirms procurement-delivered non-cash support but no deadline. 11 Sep 2026 close is secondary-reported. Bridge Fund, R400m Agro-Fund and national BFS relationship/terms unresolved. | **Partial; instrument and call gaps** | **Not admitted.** Retrieve primary CASP notice and current route; obtain Bridge Fund terms/administrator only if that instrument is separately monitored. Operational controls also outstanding. |
+| KwaZulu-Natal / KZN-AGRI-001 | Department and relevant support/graduate/procurement functions evidenced | Official notice archive and graduate portal identified | 29 Jul 2026 farmer-support and planting notices are incomplete in accessible content; graduate portal under maintenance; host cohort terms unresolved; 2025/26 graduate grant is closed. | **Partial; primary notices incomplete** | **Not admitted.** Retrieve full current beneficiary and host notices, verify current district route and separate procurement/graduate routes. Operational controls also outstanding. |
+| Northern Cape / NC-AGRI-001 | DAERL identity and producer-support authority evidenced | Official department/contact pages and Thusong application-service route | Standing route to request forms is described, but no continuous intake, current pack or deadline is verified; only 2025/26 form located; agriculture-specific centre schedules need confirmation. | **Partial; standing route only** | **Not admitted.** Establish current intake model, obtain current applicant pack and validate district/centre routing. Operational controls also outstanding. |
+| Free State / FS-AGRI-001 | ARDREA identity and Farmer Support function evidenced | Official 2026/27 24-page application form, Farmer Support page and five regional/district groupings | 2026/27 round closed; printed 9 Oct 2025 deadline and secondary-reported 17 Oct extension reconciled. No 2027/28 general applicant call verified. | **Partial; historical applicant route verified** | **Not admitted.** Obtain next-cycle primary call/pack and revalidate receiving offices. IAEA/Agri-business Fund remain separate unverified leads. Operational controls also outstanding. |
+| North West / NW-AGRI-001 | NWDARD identity, Programme 3 and four-district structure evidenced | Official programme, forms index, news archive and district/local-office directory | Official archive confirms a 2026/27 announcement but exact dates unavailable in accessible extract; 29 Aug 2025 deadline is secondary-reported. No 2027/28 pack located. | **Partial; next-cycle discovery** | **Not admitted.** Obtain 2027/28 primary call/pack, verify Provincial Farmer Database and eligibility terms, and confirm receiving offices. Operational controls also outstanding. |
+| Gauteng / GP-AGRI-001 | GDARD identity and Farmer Support and Development function evidenced | Official PAIA manual, current government directory and historical 2024/25 CASP form | 2027/28 call and 30 Aug 2026 close are secondary-only; no matching official call pack, current terms or current receiving-office route verified. | **Partial; current call primary evidence missing** | **Not admitted.** Obtain primary 2027/28 call pack and validate current offices/submission method. Operational controls also outstanding. |
+
+### 17.3 Cross-candidate admission controls
+
+The following controls remain incomplete for **all nine** provincial candidates in the evidence currently recorded:
+
+1. No named accountable monitoring owner is assigned.
+2. No backup reviewer is assigned.
+3. No source-specific access/terms review outcome is recorded.
+4. No precise timestamped monitoring event records the exact endpoint, final URL, access outcome, source version/date, evidence reference, claims checked and next review due.
+5. No operational cadence or next-review timestamp has been approved from a genuine check.
+
+These are admission blockers, not clerical details. Do not backfill names, check times, outcomes, review dates or access permissions from the 14 December desk-research date. The existing source-monitoring register remains the controlled discovery/monitoring baseline; this review does not change its rows or statuses.
+
+### 17.4 Admission disposition and sequence
+
+**Decision: zero of nine provincial agriculture candidates pass full operational admission today.** This is not a rejection of the departments as sources. It means the documented research does not yet satisfy the register's operational accountability and event-evidence requirements.
+
+Recommended order for the next controlled admission work:
+1. **WC-AGRI-001:** first, because its official category-specific route and district submission process are the most actionable; resolve the undated banner and revalidate the year-round category route.
+2. **LP-AGRI-001:** second, because its official 2027/28 guideline, category forms, deadline and district route are the most complete recently dated applicant pack; scope monitoring to the main Farmer Support endpoints and keep EPWP separate.
+3. **EC-AGRI-001 and MP-AGRI-001:** resolve the material primary-call and programme/instrument gaps before final source-scope approval.
+4. **KZN-AGRI-001 and NC-AGRI-001:** retrieve complete beneficiary notices and establish current intake/route semantics.
+5. **FS-AGRI-001, NW-AGRI-001 and GP-AGRI-001:** obtain the next-cycle primary packs and receiving-route evidence before source-scope approval.
+
+The order is a research and admission-work queue only. It does not set an operational cadence, assign people or authorise automatic source monitoring.
+
+### 17.5 Actions explicitly not taken
+
+- No provincial source was added to, removed from or promoted in the operational source-monitoring register.
+- No active/watch/candidate status was changed.
+- No monitoring owner, backup, cadence, timestamp or next-review date was invented.
+- No official was contacted and no application was submitted.
+- No access/terms permission was presumed and no automated scraping/feed was enabled.
+- No opportunity was marked open or published.
+- No production database, automation, public listing, merge or deployment was changed.
