@@ -90,6 +90,7 @@
     var percent = Math.round(((currentIndex + 1) / questions.length) * 100);
     progressLabel.textContent = "Step " + (currentIndex + 1) + " of " + questions.length;
     progressBar.style.width = percent + "%";
+    progressBar.parentElement.setAttribute("aria-valuenow", String(currentIndex + 1));
     pathwayLabel.textContent = pathways[currentPathway].label;
     assessmentTitle.textContent = pathways[currentPathway].title;
     assessmentIntro.textContent = pathways[currentPathway].intro;
