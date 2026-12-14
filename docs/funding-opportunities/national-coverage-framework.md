@@ -82,16 +82,16 @@ Use the strongest available primary evidence. Record the source URL, source owne
 
 ### Source hierarchy
 
-Apply the following evidence precedence when claims conflict. The source hierarchy is claim-specific: a general institutional page does not override a current call document on that call's eligibility or deadline.
+Use the six-level evidence hierarchy in `opportunity-verification-workflow.md`, section 5, for each material claim. The hierarchy is claim-specific: a general institutional page or announcement does not override the current formal instrument governing a specific call.
 
-1. **Current formal call instrument:** current call document, official programme terms, formal notice, official amendment or government notice that governs the specific opportunity.
-2. **Current official programme or application source:** the funder's or authorised administrator's specific programme page, official application portal and current application pack. These establish the current route and operational instructions where they are authoritative for the claim.
-3. **Direct written clarification from an authorised official:** use to resolve a defined ambiguity. Record the verified official role, channel, date, question and response in the private evidence record. Clarification does not silently amend or override a formal call instrument; if it appears to conflict, seek a formal amendment or escalate for editorial review.
-4. **Other official institutional source:** a government department, public entity, development finance institution, municipality, university or recognised implementing partner speaking in an official capacity. Use for institutional context and discovery, not as a substitute for call-specific terms.
-5. **Reputable secondary source:** an established business-support organisation, industry body or credible publication. Use for discovery and context, not as sole proof of current availability when primary evidence should exist.
-6. **Social media, informal repost or search result:** discovery lead only. Do not use as proof of eligibility, terms, status, deadline or application route.
+1. **Current formal call instrument:** current call document, application pack, regulations or tender notice, including formally issued amendments. This is the controlling source for the specific call's formal terms.
+2. **Current official funder/administrator opportunity page:** the official page that explicitly describes the intake. Use it for current programme and application information within the authority of that page.
+3. **Official government announcement or press notice:** use where it identifies or links to the current call; it does not replace the call instrument for detailed terms.
+4. **Another authoritative public-sector source:** use to corroborate relevant details, not to displace a controlling call document.
+5. **Direct written clarification from the official administrator:** use to resolve a defined ambiguity. Retain the date, verified contact role, exact question and response in the private evidence record. Clarification does not silently amend or override a formal call instrument. If it appears to conflict with the instrument, seek a formal amendment or escalate for editorial review.
+6. **Reputable third-party reporting:** use for discovery or context only, not as sole proof of current availability, eligibility, terms or an application route where primary evidence should exist.
 
-A search-result snippet, old PDF, social post, aggregator entry or AI-generated summary is not sufficient evidence by itself. Retain the source title, owner, URL, version/publication date where shown, access/check timestamp and the specific claims it supports. If two official sources conflict, retain both observations, identify which claim is affected and hold or qualify the listing until the conflict is resolved.
+A previous-year brochure is historical evidence unless the administrator confirms that the relevant terms still apply. Search-result snippets, social posts, informal reposts, reposted PDFs and undated summaries are discovery leads only, not proof of current status or terms. Retain the source title, owner, URL, version/publication date where shown, access/check timestamp and the specific claims it supports. When official sources conflict, compare dates, versions and authority for the affected claim; retain both observations and withhold or qualify the claim until resolved.
 
 ### Minimum evidence before publication
 
