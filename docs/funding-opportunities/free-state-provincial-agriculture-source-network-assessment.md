@@ -125,3 +125,56 @@ For opportunity publishing:
 ## 8. Scope and limitations
 
 This is a desk-based source assessment. No department was contacted, no application was submitted, no applicant eligibility was assessed, and no opportunity was published as open. The 2026/27 application dates are from a secondary historical report. Budget commitments and beneficiary counts are not evidence of a live application window. No production database, automation, public listing, merge or deployment was changed by this assessment.
+
+
+## 9. Source-remediation follow-up — 14 December 2026
+
+The official ARDREA website and its 2026 search index were rechecked for a newer farmer-support application round. The latest complete applicant pack located is the **Comprehensive Farmer Development Support Grant Funding Application Form 2026/27**, published on the department website on 12 September 2025. The department's current search results and Farmer Support and Development page do not expose a 2027/28 general farmer-support application pack or dated 2027/28 call. This is a search finding, not proof that no notice exists on every departmental or district channel.
+
+### 9.1 2026/27 application round and deadline reconciliation
+
+The 24-page official 2026/27 form states that applications opened 9 September 2025 and gives a printed closing date of **9 October 2025 at 12:00**. It directs applicants to hand-deliver applications to the Local Agricultural Office in the area where the project is located and requires the applicant to obtain an acknowledgement of receipt. A later African Farming report dated 11 October 2025 says the department extended the deadline to **17 October 2025** because of low application numbers and delays in completing documentation. The extension report is secondary evidence; the original official extension notice was not retrieved. The defensible status is therefore: original primary form deadline 9 October; later secondary-reported extension to 17 October; round closed. Do not present 9 October as the final deadline without the qualification.
+
+The form says only previously disadvantaged South African citizens aged 18 or older qualify, applicants must have secure land tenure or valid land-use rights, and relevant water-use/environmental authorisations must be supplied where required. It requires a completed application and business case; a bankable business plan is required for applicable commercial categories. It also requires declaration of previous/current state support, allows only one application and one enterprise per applicant, and states that smallholder and medium-scale commercial applicants must provide tax-compliance proof. Designated groups including women, youth, persons with disabilities and military veterans are prioritised.
+
+### 9.2 Support instrument and eligible categories
+
+The official form covers vulnerable and subsistence household producers, smallholder producers and medium-scale commercial producers. It lists on/off-farm infrastructure and equipment, production inputs, mechanisation services, breeding stock, business development/planning, conservation works, training and mentorship. The terms describe this as grant funding/support, but the support may be delivered through procurement or services and requires an applicant contribution; it should not be summarised as unrestricted cash paid to the farmer. Awards are not guaranteed and depend on screening, priorities and budget availability.
+
+The 2026/27 pack is a closed prior-cycle applicant instrument. Its conditions should not be carried forward as current 2027/28 eligibility or terms until a new pack is published.
+
+### 9.3 District and local-office submission routing
+
+The official ARDREA Service Delivery Centres page lists offices across the province's five district groupings: Motheo/Mangaung Metro, Thabo Mofutsanyana, Fezile Dabi, Lejweleputswa and Xhariep. The 2026/27 application form itself requires hand delivery to the Local Agricultural Office where the project is located. The directory therefore provides useful local-office routing, but the form does not specify that every listed service centre is an authorised receiving point for a future cycle. Applicants must use the office corresponding to the project location and obtain a stamped/written acknowledgement of receipt.
+
+Examples of published local office contacts in the official directory include Bloemfontein (051 506 1592/5/8), Bethlehem (058 303 5167 / 058 303 8333), Kroonstad (056 212 3126), Welkom (057 916 6700) and Trompsburg (051 713 0488/08). These are directory entries and should be revalidated before a live referral. The department's official Farmer Support page confirms five regional centres for extension and advisory services, which is a service-delivery fact, not a current application-window notice.
+
+### 9.4 Other programme routes remain separate
+
+- **Integrated Agricultural Enterprise Assistance (IAEA):** remains a programme lead; no current standalone applicant pack or open intake was verified.
+- **Agri-business Fund:** the 2026/27 Budget Vote refers producers to the fund but does not establish its administrator, current instrument, repayment obligations, eligibility or application deadline. Do not classify it as a grant without its primary terms.
+- **Extension, training and mentorship:** official ongoing services through regional centres, not necessarily cash or grant opportunities.
+- **Food-security and household producer commitments:** programme and budget commitments, not a verified public applicant call.
+- **Procurement:** supplier tenders remain distinct from farmer beneficiary support.
+
+### 9.5 Admission decision
+
+`FS-AGRI-001` remains a candidate and is **not admission-ready**. This remediation verifies the previous 2026/27 application pack and local-office route, but does not find a current 2027/28 general call. Outstanding before admission:
+1. Retrieve a dated 2027/28 applicant notice and current complete application pack, if issued.
+2. Confirm the operative deadline and any extension from a primary departmental notice.
+3. Revalidate the receiving district/local agricultural offices and current contact details for the new cycle.
+4. Obtain primary IAEA and Agri-business Fund terms, administrator and financial instrument details if these are to be tracked as distinct applicant opportunities.
+5. Review monitoring/access conditions, assign an actual owner and backup, and record a dated first manual monitoring event.
+
+No Free State CASP/Ilima or Comprehensive Farmer Development Support opportunity is classified as currently open on the evidence retrieved. Do not infer openness from the 2026/27 PDF, 2026/27 budget commitments, programme beneficiary counts or the five regional service centres.
+
+### 9.6 Evidence added in this follow-up
+
+1. ARDREA official 2026/27 Comprehensive Farmer Development Support Grant Funding Application Form (24 pages; official PDF): https://www.ard.fs.gov.za/wp-content/uploads/2025/09/10-september-application.pdf
+2. ARDREA official 2026 search results, showing the form's 12 September 2025 posting and no 2027/28 general farmer-support call in the visible result set: https://www.ard.fs.gov.za/?s=2026
+3. ARDREA official Farmer Support and Development page: https://www.ard.fs.gov.za/?page_id=1286
+4. ARDREA official Service Delivery Centres directory, including five district groupings and local office contacts: https://www.ard.fs.gov.za/?page_id=543
+5. African Farming, 11 October 2025, secondary report of the 17 October extension: https://www.africanfarming.com/2025/10/11/extension-for-free-state-casp-and-ilima-letsema-grant-applications/
+6. OFM, 10 September 2025, secondary report of the 2026/27 opening and original 9 October deadline: https://www.ofm.co.za/article/news/338651/free-state-beneficiary-support-open-for-applications
+
+No department or district official was contacted. No application was submitted. No source was admitted to the operational monitoring register, and no owner, backup, cadence or monitoring event was invented. No database, automation, public listing, merge or deployment was changed.
