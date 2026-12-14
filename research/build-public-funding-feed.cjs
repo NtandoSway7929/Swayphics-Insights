@@ -64,9 +64,11 @@ for (const r of records) {
   else if (r.next_review_at < asOf) checks.push("Verification review is overdue.");
   if (r.closing_date && r.closing_date < asOf) checks.push("Closing date has passed; update intake and publication status.");
   if (r.closing_date === asOf && r.closing_time) {
-    const closeMatch = /^([0-9]{1,2}):([0-9]{2})/.exec(String(r.closing_time));
-    if (!closeMatch) checks.push("Closing time cannot be compared automatically; confirm the issuer deadline.");
-    else {
+    const closeText = String(r.closing_time).trim();
+    const hasKnownZone = ["SAST","UTC","GMT","+02:00"].some(zone=>closeText.toUpperCase().includes(zone));
+    const closeMatch = /^([0-9]{1,2}):([0-9]{2})/.exec(closeText);
+    if (!closeMatch || !hasKnownZone) checks.push("Closing time is missing a recognised timezone or is ambiguous; confirm the issuer deadline.");
+    if (closeMatch && hasKnownZone) {
       const closeMinutes = Number(closeMatch[1])*60+Number(closeMatch[2]);
       const nowMinutes = Number(asOfTime.slice(0,2))*60+Number(asOfTime.slice(3,5));
       if (closeMinutes < nowMinutes) checks.push("Closing time has passed today; update intake and publication status.");
