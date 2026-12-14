@@ -1,0 +1,441 @@
+# Opportunity Data Dictionary and Record Schema
+
+**Document status:** Implementation-ready data specification  
+**Applies to:** Swayphics Insights opportunity discovery, verification, publication, filtering and audit history  
+**Companion standards:** `national-coverage-framework.md`, `source-monitoring-specification.md`, `opportunity-verification-workflow.md`, `public-opportunity-listing-template.md`, `opportunity-category-and-filtering-taxonomy.md`
+
+## 1. Purpose and design principles
+
+This specification translates the editorial workflow and controlled taxonomy into a consistent record model. It is a logical schema, not a database migration or a claim that the current application already implements these fields.
+
+The model must:
+
+1. Keep a particular opportunity/call separate from the institution and source page that announced it.
+2. Separate verified facts, editorial summaries, internal workflow state and public publication state.
+3. Preserve original funder wording and source evidence alongside normalised values.
+4. Represent unknown values as unknown. Never use zero, false, an empty string or an inferred tag to mean “not known”.
+5. Support multiple application routes, geography scopes, applicant types, sectors, instruments and evidence items without comma-separated values in a single database column.
+6. Preserve historical changes to status, deadlines, eligibility and material terms.
+7. Avoid collecting applicant personal information in the public opportunity catalogue.
+8. Keep canonical machine values stable even if public labels or page design change.
+
+## 2. Entity model and relationships
+
+The logical model consists of these entities:
+
+| Entity | Purpose | Relationship |
+|---|---|---|
+| Opportunity | One identifiable call, intake, facility, tender, programme or partnership opportunity | Root record |
+| Organisation | Funder, administrator, delivery partner or issuing body | Many-to-many with opportunities through roles |
+| Source | Official page, notice, document or other source record | One-to-many with evidence items |
+| Evidence item | A dated observation supporting or contradicting a claim | Many-to-one with opportunity and source |
+| Application route | A typed application, registration, enquiry or submission route | One-to-many with opportunity |
+| Eligibility criterion | A requirement, restriction or unresolved eligibility question | One-to-many with opportunity |
+| Classification | Controlled taxonomy assignment | Many-to-many through typed joins |
+| Geographic scope | Structured national/provincial/local/project coverage | One-to-many or normalised join |
+| Status event | A time-stamped lifecycle transition and its rationale | One-to-many with opportunity |
+| Review | Researcher/reviewer sign-off and verification outcome | One-to-many with opportunity |
+| Publication | Public-facing page state and version metadata | One-to-many with opportunity |
+| Change event | Audit record of material field changes | One-to-many with opportunity |
+
+Do not duplicate organisation names and source URLs as the only relationship mechanism. Store stable organisation/source identifiers and retain a display-name snapshot where necessary for historical audit.
+
+## 3. Field conventions
+
+- Field names use `snake_case`.
+- IDs are immutable UUIDs or another globally unique opaque identifier. Public URLs use a separate stable slug.
+- Dates use ISO 8601 date values (`YYYY-MM-DD`).
+- Instants use ISO 8601 timestamps with an explicit offset or UTC (`YYYY-MM-DDTHH:mm:ssZ`).
+- Currency amounts use a decimal/numeric type, never floating-point binary arithmetic.
+- Currency uses ISO 4217 codes, normally `ZAR` where the source specifies rand.
+- URLs must be absolute HTTPS URLs where the official service supports HTTPS. Preserve the exact source URL and separately store a canonical URL if redirects or tracking parameters are resolved.
+- Enumerated values must come from controlled vocabularies in this document or their companion taxonomy.
+- Optional values are nullable. Do not invent defaults for missing source information.
+- Store source excerpts only where legally and operationally appropriate; prefer a concise claim summary, source locator and document reference over copying entire protected documents.
+
+## 4. Opportunity root record
+
+The following fields belong on the root `opportunities` record.
+
+| Field | Type | Required | Validation / meaning |
+|---|---|---:|---|
+| `id` | UUID | Yes | Immutable internal primary key |
+| `public_id` | String | No | Stable human-readable reference; unique if assigned |
+| `slug` | String | No | Unique public URL slug; assigned only when publication is approved |
+| `official_title` | String | Yes for candidate | Exact title from the issuer where available |
+| `display_title` | String | Yes for publication | Clear neutral public title; never promises approval |
+| `summary` | Text | No | Editorial summary supported by evidence |
+| `description` | Text | No | Public explanation of purpose, support and restrictions |
+| `funder_org_id` | UUID | No at intake; required before publication where identifiable | Organisation providing funding/benefit |
+| `administrator_org_id` | UUID | No | Organisation managing the application process |
+| `issuer_org_id` | UUID | No | Organisation issuing the notice |
+| `delivery_partner_org_id` | UUID | No | Separate delivery partner, where relevant |
+| `primary_class` | Enum | Yes before verification | Exactly one canonical opportunity class |
+| `status` | Enum | Yes | Exactly one current lifecycle status |
+| `verification_state` | Enum | Yes | Internal evidence sufficiency, not public lifecycle |
+| `publication_state` | Enum | Yes | Draft/review/published/withdrawn workflow |
+| `discovered_at` | Timestamp | Yes | When candidate entered the system |
+| `first_published_at` | Timestamp | No | First public publication instant |
+| `last_verified_at` | Timestamp | No | Most recent completed verification |
+| `next_review_at` | Timestamp | No | Scheduled next check |
+| `closed_at` | Timestamp | No | Confirmed closure instant, if applicable |
+| `withdrawn_at` | Timestamp | No | Withdrawal instant, if applicable |
+| `created_by` | UUID/string | Yes | Internal actor identifier |
+| `updated_by` | UUID/string | Yes | Last internal actor identifier |
+| `created_at` | Timestamp | Yes | Record creation time |
+| `updated_at` | Timestamp | Yes | Last update time |
+| `deleted_at` | Timestamp | No | Prefer soft deletion only where justified; never erase audit history |
+
+The opportunity root must not contain a single overloaded `category`, `tags`, `eligibility_text` or `source_url` field as a substitute for the related entities below.
+
+## 5. Controlled lifecycle and workflow values
+
+### 5.1 Public lifecycle status
+
+Use the canonical values from the source-monitoring specification. The allowed values for the current taxonomy are:
+
+- `upcoming`
+- `open`
+- `open_date_not_stated`
+- `closed`
+- `paused`
+- `cancelled`
+- `intake_unconfirmed`
+- `status_under_review`
+- `fully_allocated`
+
+If the existing source-monitoring specification uses a different exact machine value for one of these labels, that existing canonical value takes precedence. Do not create a parallel enum merely to match a display label.
+
+### 5.2 Verification state
+
+- `unverified`
+- `in_research`
+- `awaiting_funder_clarification`
+- `verified`
+- `verification_expired`
+- `rejected`
+
+A record can be `open` but not `verified`; it must not be published in that state. Verification state and lifecycle status are independent dimensions.
+
+### 5.3 Publication state
+
+- `draft`
+- `editorial_review`
+- `approved`
+- `published`
+- `suppressed`
+- `withdrawn`
+
+Only `published` records are eligible for public discovery. An approved but unpublished record remains private.
+
+## 6. Dates, deadlines and application windows
+
+Do not store a single generic `deadline` field. Use explicit fields or a related `opportunity_dates` table.
+
+| Field | Type | Required | Meaning |
+|---|---|---:|---|
+| `date_id` | UUID | Yes | Primary key |
+| `opportunity_id` | UUID | Yes | Parent opportunity |
+| `date_type` | Enum | Yes | `opens`, `closes`, `briefing_rsvp`, `briefing`, `pre_registration`, `question_deadline`, `shortlist`, `other` |
+| `date_value` | Date/timestamp | Yes | Exact date or instant stated |
+| `time_zone` | IANA zone/string | Conditional | Required when source gives a local time or zone; preserve source wording |
+| `time_precision` | Enum | Yes | `date_only`, `date_and_time`, `period` |
+| `source_wording` | String | No | Exact concise wording, e.g. “by 16:00” |
+| `is_mandatory` | Boolean/null | No | Whether prerequisite is mandatory; null if unclear |
+| `effect_if_missed` | Enum | No | `ineligible`, `may_be_ineligible`, `not_stated`, `not_applicable` |
+| `evidence_item_id` | UUID | Yes | Evidence supporting the date |
+| `verified_at` | Timestamp | Yes | When checked |
+
+Rules:
+- Preserve date-only deadlines as date-only. Do not fabricate midnight.
+- Preserve the stated time zone. If absent, do not silently assume a zone; record the source wording and mark the zone unresolved.
+- Store whether the closing boundary is inclusive only when the notice establishes it.
+- A briefing RSVP date and briefing date are separate records.
+- A prerequisite that has passed requires an explicit assessment of its effect before the ordinary `open` status can be used.
+- “Until further notice” is not a date.
+- Missing closing date is null, not an arbitrary far-future date.
+
+## 7. Financial terms and support instruments
+
+Use an `opportunity_financial_terms` child table. One opportunity may have multiple components.
+
+| Field | Type | Required | Meaning |
+|---|---|---:|---|
+| `term_id` | UUID | Yes | Primary key |
+| `opportunity_id` | UUID | Yes | Parent opportunity |
+| `instrument_type` | Enum | Yes | `grant`, `loan`, `blended_grant_component`, `equity`, `quasi_equity`, `guarantee`, `tax_incentive`, `procurement_value`, `in_kind_support`, `advisory_support`, `other` |
+| `amount_min` | Decimal | No | Published minimum, if stated |
+| `amount_max` | Decimal | No | Published maximum, if stated |
+| `amount_currency` | Char(3) | Conditional | Required when an amount is present |
+| `amount_basis` | Enum | No | `per_applicant`, `per_project`, `per_transaction`, `programme_total`, `annual`, `not_stated`, `other` |
+| `amount_qualifier` | Enum | No | `maximum`, `minimum`, `indicative`, `typical`, `fixed`, `up_to`, `not_stated` |
+| `grant_share_percent` | Decimal | No | Grant portion where explicitly stated |
+| `loan_share_percent` | Decimal | No | Loan portion where explicitly stated |
+| `matching_percent` | Decimal | No | Applicant/private match requirement |
+| `repayment_terms` | Text | No | Verified repayment conditions |
+| `interest_terms` | Text | No | Verified interest information |
+| `security_terms` | Text | No | Collateral/security requirement |
+| `equity_terms` | Text | No | Ownership, valuation or equity terms |
+| `other_conditions` | Text | No | Material financial conditions |
+| `source_evidence_id` | UUID | Yes | Evidence for the component |
+
+Validation:
+- Amounts must be non-negative; minimum must not exceed maximum.
+- Percentages must be within 0 to 100.
+- Do not calculate or publish an implied grant amount unless the source gives a valid base and the calculation is explicitly labelled.
+- A programme ceiling is not an individual award amount.
+- A blended facility must preserve its separate grant and repayable components.
+- Unknown financial terms remain null and should display as “not stated in the current notice” where material.
+
+## 8. Applicant eligibility and restrictions
+
+Use an `eligibility_criteria` table with one row per criterion. This supports explicit conditions and uncertainty without forcing prose into a single field.
+
+| Field | Type | Required | Meaning |
+|---|---|---:|---|
+| `criterion_id` | UUID | Yes | Primary key |
+| `opportunity_id` | UUID | Yes | Parent opportunity |
+| `criterion_type` | Enum | Yes | `legal_form`, `registration`, `ownership`, `age`, `sector`, `geography`, `business_stage`, `revenue`, `employee_count`, `project_use`, `matching_funds`, `financial_standing`, `consortium`, `professional_accreditation`, `prior_participation`, `other` |
+| `operator` | Enum | Yes | `must`, `must_not`, `may`, `minimum`, `maximum`, `one_of`, `all_of`, `unclear` |
+| `value_text` | Text | No | Human-readable criterion |
+| `value_code` | String | No | Controlled value where available |
+| `is_mandatory` | Boolean/null | Yes | Null only when source is unclear |
+| `criterion_status` | Enum | Yes | `confirmed`, `unclear`, `contradicted`, `not_applicable` |
+| `source_wording` | Text | No | Short quotation or faithful extract |
+| `evidence_item_id` | UUID | Yes | Supporting evidence |
+| `public_display` | Boolean | Yes | Whether criterion is appropriate for public summary |
+
+Do not turn a broad target audience into a mandatory eligibility rule. Distinguish:
+- confirmed mandatory criteria;
+- programme preferences or priority groups;
+- exclusions;
+- unresolved questions;
+- documents required at application stage.
+
+Do not store personal applicant profiles, identity numbers, bank details or uploaded applicant documents in the opportunity catalogue.
+
+## 9. Geography
+
+Represent geography as structured scope, not free-text tags alone.
+
+Recommended fields:
+- `geography_scope`: `national`, `multi_province`, `province`, `district`, `municipality`, `local_area`, `project_site`, `not_stated`.
+- `country_code`: ISO 3166-1 alpha-2, e.g. `ZA`.
+- `province_code`: controlled South African province code.
+- `district_code`, `municipality_code`: stable official codes where available.
+- `place_name_source`: issuer wording.
+- `scope_basis`: `applicant_registered_address`, `operating_location`, `project_location`, `beneficiary_location`, `site_location`, `other`, `unclear`.
+- `evidence_item_id`: required evidence link.
+
+Use a join table when multiple provinces or municipalities apply. A national programme with a local project restriction must carry both the programme's national source context and the actual eligible project geography. Never infer national eligibility from a national funder's address.
+
+## 10. Classification and filtering relationships
+
+Store taxonomy values in controlled lookup tables or validated enums. Use typed join tables for multi-value dimensions.
+
+Required dimensions:
+- `primary_class`: exactly one value from the canonical opportunity class taxonomy.
+- `secondary_classes`: zero or more, only when genuinely applicable.
+- `instrument_types`: one or more.
+- `applicant_types`: one or more.
+- `business_stages`: zero or more.
+- `sectors`: zero or more.
+- `programme_focuses`: zero or more, only when the funder explicitly states the focus.
+- `geographic_scopes`: structured as above.
+
+Keep applicant type separate from ownership/focus. For example, “youth-focused” does not automatically mean that every applicant must be youth-owned. Do not infer gender, age, disability, race or other personal characteristics from a business name or sector. Apply sensitive classifications only when the official criteria explicitly establish the relevant business or applicant requirement and the field is necessary for the programme filter.
+
+Unknown classification is not the same as “all”. Filters must not include a record in a result set merely because the field is null.
+
+## 11. Application routes
+
+Use an `application_routes` table.
+
+| Field | Type | Required | Meaning |
+|---|---|---:|---|
+| `route_id` | UUID | Yes | Primary key |
+| `opportunity_id` | UUID | Yes | Parent opportunity |
+| `route_type` | Enum | Yes | `online_portal`, `email`, `physical_submission`, `supplier_portal`, `enquiry_only`, `expression_of_interest`, `intermediary`, `other` |
+| `url` | URL | No | Direct official route, if confirmed |
+| `email_address` | String | No | Official published address, if confirmed |
+| `physical_address` | Text | No | Official submission location, if relevant |
+| `instructions` | Text | No | Verified submission instructions |
+| `route_status` | Enum | Yes | `confirmed`, `unconfirmed`, `inactive`, `superseded` |
+| `is_primary` | Boolean | Yes | At most one active primary route per opportunity |
+| `evidence_item_id` | UUID | Yes | Source for route |
+| `last_checked_at` | Timestamp | Yes | Last route verification |
+
+Do not present an enquiry email as an application submission route unless the source explicitly says applications may be submitted there. Never invent application URLs or use a search-result URL as the official route.
+
+## 12. Sources and evidence
+
+A `sources` record represents an institution's page, notice, document or official portal. An `evidence_items` record represents a specific observation from that source at a specific time.
+
+Minimum source fields:
+- `source_id`, `organisation_id`, `source_name`, `source_type`, `canonical_url`, `officiality`, `access_method`, `terms_review_status`, `last_checked_at`, `source_status`.
+
+Minimum evidence fields:
+- `evidence_id`, `opportunity_id`, `source_id`, `evidence_type`, `claim_key`, `claim_summary`, `source_locator`, `document_title`, `document_date`, `observed_at`, `retrieved_at`, `content_hash` where permitted, `researcher_id`, `reliability_level`, `supports_or_contradicts`.
+
+Evidence types include `official_call`, `application_pack`, `official_programme_page`, `formal_amendment`, `official_notice`, `written_clarification`, `official_faq`, `third_party_discovery`, `historical_document`.
+
+Rules:
+- A material claim must link to at least one evidence item.
+- Store the observation date separately from the source's publication date.
+- A historical brochure cannot silently override a current call notice.
+- Retain conflicting evidence; do not delete the conflict after choosing a resolution.
+- Keep access permissions and source terms in the source registry. This schema does not authorise scraping or automated access.
+
+## 13. Reviews, approvals and change history
+
+A `reviews` record should include:
+- `review_id`, `opportunity_id`, `review_type` (`initial`, `eligibility`, `financial_terms`, `deadline`, `prepublication`, `routine_recheck`, `correction`);
+- `reviewer_id`, `reviewed_at`, `outcome` (`pass`, `pass_with_caveat`, `hold`, `fail`);
+- `findings`, `unresolved_items`, `evidence_ids`, `next_action`, `next_review_at`.
+
+A `status_events` record must preserve:
+- prior status and new status;
+- event timestamp and actor;
+- reason and supporting evidence;
+- whether the change affects public visibility;
+- whether an update notice/correction is required.
+
+A `change_events` record should preserve the entity, field changed, previous value, new value, actor, timestamp and reason for material fields. Do not rely solely on the latest row values to reconstruct what readers previously saw.
+
+## 14. Public publication fields
+
+Public display fields should be generated from verified structured data plus reviewed editorial copy. Minimum publication fields:
+- `opportunity_id`, `slug`, `display_title`, `public_summary`, `primary_class`, `status`;
+- confirmed dates and prerequisite caveats;
+- applicant types, eligibility criteria and geographic scope;
+- financial/support terms with their basis and limitations;
+- funder and administrator names;
+- confirmed official source and application links;
+- `last_verified_at`, `public_updated_at`;
+- `editorial_review_id` and `publication_version`.
+
+Internal-only fields include researcher notes, risk flags, private correspondence, internal contact details, reviewer discussion and security metadata. Never expose them through public API responses or page source.
+
+## 15. Validation and integrity constraints
+
+Enforce these rules in the application and, where supported, at database level:
+
+1. Every opportunity has one primary class, one lifecycle status, one verification state and one publication state.
+2. Published records must be verified, have a current official evidence item, have an identifiable issuer/funder where applicable, and pass editorial review.
+3. `published` cannot coexist with `unverified`, `rejected` or `verification_expired`.
+4. A public application action requires a confirmed active route. An enquiry-only route must be labelled as an enquiry.
+5. A public deadline requires a linked evidence item and explicit time precision.
+6. A financial amount requires currency, amount basis and evidence.
+7. A percentage must be between 0 and 100; amount minimum cannot exceed maximum.
+8. A geography filter value must be evidence-backed.
+9. Unknown/null taxonomy values must not be treated as universal eligibility.
+10. Every status transition must create an immutable status event.
+11. Every material correction to a published record must create a change event and increment publication version.
+12. A withdrawn or cancelled opportunity must not retain an active application action.
+13. Stable IDs and slugs must not be recycled for a different opportunity.
+14. Deletion of an opportunity with evidence or publication history must be restricted; prefer a suppressed/withdrawn state.
+
+## 16. Privacy, access and security boundaries
+
+The catalogue is about opportunities, not applicants. Collect only data necessary to verify, publish and maintain opportunity information. Keep personal contact details to official public institutional contacts and restrict internal correspondence to authorised staff. Do not create applicant lead profiles or store identity, banking, health or other sensitive personal information as part of this schema.
+
+Access should be role-based:
+- **Reader:** published public records only.
+- **Researcher:** candidate records, source/evidence entry and research notes.
+- **Reviewer:** evidence review and verification decisions.
+- **Editor:** publication copy, approval and withdrawal.
+- **Administrator:** taxonomy, access and system configuration.
+
+Use least privilege, audit administrative changes and protect private notes and correspondence. These controls are design requirements, not a legal compliance certification. POPIA's conditions include lawful processing, minimality, information quality, openness and safeguards; implementation must be assessed against the Act and applicable Information Regulator guidance. See the [Protection of Personal Information Act](https://inforegulator.org.za/wp-content/uploads/2025/08/PROTECTION-OF-PERSONAL-INFORMATION-ACT-4-OF-2013.pdf) and the [Information Regulator's privacy principles](https://eservices.inforegulator.org.za/pps/principles.aspx). 
+
+## 17. Suggested API and query behaviour
+
+Public read endpoints should return only records where `publication_state = published` and verification remains current. Internal endpoints must enforce role permissions server-side; hiding fields in the interface is not access control.
+
+Recommended query behaviour:
+- Filter by canonical class, instrument, applicant type, sector, business stage, geography and lifecycle status.
+- Support multi-select within a dimension and AND logic across dimensions, unless product research establishes a different accessible interaction.
+- Exclude null/unknown values from positive filter matches.
+- Sort by relevance or verified recency, not by undisclosed commercial relationship.
+- Provide a clear “last verified” date and visible status.
+- Paginate results and preserve selected filters in a shareable URL where practical.
+- Never let client-supplied status or publication flags determine public visibility.
+
+## 18. Example logical record
+
+This is illustrative structure only, not a live database payload or a claim that the example opportunity is currently open.
+
+```json
+{
+  "id": "generated-uuid",
+  "public_id": "OPP-2026-0001",
+  "slug": "example-innovation-call",
+  "official_title": "Example Innovation Call",
+  "display_title": "Example Innovation Call",
+  "primary_class": "research_or_innovation_call",
+  "status": "intake_unconfirmed",
+  "verification_state": "in_research",
+  "publication_state": "draft",
+  "discovered_at": "2026-12-14T10:00:00Z",
+  "last_verified_at": null,
+  "next_review_at": null,
+  "dates": [],
+  "financial_terms": [],
+  "eligibility_criteria": [],
+  "geographic_scopes": [],
+  "application_routes": [],
+  "evidence_items": []
+}
+```
+
+The example intentionally has no assumed amount, deadline, eligibility, geography or application route.
+
+## 19. Implementation sequence
+
+Implement in this order, only after the schema is reviewed and approved:
+
+1. Confirm canonical enum values against the source-monitoring specification and taxonomy. Resolve naming differences before creating migrations.
+2. Create organisation and source registries with stable IDs.
+3. Create the opportunity root and evidence records.
+4. Add dates, financial terms, eligibility criteria and application routes.
+5. Add classification and geographic join tables.
+6. Add status events, reviews and change history.
+7. Add publication projection/views and server-side access policies.
+8. Add validation tests for publication gates, null handling, deadline precision, taxonomy integrity and access control.
+9. Import a small, reviewed pilot set; compare every imported field against its evidence record.
+10. Complete security, privacy and backup checks before production deployment.
+
+No migration, production database modification, import or deployment is authorised by this specification.
+
+## 20. Acceptance criteria
+
+The schema is ready for implementation review when:
+
+- [ ] Each entity and relationship has a documented purpose.
+- [ ] Every material public claim can be traced to dated evidence.
+- [ ] Opportunity lifecycle, verification and publication states are separate.
+- [ ] Deadline dates, times, time zones and prerequisites are represented without inference.
+- [ ] Multiple financial components and eligibility conditions can be represented.
+- [ ] Geographic scope is structured and supports local restrictions.
+- [ ] Taxonomy values match the approved controlled vocabulary.
+- [ ] Unknown values remain null and do not broaden filter matches.
+- [ ] Application routes are typed and independently verified.
+- [ ] Material status and content changes are auditable.
+- [ ] Public and internal fields are separated and protected by server-side permissions.
+- [ ] The schema does not store unnecessary applicant personal information.
+- [ ] A migration plan and tests exist before any database change.
+
+## 21. Open decisions before migration
+
+The following must be settled against the actual Insights codebase and existing database before implementation:
+
+1. Exact existing enum values and whether any schema already exists for opportunities.
+2. Current identifier conventions and whether UUIDs are already used consistently.
+3. Whether organisation/source tables exist and can be reused.
+4. The authoritative South African province, district and municipality code source to use.
+5. Whether evidence documents are stored as external official links, controlled file objects or both.
+6. Required reviewer roles and whether two-person approval is feasible for the pilot.
+7. Retention periods for internal correspondence, evidence snapshots and audit events.
+8. Which fields belong in a public read model versus internal relational tables.
+
+Do not guess these answers from this document. Inspect the current application and database design first, then produce a migration proposal for explicit review.
