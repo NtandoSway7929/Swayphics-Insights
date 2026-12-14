@@ -18,7 +18,7 @@ The strongest immediate monitoring candidate is **Western Cape (WC-AGRI-001)** b
 
 **Eastern Cape (EC-AGRI-001)** and **Mpumalanga (MP-AGRI-001)** have relevant current-cycle programme leads, but their call-status evidence has material limitations: the Eastern Cape general deadline is supported by a secondary report quoting the MEC and its infrastructure PDF has conflicting date metadata; Mpumalanga's official 2027/28 CASP form does not state a deadline; the reported 11 September 2026 close remains secondary evidence. The form confirms non-cash, procurement-delivered support. The Bridge Fund's instrument and relationship to the separately announced R400m Mpumalanga Agro-Fund and national BFS remain unverified.
 
-**Gauteng (GP-AGRI-001)** requires further primary-source work before it should receive a high monitoring priority. The provincial department's identity and farmer-support function are evidenced, but the reviewed material did not establish an authoritative current call pack, submission route and complete terms.
+**Gauteng (GP-AGRI-001)** now has a better-evidenced institutional and historical application trail: the official PAIA manual confirms the Farmer Support and Development branch and regional-office footprint, and an official 2024/25 CASP application form is available. However, the 2027/28 call and its reported 30 August 2026 deadline remain secondary-only; the current official pack, terms and submission route are unverified.
 
 No candidate is promoted to active or watch status here. No owner is assigned. No public opportunity listing is authorised.
 
@@ -34,7 +34,7 @@ No candidate is promoted to active or watch status here. No owner is assigned. N
 | Northern Cape | NC-AGRI-001 | Official department, contact page, Thusong service pages, provincial budget/SOPA and current programme news | CASP/Ilima application route described through district offices/Thusong centres; no current province-wide deadline or current call pack verified. Budget and farmer-graduation news are programme evidence, not open calls. | **P2 - obtain current applicant pack** |
 | Free State | FS-AGRI-001 | Official ARDREA site and 2026/27 Budget Vote; Farmer Support page and five regional centres | Official 2026/27 form states 9 Oct 2025 at 12:00; later extension to 17 Oct is secondary-reported. Form requires local-office hand delivery and acknowledgement; support is mixed grant/procured services with applicant contribution. No 2027/28 general call verified. | **P2 - next-cycle discovery** |
 | North West | NW-AGRI-001 | Official department programme and district contacts; 2026/27 budget announcements | Official archive confirms a 2026/27 application announcement but accessible extract lacks its exact dates; 29 Aug 2025 close is secondary-reported. Official forms index still lists 2025/26 and older forms; no 2027/28 pack located. Four-district/local-office directory verified. | **P2 - next-cycle discovery** |
-| Gauteng | GP-AGRI-001 | Provincial department identity and Farmer Support and Development function evidenced; historical calls and secondary 2027/28 date lead | No current provincial intake verified from an accessible official call document; application forms, full terms and submission route remain unconfirmed. | **P3 - primary-source remediation** |
+| Gauteng | GP-AGRI-001 | Official PAIA manual, current department directory, Farmer Support and Development function, official 2024/25 CASP form and historical 2024 call; 2027/28 call date remains secondary-only | LinkedIn reports a 2027/28 call closing 30 Aug 2026, now past; no matching official call pack, extension, current terms or current receiving-office route verified. Historical 2024 form/terms cannot be reused. | **P3 - current-call primary evidence outstanding** |
 
 **Priority meaning**
 - **P1:** High-value source for immediate manual monitoring or resolution of a material applicant-route/call-status question.
@@ -54,7 +54,7 @@ The reviewed provinces use materially different applicant processes:
 - Northern Cape's live Thusong service page describes an application route through district agriculture offices or selected Thusong centres, but does not state continuous intake or a current deadline. The only official form located is labelled 2025/26 (posted June 2024); current district contacts and agriculture-specific centre schedules remain unverified.
 - KwaZulu-Natal's 29 July 2026 official archive lists emerging/subsistence support, land preparation and planting-programme notices, but complete applicant terms and deadlines remain unverified; its graduate portal is under technical maintenance. The linked graduate project-funding advert is explicitly a closed 2025/26 non-repayable grant (up to R1.5m), while a separate fifth-cohort host call for June 2027/28 to 2028/29 has unverified terms and status. Mechanisation procurement is a supplier route, not farmer funding.
 - Free State and North West have programme and budget evidence, but a current 2027/28 applicant pack was not verified.
-- Gauteng needs the strongest primary-source remediation before a reliable applicant route can be described.
+- Gauteng's institutional function and historical CASP process are now better documented, but the current 2027/28 applicant call and receiving route remain unverified from primary evidence.
 
 A common “provincial agriculture grant” label would therefore mislead applicants. Each opportunity must be represented by its own applicant category, instrument, terms, deadline, route and evidence.
 
@@ -117,7 +117,7 @@ The nine candidates should not be added to the active monitoring register as a b
 | 6 | NC-AGRI-001 | Remediation completed 14 Dec 2026: confirmed the live form-request/application steps and required documents; identified only a 2025/26 official form; rechecked current general Thusong directory and found agriculture-specific centre schedules stale or unavailable. Before admission, obtain current 2026/27 or 2027/28 pack, confirm intake cadence/status, and validate district contacts and agriculture-specific centre availability. |
 | 7 | FS-AGRI-001 | Remediation completed 14 Dec 2026: retrieved official 24-page 2026/27 pack; reconciled printed 9 Oct deadline with secondary-reported extension to 17 Oct; verified local-office hand delivery, acknowledgement requirement, applicant categories, support menu and five district office groupings. Before admission, obtain 2027/28 call/pack, confirm any deadline from primary notice, revalidate receiving offices, and obtain IAEA/Agri-business Fund terms. |
 | 8 | NW-AGRI-001 | Remediation completed 14 Dec 2026: checked official forms index, current search results, news archive, Programme 3 and district directory; confirmed no visible 2027/28 pack, documented historical 2026/27 route and secondary-reported 29 Aug 2025 deadline, verified four district/local-office contacts, and separated CASP/Ilima from BFS, Agro-Energy, extension, training and procurement. Before admission, obtain 2027/28 primary call/pack, verify farmer-database and eligibility terms, confirm receiving offices, and complete operational gates. |
-| 9 | GP-AGRI-001 | Identify current official department programme endpoint and retrieve current Farmer Support/CASP call, forms, eligibility, deadlines and submission route before admission consideration. |
+| 9 | GP-AGRI-001 | Remediation completed 14 Dec 2026: rechecked official PAIA manual, Farmer Support and Development directorate, 2024/25 CASP form, provincial directory and national CASP timetable; confirmed 2027/28 30 Aug 2026 deadline remains secondary-only and no current official pack/terms/receiving route was found. Before admission, obtain the primary call pack, validate current offices/submission method, and complete operational gates. |
 
 This sequence prioritises a usable applicant route and the value of resolving a live or recent call-status question. It does not imply that lower-ranked provinces have less need or less funding.
 
@@ -285,3 +285,21 @@ Updated provincial assessment:
 - [North West provincial agriculture assessment](north-west-provincial-agriculture-source-network-assessment.md)
 
 No external enquiry or application was made. No owner, backup, cadence or monitoring event was invented. No opportunity was published and no database, automation, merge or deployment was changed.
+
+
+## 16. Gauteng source-remediation update — 14 December 2026
+
+The Gauteng follow-up rechecked the official departmental PAIA manual, official 2024/25 CASP application form, Gauteng Government Professional Job Centre, South African Government provincial contact directory, historical SAnews call report and national CASP business-plan timetable.
+
+The official PAIA manual confirms the Gauteng Department of Agriculture and Rural Development, its Johannesburg head office and switchboard, two regional offices described in the manual (Germiston and Randfontein), and Farmer Support and Development as a core Agriculture branch. The Gauteng Government Professional Job Centre separately identifies that directorate and its farmer extension, advisory, training and CASP/Ilima-letsema implementation functions. The vacancy is historical employment evidence, not an applicant funding call.
+
+The official 2024/25 CASP form provides a detailed historical application checklist, including identity, signed form, legal-entity documents, land tenure, municipal rates, EIA, zoning, building plans, water rights and tax-clearance documents. SAnews' 4 March 2024 report gives the matching historical call's eligibility conditions, email submission route and office collection points. Neither source establishes current 2027/28 requirements or contacts.
+
+A LinkedIn post reports a 2027/28 Gauteng Agriculture Support Programme round with a 30 August 2026 deadline and regional-office submission. No matching official advertisement, complete current pack or extension/reopening notice was found in the reviewed primary sources. The stated deadline is past and remains secondary-only. National CASP business-plan milestones are intergovernmental provincial funding-administration dates, not farmer-facing application dates.
+
+**Revised status:** GP-AGRI-001 remains a candidate and is not admission-ready. Its institutional identity and historical CASP process are better documented, but no current 2027/28 applicant call, complete terms or current receiving-office/submission route is confirmed from primary sources. The candidate remains P3 for current-call primary evidence. Owner/backup, access/terms review, cadence and first manual monitoring event remain operational gates.
+
+Updated provincial assessment:
+- [Gauteng provincial agriculture assessment](gauteng-provincial-agriculture-source-network-assessment.md)
+
+No external enquiry or application was made. No owner, backup, cadence or monitoring event was invented. No source status changed in the operational monitoring register. No opportunity was published and no database, automation, merge or deployment was changed.
