@@ -7,6 +7,25 @@ const baseURL = "http://127.0.0.1:4173";
 const pageURL = `${baseURL}/funding-procurement-readiness-check/`;
 let passed = 0;
 
+
+function getRgbChannels(color) {
+  const values = color.match(/\\d+(?:\\.\\d+)?/g);
+  assert.ok(values && values.length >= 3, `Unable to parse computed colour: ${color}`);
+  return values.slice(0, 3).map(value => Number(value) / 255);
+}
+
+function relativeLuminance(color) {
+  const channels = getRgbChannels(color).map(value =>
+    value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4
+  );
+  return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+}
+
+function contrastRatio(foreground, background) {
+  const values = [relativeLuminance(foreground), relativeLuminance(background)].sort((a, b) => b - a);
+  return (values[0] + 0.05) / (values[1] + 0.05);
+}
+
 async function check(label, fn) {
   await fn();
   passed += 1;
@@ -27,7 +46,11 @@ async function check(label, fn) {
   const page = await context.newPage();
   const pageErrors = [];
   const localFailures = [];
+  const supabaseRequests = [];
   page.on("pageerror", error => pageErrors.push(error.message));
+  page.on("request", request => {
+    if (request.url().includes(".supabase.co/")) supabaseRequests.push(request.url());
+  });
   page.on("response", response => {
     if (response.url().startsWith(baseURL) && response.status() >= 400) {
       localFailures.push(`${response.status()} ${response.url()}`);
@@ -67,12 +90,32 @@ async function check(label, fn) {
       assert.equal(await page.locator("[data-pathway='procurement']").getAttribute("aria-pressed"), "false");
     });
 
+    await check("Readiness cards and primary actions retain WCAG AA contrast after shared branding loads", async () => {
+      const card = await page.locator(".readiness-pathway").first().evaluate(node => ({
+        background: getComputedStyle(node).backgroundColor,
+        foreground: getComputedStyle(node.querySelector(".pathway-title")).color
+      }));
+      assert.equal(card.background, "rgb(255, 255, 255)");
+      assert.ok(contrastRatio(card.foreground, card.background) >= 4.5, "Pathway card title must meet 4.5:1 contrast.");
+
+      const action = await page.locator("#next-question").evaluate(node => ({
+        background: getComputedStyle(node).backgroundColor,
+        foreground: getComputedStyle(node).color
+      }));
+      assert.ok(contrastRatio(action.foreground, action.background) >= 4.5, "Primary action text must meet 4.5:1 contrast.");
+    });
+
     await page.locator("[data-pathway='funding']").click();
 
     await check("Funding starts on question one with an accessible progress value", async () => {
       assert.equal(await page.locator("#assessment-counter").innerText(), "Question 1 of 10");
       assert.equal(await page.locator(".readiness-progress-track").getAttribute("aria-valuenow"), "1");
       assert.equal(await page.locator("#question-text").evaluate(node => document.activeElement === node), true);
+    });
+
+    await check("The focused question has a visible focus indicator", async () => {
+      const outline = await page.locator("#question-text").evaluate(node => getComputedStyle(node).outlineStyle);
+      assert.notEqual(outline, "none");
     });
 
     await check("The question requires an answer before proceeding", async () => {
@@ -165,6 +208,15 @@ async function check(label, fn) {
     });
 
     await page.setViewportSize({ width: 375, height: 812 });
+    await check("Mobile layout has no horizontal overflow and navigation is keyboard dismissible", async () => {
+      const width = await page.evaluate(() => document.documentElement.scrollWidth);
+      assert.ok(width <= 375, `Document width ${width}px exceeds the 375px viewport.`);
+      const menu = page.locator(".menu-toggle");
+      await menu.click();
+      assert.equal(await menu.getAttribute("aria-expanded"), "true");
+      await page.keyboard.press("Escape");
+      assert.equal(await menu.getAttribute("aria-expanded"), "false");
+    });
     await page.locator("#restart-assessment").click();
 
     await check("Mobile pathway cards and answer options use a single column", async () => {
@@ -181,6 +233,10 @@ async function check(label, fn) {
       await page.locator("[data-pathway='procurement']").focus();
       await page.keyboard.press("Enter");
       assert.equal(await page.locator("#question-text").evaluate(node => document.activeElement === node), true);
+    });
+
+    await check("Assessment answers are not sent to Supabase", async () => {
+      assert.deepEqual(supabaseRequests, []);
     });
 
     await check("No uncaught page errors or failed local requests occurred", async () => {
