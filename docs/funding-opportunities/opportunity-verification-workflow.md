@@ -36,7 +36,7 @@ Minimum intake fields:
 - Original opportunity title and a neutral working title.
 - Discovery channel and researcher.
 - Candidate class and intended geography.
-- Initial status: **Unverified - not for publication**.
+- Initial lifecycle: `discovered` or `needs_verification`, as applicable under the canonical lifecycle rules.\n- Initial verification state: `unverified`.\n- Initial publication state: `draft`.\n- “Unverified - not for publication” may be used as an internal human-readable description, not as a machine status.
 - Evidence files/URLs and date/time accessed.
 - Next verification action and owner.
 
@@ -48,19 +48,7 @@ Record each of the following independently:
 
 ### 4.1 Opportunity class
 
-Use one or more precise classes:
-
-- Grant or non-repayable contribution.
-- Loan or credit facility.
-- Blended finance.
-- Equity, quasi-equity or venture investment.
-- Guarantee or risk-sharing instrument.
-- Tax, customs or statutory incentive.
-- Public procurement tender or quotation.
-- Supplier registration or vendor onboarding.
-- Business-development, advisory, incubation or technical-support programme.
-- Expression of interest, licensing or strategic partnership.
-- Other, with an explanation.
+Assign exactly one primary opportunity class using the canonical values and definitions in `source-monitoring-specification.md`, section 5, and the reader-facing guidance in `opportunity-category-and-filtering-taxonomy.md`, section 3. Record financial/support instrument separately using section 4 of the taxonomy. Do not maintain a parallel class list in this workflow or infer the class from an instrument.
 
 Do not label a procurement opportunity as funding. Do not label an investment or repayable facility as a grant.
 
@@ -163,20 +151,19 @@ Do not link to an unofficial agent or intermediary as though it were the officia
 
 Review all dates as a connected sequence, not just the final deadline. A call may still display a future submission deadline while a mandatory briefing RSVP or pre-registration date has already passed.
 
-Use these rules:
+Use the following as editorial decision guidance, not as a second lifecycle vocabulary:
 
-- **Upcoming:** official call is announced, but intake has not opened.
-- **Open:** current official evidence confirms applications are being accepted and no mandatory prerequisite has already made the route unavailable to the relevant applicant.
-- **Open - closing date not stated:** current official evidence confirms intake is open, but no closing date is published.
-- **Open - prerequisite clarification required:** submission deadline remains in the future, but a mandatory prerequisite has passed or its effect is unclear. Do not present as ordinarily actionable.
-- **Closed:** deadline passed or administrator confirms intake closed.
-- **Paused:** administrator confirms intake is suspended or not accepting applications.
-- **Cancelled:** administrator formally cancels the call.
-- **Fully subscribed/oversubscribed:** use only where the administrator confirms it.
-- **Intake unconfirmed:** programme information exists, but a current application window cannot be established.
-- **Unverified:** research has not yet established reliable status.
+- **Upcoming** is a reader-facing description for a confirmed future intake; use lifecycle `verified_upcoming` only when the source and verification rules support it.
+- **Open** is a reader-facing description for a confirmed active intake. Use lifecycle `open` only when current official evidence confirms applications are being accepted and no mandatory prerequisite has already made the route unavailable to the relevant applicant.
+- **Open - closing date not stated** is a display qualifier, not a lifecycle value. It may accompany lifecycle `open` only when current official evidence confirms intake is active.
+- **Open - prerequisite clarification required** is an editorial warning, not a lifecycle value. Where a mandatory prerequisite has passed or its effect is unclear, do not present the listing as ordinarily actionable; record the evidence and unresolved question, and use the lifecycle value justified by the source and canonical transition rules.
+- **Closed** is a display label. Use lifecycle `closed` when the administrator confirms closure or the applicable intake has closed; use `expired` when a deadline has passed without verified extension or reopening, as defined by the canonical lifecycle rules.
+- **Paused** is the public label for lifecycle `paused` when the administrator confirms suspension.
+- **Cancelled** is the public label for lifecycle `cancelled` when the administrator formally cancels the call.
+- **Fully subscribed/oversubscribed** is a display description only when the administrator confirms it; use lifecycle `fully_subscribed`.
+- **Intake unconfirmed** and **Unverified** describe research/verification conditions, not lifecycle values. A candidate that has not been sufficiently verified must not be presented as an active opportunity.
 
-A future date alone does not prove that applications are still accepted. Recheck official amendments and prerequisite conditions before assigning **Open**.
+A future date alone does not prove that applications are still accepted. Recheck official amendments and prerequisite conditions before assigning lifecycle `open`.
 
 ## 8. Conflict and uncertainty handling
 
@@ -190,13 +177,61 @@ When sources disagree:
 
 A researcher must not resolve uncertainty by choosing the more optimistic interpretation.
 
-## 9. Status lifecycle
+## 9. Canonical lifecycle, verification and publication states
 
-Use a controlled lifecycle:
+These are three independent state dimensions. Do not combine them into a single workflow string, and do not treat editorial labels, checklist outcomes or display qualifiers as machine lifecycle values.
 
-**Unverified - not for publication → In verification → Verified - awaiting editorial review → Published → Reverification due → Updated / Closed / Paused / Cancelled / Withdrawn.**
+### 9.1 Lifecycle
 
-Rejected or duplicate candidates should retain an internal disposition and reason. A published listing whose status becomes uncertain must be temporarily labelled **Status under review** or removed from active discovery until checked. Never leave a stale listing looking open.
+Use exactly the 11 canonical lifecycle values defined in `source-monitoring-specification.md`, section 6:
+
+- `discovered`
+- `needs_verification`
+- `verified_upcoming`
+- `open`
+- `paused`
+- `closed`
+- `expired`
+- `fully_subscribed`
+- `cancelled`
+- `rejected`
+- `archived`
+
+The source-monitoring specification governs their meanings and permitted transitions. Do not create additional lifecycle values such as `upcoming`, `intake_unconfirmed`, `status_under_review`, `open_date_not_stated`, `verified_awaiting_editorial_review`, `reverification_due` or `withdrawn`. In particular, `withdrawn` is a publication state, not a lifecycle value.
+
+### 9.2 Verification
+
+Use exactly the verification-state values defined in `opportunity-data-dictionary-and-record-schema.md`, section 5.2:
+
+- `unverified`
+- `in_research`
+- `awaiting_funder_clarification`
+- `verified`
+- `verification_expired`
+- `rejected`
+
+Verification records the sufficiency and currency of evidence. It does not state whether an intake is open, closed or paused.
+
+### 9.3 Publication
+
+Use exactly the publication-state values defined in `opportunity-data-dictionary-and-record-schema.md`, section 5.3:
+
+- `draft`
+- `editorial_review`
+- `approved`
+- `published`
+- `suppressed`
+- `withdrawn`
+
+Only records in the published state and meeting the current verification and public-projection requirements may appear in public discovery.
+
+### 9.4 Editorial labels and workflow descriptions
+
+Phrases such as “Unverified - not for publication”, “In verification”, “Verified - awaiting editorial review”, “Reverification due”, “Status under review”, “Intake unconfirmed”, “Open - closing date not stated” and “Open - prerequisite clarification required” are human-readable workflow descriptions, editorial warnings or display qualifiers. They are not additional lifecycle, verification or publication enum values. Where useful, retain them as explanatory copy, review notes or structured qualifiers mapped to the appropriate canonical state.
+
+A candidate may be discovered while its verification state is `unverified` and publication state is `draft`. Completion of verification does not automatically publish it. A published listing whose evidence becomes uncertain must be moved through the appropriate verification and publication controls, including suppression where necessary; do not invent a `status_under_review` lifecycle value.
+
+Rejected or duplicate candidates retain an internal disposition and reason. Preserve lifecycle history, verification decisions and publication history as separate auditable records. Never leave a stale listing looking open.
 
 ## 10. Review and sign-off
 
