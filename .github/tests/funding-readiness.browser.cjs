@@ -103,13 +103,16 @@ async function check(label, fn) {
       assert.equal(await page.getByLabel("In progress").isChecked(), true);
     });
     await page.locator("#next-question").click();
+    assert.equal(await page.locator("#assessment-counter").innerText(), "Question 3 of 10");
 
-    for (let i = 2; i < 10; i += 1) {
+    for (let questionNumber = 3; questionNumber <= 10; questionNumber += 1) {
+      assert.equal(await page.locator("#assessment-counter").innerText(), `Question ${questionNumber} of 10`);
       await page.getByLabel("Not yet").check();
       await page.locator("#next-question").click();
     }
 
     await check("Funding result calculates partial credit correctly", async () => {
+      assert.equal(await page.locator("#readiness-results").isVisible(), true);
       assert.equal(await page.locator("#results-score").innerText(), "3 / 20");
       assert.equal(await page.locator("#results-band").innerText(), "Foundations to build");
       assert.equal(await page.locator("#results-actions li").count(), 9);
