@@ -322,13 +322,29 @@
       "target_groups": [],
       "mandatory_gates": [
         {
-          "id": "GATE-0002-A",
-          "label": "Register for and attend the compulsory online briefing; DBSA states attendance may not be recognised and the bidder may be disqualified if registration/attendance evidence is not recorded",
+          "id": "GATE-1003-A",
+          "label": "Register for and attend the compulsory Microsoft Teams briefing on 15 January 2027 at 11:00. Register in advance with company name, email, contact number and attendee name; DBSA may disqualify bidders whose attendance is not recognised.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-0002",
+          "source_evidence_id": "SRC-1003-A",
           "due_at": "2027-01-15T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-1003-B",
+          "label": "Provide National Treasury CSD registration proof; DBSA states CSD registration is a condition of the tender and failure to submit proof results in invalidation/disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1003-A"
+        },
+        {
+          "id": "GATE-1003-C",
+          "label": "Submit the compulsory prescribed returnable schedules and documents, including the tax requirement, bidder disclosure, B-BBEE status, entity registration documents, technical and price proposals, and authorised-signatory evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1003-A"
         }
       ],
       "scored_criteria": [],
@@ -351,12 +367,12 @@
       "submission_method": "procurement_portal",
       "official_links": [
         {
-          "label": "Official DBSA tender document",
+          "label": "Official DBSA RFP225/2026 full tender pack",
           "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP225-2026%20Tender%20Document.pdf",
           "source_type": "official_tender_pack"
         },
         {
-          "label": "DBSA procurement index",
+          "label": "DBSA procurement page",
           "url": "https://www.dbsa.org/procurement",
           "source_type": "issuer_procurement_index"
         }
@@ -378,7 +394,7 @@
             "summary",
             "submission_method"
           ],
-          "evidence_note": "Official tender pack identifies the 15 January 2027 11:00 compulsory online briefing, 19 January consolidated query deadline, 28 January 2027 23:55 closing and electronic submission-link process. Annexure J describes registration/attendance proof and possible disqualification."
+          "evidence_note": "Official 87-page DBSA RFP confirms 15 January 2027 11:00 compulsory Teams briefing and pre-registration, company/email/contact/attendee details required for attendance recognition, 19 January clarification deadline, 28 January 2027 23:55 closing, electronic OneDrive link submission, CSD registration as a tender condition and compulsory returnables including price/technical proposals, tax, B-BBEE, registration, authority and financial-standing schedules."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
@@ -394,7 +410,17 @@
       "publicly_publishable": false,
       "briefing_required": true,
       "briefing_datetime": "2027-01-15T11:00:00+02:00",
-      "attendance_prequalification": true
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Confirm the organisation can provide and manage professional secondment services for a three-year period",
+        "Register for the compulsory Microsoft Teams briefing before 15 January 2027 and ensure company and attendee details are accurate",
+        "Prepare and retain the Microsoft Teams registration proof as formal attendance evidence",
+        "Confirm National Treasury CSD registration and compliant standing",
+        "Prepare the prescribed technical proposal and price proposal",
+        "Complete the tax, bidder disclosure, B-BBEE, registration, authority and other compulsory returnable schedules in the prescribed order",
+        "Request the electronic submission link and allow time to upload the correctly labelled files",
+        "Submit consolidated clarification questions by 19 January 2027 if needed"
+      ]
     },
     {
       "id": "OPP-2026-1214-1004",
@@ -517,7 +543,7 @@
       "support_modalities": [
         "SUP-PROCUREMENT"
       ],
-      "summary": "Procurement of office accommodation in Carolina for a five-year period.",
+      "summary": "The department seeks a landlord/property owner or properly authorised representative to lease office accommodation in Carolina for five years: 282 m² lettable space plus 67.68 m² common area (349.68 m² combined). The specification includes defined office/boardroom space, parking, security, accessibility, IT infrastructure and ongoing building maintenance obligations.",
       "amount_min": null,
       "amount_max": null,
       "amount_currency": "ZAR",
@@ -549,7 +575,7 @@
       "mandatory_gates": [
         {
           "id": "GATE-1005-A",
-          "label": "Attend the compulsory briefing at the Carolina Cost Centre on 12 January 2027 at 10:00; the tender pack states failure to attend results in disqualification.",
+          "label": "Attend the compulsory briefing at the Carolina Cost Centre on 12 January 2027 at 10:00; the tender pack states failure to attend results in bid disqualification.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -558,7 +584,7 @@
         },
         {
           "id": "GATE-1005-B",
-          "label": "Provide proof of property ownership or the prescribed proxy and supporting title-deed evidence where bidding on behalf of the owner.",
+          "label": "Provide proof of property ownership (title deed/deed of transfer/permission to occupy where applicable); if bidding as a representative, complete the proxy and provide the owner's proof of ownership.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -566,7 +592,7 @@
         },
         {
           "id": "GATE-1005-C",
-          "label": "Provide required CSD registration and tax-compliance evidence, including a valid SARS tax-compliance PIN or the permitted CSD information.",
+          "label": "Provide Central Supplier Database registration and tax-compliance evidence, including a valid SARS security PIN or permitted CSD information.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -574,7 +600,7 @@
         },
         {
           "id": "GATE-1005-D",
-          "label": "Submit all compulsory tender forms and returnable schedules completed and signed; missing compulsory returnables may disqualify the bid.",
+          "label": "Submit all required signed SBD forms, business registration certificate, certified director identity documents, detailed pricing proposal and compulsory returnable schedules.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -584,8 +610,8 @@
       "scored_criteria": [
         {
           "id": "SCORE-1005-A",
-          "label": "Functionality assessment",
-          "description": "100-point functionality assessment covering building suitability, floor plans, fencing and accessibility. Minimum qualifying threshold: 60 points.",
+          "label": "Functionality assessment: 100 points, minimum qualifying threshold 60",
+          "description": "Building suitability (35), floor plan/drawings (10), fencing/security (10), and accessibility (45: public transport 15, public parking 10, lift where multi-storey 10, disability access/ramp 10). Bids below 60 are not evaluated further.",
           "gate_type": "scored",
           "applies_to": "property_and_bid",
           "status": "confirmed",
@@ -595,8 +621,8 @@
       "preferences": [
         {
           "id": "PREF-1005-A",
-          "label": "Specific-goal preference points",
-          "description": "Up to 20 specific-goal points: historically disadvantaged individuals (10), youth (4), women (4) and persons with disabilities (2).",
+          "label": "Specific-goal preference points (maximum 20)",
+          "description": "HDI 10 points, youth 4, women 4 and persons with disabilities 2; price is scored out of 80 after the functionality threshold is met.",
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -644,7 +670,7 @@
             "preferences",
             "submission_method"
           ],
-          "evidence_note": "Full official eTender document confirms 282 m² lettable area, five-year lease, compulsory briefing attendance, CSD and tax compliance, property ownership/proxy evidence, mandatory returnables and 60-point functionality threshold. Submission is physical."
+          "evidence_note": "Full official eTender pack confirms 282 m² lettable plus 67.68 m² common area, five-year lease, room and parking schedule, property ownership/proxy evidence, CSD and tax compliance, compulsory briefing, business registration and director IDs, functionality scoring with a 60/100 minimum, 80/20 price and specific-goals evaluation, and landlord maintenance/post-award obligations."
         },
         {
           "id": "SRC-1005-B",
@@ -660,7 +686,7 @@
             "mandatory_gates",
             "amount_conditions"
           ],
-          "evidence_note": "Page 11 confirms R150 non-refundable document fee, compulsory briefing at the Cost Centre, Carolina on 12 January 2027 at 10:00, and closing 25 January 2027 at 12:00."
+          "evidence_note": "Official provincial SCM bulletin page 11 confirms R150 non-refundable document fee, compulsory briefing at the Carolina Cost Centre on 12 January 2027 at 10:00, and closing 25 January 2027 at 12:00."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
@@ -671,20 +697,23 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Full tender pack checked. Property/landlord opportunity requiring a suitable Carolina premises; not an ordinary facilities-services tender.",
+      "correction_note": "Full tender pack checked. This is a landlord/property-owner opportunity for a defined 282 m² Carolina office facility, with 67.68 m² common area and substantial property, maintenance and post-award obligations. Not an ordinary facilities-services tender.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
       "briefing_datetime": "2027-01-12T10:00:00+02:00",
       "attendance_prequalification": false,
       "preparation_checklist": [
-        "Confirm control of a suitable property in Carolina meeting the 282 m² lettable-area specification",
-        "Attend the compulsory briefing in Carolina on 12 January 2027 at 10:00",
-        "Prepare proof of property ownership or the prescribed proxy and title deed",
-        "Prepare CSD and tax-compliance evidence",
-        "Complete all compulsory SBD forms and returnable schedules",
-        "Review functionality scoring and the 60-point minimum threshold",
-        "Obtain the full tender pack and confirm the R150 document-fee payment instructions"
+        "Confirm control of a Carolina property capable of providing 282 m² lettable space and 67.68 m² common area",
+        "Check the full room schedule, including closed/open offices, 60 m² boardroom, reception, storeroom, kitchen and support rooms",
+        "Confirm availability of three covered parking bays and four lock-up garages",
+        "Assess suitability, floor plans, fencing, public-transport and parking access, lift and disability access against the functionality scoring",
+        "Attend the compulsory Carolina briefing on 12 January 2027 at 10:00",
+        "Prepare title deed/deed of transfer/permission to occupy; if acting for the owner, complete the proxy and attach owner evidence",
+        "Prepare CSD and SARS tax-compliance evidence, business registration certificate and certified director IDs",
+        "Complete signed SBD1, SBD4, SBD6.1 and SBD6.2, pricing schedules and all compulsory returnables",
+        "Review the post-award obligations: building compliance, maintenance, generator, IT/server-room specification, insurance and lease terms",
+        "Budget for the stated R150 non-refundable document fee and physical bid-box delivery by the deadline"
       ]
     }
   ]
