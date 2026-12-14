@@ -60,7 +60,7 @@
     </header>
 
     <section class="readiness-start" aria-labelledby="pathway-title">
-      <h2 id="pathway-title">Choose your assessment</h2>
+      <h2 id="pathway-title" tabindex="-1">Choose your assessment</h2>
       <div class="readiness-pathways">
         <button type="button" class="readiness-pathway" data-pathway="funding" aria-pressed="false">
           <span class="pathway-title">Funding readiness</span>
@@ -83,12 +83,12 @@
       </div>
       <div class="readiness-assessment-heading">
         <p id="assessment-pathway-label" class="readiness-eyebrow"></p>
-        <h2 id="assessment-title"></h2>
+        <h2 id="assessment-title" tabindex="-1"></h2>
         <p id="assessment-intro"></p>
       </div>
       <form id="readiness-form" novalidate>
         <fieldset class="readiness-question">
-          <legend id="question-text" aria-live="polite" aria-atomic="true"></legend>
+          <legend id="question-text" tabindex="-1" aria-live="polite" aria-atomic="true"></legend>
           <p id="question-help" class="question-help"></p>
           <div id="question-options" class="readiness-options">
             <label><input type="radio" name="readiness-answer" value="2"><span>In place</span></label>
@@ -107,7 +107,7 @@
 
     <section id="readiness-results" class="readiness-results" hidden aria-labelledby="results-title" aria-live="polite">
       <p class="readiness-eyebrow">Your self-assessment result</p>
-      <h2 id="results-title"></h2>
+      <h2 id="results-title" tabindex="-1"></h2>
       <p id="results-summary" class="results-summary"></p>
       <div class="readiness-score">
         <span id="results-score">0 / 20</span>
