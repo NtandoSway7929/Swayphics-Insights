@@ -217,7 +217,7 @@
           "label": "For Group A applicants under the linked 2026/27 Special Projects and Partnerships evaluation criteria: submit the signed applicant declaration, declaration of interest for directors/members/trustees, authority-to-sign resolution/delegation and certified signatory ID, proof of legal registration, compliant CSD summary with director list, recent bank confirmation, and levy/SDL proof or qualifying SARS/accountant exemption evidence.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
-          "status": "verification_required",
+          "status": "clarification_required",
           "source_evidence_id": "SRC-1002-B"
         },
         {
@@ -225,7 +225,7 @@
           "label": "For Group A proposals involving credit-bearing training, provide valid QCTO or quality-council accreditation for the specific qualification/part-qualification/skills programme throughout implementation; provide proof of CETA-subsector operation and beneficiary-selection criteria or pre-identified beneficiaries with written consent.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
-          "status": "verification_required",
+          "status": "clarification_required",
           "source_evidence_id": "SRC-1002-B"
         },
         {
@@ -233,7 +233,7 @@
           "label": "Meet the linked evaluation criteria's exclusion screening, including no insolvency/liquidation/business rescue or creditor compromise, no disqualifying CETA debt/litigation/non-performance history, and no restricted supplier/director status.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
-          "status": "verification_required",
+          "status": "clarification_required",
           "source_evidence_id": "SRC-1002-B"
         }
       ],
