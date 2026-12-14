@@ -84,11 +84,9 @@ test('rejects altered object bytes even when the manifest hash is current', asyn
 
 test('rejects a duplicate bucket/key object record', async (t) => {
   const f = await fixture(t);
-  await f.writeSummary([...f.records, f.records[0]], { objectCount: 3, totalObjectBytes: 13 });
-  await assert.rejects(verifyBackup(f.root, expectedBuckets, silentLogger), /object count does not match/);
   const duplicate = [...f.records, { ...f.records[0] }];
   await f.writeSummary(duplicate, { objectCount: 3, totalObjectBytes: 13 });
-  await assert.rejects(verifyBackup(f.root, expectedBuckets, silentLogger), /duplicate bucket\/key/);
+  await assert.rejects(verifyBackup(f.root, expectedBuckets, silentLogger), /duplicate bucket\\/key/);
 });
 
 test('rejects incorrect inventory totals in the summary', async (t) => {
