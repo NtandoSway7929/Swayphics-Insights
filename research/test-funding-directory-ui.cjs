@@ -31,7 +31,7 @@ assert.match(detail, /id="opportunity-detail"/);
 assert.match(detail, /name="robots" content="noindex,follow"/);
 assert.match(detailJs, /PUB-PUBLISHED/);
 assert.match(detailJs, /publicly_publishable===true/);
-assert.match(detailJs, /url.protocol==="https:"/);
+assert.match(detailJs, /u.protocol==="https:"/);
 assert.match(detailJs, /mandatory_gates/);
 assert.match(detailJs, /scored_criteria/);
 assert.match(detailJs, /preparation_checklist/);
