@@ -227,7 +227,23 @@ Only records in the published state and meeting the current verification and pub
 
 ### 9.4 Editorial labels and workflow descriptions
 
-Phrases such as “Unverified - not for publication”, “In verification”, “Verified - awaiting editorial review”, “Reverification due”, “Status under review”, “Intake unconfirmed”, “Open - closing date not stated” and “Open - prerequisite clarification required” are human-readable workflow descriptions, editorial warnings or display qualifiers. They are not additional lifecycle, verification or publication enum values. Where useful, retain them as explanatory copy, review notes or structured qualifiers mapped to the appropriate canonical state.
+The canonical machine values in sections 9.1–9.3 are the only permitted values for their respective lifecycle, verification and publication fields. A user-interface label, editorial phrase, checklist result, warning, badge, filter caption or workflow step must never be stored in one of those fields unless it is itself one of the exact canonical values for that field.
+
+The following are examples of human-readable descriptions, not machine states:
+
+| Human-readable wording | Correct treatment |
+|---|---|
+| “Unverified - not for publication” | Explanation of verification `unverified` and publication `draft`; not a lifecycle value |
+| “In verification” | Editorial description; use the applicable canonical verification value, such as `in_research` |
+| “Verified - awaiting editorial review” | Description of verification `verified` and publication `editorial_review`; not a combined state |
+| “Reverification due” | Review task/flag; update verification state only when the evidence review supports a state transition |
+| “Status under review” | Editorial warning or review task; not a lifecycle value |
+| “Intake unconfirmed” | Research/verification description; do not represent it as a lifecycle value |
+| “Open - closing date not stated” | Display qualifier accompanying lifecycle `open` only when current official evidence confirms active intake |
+| “Open - prerequisite clarification required” | Editorial warning; do not present the route as ordinarily actionable while a material prerequisite remains unresolved |
+| “Withdrawn” | Publication state `withdrawn`, not a lifecycle value |
+
+These phrases may appear in explanatory copy, review notes, task records or structured display qualifiers where appropriate. They must not be added to enum definitions, database constraints, API lifecycle values, analytics dimensions or filter values. If a new reader-facing phrase is needed, define its meaning and the canonical field(s) it describes before implementation; do not create a new machine state by convenience.
 
 A candidate may be discovered while its verification state is `unverified` and publication state is `draft`. Completion of verification does not automatically publish it. A published listing whose evidence becomes uncertain must be moved through the appropriate verification and publication controls, including suppression where necessary; do not invent a `status_under_review` lifecycle value.
 
