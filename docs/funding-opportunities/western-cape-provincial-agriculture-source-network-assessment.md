@@ -208,3 +208,24 @@ For opportunity publishing:
 ## 8. Scope and limitations
 
 This is a desk-based source assessment. No department or district office was contacted, no applicant eligibility was assessed, and no application was submitted. The community and household year-round route is based on the explicit wording of the official CASP notice; the department's current capacity, remaining budget and applicant-specific eligibility were not independently confirmed. The general 2027/28 round for other listed categories closed 15 May 2026. No public opportunity for those categories was classified as open. No production database, automation, public listing, merge or deployment was changed by this assessment.
+
+
+## 9. Follow-up source-status reconciliation — 14 December 2026
+
+A follow-up review found a material inconsistency on the department's own website:
+
+- The live Grants and Financial Aid landing page currently displays the unqualified statement **“Applications for the 2027/2028 CASP funding are now OPEN!”** and links to the 2027/28 notice and business-plan format.
+- The linked official notice says community and household projects may apply throughout the year, but its closing-date line for the advertised general application process says 30 April 2026.
+- The department's dated 8 May 2026 news post explicitly says that the 2027/28 CASP closing date was extended to 15 May 2026.
+
+The dated news post is the latest specific deadline evidence found for the advertised 2027/28 round. The landing-page “now OPEN” banner has no visible publication/update date and conflicts with the dated closure evidence. It must therefore be treated as **stale or unverified page status**, not sufficient proof that the general 2027/28 round reopened. The department has not, in the reviewed public material, explained this discrepancy.
+
+**Reconciled applicant-facing status as at 14 December 2026:**
+1. Community and household projects: the official notice continues to state a year-round application route through the closest district agricultural office. This is a category-specific standing route; verify the department's current processing and budget availability before referral.
+2. Smallholder and commercial land-reform producers: the advertised 2027/28 intake closed 15 May 2026. No dated reopening notice was found.
+3. Agri-processing: the advertised 2027/28 round is treated as closed on the same dated deadline evidence. No separate reopening notice was found.
+4. General CASP landing page: record a content/status inconsistency requiring manual confirmation. Do not promote the general call to “open” based only on its undated banner.
+
+The official contact page lists general enquiries at 021 808 5111 and DOA.Info@westerncape.gov.za. This is a published contact route, not evidence that the department was contacted. No enquiry was sent as part of this assessment.
+
+**Monitoring implication:** Add a specific reconciliation check to the source's first manual monitoring event: determine whether the “now OPEN” banner is an uncorrected carry-over, whether a new intake has been announced, and whether the year-round category route remains operational. Preserve a screenshot or dated page capture and the exact notice version in the monitoring evidence record.
