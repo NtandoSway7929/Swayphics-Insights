@@ -37,13 +37,13 @@
 | NAT-ETENDERS-001 | National Treasury eTender Publication Portal | procurement_portal | https://www.etenders.gov.za/ | National | Public tenders, notices, documents, addenda and awards | active | Manual; daily on business days for selected tracked tenders | 2026-12-14 | 2026-12-15 | Procurement stream only. Individual tender notice/documents control deadlines and submission requirements. |
 | GP-GEP-001 | Gauteng Enterprise Propeller | provincial_agency | https://www.gep.co.za/ | Gauteng | Enterprise finance, support and current product availability | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Official finance products and online route identified. Verify each product's current terms and application status. |
 | FS-FDC-001 | Free State Development Corporation | provincial_agency | https://www.fdc.co.za/ | Free State | Enterprise finance and business support | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Agency and enterprise-support/finance route validated; individual products still require current terms. |
-| LP-LEDA-001 | Limpopo Economic Development Agency | provincial_agency | https://www.leda.co.za/ | Limpopo | Enterprise finance, asset finance and business support | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Agency and programme families identified. Validate product-specific terms and live application route before publication. |
+| LP-LEDA-001 | Limpopo Economic Development Agency | provincial_agency | https://www.lieda.co.za/ | Limpopo | Enterprise finance, asset finance and business support | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Agency and programme families identified. Validate product-specific terms and live application route before publication. |
 | MP-MEGA-001 | Mpumalanga Economic Growth Agency | provincial_agency | https://www.mega.gov.za/ | Mpumalanga | SMME/co-operative finance and business development | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Loan/support products identified. Absa partnership is not a grant call. |
 | NW-NWDC-001 | North West Development Corporation | provincial_agency | https://www.nwdc.co.za/ | North West | Enterprise finance, investment and support notices | watch | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Agency confirmed; detailed bridging-finance evidence was in an older 2022/23 brochure and needs current revalidation. |
 | EC-ECDC-001 | Eastern Cape Development Corporation | provincial_agency | https://www.ecdc.co.za/ | Eastern Cape | Enterprise finance and development support | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Agency and finance/support routes identified; current product-level eligibility and availability still require review. |
 | EC-ECRDA-001 | Eastern Cape Rural Development Agency | provincial_agency | https://www.ecrda.co.za/ | Eastern Cape | Rural enterprise and agricultural development finance | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Rural/agricultural finance source. Verify individual facility and applicant criteria. |
-| KZN-ITHALA-001 | Ithala Development Finance Corporation | provincial_agency | https://www.ithala.co.za/ | KwaZulu-Natal | Business finance and enterprise support | watch | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Current legal/operational status and official programme administrator require careful confirmation before a public funding listing. |
-| KZN-KZNGF-001 | KwaZulu-Natal Growth Fund | development_finance | https://www.kzn.gov.za/ | KwaZulu-Natal | Sector/project finance debt and equity opportunities | watch | Manual; monthly | 2026-12-14 | 2027-01-14 | Sector-focused project finance, not general SME grant. Confirm current official administrator and direct application route. |
+| KZN-ITHALA-001 | Ithala Development Finance Corporation | provincial_agency | https://ithala.co.za/business-finance/ | KwaZulu-Natal | Business finance and enterprise support | watch | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Current legal/operational status and official programme administrator require careful confirmation before a public funding listing. |
+| KZN-KZNGF-001 | KwaZulu-Natal Growth Fund Agency | development_finance | https://www.kzngrowthfund.co.za/ | KwaZulu-Natal | Sector/project finance debt and equity opportunities | watch | Manual; monthly | 2026-12-14 | 2027-01-14 | Sector-focused project finance, not general SME grant. Confirm current official administrator and direct application route. |
 | NC-NCEDA-001 | Northern Cape Economic Development Agency lead | provincial_agency | https://www.northern-cape.gov.za/ | Northern Cape | Current provincial enterprise agency mandate and application route | watch | Manual; monthly | 2026-12-14 | 2027-01-14 | Legal mandate identified, but current operational identity/application route not confirmed. Do not publish as an active funder yet. |
 | WC-WESGRO-001 | Wesgro | provincial_agency | https://www.wesgro.co.za/ | Western Cape | Investment, export and business referral opportunities | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Investment/referral role, not automatically a grant provider. Follow through to the actual funder or programme administrator. |
 | WC-DEDAT-001 | Western Cape DEDAT funding opportunities | government_department | https://www.westerncape.gov.za/edat/funding-opportunities | Western Cape | Provincial funding/opportunity index | active | Manual; every 14 days | 2026-12-14 | 2026-12-28 | Mixed applicant types and programme administrators. Each entry requires its own eligibility and source verification. |
@@ -183,3 +183,36 @@ Every new source check must create a dated observation containing, at minimum:
 The current register is suitable as a controlled discovery queue and historical baseline. It is not yet evidence of a staffed, timestamped monitoring operation. Before operational use, the record-level gaps in section 7.2 must be completed, the watchlist conditions resolved, and the monitoring event requirements in section 7.4 adopted.
 
 No monitoring owner or backup has been assigned by this documentation change. No live source status, programme status, deadline or application route has been revalidated. No automation, outreach, integration, database change or public publication is authorised by this section.
+
+
+## 8. Reconciliation against the five validation tranches
+
+This is a record-alignment audit of the validation document against the monitoring queue. It does not repeat or refresh the underlying website checks. Corrections below align the register with the exact official endpoints documented in the validation evidence; they do not establish current programme availability.
+
+### 8.1 Confirmed record corrections
+
+| Source ID | Reconciliation finding | Register action |
+|---|---|---|
+| KZN-KZNGF-001 | The validation tranche identifies the KZN Growth Fund Agency's own official domain as `https://www.kzngrowthfund.co.za/`, while the register pointed to the general KwaZulu-Natal government domain. | Corrected the source URL and clarified the institution label. The watch status remains unchanged because current administrator/route confirmation is still outstanding. |
+| LP-LEDA-001 | The validation tranche records LEDA's official programme endpoints under `https://www.lieda.co.za/`, while the register used `https://www.leda.co.za/`. | Corrected the source URL to the domain used by the validated programme evidence. Active remains a source-monitoring status only; product terms and live application status still require confirmation. |
+| KZN-ITHALA-001 | The validation tranche identifies the specific Business Finance endpoint at `https://ithala.co.za/business-finance/`; the register previously retained only a www root URL. | Updated the register to the programme endpoint actually described in the validation record. Watch remains unchanged because the register's separate legal/operational-status question has not been resolved by the product-page evidence alone. |
+
+### 8.2 Cross-checks with no record change
+
+- **Jobs Fund:** source ID `NAT-JF-001` is present. Its register note correctly records the 13th Funding Round as closed and future rounds as requiring a new notice.
+- **NEF:** source ID `NAT-NEF-001` is present and remains watch; the validation evidence does not establish current product endpoints or a current direct application route.
+- **TIA:** source IDs `NAT-TIA-001` and `NAT-TIA-002` are present. Keep open-calls discovery separate from the funding-instruments/application-guidance endpoint; classify each notice by applicant type.
+- **Land Bank:** source IDs `NAT-LB-001` and `NAT-LB-002` are present. Keep ordinary agricultural lending distinct from the grant-supported Blended Finance Scheme suspension.
+- **SEDFA / OneSEDFA:** source IDs `NAT-SEDFA-001` and `NAT-SEDFA-002` are present. The expired Peo Pele date remains a historical call-status issue; do not infer an extension.
+- **IDC KIPP:** source ID `NAT-IDC-001` is present. Its recorded open-window observation is historical and still requires a same-day official recheck before any public open label.
+- **NWDC and NCEDA:** source IDs `NW-NWDC-001` and `NC-NCEDA-001` are present with watch status and unresolved conditions consistent with the validation tranche.
+
+### 8.3 Reconciliation limitations and remaining actions
+
+- The validation file is a single document containing five tranches, not five separately versioned tranche files. This audit therefore reconciles the source records in that document against the current monitoring queue.
+- The five tranches do not establish that every national, provincial, municipal, corporate, philanthropic or SEZ source has complete record-level monitoring evidence.
+- No missing source ID was inferred from a mention alone. A source mention may describe an authority, intermediary, programme, portal or historical call rather than a separately monitored institution.
+- The register still lacks assigned owners, backup reviewers, precise check timestamps, event-level evidence references and source-specific terms/access review outcomes, as documented in section 7.2.
+- The URL/name corrections above are documentation alignment only. They do not constitute a fresh live check, source-status promotion, programme-status update or publication approval.
+
+**Reconciliation outcome:** three source endpoint/identity mismatches corrected; the sampled national records and watchlist conditions otherwise remain consistent with the validation evidence. The monitoring register remains a discovery queue, not proof of an operationally staffed monitoring service.
