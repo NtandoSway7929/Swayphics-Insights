@@ -484,3 +484,164 @@ TIA's official Open Calls page currently lists:
 | TIA Ehlanzeni/Bojanala Living Labs | Closed / archive |
 
 **No applications were submitted, no funder was contacted and no personal or business application documents were collected.**
+
+
+---
+
+## 9. National funding and SETA window review — 14 December 2026
+
+This review prioritises current issuer pages and notices. Programme pages are separated from time-bound calls, and stale or contradictory intake information is not treated as evidence that applications are currently being accepted.
+
+### 9.1 Current or apparently available national routes
+
+#### PGM-2026-1214-05 — NYDA Grant Programme
+
+- **Issuer:** National Youth Development Agency.
+- **Type:** Youth enterprise grant plus non-financial business development support.
+- **Programme status:** NYDA maintains an active programme and portal route; no fixed closing date is stated on the current official programme page. Treat as an ongoing programme route, but applicants should confirm branch capacity and current application availability in the portal.
+- **Published applicant profile:** South African citizens and residents aged 18–35, with relevant skills, experience or potential for the enterprise.
+- **Published grant ceiling:** Cumulative lifetime grant support is generally capped at R200,000 per individual/business, with agriculture and technology co-operatives eligible for up to R250,000 cumulative. The page also excludes businesses with annual turnover above R750,000, except co-operatives with a R1 million threshold.
+- **Process:** Required documentation, Business Management Training, a 10-minute business pitch and NYDA due diligence. The page states branch processing within 30 working days; approved disbursements are processed by Head Office within a further 30 working days.
+- **Important exclusions:** The page excludes, among other things, vehicle purchases, ordinary research and development seed capital, patent registration, certain second-hand equipment, debt refinancing and applicants under debt administration. Read the full current terms.
+- **Official source:** https://www.nyda.gov.za/Products-Services/NYDA-Grant-Programme.html
+- **Editorial status:** Programme directory entry. Do not advertise a specific current intake deadline or promise an award.
+
+#### PGM-2026-1214-06 — NYDA Voucher Programme
+
+- **Issuer:** National Youth Development Agency.
+- **Type:** Non-cash business-development service voucher.
+- **Published voucher value:** R6,600–R19,800; no contribution fee is required from the young entrepreneur.
+- **Published eligibility:** Applicant aged 18–35; South African citizen/permanent resident; business 100% youth-owned; all entity members aged 18–35; business operating in South Africa. Entrepreneurship training may be required where the applicant lacks relevant background or qualification.
+- **Services listed:** Feasibility studies, business-plan development, digital marketing, e-commerce website development, safety-file compliance and web-based accounting systems.
+- **Process:** Register on the NYDA portal, undergo assessment, and if approved select an accredited service provider from the NYDA directory. The provider is paid through the voucher process after service delivery and client endorsement.
+- **Intake:** No dated closing window stated on the official page; portal availability must be checked.
+- **Official source:** https://www.nyda.gov.za/Products-Services/NYDA-Voucher-Programme.html
+- **Editorial status:** Programme directory entry, not a cash grant. This may be relevant to a separate accredited-service-provider procurement opportunity, but supplier accreditation is a distinct route and must not be implied by the beneficiary programme page.
+
+#### PGM-2026-1214-07 — IDC Khoebo Innovation Promotion Programme (KIPP)
+
+- **Issuer / administrator:** dtic programme administered by IDC.
+- **Type:** Early-stage commercialisation finance and business support for locally developed innovations.
+- **Status:** IDC's current programme page states the application window is open.
+- **Maximum transaction amount:** R7 million on the current page.
+- **Eligibility / project stage:** Only locally developed innovations that are already fully developed and market-ready are considered. Products, processes and technologies across sectors may qualify; grassroots innovations and township/rural entrepreneurs are prioritised.
+- **Application route:** Email a comprehensive business plan to KIPP@idc.co.za, with the IDC screening form and supporting eligibility documents.
+- **Official source:** https://www.idc.co.za/kipp/
+- **Editorial status:** Candidate programme listing, subject to checking the linked current eligibility document and screening form. This is not generic startup capital and is unsuitable for an idea-stage business without a market-ready innovation.
+
+#### PGM-2026-1214-08 — dtic Black Industrialists Scheme (BIS)
+
+- **Issuer:** Department of Trade, Industry and Competition.
+- **Type:** Cost-sharing industrial investment grant and support.
+- **Programme status:** Current official page provides the scheme and OIS application route; no fixed closing date is stated. Confirm current intake and budget availability with the dtic before describing applications as continuously open.
+- **Published beneficiary profile:** Black industrialists with high levels of ownership (normally above 51%), management control, personal risk and a long-term operational role in a value-adding industrial/manufacturing business. Priority sectors include agro-processing, clean technology, mineral beneficiation, industrial infrastructure, ICT, automotive/rail components, chemicals and other designated localisation sectors.
+- **Grant offering:** 30%–50% cost-sharing, up to R50 million, depending on ownership/control, project value and economic benefit. Eligible cost categories include capital investment; feasibility studies for a bankable business plan (up to R3 million); post-investment support (up to R500,000); and business development services (up to R2 million).
+- **Application route:** All applications through the dtic Online Incentive Solution (OIS), effective 1 June 2026; the dtic states email applications are no longer accepted.
+- **Official source:** https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/black-industrialists-scheme-bis/
+- **Editorial status:** Programme directory entry, with “confirm intake and budget availability” status. This is a capital-intensive industrial scheme, not a general-purpose small-business grant. The 30%–50% is a cost-sharing contribution, not an automatic award.
+
+### 9.2 National programme routes requiring intake or eligibility confirmation
+
+#### PGM-2026-1214-09 — DSBD Asset Assist Programme
+
+- **Issuer:** Department of Small Business Development.
+- **Type:** Grant support for machinery, equipment, working capital and raw materials, up to R250,000.
+- **Published criteria:** 100% South African citizen ownership; at least 90% South African citizen employees; valid South African operating address; CIPC registration except for sole proprietors; SARS tax compliance; FICA documents; relevant industry certification where applicable.
+- **Intake status:** The DSBD programme page describes the programme and eligibility but does not establish a current dated funding window in the material reviewed. Do not mark open until the application portal or department confirms intake.
+- **Official source:** https://www.dsbd.gov.za/asset-assist-programme/
+- **Editorial status:** Programme information / intake confirmation required.
+
+#### PGM-2026-1214-10 — DSBD Business Infrastructure Support Programme (BISP)
+
+- **Issuer:** Department of Small Business Development.
+- **Type:** Infrastructure, equipment, tools, technology, machinery and energy support for MSMEs and enabling entities.
+- **Published amounts:** Built infrastructure R1m–R23m; equipment/tools/technology/machinery R1m–R5m; energy support R1m–R10m.
+- **Eligibility:** The DSBD programme page includes municipalities, municipal/provincial entities, traditional authorities and registered legal entities, and sets turnover limits for micro/small enterprise applicants. Project approvals, technical designs, permits, cost breakdowns and other documents may be required.
+- **Intake status:** A DSBD application portal page explicitly states “Applications are currently closed”, despite the general programme page retaining an invitation to apply.
+- **Official programme page:** https://www.dsbd.gov.za/business-infrastructure-support-programme-bisp/
+- **Official application portal status:** https://vcmasa.dsbd.gov.za/exportprogramme/splash.php
+- **Editorial status:** Closed / monitor for a new window. The explicit portal status controls over generic invitation wording.
+
+#### PGM-2026-1214-11 — IDC Social Employment Fund: Just Energy Transition Round 5
+
+- **Issuer / administrator:** Social Employment Fund, administered through IDC.
+- **Type:** Social employment / community-benefit programme.
+- **Geographic note:** The October 2026 call invited organisations with an existing footprint in Mpumalanga to apply for work in the Just Energy Transition.
+- **Closing date:** 30 November 2026.
+- **Briefing:** Non-compulsory virtual briefing was scheduled for 2 November 2026.
+- **Official source:** https://www.idc.co.za/sef/
+- **Editorial status:** Closed / archive. Monitor for a subsequent round; do not keep Round 5 in the open directory.
+
+### 9.3 SETA funding window review
+
+#### Services SETA — 2026/27 Discretionary Grants and related windows
+
+- **Issuer:** Services SETA.
+- **Windows reviewed:** Regular Discretionary Grants (2026/27-DG-03), Strategic Projects (SP2026/27-04), and Strategic Partnership for Public Entities (SP2026/27-01).
+- **Status:** Closed on the latest official notice found. Services SETA published an extension to 29 November 2026 for all three windows. Earlier notices showed the application system unavailable and earlier extension dates, but the 20 November notice supersedes those earlier dates.
+- **Eligibility:** Regular DG applicants include eligible employers, sector associations, professional bodies, trade unions/federations and accredited Skills Development Providers within the SETA scope. Strategic Projects is for qualifying registered non-profit organisations and related eligible entities; the public-entity partnership is a separate route.
+- **Official latest extension notice:** https://www.servicesseta.org.za/services-seta-extends-2026-27-funding-windows-to-29-november/
+- **Editorial status:** Closed / archive. Do not use the older 15 November or 22 November dates.
+
+#### merSETA — 2026/27 ordinary Discretionary Grant windows
+
+- **Issuer:** Manufacturing, Engineering and Related Services SETA.
+- **Applicant categories and closing dates in official notice:** Levy-paying employers and non-levy-paying employers/SMMEs closed 29 May 2026; government departments/municipalities and SEZs/industrial parks/SOCs closed 20 July 2026; HEIs/TVET/CET colleges and NGOs/CBOs/trade unions/co-operatives closed 29 June 2026; skills development providers and assessment centres closed 17 August 2026.
+- **Status:** All seven ordinary 2026/27 windows have passed their published closing dates.
+- **Official notice:** https://www.merseta.org.za/wp-content/uploads/2026/05/merSETA_Notice_DG-Funding-Windows_2026-27.pdf
+- **Editorial status:** Closed / monitor for a new call.
+
+#### merSETA — Special Funding Window: Career Awareness Initiatives
+
+- **Issuer:** merSETA.
+- **Type:** Discretionary grant for organisations to implement career-awareness initiatives in manufacturing, engineering and related services occupations.
+- **Status:** Closed.
+- **Revised application period:** 23–27 November 2026. The notice states that the earlier advertised window was withdrawn due to technical issues and all previous applicants had to submit new applications during the revised period.
+- **Official terms and notice:** https://www.merseta.org.za/wp-content/uploads/2026/11/merSETA_DG-Special-Funding-Window_TOR_and_App-Guideline.pdf
+- **Editorial status:** Closed / archive.
+
+#### CETA — 2026/27 Special Discretionary Grant EOI
+
+- **Issuer:** Construction Education and Training Authority.
+- **Type:** Sector funding for construction-sector skills interventions.
+- **Status:** Open at the 14 December 2026 research date.
+- **Application period:** 3 December 2026 to 17 January 2027.
+- **Eligible applicants named:** TVET/CET colleges, public institutions, trade unions, co-operatives, small businesses operating within the construction sector and CBOs/NGOs/NPOs/NPCs.
+- **Official advert:** https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf
+- **Editorial status:** Retain as a current time-bound opportunity; read with the detailed evaluation criteria and make sector/applicant restrictions prominent.
+
+### 9.4 NEF product catalogue — programme information, not a confirmed live call
+
+A current dtic-hosted presentation dated November 2026 lists NEF funding products and indicative ranges:
+
+| NEF product | Published range in the presentation | Main focus |
+|---|---:|---|
+| iMbewu Fund | R250,000–R15 million | Entrepreneurship, procurement and franchise finance |
+| uMnotho Fund | R2 million–R75 million | New ventures, acquisitions, expansion and capital markets |
+| Rural, Township & Community Development | R1 million–R50 million | Enterprise development and expansion in rural/township economies |
+| Strategic Projects Fund | Up to R75 million | Early-stage projects, black industrialists and priority sectors |
+| Women Empowerment | R250,000–R75 million | Finance across products for Black women-owned and managed businesses |
+
+- **Source:** dtic-hosted NEF presentation to Parliament, November 2026: https://www.thedtic.gov.za/wp-content/uploads/NEF-PC-Small-Business.-Spaza-Shop-Fund.-18-Nov-2026.pdf
+- **Important limitation:** This presentation is a current official government source for product names and indicative funding ranges, but it is not itself a call for applications and does not prove that each product has available budget or an open intake on 14 December 2026.
+- **Editorial status:** Add product pages to the NEF programme directory only after confirming current eligibility, minimum contribution/security requirements, sector focus and intake directly against NEF's operative product guidelines and application portal. Do not describe the maximum ranges as standard grant awards; NEF finance is developmental finance and may include repayable instruments.
+
+### 9.5 dtic incentive catalogue and portal controls
+
+The dtic's incentive portfolio spans manufacturing, infrastructure, services, export promotion and innovation. Its current incentive directory should be the discovery hub, but each scheme requires its own current guidelines and intake check. The Black Industrialists Scheme is the one product in this review for which the current page expressly sets out a current OIS submission route and grant parameters. Other schemes should not inherit BIS terms or be marked open by association.
+
+- **Official dtic incentive hub:** https://www.thedtic.gov.za/Incentives/
+- **BIS scheme page:** https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/black-industrialists-scheme-bis/
+- **Editorial control:** Use the scheme-specific guideline version and note effective dates. Where a scheme uses cost-sharing/reimbursement, explain that applicants generally need to finance their contribution and meet pre-approval/project-commencement rules; never present the headline grant ceiling as cash paid upfront.
+
+### 9.6 Findings and publication decisions
+
+1. **Confirmed time-bound open national/sector call:** CETA 2026/27 Special Discretionary Grant EOI (17 January 2027), with strict construction-sector and applicant-type eligibility.
+2. **Current programme routes suitable for directory records:** NYDA Grant Programme; NYDA Voucher Programme; IDC KIPP; dtic Black Industrialists Scheme. Their pages do not establish a common deadline or guarantee an active budget; label each programme's intake evidence precisely.
+3. **Programme pages with intake uncertainty:** DSBD Asset Assist; NEF products; other dtic incentives; confirm live application availability and operative guidelines before publishing as open.
+4. **Closed windows:** Services SETA 2026/27 windows (29 November 2026); merSETA ordinary 2026/27 windows; merSETA career-awareness special window (27 November 2026); IDC Social Employment Fund JET Round 5 (30 November 2026).
+5. **Explicitly closed portal:** DSBD BISP application portal. Do not rely on the generic programme page invitation.
+6. **No current evidence of a new NYDA dated call:** NYDA programmes are programme routes, not dated calls in this review.
+7. **No new open NEF dated call verified:** the current NEF product catalogue is not a dated funding window.
+
+No applications have been submitted and no funder has been contacted.
