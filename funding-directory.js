@@ -38,6 +38,7 @@
   let records = [];
   const text = value => String(value ?? "");
   const safe = value => text(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+  const safeDetailPath = value => typeof value === "string" && /^\\/funding-business-opportunities\\/opportunities\\/[a-z0-9-]+\\/$/.test(value) ? value : "";
   const includes = (record, query) => {
     const searchable = [record.title,record.issuer_name,record.summary,record.opportunity_identifier,
       ...(record.sectors || []),...(record.geographic_labels || []),...(record.applicant_labels || [])].join(" ").toLowerCase();
@@ -61,7 +62,8 @@
     results.innerHTML = visible.map(record => {
       const deadline = record.no_fixed_deadline ? "No fixed closing date stated" : (record.closing_date ? "Closes " + safe(record.closing_date) : "Closing date not confirmed");
       const tags = [record.primary_instrument_label,...(record.geographic_labels || []).slice(0,1)].filter(Boolean);
-      return '<article class="opportunity-card"><div class="opportunity-card-meta"><span>'+safe(statusLabels[record.intake_status] || "Status unconfirmed")+'</span><span>'+safe(record.opportunity_type_label || "Opportunity")+'</span><span>'+safe(deadline)+'</span></div><h3>'+safe(record.title)+'</h3><p><strong>'+safe(record.issuer_name)+'</strong> · '+safe(record.summary)+'</p><div class="opportunity-card-meta">'+tags.map(tag=>'<span>'+safe(tag)+'</span>').join("")+'<span>Verified '+safe(record.verified_date_label || record.verified_at || "date not stated")+'</span></div><p><a href="'+safe(record.public_url || "#")+'">View opportunity details</a></p></article>';
+      const detailPath = safeDetailPath(record.public_url);
+      return '<article class="opportunity-card"><div class="opportunity-card-meta"><span>'+safe(statusLabels[record.intake_status] || "Status unconfirmed")+'</span><span>'+safe(record.opportunity_type_label || "Opportunity")+'</span><span>'+safe(deadline)+'</span></div><h3>'+safe(record.title)+'</h3><p><strong>'+safe(record.issuer_name)+'</strong> · '+safe(record.summary)+'</p><div class="opportunity-card-meta">'+tags.map(tag=>'<span>'+safe(tag)+'</span>').join("")+'<span>Verified '+safe(record.verified_date_label || record.verified_at || "date not stated")+'</span></div>'+(detailPath ? '<p><a href="'+safe(detailPath)+'">View opportunity details</a></p>' : '')+'</article>';
     }).join("");
     results.setAttribute("aria-busy","false");
   }
