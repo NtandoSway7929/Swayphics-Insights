@@ -54,7 +54,7 @@ The reviewed provinces use materially different applicant processes:
 - Northern Cape's live Thusong service page describes an application route through district agriculture offices or selected Thusong centres, but does not state continuous intake or a current deadline. The only official form located is labelled 2025/26 (posted June 2024); current district contacts and agriculture-specific centre schedules remain unverified.
 - KwaZulu-Natal's 29 July 2026 official archive lists emerging/subsistence support, land preparation and planting-programme notices, but complete applicant terms and deadlines remain unverified; its graduate portal is under technical maintenance. The linked graduate project-funding advert is explicitly a closed 2025/26 non-repayable grant (up to R1.5m), while a separate fifth-cohort host call for June 2027/28 to 2028/29 has unverified terms and status. Mechanisation procurement is a supplier route, not farmer funding.
 - Free State and North West have programme and budget evidence, but a current 2027/28 applicant pack was not verified.
-- Gauteng's institutional function and historical CASP process are now better documented, but the current 2027/28 applicant call and receiving route remain unverified from primary evidence.
+- Gauteng's institutional function and 2027/28 CASP call are now confirmed by the @OfficialGDARD poster; the printed 30 Aug 2026 at 16:00 close is past, while the full application pack, CASP portal destination and precise municipal receiving route remain unverified.
 
 A common “provincial agriculture grant” label would therefore mislead applicants. Each opportunity must be represented by its own applicant category, instrument, terms, deadline, route and evidence.
 
