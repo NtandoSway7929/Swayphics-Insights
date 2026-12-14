@@ -271,3 +271,64 @@ Official sources:
 | SASOL-ACCELERATOR-HIST-001 (discovery note only) | Official corporate page contains a Business Accelerator application notice with a 22 September 2021 deadline. | Treat as historical/closed. Do not create a current opportunity or infer that the old application route remains operational. |
 
 **Publication decision:** no Standard Bank or Absa open funding call was established by these pages. Sasol's Supplier Development programme is nomination-only; its Transporter Development cohort is in progress; its Ariba self-registration is temporarily closed; and the surfaced Accelerator deadline is historical. No candidate is promoted to the canonical source-monitoring register by this update. No application was submitted, no finance terms were quoted, and no applicant-specific eligibility decision was made.
+
+
+## 10. Official-source verification update: Standard Bank/AfDB FLAC and Services SETA
+
+**Checked:** 14 December 2026 (South Africa time).  
+**Method:** current official Standard Bank and AfDB programme pages, official Services SETA call notices, extension notices and the published call advert. This is a source-page review. It does not establish individual eligibility, guarantee access to credit, or confirm any application was submitted.
+
+### 10.1 Standard Bank/AfDB: separate the FLAC transaction from the women-led SME technical-assistance programme
+
+The official Standard Bank FAQ describes two related but distinct components:
+
+1. A **USD332 million FLAC capital-markets transaction** involving Standard Bank Group Limited. This is a bank-level financing/resolution instrument, not an SME grant application.
+2. A **USD1 million technical-assistance grant** funded by the African Development Bank through its Affirmative Finance Action for Women in Africa (AFAWA) programme. Standard Bank implements the supported initiatives.
+
+The AfDB's official 31 July 2026 announcement corroborates this structure and identifies the technical-assistance funding as coming through AFAWA's We-Fi window. It describes the purpose as improving women's access to finance, digital payment tools and enterprise/supplier-development support.
+
+Standard Bank's FAQ says the TA-funded initiatives are intended for women-led SMEs operating in South Africa and may be accessed through specific initiatives rolling out from 2026 into 2027. The published qualifying tests include:
+- meeting the standard eligibility requirements for BizFlex, SimplyBLU and/or Enterprise Supplier Development; and
+- either majority ownership by one or more women, or at least 30% women directors; and
+- at least one of: a loan amount above R80,000, annual turnover above R1.6 million, or five or more employees.
+
+The FAQ describes three support areas: BizFlex working-capital finance, SimplyBLU digital payment solutions, and enterprise-development initiatives such as the Basali Accelerator Programme and Women in Business Bootcamps. It says qualifying women-led SMEs may receive up to 50% off the cost of a BizFlex loan through the TA. This is a reduction in the cost of a bank credit product, not a cash grant paid to the SME. The FAQ also states that lending and participation remain subject to eligibility, assessment and Standard Bank lending criteria.
+
+**Important intake limitation:** Standard Bank says detailed application dates, full eligibility and participation processes will be communicated as initiatives roll out. It does not publish a definitive open/close date or a complete application route on the reviewed FAQ. The FAQ's reference to initiatives from 2026 into 2027 is not proof that every initiative is open now.
+
+**Record decision:** retain CORP-STDB-FLAC-001 but correct its classification to **AfDB-funded technical assistance implemented by Standard Bank, with linked bank finance and business-support initiatives**. Keep the USD332 million FLAC transaction as contextual bank-level finance, not an SME funding opportunity. Keep the USD1 million TA grant as the funding source for programme delivery, not a direct SME cash award. A separate programme/intake record may be created only when Standard Bank publishes the initiative-specific application window, route and terms.
+
+Official sources:
+- Standard Bank FLAC and Technical Assistance FAQs: https://www.standardbank.co.za/southafrica/business/bizconnect/afdb-sme-support-deal--faq
+- AfDB announcement, 31 July 2026: https://www.afdb.org/en/news-and-events/african-development-bank-and-standard-bank-group-seal-332-million-zar-54-billion-deal-boost-sme-financing-south-africa
+
+### 10.2 Services SETA Strategic Projects 2026/27: call pack and deadline history
+
+Services SETA's official call advert identifies the window as **Strategic Projects Funding Window 2026/27, reference SP2026/27-04**. The applicant class is legally registered South African organisations operating on a non-profit basis, including NGOs, NPOs, NPCs, community-based organisations and community trusts. The listed focus areas include rural/township development, youth and women empowerment, disability inclusion, military veterans, enterprise development/self-employment, job creation and local economic development.
+
+The call advert requires the prescribed application form, a project proposal of no more than five A4 pages, project implementation and budget templates, proof of legal registration, signed POPI and conflict-of-interest declarations, and certified identification documents for authorised representatives. It describes technical evaluation, possible due diligence and approval subject to ranking, allocation rules, available budget and Accounting Authority approval. It expressly says qualification does not guarantee funding.
+
+The published advert initially stated an opening date of 19 October 2026 and closing date of 6 November 2026, with the application platform to be provided later. The official Services SETA website subsequently published:
+- an **11 November 2026** notice extending the 2026/27 funding windows to 22 November 2026;
+- a **20 November 2026** notice extending them again to **Sunday, 29 November 2026**; and
+- a **22 November 2026** notice confirming the application portal was open and the 29 November deadline applied to Strategic Projects reference SP2026/27-04.
+
+The 20 and 22 November notices are later than the original call advert and the earlier extension. The final published deadline identified in the official sources reviewed is therefore 29 November 2026. As at this review date, 14 December 2026, the deadline has passed. The portal page and old call page may remain accessible, but that does not reopen the intake.
+
+**Record decision:** retain Services SETA only in the separate public-sector/SETA source queue, not in this corporate/philanthropic backlog. Record SP2026/27-04 as a dated, closed call with final published deadline 29 November 2026. Do not advertise it as open, accept late submissions, or infer that a new 2027/28 window exists. A future round requires a new official call notice and its own application record.
+
+Official sources:
+- Strategic Projects call notice (19 October 2026): https://www.servicesseta.org.za/strategic-projects-funding-window-2026-27-now-open/
+- Strategic Projects Grant Advert (PDF): https://servicessetawebsite.blob.core.windows.net/wordpresslivesite/2026/10/03_Advert_Strategic_Projects_SP2026_27_04-Final_AA-Inputs-23-October.pdf
+- Extension notice (20 November 2026): https://www.servicesseta.org.za/services-seta-extends-2026-27-funding-windows-to-29-november/
+- Portal-open notice (22 November 2026): https://www.servicesseta.org.za/services-seta-application-portal-now-open/
+- Earlier extension notice (11 November 2026): https://www.servicesseta.org.za/notice-funding-windows-further-extended-to-22-november-2026/
+
+### 10.3 Updated disposition
+
+| Record | Verified classification/state | Remaining gate |
+|---|---|---|
+| CORP-STDB-FLAC-001 | AfDB AFAWA-funded technical-assistance programme implemented by Standard Bank; linked support includes bank finance, digital enablement and business development. Not a direct SME cash grant. | Wait for initiative-specific application dates, route, detailed eligibility and terms. Confirm the relevant Standard Bank product criteria before any referral. |
+| PUBLIC-SETA-SERVICES-001 / SP2026/27-04 | Public-sector SETA grant call for eligible non-profit South African organisations. Final published deadline 29 November 2026; closed as at 14 December 2026. | Keep in public-sector queue as historical closed intake. Monitor for a separately announced future round; do not reuse this call's dates or application route. |
+
+**Publication decision:** no currently open FLAC/AfDB SME intake was confirmed by the reviewed Standard Bank FAQ. The Services SETA SP2026/27-04 intake is closed. No candidate is promoted to the corporate/philanthropic source register by this update. No application was submitted and no applicant-specific eligibility decision was made.
