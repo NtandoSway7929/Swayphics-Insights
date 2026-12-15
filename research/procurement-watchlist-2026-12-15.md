@@ -177,3 +177,50 @@ https://ocds-api.etenders.gov.za/api/OCDSReleases/release/ocds-9t57fa-182235
 
 Secondary discovery only (not the issuer):
 https://connect.calltech.co.za/tenders/treasury-ocds-182235
+
+
+## 9. W&RSETA WRSCM-2026/2027-0012 — SharePoint intranet optimisation tender
+
+**Status: official invitation and bid document located; technical scope/evaluation evidence remains incomplete.**
+
+- Issuer: Wholesale and Retail Sector Education and Training Authority (W&RSETA).
+- Reference: WRSCM-2026/2027-0012.
+- Description: SharePoint full optimisation, intranet redesign, document management, workflow automation, records management and governance.
+- Closing: **15 January 2027 at 11:00**.
+- Briefing: the bid document states **not applicable**.
+- Submission: electronic through the National Treasury eTenders portal; no physical documents accepted. The bid validity period is 120 days.
+- Administrative returnables include CSD registration and tax verification, prescribed SBD forms, pricing/quotation, signatory authority and the required technical and price proposals.
+- The bid document permits a JV/consortium with a written agreement identifying the lead partner and each party's percentage contribution. Subcontracting is capped at **25% of contract value**, with a signed agreement defining roles and responsibilities. Each JV/consortium/subcontracting party must provide separate tax/CSD evidence.
+- The issuer's active-tenders page lists the bid document and a separate electronic-submission notice. The searchable official bid-document text reviewed confirms the invitation and administrative conditions, but did not expose a complete technical scorecard, detailed acceptance criteria, required personnel qualifications, comparable-project/reference thresholds, implementation timetable or contract duration. These points remain **unverified**; do not infer them from the title or secondary summaries.
+- **Swayphics disposition: NOT A PRIME-BID PRIORITY.** This is a SharePoint platform, document/records governance and workflow-automation engagement, not a conventional website design assignment. No verified Swayphics evidence currently establishes specialist SharePoint delivery capacity. A JV could be considered only with an experienced SharePoint integrator that can lead the technical delivery and with a genuinely defined Swayphics contribution. A subcontracting-only route is limited to 25% of contract value and would require a formal agreement. Do not approach this as a speculative prime bid.
+
+Official sources:
+- W&RSETA active tenders: https://www.wrseta.org.za/index.php/node/90
+- Official eTenders bid document: https://www.etenders.gov.za/home/Download?blobName=460737e6-cccb-46eb-a1c4-7ce81a24e79e.pdf&downloadedFileName=Bid+Document-+SharePoint+Full+Optimisation+Intranet+Redesign+Document+Management+Workflow+Automation+Records+Management+and+Governance.pdf
+- eTenders portal: https://www.etenders.gov.za/
+
+## 10. Competition Tribunal CTT/2026-2027/002 — Websites Enhancement, Support and Hosting
+
+**Status: official advert verified; linked RFQ and technical scorecard could not be read in this research pass.**
+
+- Issuer: Competition Tribunal.
+- Reference: CTT/2026-2027/002.
+- Scope stated in the official advert: enhance, support and host the Competition Tribunal and Competition Appeal Court websites for **three years**.
+- Issued: 27 November 2026.
+- Closing: **18 December 2026 at 11:00**.
+- Official advert lists the RFQ, SBD1, SBD4, SBD6.1, declaration, pricing schedule, Annexure C technical scorecard and general conditions. It instructs bidders to send the quotation and requested documents by email to **Bids@comptrib.co.za**.
+- The linked RFQ and Annexure C are DOCX files on the Tribunal's official site, but the document links were inaccessible to the text retrieval tool. Therefore hosting architecture, security requirements, SLA/response times, experience/reference requirements, technical scoring weights, pricing structure and detailed returnables have **not** been independently verified. A secondary tender listing reports a different closing time and physical delivery location; this conflicts with the Tribunal's official page and must not override the issuer's stated 11:00 email-submission instruction.
+- Historical context only: the Tribunal's website redevelopment/support/hosting contract for 2023–January 2026 was awarded to Hashtopic for R3,253,635. This is a past award, not the budget or estimated value of the current RFQ.
+- **Swayphics disposition: HOLD / DO NOT SUBMIT ON CURRENT EVIDENCE.** This is closer to Swayphics' digital-services positioning than the SharePoint tender, but it is a three-year hosting and support obligation for two public-sector websites. Without the official scorecard, SLA, security, hosting and reference requirements, capability and financial exposure cannot be responsibly assessed. The deadline is imminent. Do not price or commit to a three-year service obligation from the advert summary alone.
+
+Official source:
+- Competition Tribunal bids and tenders: https://comptrib.co.za/bids-tenders
+
+## 11. Combined screening decision — 15 December 2026
+
+| Opportunity | Swayphics route | Decision |
+|---|---|---|
+| W&RSETA SharePoint optimisation | Specialist JV only; subcontracting capped at 25% | Do not pursue as prime; partner route only if a qualified integrator is already available and scope is confirmed |
+| Competition Tribunal websites, hosting and support | Potential direct digital-services fit, but critical RFQ/scorecard details unavailable | Hold; no bid recommendation until official documents are reviewed |
+
+Neither opportunity has been added to the canonical opportunity registry or public feed. These are internal fit assessments only. No procurement body or prospective partner has been contacted, and no bid has been submitted.
