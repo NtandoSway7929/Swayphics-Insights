@@ -1,6 +1,26 @@
 (function () {
   "use strict";
 
+  // Load the shared InnerMe widget on every publication page using this script.
+  // The widget owns its own styles and does not read or write Supabase auth tokens.
+  (function loadInnerMeWidget() {
+    if (!document.querySelector('link[data-innerme-widget-style]')) {
+      var stylesheet = document.createElement("link");
+      stylesheet.rel = "stylesheet";
+      stylesheet.href = "/innerme.css?v=20261217-1";
+      stylesheet.setAttribute("data-innerme-widget-style", "true");
+      document.head.appendChild(stylesheet);
+    }
+
+    if (!document.querySelector('script[data-innerme-widget-script]')) {
+      var script = document.createElement("script");
+      script.src = "/innerme.js?v=20261217-1";
+      script.defer = true;
+      script.setAttribute("data-innerme-widget-script", "true");
+      document.body.appendChild(script);
+    }
+  })();
+
   function track(name, parameters) {
     if (typeof window.swayphicsInsightsTrack === "function") {
       window.swayphicsInsightsTrack(name, parameters || {});
