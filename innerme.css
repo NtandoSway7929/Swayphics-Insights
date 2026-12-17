@@ -231,7 +231,7 @@
   color: #242630;
   font: 400 .78rem/1.55 "Manrope", system-ui, sans-serif;
 }
-.innerme-panel__input::placeholder { color: #7a808d; opacity: 1; }
+.innerme-panel__input::placeholder { color: #626978; opacity: 1; }
 .innerme-panel__input:disabled { background: #f5f6f8; color: #626978; }
 .innerme-panel__composer-footer {
   display: flex;
