@@ -69,7 +69,7 @@ test("each relevant guide has one contextual Studio service link after Related r
 
     const section = html.slice(start, end);
     assert.equal((html.match(/class="article-service-next-step"/g) || []).length, 1);
-    assert.match(section, new RegExp(article.heading.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+    assert.ok(section.includes("<h2 id=") && section.includes(article.heading), article.file + " must show its contextual heading");
     assert.ok(section.includes('href="' + article.href + '"'), article.file + " must link to the relevant service page");
     assert.ok(section.includes(article.label), article.file + " must use its clear service link label");
     assert.doesNotMatch(section, /<form\b|email address|subscribe|limited-time|discount/i, article.file + " must remain an editorial next step, not an email capture or promotion");
