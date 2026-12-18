@@ -9,6 +9,7 @@ const root = path.resolve(__dirname, "..");
 const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const css = fs.readFileSync(path.join(root, "newsletter.css"), "utf8");
 const client = fs.readFileSync(path.join(root, "newsletter.js"), "utf8");
+const linkGuard = fs.readFileSync(path.join(root, "newsletter-link-guard.js"), "utf8");
 
 const articlePages = [
   "assess-business-funding-opportunity-south-africa/index.html",
@@ -69,6 +70,8 @@ test("Insights homepage has one complete, explicit-consent newsletter form", () 
   assert.match(home, /You will be asked to confirm your email address before the subscription becomes active/);
   assert.match(home, /newsletter\.css\?v=20261218-double-opt-in-1/);
   assert.match(home, /newsletter\.js\?v=20261218-double-opt-in-1/);
+  assert.match(home, /newsletter-link-guard\.js\?v=20261218-1/);
+  assert.ok(home.indexOf("newsletter-link-guard.js") < home.indexOf("/analytics.js"));
 });
 
 test("all published article pages load the shared signup client and stylesheet", () => {
@@ -78,6 +81,8 @@ test("all published article pages load the shared signup client and stylesheet",
     assert.match(html, /class="article-content"/, relativePath + " must retain its article reading container");
     assert.match(html, /newsletter\.css\?v=20261218-double-opt-in-1/, relativePath + " must load newsletter styling");
     assert.match(html, /newsletter\.js\?v=20261218-double-opt-in-1/, relativePath + " must load the shared newsletter client");
+    assert.match(html, /newsletter-link-guard\.js\?v=20261218-1/, relativePath + " must load the early token guard");
+    assert.ok(html.indexOf("newsletter-link-guard.js") < html.indexOf("analytics.js"), relativePath + " must scrub newsletter tokens before analytics");
     assert.equal((html.match(/newsletter\.js\?v=20261218-double-opt-in-1/g) || []).length, 1);
   }
 });
@@ -101,6 +106,15 @@ test("the client supports explicit confirmation, unsubscribe and retry-after fee
   assert.match(client, /error\.retryAfter/);
   assert.match(client, /Please check your inbox and confirm your subscription/);
   assert.match(client, /https:\/\/insights\.swayphics\.co\.za\/#newsletter/);
+});
+
+test("the early URL guard removes one-time tokens before analytics can observe the page URL", () => {
+  assert.match(linkGuard, /new URLSearchParams\(window\.location\.search\)/);
+  assert.match(linkGuard, /window\.swayphicsNewsletterLink = Object\.freeze/);
+  assert.match(linkGuard, /params\.delete\("newsletter_action"\)/);
+  assert.match(linkGuard, /params\.delete\("token"\)/);
+  assert.match(linkGuard, /window\.history\.replaceState/);
+  assert.match(client, /window\.swayphicsNewsletterLink \|\| \{\}/);
 });
 
 test("newsletter form colours meet WCAG AA normal-text contrast on their actual surfaces", () => {
