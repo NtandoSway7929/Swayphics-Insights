@@ -34,6 +34,7 @@
   }
   </script>
   <link rel="stylesheet" href="/brand-gradient.css?v=20261213-2">
+  <link rel="stylesheet" href="/newsletter.css?v=20261218-double-opt-in-1">
 </head>
 <body class="insights-site">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -413,7 +414,34 @@
             <div class="story-meta"><span class="story-category">Customer experience</span><span>6 min read</span></div>
             <h3><a href="/how-to-ask-customers-for-google-reviews/">How to ask customers for Google reviews without making it awkward.</a></h3>
             <p>A fair and straightforward way to invite honest feedback without pressuring customers or trying to influence what they say.</p>
-            <div class="story-utility"><a class="read-link" href="/how-to-ask-customers-for-google-reviews/">Read the article</a></div>
+            <div class="story-utility"><a class="read-link" href="/how-to-ask-customers-for-google-reviews/">Read the article</a
+    <section class="newsletter-signup newsletter-home" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="newsletter-signup-inner">
+        <p class="newsletter-eyebrow">THE SWAYPHICS EDIT</p>
+        <h2 id="newsletter-title">A considered read for the month ahead.</h2>
+        <p class="newsletter-intro">One thoughtful email each month, bringing together practical business guidance, creative and design insights, digital perspectives and useful resources from Swayphics.</p>
+        <form class="newsletter-form" data-newsletter-form data-source="insights" novalidate>
+          <div class="newsletter-fields">
+            <label class="newsletter-email-label" for="newsletter-email">Email address</label>
+            <div class="newsletter-input-row">
+              <input id="newsletter-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+              <button type="submit">Subscribe</button>
+            </div>
+          </div>
+          <div class="newsletter-consent">
+            <input id="newsletter-consent" name="consent" type="checkbox" required>
+            <label for="newsletter-consent">I agree to receive The Swayphics Edit by email. I understand that I can unsubscribe at any time. Read the <a href="https://swayphics.co.za/privacy-policy/">Privacy Policy</a>.</label>
+          </div>
+          <div class="newsletter-honeypot" aria-hidden="true">
+            <label for="newsletter-website">Leave this field empty</label>
+            <input id="newsletter-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p class="newsletter-status" data-newsletter-status role="status" aria-live="polite"></p>
+          <p class="newsletter-note">Free to join. Sent monthly. No unrelated promotional email. You will be asked to confirm your email address before the subscription becomes active.</p>
+        </form>
+      </div>
+    </section>
+></div>
           </div>
         </article>
       </div>
@@ -474,5 +502,6 @@
   </script>
   <script src="/analytics.js?v=20261210-1" defer></script>
   <script src="/experience.js?v=20261210-2" defer></script>
+  <script src="/newsletter.js?v=20261218-double-opt-in-1" defer></script>
 </body>
 </html>
