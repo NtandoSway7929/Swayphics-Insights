@@ -1,0 +1,41 @@
+name: Validate Insights newsletter signup
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "newsletter.js"
+      - "newsletter.css"
+      - "*/index.html"
+      - "*/**/index.html"
+      - "tests/insights-newsletter.test.cjs"
+      - ".github/workflows/validate-insights-newsletter.yml"
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "newsletter.js"
+      - "newsletter.css"
+      - "*/index.html"
+      - "*/**/index.html"
+      - "tests/insights-newsletter.test.cjs"
+      - ".github/workflows/validate-insights-newsletter.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  newsletter:
+    name: Validate newsletter integration and accessibility
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out publication
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Check newsletter client syntax
+        run: node --check newsletter.js
+
+      - name: Test active publication signup and article coverage
+        run: node --test tests/insights-newsletter.test.cjs
