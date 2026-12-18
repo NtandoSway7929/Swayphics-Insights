@@ -61,7 +61,7 @@ function createBrowser(options) {
       if (separator < 1) return;
       const name = pair.slice(0, separator);
       const value = pair.slice(separator + 1);
-      if (/;\\s*Max-Age=0(?:;|$)/i.test(write)) cookieJar.delete(name);
+      if (/;\s*Max-Age=0(?:;|$)/i.test(write)) cookieJar.delete(name);
       else cookieJar.set(name, value);
     }
   };
@@ -93,10 +93,10 @@ function assertSharedCookie(browser, value) {
   assert.equal(browser.localStorage.getItem("swayphics_cookie_consent"), null);
   assert.ok(browser.cookieWrites.some(write =>
     write.startsWith("swayphics_cookie_consent=" + value) &&
-    /Domain=swayphics\\.co\\.za/i.test(write) &&
+    /Domain=swayphics\.co\.za/i.test(write) &&
     /; Secure/i.test(write) &&
     /SameSite=Lax/i.test(write) &&
-    /Path=\\//i.test(write) &&
+    /Path=\//i.test(write) &&
     /Max-Age=31536000/i.test(write)
   ), "The consent cookie must be shared across Swayphics subdomains and protected by the expected attributes.");
 }
@@ -165,7 +165,7 @@ function assertSharedCookie(browser, value) {
   const browser = createBrowser({ hostname: "preview.example.test" });
   browser.accept.click();
   assert.ok(browser.cookieWrites.some(write => write.startsWith("swayphics_cookie_consent=accepted")));
-  assert.ok(!browser.cookieWrites.some(write => /Domain=swayphics\\.co\\.za/i.test(write)));
+  assert.ok(!browser.cookieWrites.some(write => /Domain=swayphics\.co\.za/i.test(write)));
 }
 
 console.log("Insights shared cookie-consent tests passed (6 scenarios).");
