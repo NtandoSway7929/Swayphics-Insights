@@ -89,7 +89,7 @@ test("all published article pages load the shared signup client and stylesheet",
   }
 });
 
-test("article signups are inserted after the reader community without replacing article content", () => {
+test("article signups follow the article content and related reading before the reader community", () => {
   assert.ok(client.includes('document.querySelector(".article-content")'));
   assert.ok(client.includes('document.querySelector(".insights-community")'));
   assert.match(client, /community\.parentNode\.insertBefore\(section, community\)/);
