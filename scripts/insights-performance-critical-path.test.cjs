@@ -1,0 +1,30 @@
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const test = require("node:test");
+
+const root = path.resolve(__dirname, "..");
+const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const css = fs.readFileSync(path.join(root, "insights.css"), "utf8");
+
+test("Insights preloads its above-the-fold hero image at high priority", () => {
+  const preload = '<link rel="preload" as="image" href="/assets/insights-reading-hero.webp" fetchpriority="high">';
+  assert.ok(html.includes(preload));
+  assert.ok(html.indexOf(preload) < html.indexOf('rel="stylesheet" href="/insights.css'));
+  const hero = html.match(/<section class="insights-hero-banner"[^>]*>([\s\S]*?)<\/section>/);
+  assert.ok(hero, "the Insights hero banner must exist");
+  assert.match(hero[1], /src="\/assets\/insights-reading-hero\.webp"/);
+  assert.match(hero[1], /fetchpriority="high"/);
+  assert.doesNotMatch(hero[1], /loading="lazy"/);
+});
+
+test("Insights brand gradient stylesheet is loaded once without an @import chain", () => {
+  assert.equal((html.match(/brand-gradient\.css/g) || []).length, 1);
+  assert.doesNotMatch(css, /@import\s+url\(["']\/brand-gradient\.css/i);
+  assert.ok(html.includes('href="/brand-gradient.css?v=20261213-2"'));
+});
+
+test("Insights retains early font-origin connections", () => {
+  assert.ok(html.includes('<link rel="preconnect" href="https://fonts.googleapis.com">'));
+  assert.ok(html.includes('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'));
+});
