@@ -1,0 +1,122 @@
+"use strict";
+
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
+const test = require("node:test");
+
+const root = path.resolve(__dirname, "..");
+const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const css = fs.readFileSync(path.join(root, "newsletter.css"), "utf8");
+const client = fs.readFileSync(path.join(root, "newsletter.js"), "utf8");
+
+const articlePages = [
+  "assess-business-funding-opportunity-south-africa/index.html",
+  "build-customer-loyalty-repeat-business-small-business-south-africa/index.html",
+  "build-realistic-sales-forecast-small-business-south-africa/index.html",
+  "build-simple-customer-service-process-small-business-south-africa/index.html",
+  "business-record-keeping-small-business-south-africa/index.html",
+  "calculate-break-even-point-realistic-sales-targets-small-business-south-africa/index.html",
+  "calculate-profit-margins-small-business-profitability-south-africa/index.html",
+  "calculate-small-business-costs-set-sustainable-prices-south-africa/index.html",
+  "cash-flow-forecast-small-business-south-africa/index.html",
+  "create-small-business-budget-monitor-actual-performance-south-africa/index.html",
+  "financial-statements-management-accounts-small-business-south-africa/index.html",
+  "funding-documents-small-business-south-africa/index.html",
+  "google-business-profile-local-visibility/index.html",
+  "grants-loans-blended-finance-south-africa/index.html",
+  "how-to-ask-customers-for-google-reviews/index.html",
+  "improve-small-business-sales-conversion-small-business-south-africa/index.html",
+  "improve-working-capital-small-business-stock-debtors-creditors-south-africa/index.html",
+  "map-customer-journey-identify-customer-drop-off-small-business-south-africa/index.html",
+  "manage-late-customer-payments-small-business-south-africa/index.html",
+  "measure-customer-satisfaction-improve-customer-experience-small-business-south-africa/index.html",
+  "prepare-small-business-for-funding-south-africa/index.html",
+  "professional-quotations-invoices-small-business-south-africa/index.html",
+  "read-use-financial-ratios-small-business-decisions-south-africa/index.html",
+  "set-small-business-payment-terms-deposits-milestones-south-africa/index.html",
+  "website-checklist-for-small-business/index.html",
+  "why-branding-is-more-than-a-logo/index.html",
+];
+
+function channel(hex) {
+  const value = Number.parseInt(hex, 16) / 255;
+  return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+}
+
+function luminance(hex) {
+  const value = hex.replace("#", "");
+  assert.match(value, /^[0-9a-f]{6}$/i);
+  return 0.2126 * channel(value.slice(0, 2))
+    + 0.7152 * channel(value.slice(2, 4))
+    + 0.0722 * channel(value.slice(4, 6));
+}
+
+function contrastRatio(foreground, background) {
+  const values = [luminance(foreground), luminance(background)].sort((a, b) => b - a);
+  return (values[0] + 0.05) / (values[1] + 0.05);
+}
+
+test("Insights homepage has one complete, explicit-consent newsletter form", () => {
+  assert.match(home, /<section class="newsletter-signup newsletter-home" id="newsletter"/);
+  assert.match(home, /data-newsletter-form data-source="insights"/);
+  assert.match(home, /id="newsletter-email" name="email" type="email"[^>]*required/);
+  assert.match(home, /id="newsletter-consent" name="consent" type="checkbox" required/);
+  assert.match(home, /I agree to receive The Swayphics Edit by email/);
+  assert.match(home, /https:\/\/swayphics\.co\.za\/privacy-policy\//);
+  assert.match(home, /name="website" type="text" tabindex="-1" autocomplete="off"/);
+  assert.match(home, /data-newsletter-status role="status" aria-live="polite"/);
+  assert.match(home, /You will be asked to confirm your email address before the subscription becomes active/);
+  assert.match(home, /newsletter\.css\?v=20261218-double-opt-in-1/);
+  assert.match(home, /newsletter\.js\?v=20261218-double-opt-in-1/);
+});
+
+test("all published article pages load the shared signup client and stylesheet", () => {
+  assert.equal(articlePages.length, 26);
+  for (const relativePath of articlePages) {
+    const html = fs.readFileSync(path.join(root, relativePath), "utf8");
+    assert.match(html, /class="article-content"/, relativePath + " must retain its article reading container");
+    assert.match(html, /newsletter\.css\?v=20261218-double-opt-in-1/, relativePath + " must load newsletter styling");
+    assert.match(html, /newsletter\.js\?v=20261218-double-opt-in-1/, relativePath + " must load the shared newsletter client");
+    assert.equal((html.match(/newsletter\.js\?v=20261218-double-opt-in-1/g) || []).length, 1);
+  }
+});
+
+test("article signups are inserted after the reader community without replacing article content", () => {
+  assert.match(client, /document\.querySelector\("\\.article-content"\\)/);
+  assert.match(client, /document\.querySelector\\("\\.insights-community"\\)/);
+  assert.match(client, /community\.parentNode\.insertBefore\(section, community\)/);
+  assert.match(client, /data-source="article"/);
+  assert.match(client, /data-source-path=window\.location\.pathname/);
+  assert.match(client, /https:\/\/swayphics\.co\.za\/privacy-policy\//);
+});
+
+test("the client supports explicit confirmation, unsubscribe and retry-after feedback", () => {
+  assert.match(client, /newsletter_action/);
+  assert.match(client, /showConfirmation\(\)/);
+  assert.match(client, /call\(\{ action: "confirm", token: token \}\)/);
+  assert.match(client, /button\.addEventListener\("click"/);
+  assert.match(client, /showUnsubscribe\(\)/);
+  assert.match(client, /call\(\{ action: "unsubscribe", token: token \}\)/);
+  assert.match(client, /error\.retryAfter/);
+  assert.match(client, /Please check your inbox and confirm your subscription/);
+  assert.match(client, /https:\/\/insights\.swayphics\.co\.za\/#newsletter/);
+});
+
+test("newsletter form colours meet WCAG AA normal-text contrast on their actual surfaces", () => {
+  assert.ok(contrastRatio("#626B78", "#FFFFFF") >= 4.5, "placeholder text must meet 4.5:1");
+  assert.ok(contrastRatio("#646C78", "#F7F8FA") >= 4.5, "supporting note must meet 4.5:1");
+  assert.ok(contrastRatio("#555D69", "#F7F8FA") >= 4.5, "intro copy must meet 4.5:1");
+  assert.ok(contrastRatio("#515966", "#F7F8FA") >= 4.5, "consent text must meet 4.5:1");
+  assert.ok(contrastRatio("#244A9C", "#F7F8FA") >= 4.5, "privacy link must meet 4.5:1");
+  assert.ok(contrastRatio("#FFFFFF", "#002096") >= 4.5, "button text must meet 4.5:1");
+  assert.ok(css.includes(".newsletter-confirm-button:focus-visible"));
+  assert.ok(css.includes(".newsletter-input-row input:focus-visible"));
+});
+
+test("the confirmation and unsubscribe panels do not introduce a second page-level heading", () => {
+  assert.match(client, /<h2 id="newsletter-confirm-title">Confirm your subscription\.<\/h2>/);
+  assert.match(client, /<h2>Manage your subscription\.<\/h2>/);
+  assert.match(css, /\.newsletter-confirm-panel h2/);
+  assert.match(css, /\.newsletter-unsubscribe-panel h2/);
+});
