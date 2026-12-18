@@ -331,6 +331,15 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
  object-fit:contain;
 }
 
+/* Keep the editorial banner from dominating wide desktop screens. */
+@media(min-width:1201px){
+ .insights-hero-banner{
+  width:min(100vw,1200px);
+  max-width:1200px;
+  margin:0 auto;
+ }
+}
+
 
 /* Standalone practical resources on the publication homepage. */
 .practical-resources{width:min(1160px,calc(100% - 56px));margin:0 auto;padding:0 0 82px}

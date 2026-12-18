@@ -24,6 +24,19 @@ test("Insights brand gradient stylesheet is loaded once without an @import chain
   assert.ok(html.includes('href="/brand-gradient.css?v=20261218-contrast-1"'));
 });
 
+test("Insights hero banner is capped and centred on wide desktop screens", () => {
+  const desktopRule = css.match(/@media\(min-width:1201px\)\s*\{([\s\S]*?)\n\}/);
+  assert.ok(desktopRule, "wide desktop hero sizing rule must exist");
+  assert.match(desktopRule[1], /\.insights-hero-banner\s*\{/);
+  assert.match(desktopRule[1], /width:min\(100vw,1200px\)/);
+  assert.match(desktopRule[1], /max-width:1200px/);
+  assert.match(desktopRule[1], /margin:0 auto/);
+  const imageRule = css.match(/\.insights-hero-banner img\s*\{([^}]*)\}/);
+  assert.ok(imageRule, "hero image rule must remain present");
+  assert.match(imageRule[1], /height:auto/);
+  assert.match(imageRule[1], /object-fit:contain/);
+});
+
 test("Insights retains early font-origin connections", () => {
   assert.ok(html.includes('<link rel="preconnect" href="https://fonts.googleapis.com">'));
   assert.ok(html.includes('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'));
