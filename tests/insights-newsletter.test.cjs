@@ -92,7 +92,7 @@ test("article signups are inserted after the reader community without replacing 
   assert.match(client, /document\.querySelector\\("\\.insights-community"\\)/);
   assert.match(client, /community\.parentNode\.insertBefore\(section, community\)/);
   assert.match(client, /data-source="article"/);
-  assert.match(client, /data-source-path=window\.location\.pathname/);
+  assert.match(client, /articleForm\.dataset\.sourcePath = window\.location\.pathname/);
   assert.match(client, /https:\/\/swayphics\.co\.za\/privacy-policy\//);
 });
 
