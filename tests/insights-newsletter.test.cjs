@@ -82,7 +82,9 @@ test("all published article pages load the shared signup client and stylesheet",
     assert.match(html, /newsletter\.css\?v=20261218-double-opt-in-1/, relativePath + " must load newsletter styling");
     assert.match(html, /newsletter\.js\?v=20261218-double-opt-in-1/, relativePath + " must load the shared newsletter client");
     assert.match(html, /newsletter-link-guard\.js\?v=20261218-1/, relativePath + " must load the early token guard");
-    assert.ok(html.indexOf("newsletter-link-guard.js") < html.indexOf("analytics.js"), relativePath + " must scrub newsletter tokens before analytics");
+    const guardIndex = html.indexOf("newsletter-link-guard.js");
+    const analyticsIndex = html.indexOf("analytics.js");
+    if (analyticsIndex >= 0) assert.ok(guardIndex < analyticsIndex, relativePath + " must scrub newsletter tokens before analytics");
     assert.equal((html.match(/newsletter\.js\?v=20261218-double-opt-in-1/g) || []).length, 1);
   }
 });
