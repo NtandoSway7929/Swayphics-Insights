@@ -187,7 +187,10 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   ];
   for (const pagePath of pages) {
     const html = fs.readFileSync(pagePath, "utf8");
-    assert.ok(html.includes('/insights.css?v=20261218-contrast-1'), pagePath + " must use the refreshed Insights stylesheet");
+    const expectedInsightsStylesheet = pagePath === path.join(root, "index.html")
+      ? '/insights.css?v=20261218-hero-width-1'
+      : '/insights.css?v=20261218-contrast-1';
+    assert.ok(html.includes(expectedInsightsStylesheet), pagePath + " must use the refreshed Insights stylesheet");
     assert.ok(html.includes('/brand-gradient.css?v=20261218-contrast-1'), pagePath + " must use the refreshed brand stylesheet");
   }
 });
