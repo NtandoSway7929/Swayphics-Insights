@@ -1,0 +1,1077 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-15",
+  "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
+  "records": [
+    {
+      "id": "OPP-2026-1214-1001",
+      "slug": "tia-mechanical-expander-technology-commercialisation-eoi",
+      "title": "Mechanical Expander Technology commercialisation EOI",
+      "issuer_name": "Technology Innovation Agency",
+      "issuer_aliases": [
+        "TIA"
+      ],
+      "opportunity_type": "TYPE-STRATEGIC-PARTNERSHIP-EOI",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TECHNICAL",
+        "SUP-MARKET-ACCESS",
+        "SUP-RESEARCH-COMMERCIALISATION"
+      ],
+      "summary": "TIA seeks strategic partners with technical, clinical, regulatory, manufacturing, investment or market-access capabilities to advance a patented catheter-based heart-valve delivery technology towards commercialisation.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": "No grant amount is offered in this EOI. It seeks strategic partnership, licensing, investment or commercialisation proposals.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": null,
+      "closing_date": "2027-01-13",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-INSTITUTION",
+        "APP-CORPORATE-ASSOCIATION",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-HEALTH",
+        "SEC-MANUFACTURING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0001-A",
+          "label": "Submit a written EOI demonstrating relevant technical, commercial, financial, clinical, manufacturing, regulatory or market-access capability, and setting out the respondent's relevant experience, partnership/licensing/investment interest, technical capabilities and market reach, and proposed commercialisation approach.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1001-A"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Prepare a company or organisation profile and evidence of relevant experience."
+        },
+        {
+          "step": 2,
+          "description": "Explain the proposed licensing, acquisition, joint-development, investment, manufacturing, clinical, regulatory or market-access partnership interest."
+        },
+        {
+          "step": 3,
+          "description": "Describe technical capabilities, resources, market reach and the proposed commercialisation approach; include an authorised representative's contact details."
+        },
+        {
+          "step": 4,
+          "description": "Email the written EOI with the reference 'EOI: Commercialisation of Mechanical Expander Technology' to Eoi.mechanicalexpander@tia.org.za by 13 January 2027."
+        }
+      ],
+      "submission_method": "email",
+      "official_links": [
+        {
+          "label": "TIA official EOI and submission instructions",
+          "url": "https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/",
+          "source_type": "issuer_opportunity_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1001-A",
+          "source_title": "Expression of Interest – Commercialisation Opportunity: Mechanical Expander Technology",
+          "source_issuer": "Technology Innovation Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/",
+          "published_date": "2026-11-03",
+          "accessed_at": "2026-12-15T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "summary",
+            "mandatory_gates",
+            "applicant_types",
+            "submission_method"
+          ],
+          "evidence_note": "Independent second review of the current official TIA EOI page confirms eligible respondent classes (medical-device and cardiovascular manufacturers, medtech companies, life-sciences investors, R&D and clinical-development organisations, universities/innovation hubs and other relevant strategic partners), required EOI contents, submission email and 13 January 2027 deadline. No funding amount is offered; submission creates no transaction commitment."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-15T00:00:00+02:00",
+      "next_review_at": "2027-01-06",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-15T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Second-reviewed against the current official TIA call. This is a specialist medical-device commercialisation/strategic-partner EOI, not a grant or ordinary supplier tender. TIA expressly reserves the right not to transact.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-1002",
+      "slug": "ceta-2026-27-special-discretionary-grant-eoi",
+      "title": "CETA 2026/27 Special Discretionary Grant EOI",
+      "issuer_name": "Construction Education and Training Authority",
+      "issuer_aliases": [
+        "CETA"
+      ],
+      "opportunity_type": "TYPE-SKILLS-DEVELOPMENT-CALL",
+      "primary_instrument": "FIN-GRANT",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TRAINING"
+      ],
+      "summary": "Expression of interest for defined skills-development interventions in the construction sector; not a general-purpose business grant.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "The EOI does not state a universal grant amount. Do not infer an allocation; consult the applicable pathway and evaluation documents.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-01-17",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PUBLIC-INSTITUTION",
+        "APP-COOPERATIVE",
+        "APP-PRIVATE-COMPANY",
+        "APP-NONPROFIT",
+        "APP-CORPORATE-ASSOCIATION"
+      ],
+      "business_stages": [
+        "STG-ANY"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING",
+        "SEC-CONSTRUCTION"
+      ],
+      "target_groups": [
+        {
+          "group": "rural_and_township_development",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "The EOI asks applicants to take cognisance of rural and township development.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "youth",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "women",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "persons_with_disabilities",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "group": "military_veterans",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "description": "Identified as a transformation priority in the EOI.",
+          "source_evidence_id": "SRC-1002-A"
+        }
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0009-A",
+          "label": "Submit the completed official CETA EOI and required supporting documents, with the applicant falling within one of the applicant classes expressly listed in the EOI and the proposed intervention matching a listed learning pathway.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1002-A"
+        },
+        {
+          "id": "GATE-0009-B",
+          "label": "For Group A applicants under the linked 2026/27 Special Projects and Partnerships evaluation criteria: submit the signed applicant declaration, declaration of interest for directors/members/trustees, authority-to-sign resolution/delegation and certified signatory ID, proof of legal registration, compliant CSD summary with director list, recent bank confirmation, and levy/SDL proof or qualifying SARS/accountant exemption evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1002-B"
+        },
+        {
+          "id": "GATE-0009-C",
+          "label": "For Group A proposals involving credit-bearing training, provide valid QCTO or quality-council accreditation for the specific qualification/part-qualification/skills programme throughout implementation; provide proof of CETA-subsector operation and beneficiary-selection criteria or pre-identified beneficiaries with written consent.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1002-B"
+        },
+        {
+          "id": "GATE-0009-D",
+          "label": "Meet the linked evaluation criteria's exclusion screening, including no insolvency/liquidation/business rescue or creditor compromise, no disqualifying CETA debt/litigation/non-performance history, and no restricted supplier/director status.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1002-B"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1002-A",
+          "label": "Linked 2026/27 Special Projects and Partnerships evaluation: 100 points, 60-point qualifying threshold",
+          "description": "Strategic alignment 30; project feasibility, sustainability and budget 25; applicant track record and institutional capacity 20; transformation and inclusive development 15; risk and mitigation 10. The criteria also state that qualifying does not guarantee funding and awards depend on available funds. Applicability to this Special DG EOI remains to be confirmed because the linked criteria contain a conflicting 15 December 2026 deadline.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "verification_required",
+          "source_evidence_id": "SRC-1002-B"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1002-A",
+          "label": "Preference for construction-industry employers",
+          "description": "The EOI states preference will be given to applications from employers in the construction industry.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1002-A"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Confirm with CETA whether the linked Special Projects and Partnerships evaluation criteria and supporting policy apply to this specific Special DG EOI, given the conflicting closing dates."
+        },
+        {
+          "step": 2,
+          "description": "Select the relevant learning pathway and confirm that the applicant class is eligible under the EOI."
+        },
+        {
+          "step": 3,
+          "description": "Download the official EOI template and required declarations from CETA's call page; assemble supporting documents only after CETA confirms the applicable evaluation pack."
+        },
+        {
+          "step": 4,
+          "description": "Submit the completed EOI and required documents to ssp@ceta.co.za with subject '2026/27 Special DG Expression of Interest' by the deadline confirmed in writing by CETA."
+        }
+      ],
+      "submission_method": "email",
+      "official_links": [
+        {
+          "label": "Official CETA EOI document",
+          "url": "https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf",
+          "source_type": "official_call_document"
+        },
+        {
+          "label": "CETA official press and notices page",
+          "url": "https://www.ceta.org.za/media/press-news",
+          "source_type": "issuer_call_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1002-A",
+          "source_title": "CETA 2026/27 Special Discretionary Grant Expression of Interest",
+          "source_issuer": "Construction Education and Training Authority",
+          "source_type": "official_call_document",
+          "url": "https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "applicant_types",
+            "support_modalities",
+            "target_groups",
+            "submission_method"
+          ],
+          "evidence_note": "Official EOI states application window 3 December 2026 to 17 January 2027, permitted applicant classes, construction skills-development purpose and email submission address."
+        },
+        {
+          "id": "SRC-1002-B",
+          "source_title": "CETA Special Projects and Partnerships Funding Window 2026/27 – Evaluation Criteria, Compliance Requirements and Funding Conditions",
+          "source_issuer": "Construction Education and Training Authority",
+          "source_type": "official_evaluation_criteria",
+          "url": "https://www.ceta.org.za/files/files/Strategic-Projects-Evaluation-Criteria.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-15T00:30:00+02:00",
+          "supports_fields": [
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "applicant_types"
+          ],
+          "evidence_note": "The official call page links this 26-page evaluation document and the Special Projects and Partnerships Policy alongside the Special DG EOI. The criteria set out Group A/Group B applicant pathways, required compliance documents, exclusions, a 100-point scoring framework and 60-point threshold. However, section 5.5 says applications open 1 December 2026 and close 15 December 2026, while the specific Special DG EOI says 3 December 2026 to 17 January 2027. Applicability and deadline alignment require written confirmation from CETA; criteria must not be treated as definitively governing the EOI until clarified."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-15T00:30:00+02:00",
+      "next_review_at": "2026-12-16",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-15T00:30:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Do not publish as fully verified. CETA's call page links the 2026/27 Special Projects and Partnerships evaluation criteria, but those criteria state a 15 December 2026 closing date while the specific 2026/27 Special DG EOI states 17 January 2027. CETA confirmation is required on whether the linked criteria and associated requirements govern this EOI. No funding amount should be inferred for the EOI from indicative per-unit figures in the linked criteria.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm in writing with CETA whether the linked Special Projects and Partnerships evaluation criteria apply to this Special DG EOI",
+        "Resolve the conflicting 15 December 2026 and 17 January 2027 closing dates before relying on the opportunity status",
+        "Identify the correct applicant group and one of the specific learning pathways",
+        "If Group A criteria apply, prepare legal registration, compliant CSD, bank confirmation, levy/SDL or exemption evidence, declarations, authority to sign and certified signatory ID",
+        "If Group A credit-bearing training applies, prepare current qualification-specific QCTO/quality-council accreditation and evidence of operation in a CETA sub-sector",
+        "Prepare beneficiary selection criteria, written beneficiary consent where applicable, and project-specific implementation/budget materials required by CETA",
+        "Do not use the linked criteria's unit amounts or scoring framework as confirmed EOI terms until CETA confirms applicability"
+      ]
+    },
+    {
+      "id": "OPP-2026-1214-1003",
+      "slug": "dbsa-rfp225-2026-gauteng-cogta-professional-secondment",
+      "title": "DBSA RFP225/2026: Professional secondment services for Gauteng CoGTA",
+      "issuer_name": "Development Bank of Southern Africa",
+      "issuer_aliases": [
+        "DBSA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "DBSA seeks suitable service provider(s) to perform professional secondment services for its client, the Gauteng Department of Cooperative Governance, for three years.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": null,
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": null,
+      "closing_date": "2027-01-28",
+      "closing_time": "23:55 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1003-A",
+          "label": "Register for and attend the compulsory Microsoft Teams briefing on 15 January 2027 at 11:00. Register in advance with company name, email, contact number and attendee name; DBSA may disqualify bidders whose attendance is not recognised.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0002",
+          "due_at": "2027-01-15T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-1003-B",
+          "label": "Provide National Treasury CSD registration proof; DBSA states CSD registration is a condition of the tender and failure to submit proof results in invalidation/disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0002"
+        },
+        {
+          "id": "GATE-1003-C",
+          "label": "Submit the compulsory prescribed returnable schedules and documents, including the tax requirement, bidder disclosure, B-BBEE status, entity registration documents, technical and price proposals, and authorised-signatory evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0002"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Register for the compulsory Microsoft Teams briefing before 15 January 2027 at 11:00."
+        },
+        {
+          "step": 2,
+          "description": "Submit consolidated clarification questions by 19 January 2027 if required."
+        },
+        {
+          "step": 3,
+          "description": "Request the tender submission link and submit electronically before 28 January 2027 at 23:55 SAST."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Official DBSA RFP225/2026 full tender pack",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP225-2026%20Tender%20Document.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DBSA procurement page",
+          "url": "https://www.dbsa.org/procurement",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0002",
+          "source_title": "RFP225/2026 Tender Document",
+          "source_issuer": "Development Bank of Southern Africa",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP225-2026%20Tender%20Document.pdf",
+          "published_date": "2026-12-08",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "summary",
+            "submission_method"
+          ],
+          "evidence_note": "Official 87-page DBSA RFP confirms 15 January 2027 11:00 compulsory Teams briefing and pre-registration, company/email/contact/attendee details required for attendance recognition, 19 January clarification deadline, 28 January 2027 23:55 closing, electronic OneDrive link submission, CSD registration as a tender condition and compulsory returnables including price/technical proposals, tax, B-BBEE, registration, authority and financial-standing schedules."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T20:00:00+02:00",
+      "next_review_at": "2027-01-08",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-14T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Procurement opportunity for an organisation capable of managing professional secondments, not an employment vacancy.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-15T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Confirm the organisation can provide and manage professional secondment services for a three-year period",
+        "Register for the compulsory Microsoft Teams briefing before 15 January 2027 and ensure company and attendee details are accurate",
+        "Prepare and retain the Microsoft Teams registration proof as formal attendance evidence",
+        "Confirm National Treasury CSD registration and compliant standing",
+        "Prepare the prescribed technical proposal and price proposal",
+        "Complete the tax, bidder disclosure, B-BBEE, registration, authority and other compulsory returnable schedules in the prescribed order",
+        "Request the electronic submission link and allow time to upload the correctly labelled files",
+        "Submit consolidated clarification questions by 19 January 2027 if needed"
+      ]
+    },
+    {
+      "id": "OPP-2026-1214-1004",
+      "slug": "nkomazi-nko-61-2026-skills-programme-provider-panel",
+      "title": "Nkomazi Local Municipality NKO 61/2026: Skills programme provider panel",
+      "issuer_name": "Nkomazi Local Municipality",
+      "issuer_aliases": [
+        "Nkomazi"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Panel of accredited providers for skills programmes, learnerships and apprenticeships over 36 months, on an as-and-when-required basis.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "Tender document fee stated in the notice is R1,851.38. This is not the contract value. No minimum work volume is promised.",
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-19",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-COOPERATIVE"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Mpumalanga"
+      ],
+      "locations": [
+        "Nkomazi Local Municipality"
+      ],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0010-A",
+          "label": "Hold valid QCTO or recognised Quality Assurance Partner accreditation for each specific occupational qualification, skills programme, learnership or apprenticeship proposed, covering the implementation period.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-B",
+          "label": "Submit a current CSD detailed report printed after the tender advert and on or before closing, together with the SARS tax PIN/tax-clearance evidence and required company registration and director/member identity documents.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-C",
+          "label": "Complete and sign all official bid pages, declarations and authority-to-sign documents; submit the completed bill of quantities/schedule of rates and required B-BBEE evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-D",
+          "label": "Provide current municipal-account/address evidence for all business and director/member addresses listed on CSD, or the specified owner account, lease and affidavit/proof-of-residence alternatives.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-E",
+          "label": "Provide a bank rating letter on the bank's letterhead dated within the preceding three months.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        },
+        {
+          "id": "GATE-0010-F",
+          "label": "Provide appointment letters and supporting evidence of similar completed projects, including contract values/amounts.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1004-A",
+          "label": "Technical evaluation: 100 points; minimum qualifying threshold 70",
+          "description": "Experience and expertise in training/development/apprenticeships (25); proven capacity demonstrated by completed project values (25); project leader qualifications and experience (20); project team qualifications and experience (10); company resources including training venue/infrastructure, tools/equipment/materials and administration systems (10); bank rating (5); provider location (5: outside Mpumalanga 1, within Mpumalanga 3, within Ehlanzeni 5). Bidders below 70 are disqualified before price evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1004-A",
+          "label": "Price and targeted-goal preference points (80/20)",
+          "description": "The tender document specifies 80 points for price and 20 for targeted goals after technical qualification. Specific-goal evidence and allocations must be read from the full tender schedules; do not infer the split from the generic notice.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1004-A"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Confirm that the organisation's accreditation covers each specific programme/qualification it intends to offer and remains valid for the implementation period."
+        },
+        {
+          "step": 2,
+          "description": "Assemble the complete official bid, including current CSD and tax evidence, company registration, director/member IDs, B-BBEE evidence, authority to sign, municipal-account/address evidence, bank rating letter, appointment/reference evidence and completed schedule of rates."
+        },
+        {
+          "step": 3,
+          "description": "Initial and sign all required pages, complete all official forms in black ink where required, and ensure all certified copies meet the stated age limits."
+        },
+        {
+          "step": 4,
+          "description": "Submit the sealed, correctly marked bid to the tender box at the Civic Centre, 9 Park Street, Malalane, by 19 January 2027 at 12:00 SAST. Fax and email submissions are not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official NKO 61/2026 tender document on National Treasury eTender",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+          "source_type": "official_tender_pack"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1004-A",
+          "source_title": "NKO 61/2026 – Skills programme training, learnerships and apprenticeship tender document",
+          "source_issuer": "Nkomazi Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+          "published_date": "2026-12-04",
+          "accessed_at": "2026-12-15T00:10:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "amount_conditions",
+            "application_steps"
+          ],
+          "evidence_note": "Full official eTender tender pack independently reviewed. Confirms 36-month panel of up to ten accredited providers, as-and-when-required (no guaranteed work), non-compulsory briefing held 11 December 2026, R1,851.38 document fee (download is stated to be free), sealed physical bid-box submission at Civic Centre, 9 Park Street Malalane, deadline 19 January 2027 at 12:00 SAST, detailed administrative returnables, relevant-programme QCTO/QAP accreditation, CSD/tax and municipal-address evidence, bank rating letter, prior-project evidence, 100-point technical evaluation with 70-point minimum, and 80/20 price/targeted-goal evaluation."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-15T00:10:00+02:00",
+      "next_review_at": "2027-01-12",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-15T00:10:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Full tender pack checked. Panel appointment is for up to ten providers over 36 months on an as-and-when-required basis; no minimum work volume is promised. Technical threshold is 70/100. Document fee is R1,851.38 if purchased at the municipality; the pack also states the document can be downloaded free.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm QCTO/QAP accreditation for every programme offered and validity for the full implementation period",
+        "Prepare a current CSD report, SARS tax PIN/status, company registration, certified director/member IDs and signed authority-to-sign",
+        "Prepare B-BBEE evidence and all required declarations and official bid forms",
+        "Obtain current municipal accounts for all CSD business and director/member addresses; where not owned, prepare owner account, lease and affidavit alternatives",
+        "Obtain a bank rating letter on bank letterhead dated within three months",
+        "Compile stamped appointment letters, references and project evidence showing similar training contracts and their values",
+        "Prepare project-leader and project-team CVs, certified IDs and relevant qualifications",
+        "Evidence the training venue/infrastructure, tools, equipment, learning materials and administrative support systems",
+        "Complete the schedule of rates/bill of quantities and check the 70/100 technical threshold criteria",
+        "Submit the sealed bid to the correct Civic Centre tender box by 19 January 2027 at 12:00 SAST; no email or fax submission"
+      ]
+    },
+    {
+      "id": "OPP-2026-1214-1005",
+      "slug": "mpumalanga-pwrt-2046-26-mp-carolina-office-accommodation",
+      "title": "Mpumalanga PWRT/2046/26/MP: Office accommodation in Carolina",
+      "issuer_name": "Mpumalanga Department of Public Works, Roads and Transport",
+      "issuer_aliases": [
+        "PWRT"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "The department seeks a landlord/property owner or properly authorised representative to lease office accommodation in Carolina for five years: 282 m² lettable space plus 67.68 m² common area (349.68 m² combined). The specification includes defined office/boardroom space, parking, security, accessibility, IT infrastructure and ongoing building maintenance obligations.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "A document fee of R150 was stated in the provincial SCM bulletin; confirm payment instructions in the full bid pack.",
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": null,
+      "closing_date": "2027-01-25",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Mpumalanga"
+      ],
+      "locations": [
+        "Carolina"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1005-A",
+          "label": "Attend the compulsory briefing at the Carolina Cost Centre on 12 January 2027 at 10:00; the tender pack states failure to attend results in bid disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-B",
+          "due_at": "2027-01-12T10:00:00+02:00"
+        },
+        {
+          "id": "GATE-1005-B",
+          "label": "Provide proof of property ownership (title deed/deed of transfer/permission to occupy where applicable); if bidding as a representative, complete the proxy and provide the owner's proof of ownership.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        },
+        {
+          "id": "GATE-1005-C",
+          "label": "Provide Central Supplier Database registration and tax-compliance evidence, including a valid SARS security PIN or permitted CSD information.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        },
+        {
+          "id": "GATE-1005-D",
+          "label": "Submit all required signed SBD forms, business registration certificate, certified director identity documents, detailed pricing proposal and compulsory returnable schedules.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1005-A",
+          "label": "Functionality assessment: 100 points, minimum qualifying threshold 60",
+          "description": "Building suitability (35), floor plan/drawings (10), fencing/security (10), and accessibility (45: public transport 15, public parking 10, lift where multi-storey 10, disability access/ramp 10). Bids below 60 are not evaluated further.",
+          "gate_type": "scored",
+          "applies_to": "property_and_bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1005-A",
+          "label": "Specific-goal preference points (maximum 20)",
+          "description": "HDI 10 points, youth 4, women 4 and persons with disabilities 2; price is scored out of 80 after the functionality threshold is met.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1005-A"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Attend the compulsory briefing and follow the official bid pack's submission process."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official PWRT/2046/26/MP full tender pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a9203ca4-be4d-4758-9ba0-7ff46e5dd41a.pdf&downloadedFileName=PWRT2046+%283%29.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mpumalanga Provincial SCM Bid Bulletin Volume 366",
+          "url": "https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf",
+          "source_type": "official_procurement_bulletin"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1005-A",
+          "source_title": "PWRT/2046/26/MP full tender pack",
+          "source_issuer": "Mpumalanga Department of Public Works, Roads and Transport",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a9203ca4-be4d-4758-9ba0-7ff46e5dd41a.pdf&downloadedFileName=PWRT2046+%283%29.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opportunity_identifier",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "locations",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method"
+          ],
+          "evidence_note": "Full official eTender pack confirms 282 m² lettable plus 67.68 m² common area, five-year lease, room and parking schedule, property ownership/proxy evidence, CSD and tax compliance, compulsory briefing, business registration and director IDs, functionality scoring with a 60/100 minimum, 80/20 price and specific-goals evaluation, and landlord maintenance/post-award obligations."
+        },
+        {
+          "id": "SRC-1005-B",
+          "source_title": "Mpumalanga Provincial SCM Bid Bulletin Volume 366 – PWRT/2046/26/MP",
+          "source_issuer": "Mpumalanga Provincial Treasury",
+          "source_type": "official_procurement_bulletin",
+          "url": "https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-14T20:00:00+02:00",
+          "supports_fields": [
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official provincial SCM bulletin page 11 confirms R150 non-refundable document fee, compulsory briefing at the Carolina Cost Centre on 12 January 2027 at 10:00, and closing 25 January 2027 at 12:00."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T20:00:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-14T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Full tender pack checked. This is a landlord/property-owner opportunity for a defined 282 m² Carolina office facility, with 67.68 m² common area and substantial property, maintenance and post-award obligations. Not an ordinary facilities-services tender.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-12T10:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm control of a Carolina property capable of providing 282 m² lettable space and 67.68 m² common area",
+        "Check the full room schedule, including closed/open offices, 60 m² boardroom, reception, storeroom, kitchen and support rooms",
+        "Confirm availability of three covered parking bays and four lock-up garages",
+        "Assess suitability, floor plans, fencing, public-transport and parking access, lift and disability access against the functionality scoring",
+        "Attend the compulsory Carolina briefing on 12 January 2027 at 10:00",
+        "Prepare title deed/deed of transfer/permission to occupy; if acting for the owner, complete the proxy and attach owner evidence",
+        "Prepare CSD and SARS tax-compliance evidence, business registration certificate and certified director IDs",
+        "Complete signed SBD1, SBD4, SBD6.1 and SBD6.2, pricing schedules and all compulsory returnables",
+        "Review the post-award obligations: building compliance, maintenance, generator, IT/server-room specification, insurance and lease terms",
+        "Budget for the stated R150 non-refundable document fee and physical bid-box delivery by the deadline"
+      ]
+    },
+    {
+      "id": "OPP-2026-1215-1006",
+      "slug": "mogale-city-corp-cc-03-2027-website-redesign-redevelopment",
+      "title": "Mogale City CORP CC 03/2027: Official website redesign and redevelopment",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Once-off appointment to redesign and redevelop Mogale City Local Municipality's official website, excluding hosting. The scope includes a WordPress 6.8.3-or-later CMS, migration of existing content and at least five years of PDF documents, responsive design, search and filters, interactive forms, analytics, SEO, accessible archives, editable handover files, three administrator training sessions, a digital manual and three months of post-handover support. The project must be completed within three months.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No contract value or budget is stated in the tender pack. Bidders must submit an all-inclusive price for the full scope, training and manual.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-SECOND-REVIEW",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-02-09",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City / Krugersdorp"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-CREATIVE-MEDIA-DESIGN"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1006-A",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Corner Commissioner and Market Street, Krugersdorp, on 20 January 2027 at 11:00 and complete the official attendance register. The tender states that bids from non-attendees will not be considered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A",
+          "due_at": "2027-01-20T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-1006-B",
+          "label": "Submit the Central Supplier Database registration report or summary report and provide the required SARS tax-compliance PIN/status evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        },
+        {
+          "id": "GATE-1006-C",
+          "label": "Provide current municipal rates and taxes/service-charge evidence for the bidding entity and its directors, not older than 90 days and not in arrears at closing; use only the specific lease, affidavit or municipal confirmation alternatives allowed by the tender where applicable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        },
+        {
+          "id": "GATE-1006-D",
+          "label": "Submit the complete original tender pack with all pages and completed official MBD forms, signed pricing schedule and signatory authority/resolution. The pack requires original forms completed by hand in black ink; electronic signatures, emailed bids and late bids are not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1006-A",
+          "label": "Company website-project experience: 50 functionality points; minimum qualifying score 25",
+          "description": "Submit at least two signed, dated and contactable reference letters on client letterhead confirming successful completion of website design/redesign and development/redevelopment projects. Letters must have been issued within the two years before the 9 February 2027 closing date. Three or more qualifying letters earn 50 points; two earn 25; one earns zero. The tender states that a zero score in any criterion/sub-criterion disqualifies the bidder, and bids below 25/50 do not proceed to price evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1006-A",
+          "label": "80/20 price and specific-goal preference points",
+          "description": "After passing the functionality threshold, the tender uses an 80/20 system. Specific goals include location (up to 10 points for Mogale City, 6 for West Rand outside Mogale City, 4 elsewhere in Gauteng, 0 outside Gauteng), women-owned enterprise (5) and youth enterprise (5). Evidence is required; the municipality states that the CSD will be used to verify women/youth ownership points.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-A"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download and review the complete official tender pack and any addenda from the National Treasury eTender portal or Mogale City website."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the organisation can deliver the full WordPress, data migration, document archive, search, forms, analytics, SEO, editable design handover, training and post-handover support scope within three months."
+        },
+        {
+          "step": 3,
+          "description": "Confirm at least two qualifying website-project reference letters are available, issued within the two years before closing; three or more qualify for the maximum functionality score."
+        },
+        {
+          "step": 4,
+          "description": "Attend the compulsory in-person briefing on 20 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Corner Commissioner and Market Street, Krugersdorp; complete the attendance register."
+        },
+        {
+          "step": 5,
+          "description": "Prepare the CSD report, SARS tax-compliance evidence, municipal account/address evidence, original handwritten MBD forms, signatory authority, full tender document and all-inclusive pricing schedule."
+        },
+        {
+          "step": 6,
+          "description": "Submit the complete sealed original bid to the Supply Chain Management bid box at Mogale City Civic Centre, Corner Commissioner and Market Streets, Krugersdorp, by 9 February 2027 at 11:00 SAST. Email and fax submissions are not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Treasury eTender full tender pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=51d4139c-ff0a-45bc-9db9-1af90da2e004.pdf&downloadedFileName=TENDER+DOCUMENT+CORP+%28CC%29+03-2027.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mogale City Local Municipality website",
+          "url": "https://www.mogalecity.gov.za/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1006-A",
+          "source_title": "Mogale City Local Municipality Tender CORP CC 03/2027 – Website Redesign and Redevelopment",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=51d4139c-ff0a-45bc-9db9-1af90da2e004.pdf&downloadedFileName=TENDER+DOCUMENT+CORP+%28CC%29+03-2027.pdf",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-15T22:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "application_steps"
+          ],
+          "evidence_note": "Full official 50-page eTender pack reviewed. Confirms once-off website redevelopment excluding hosting; compulsory in-person briefing on 20 January 2027 at 11:00; closing 9 February 2027 at 11:00 SAST; WordPress 6.8.3 or latest stable, data and five years of document migration, interactive forms, search/filtering, analytics, SEO, archives, multimedia, editable design files, three training sessions, manual and three months' support; three-month delivery; at least two recent website-project reference letters; functionality 25/50 minimum with one reference scoring zero/disqualification; 80/20 preference system; CSD, SARS, municipal-account, original handwritten MBD and physical bid-box requirements."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-15T22:00:00+02:00",
+      "next_review_at": "2027-01-12",
+      "created_at": "2026-12-15T22:00:00+02:00",
+      "updated_at": "2026-12-15T22:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Full official tender pack reviewed. This is a demanding municipal website redevelopment contract, not a small website-design job. Mandatory in-person briefing, minimum two recent contactable website-project references, handwritten original bid forms, municipal account compliance and physical bid submission apply. No contract value is disclosed; hosting is excluded. Keep unpublished until independent second review.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-20T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Confirm ability to deliver the full scope on WordPress 6.8.3 or latest stable version, excluding hosting",
+        "Prepare a migration plan for existing site content and at least five years of PDF documents",
+        "Prepare responsive design, intuitive navigation, breadcrumbs, search/filtering, interactive forms, analytics, SEO, archives, multimedia and social-link functionality",
+        "Prepare at least two signed, dated and contactable client reference letters on client letterhead for completed website projects issued within the two years before 9 February 2027; three or more letters earn the maximum 50 functionality points",
+        "Attend the compulsory in-person briefing at Mogale City Civic Centre on 20 January 2027 at 11:00 and complete the attendance register",
+        "Prepare CSD registration, SARS tax-compliance PIN/status, current municipal account/service-charge evidence for the entity and directors, and permitted address alternatives",
+        "Complete all original MBD forms and pricing schedules by hand in black ink, attach signatory authority, and retain every tender-pack page and addendum",
+        "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
+        "Deliver editable design files and export-ready assets and plan for project completion within three months",
+        "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    }
+  ]
+}

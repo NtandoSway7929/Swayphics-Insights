@@ -1,0 +1,1602 @@
+{
+  "dataset_version": "0.1.0",
+  "snapshot_date": "2026-12-14",
+  "purpose": "Internal schema test fixtures only. These records are not approved public listings and must not be loaded into a production directory.",
+  "records": [
+    {
+      "id": "OPP-2026-1214-0001",
+      "slug": "tia-mechanical-expander-technology-commercialisation-eoi",
+      "title": "Mechanical Expander Technology commercialisation EOI",
+      "issuer_name": "Technology Innovation Agency",
+      "issuer_aliases": [
+        "TIA"
+      ],
+      "opportunity_type": "TYPE-STRATEGIC-PARTNERSHIP-EOI",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TECHNICAL",
+        "SUP-MARKET-ACCESS",
+        "SUP-RESEARCH-COMMERCIALISATION"
+      ],
+      "summary": "Seeks capable partners to support commercialisation of a patented catheter-based heart-valve delivery technology.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": null,
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-13",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-CORPORATE-ASSOCIATION",
+        "APP-PUBLIC-INSTITUTION"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-HEALTH"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0001-A",
+          "label": "Relevant commercialisation, clinical, regulatory, manufacturing, investment or market-access capability",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0001"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Submit written EOI using the reference and route specified by TIA."
+        }
+      ],
+      "submission_method": "email",
+      "official_links": [
+        {
+          "label": "Official TIA opportunity page",
+          "url": "https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/",
+          "source_type": "issuer_opportunity_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0001",
+          "source_title": "Mechanical Expander Technology commercialisation EOI",
+          "source_issuer": "Technology Innovation Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.tia.org.za/expression-of-interest-commercialisation-opportunity-mechanical-expander-technology/",
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "summary",
+            "mandatory_gates",
+            "submission_method"
+          ],
+          "evidence_note": "Internal research snapshot dated 14 December 2026; refresh the page and full EOI before publication."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-21",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Specialist partnership EOI, not a general SMME grant.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0002",
+      "slug": "dbsa-rfp225-2026-gauteng-cogta-professional-secondment",
+      "title": "DBSA RFP225/2026: Gauteng CoGTA professional secondment services",
+      "issuer_name": "Development Bank of Southern Africa",
+      "issuer_aliases": [
+        "DBSA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Three-year professional secondment services procurement for the Gauteng Department of Cooperative Governance.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": null,
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-28",
+      "closing_time": "23:55 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0002-A",
+          "label": "Compulsory online briefing",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0002",
+          "due_at": "2027-01-15T11:00:00+02:00"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Register for and attend the compulsory briefing using the tender-pack instructions."
+        },
+        {
+          "step": 2,
+          "description": "Request the electronic submission link and submit in accordance with the tender pack."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Official DBSA tender document",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP225-2026%20Tender%20Document.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DBSA procurement index",
+          "url": "https://www.dbsa.org/procurement",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0002",
+          "source_title": "RFP225/2026 Tender Document",
+          "source_issuer": "Development Bank of Southern Africa",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP225-2026%20Tender%20Document.pdf",
+          "published_date": "2026-12-08",
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "summary",
+            "submission_method"
+          ],
+          "evidence_note": "Research snapshot states compulsory briefing 15 January 2027 and closing 28 January 2027 at 23:55."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2027-01-08",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Not a vacancy; bidders need organisational capability to manage secondment services.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-15T11:00:00+02:00",
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0003",
+      "slug": "dbsa-rfp233-2026-national-cogta-professional-secondment",
+      "title": "DBSA RFP233/2026: National CoGTA professional secondment services",
+      "issuer_name": "Development Bank of Southern Africa",
+      "issuer_aliases": [
+        "DBSA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Three-year professional secondment services procurement for the Department of Cooperative Governance.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": null,
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-02-01",
+      "closing_time": "23:55 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0003-A",
+          "label": "Compulsory online briefing",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0003",
+          "due_at": "2027-01-18T11:00:00+02:00"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Register for and attend the compulsory briefing using the tender-pack instructions."
+        },
+        {
+          "step": 2,
+          "description": "Request the electronic submission link and submit in accordance with the tender pack."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Official DBSA tender document",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP233-2026%20Tender%20Document.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DBSA procurement index",
+          "url": "https://www.dbsa.org/procurement",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0003",
+          "source_title": "RFP233/2026 Tender Document",
+          "source_issuer": "Development Bank of Southern Africa",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP233-2026%20Tender%20Document.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "summary",
+            "submission_method"
+          ],
+          "evidence_note": "Research snapshot states compulsory briefing 18 January 2027 and closing 1 February 2027 at 23:55."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2027-01-11",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Requires a managed professional-service-provider model; not a recruitment advert.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-18T11:00:00+02:00",
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0004",
+      "slug": "dws-wp11579-upper-orange-river-water-resources-prefeasibility",
+      "title": "DWS WP11579: Upper Orange River water-resources pre-feasibility study",
+      "issuer_name": "Department of Water and Sanitation",
+      "issuer_aliases": [
+        "DWS"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Professional services procurement for a 36-month Upper Orange River water-resources pre-feasibility study.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": null,
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2026-12-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [
+        "Upper Orange River"
+      ],
+      "sectors": [
+        "SEC-ENVIRONMENT-WATER-WASTE"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Submit electronically through the eTender e-submission portal in accordance with the tender pack."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Official DWS tender document",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=262a0365-c343-475d-b982-09ea22725f12.pdf&downloadedFileName=Bid+WP11579.pdf",
+          "source_type": "official_tender_pack"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0004",
+          "source_title": "Bid WP11579",
+          "source_issuer": "Department of Water and Sanitation",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=262a0365-c343-475d-b982-09ea22725f12.pdf&downloadedFileName=Bid+WP11579.pdf",
+          "published_date": "2026-11-09",
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "submission_method"
+          ],
+          "evidence_note": "Briefing was non-compulsory and held 1 December 2026. Must refresh immediately; deadline is imminent."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-15",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Do not display as actionable after its stated deadline without an official extension.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "PGM-2026-1214-0005",
+      "slug": "idc-khoebo-innovation-promotion-programme",
+      "title": "IDC Khoebo Innovation Promotion Programme (KIPP)",
+      "issuer_name": "Industrial Development Corporation",
+      "issuer_aliases": [
+        "IDC",
+        "dtic"
+      ],
+      "opportunity_type": "TYPE-FUNDING-PROGRAMME",
+      "primary_instrument": "FIN-UNCONFIRMED",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TECHNICAL",
+        "SUP-RESEARCH-COMMERCIALISATION"
+      ],
+      "summary": "Programme route for locally developed innovations that are fully developed and market-ready, with a stated focus on township and rural entrepreneurs.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "Do not insert a funding ceiling until the operative programme terms are confirmed.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": null,
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-COOPERATIVE"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [
+        {
+          "group": "township_or_rural_enterprise",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "source_evidence_id": "SRC-0005"
+        }
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0005-A",
+          "label": "Locally developed innovation must be fully developed and market-ready",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "project",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0005"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Review the current IDC KIPP page and confirm current screening/application route before proceeding."
+        }
+      ],
+      "submission_method": "other",
+      "official_links": [
+        {
+          "label": "IDC KIPP programme page",
+          "url": "https://www.idc.co.za/kipp/",
+          "source_type": "issuer_programme_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0005",
+          "source_title": "Khoebo Innovation Promotion Programme",
+          "source_issuer": "Industrial Development Corporation",
+          "source_type": "issuer_programme_page",
+          "url": "https://www.idc.co.za/kipp/",
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "mandatory_gates",
+            "target_groups"
+          ],
+          "evidence_note": "The source page was reported as stating application window open; current intake route and complete operative terms require a fresh check."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-21",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Not a generic startup grant; verify whether the current programme is accepting applications.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "PGM-2026-1214-0006",
+      "slug": "sedfa-peo-pele-youth-fund",
+      "title": "SEDFA Peo Pele Youth Fund",
+      "issuer_name": "Small Enterprise Development and Finance Agency",
+      "issuer_aliases": [
+        "SEDFA"
+      ],
+      "opportunity_type": "TYPE-FUNDING-PROGRAMME",
+      "primary_instrument": "FIN-UNCONFIRMED",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-CASH",
+        "SUP-MENTORSHIP"
+      ],
+      "summary": "Youth enterprise funding and business-development support for qualifying South African youth-owned businesses.",
+      "amount_min": 250000,
+      "amount_max": 5000000,
+      "amount_currency": "ZAR",
+      "amount_description": "Published programme range; not a guaranteed award or confirmed available allocation.",
+      "amount_conditions": "Current SEDFA criteria and available intake must be confirmed through OneSEDFA.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": null,
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY"
+      ],
+      "business_stages": [
+        "STG-EARLY",
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [
+        {
+          "group": "youth",
+          "condition_type": "mandatory",
+          "threshold": "18-35 years; 100% South African ownership",
+          "source_evidence_id": "SRC-0006"
+        }
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0006-A",
+          "label": "Youth aged 18–35",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "owner",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0006"
+        },
+        {
+          "id": "GATE-0006-B",
+          "label": "100% South African ownership and CIPC registration",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "business",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0006"
+        },
+        {
+          "id": "GATE-0006-C",
+          "label": "Owner day-to-day involvement and participation in business-development support",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0006"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Confirm the current intake and operative criteria through the official SEDFA page and OneSEDFA portal."
+        }
+      ],
+      "submission_method": "online_portal",
+      "official_links": [
+        {
+          "label": "SEDFA Peo Pele programme page",
+          "url": "https://www.sedfa.org.za/peo-pele/",
+          "source_type": "issuer_programme_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0006",
+          "source_title": "Peo Pele Youth Fund",
+          "source_issuer": "Small Enterprise Development and Finance Agency",
+          "source_type": "issuer_programme_page",
+          "url": "https://www.sedfa.org.za/peo-pele/",
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "amount_min",
+            "amount_max",
+            "target_groups",
+            "mandatory_gates"
+          ],
+          "evidence_note": "Amount and eligibility are captured from the 14 December research snapshot; live intake not confirmed."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-21",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Programme page range does not establish current available budget or guarantee an award.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "PGM-2026-1214-0007",
+      "slug": "gep-township-economy-partnership-fund",
+      "title": "GEP Township Economy Partnership Fund",
+      "issuer_name": "Gauteng Enterprise Propeller",
+      "issuer_aliases": [
+        "GEP",
+        "GDED",
+        "IDC"
+      ],
+      "opportunity_type": "TYPE-FUNDING-PROGRAMME",
+      "primary_instrument": "FIN-UNCONFIRMED",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-CASH"
+      ],
+      "summary": "Gauteng-focused finance route for qualifying township enterprises in specified sectors.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "Current product terms and intake availability require confirmation.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": null,
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY"
+      ],
+      "business_stages": [
+        "STG-EARLY",
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [],
+      "sectors": [
+        "SEC-MANUFACTURING",
+        "SEC-TRANSPORT-LOGISTICS",
+        "SEC-ICT",
+        "SEC-RETAIL"
+      ],
+      "target_groups": [
+        {
+          "group": "township_business",
+          "condition_type": "mandatory",
+          "threshold": "100% South African ownership; Gauteng operation and head office; trading for more than one year",
+          "source_evidence_id": "SRC-0007"
+        }
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0007-A",
+          "label": "Gauteng operation and head office",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "business",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0007"
+        },
+        {
+          "id": "GATE-0007-B",
+          "label": "100% South African ownership and more than one year trading",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "business",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0007"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Confirm the current product and application route directly through GEP's official financial-support information."
+        }
+      ],
+      "submission_method": "online_portal",
+      "official_links": [
+        {
+          "label": "GEP Township Economy Partnership Fund",
+          "url": "https://www.gep.co.za/public-notices/township-economy-partnership-fund/",
+          "source_type": "issuer_programme_page"
+        },
+        {
+          "label": "GEP financial support",
+          "url": "https://www.gep.co.za/what-we-do/financial-support/",
+          "source_type": "issuer_programme_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0007",
+          "source_title": "Township Economy Partnership Fund",
+          "source_issuer": "Gauteng Enterprise Propeller",
+          "source_type": "issuer_programme_page",
+          "url": "https://www.gep.co.za/public-notices/township-economy-partnership-fund/",
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "geography_scope",
+            "provinces",
+            "target_groups",
+            "mandatory_gates",
+            "sectors"
+          ],
+          "evidence_note": "Published programme criteria captured; page does not confirm a dated call or continuous intake."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-28",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Gauteng-specific; intake status is not confirmed.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "PGM-2026-1214-0008",
+      "slug": "sedfa-township-rural-entrepreneurship-programme",
+      "title": "SEDFA Township and Rural Entrepreneurship Programme (TREP)",
+      "issuer_name": "Small Enterprise Development and Finance Agency",
+      "issuer_aliases": [
+        "SEDFA"
+      ],
+      "opportunity_type": "TYPE-FUNDING-PROGRAMME",
+      "primary_instrument": "FIN-UNCONFIRMED",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-CASH",
+        "SUP-ASSET",
+        "SUP-MENTORSHIP"
+      ],
+      "summary": "Township and rural enterprise support route; operative financial terms are not safe to publish because the official page contains conflicting package descriptions.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "Conflicting official-page terms must be clarified by SEDFA before any amount, grant share or repayment terms are displayed.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": null,
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-COOPERATIVE"
+      ],
+      "business_stages": [
+        "STG-EARLY",
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [
+        {
+          "group": "township_or_rural_enterprise",
+          "condition_type": "priority_focus",
+          "threshold": null,
+          "source_evidence_id": "SRC-0008"
+        }
+      ],
+      "mandatory_gates": [],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Obtain written confirmation of the operative TREP guideline and terms from SEDFA before relying on the programme."
+        }
+      ],
+      "submission_method": "online_portal",
+      "official_links": [
+        {
+          "label": "SEDFA TREP programme page",
+          "url": "https://www.sedfa.org.za/trep/",
+          "source_type": "issuer_programme_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0008",
+          "source_title": "Township and Rural Entrepreneurship Programme",
+          "source_issuer": "Small Enterprise Development and Finance Agency",
+          "source_type": "issuer_programme_page",
+          "url": "https://www.sedfa.org.za/trep/",
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "primary_instrument",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official page has inconsistent sections describing package size, loan/grant mix and repayment terms; all financial terms held."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-21",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Do not publish disputed amounts or percentages.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0009",
+      "slug": "ceta-2026-27-special-discretionary-grant-eoi",
+      "title": "CETA 2026/27 Special Discretionary Grant EOI",
+      "issuer_name": "Construction Education and Training Authority",
+      "issuer_aliases": [
+        "CETA"
+      ],
+      "opportunity_type": "TYPE-SKILLS-DEVELOPMENT-CALL",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TRAINING"
+      ],
+      "summary": "Expression of interest for defined skills-development interventions in the construction sector; not a general-purpose business grant.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No cash amount should be displayed unless the official call document specifies an allocation.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-01-17",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PUBLIC-INSTITUTION",
+        "APP-COOPERATIVE",
+        "APP-NONPROFIT",
+        "APP-CORPORATE-ASSOCIATION"
+      ],
+      "business_stages": [
+        "STG-ANY"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING",
+        "SEC-CONSTRUCTION"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0009-A",
+          "label": "Applicant must fall within an applicant class expressly permitted by the call",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0009"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Check the official EOI pack for the permitted applicant category and intervention requirements before submitting."
+        }
+      ],
+      "submission_method": "other",
+      "official_links": [],
+      "evidence_items": [
+        {
+          "id": "SRC-0009",
+          "source_title": "CETA 2026/27 Special Discretionary Grant EOI",
+          "source_issuer": "Construction Education and Training Authority",
+          "source_type": "official_call_document",
+          "url": null,
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "applicant_types",
+            "support_modalities"
+          ],
+          "evidence_note": "Research snapshot reports 3 December 2026 to 17 January 2027 and applicant classes including TVET/CET colleges, public institutions, trade unions, co-operatives, small construction-sector businesses and CBO/NGO/NPO/NPC entities. Exact source URL must be attached before publication."
+        }
+      ],
+      "verification_level": "VER-DISCOVERY",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-15",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Fixture intentionally fails publication readiness because the exact official source URL has not been populated.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0010",
+      "slug": "nkomazi-nko-61-2026-skills-programme-provider-panel",
+      "title": "Nkomazi Local Municipality NKO 61/2026: Skills programme provider panel",
+      "issuer_name": "Nkomazi Local Municipality",
+      "issuer_aliases": [
+        "Nkomazi"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Panel of accredited providers for skills programmes, learnerships and apprenticeships over 36 months, on an as-and-when-required basis.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "Panel appointment does not guarantee work or a minimum volume of assignments.",
+      "intake_status": "INTAKE-CLOSED",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-19",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-COOPERATIVE"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Mpumalanga"
+      ],
+      "locations": [
+        "Nkomazi Local Municipality"
+      ],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0010-A",
+          "label": "Accreditation for the relevant training programmes",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0010"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Submit a sealed bid to the municipal bid box in accordance with the official bid pack."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [],
+      "evidence_items": [
+        {
+          "id": "SRC-0010",
+          "source_title": "NKO 61/2026 bid notice and pack",
+          "source_issuer": "Nkomazi Local Municipality",
+          "source_type": "official_tender_notice",
+          "url": null,
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "mandatory_gates",
+            "submission_method"
+          ],
+          "evidence_note": "Research snapshot states close 19 January 2027 at 12:00; non-compulsory briefing was held 11 December 2026. Exact official document URL must be attached before publication."
+        }
+      ],
+      "verification_level": "VER-DISCOVERY",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-15",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Non-compulsory briefing has passed; confirm pack and submission instructions. Panel is not guaranteed work.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0011",
+      "slug": "mpumalanga-pwrt-2046-26-mp-carolina-office-accommodation",
+      "title": "Mpumalanga PWRT/2046/26/MP: Office accommodation in Carolina",
+      "issuer_name": "Mpumalanga Department of Public Works, Roads and Transport",
+      "issuer_aliases": [
+        "PWRT"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Procurement of office accommodation in Carolina for a five-year period.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "A document fee of R150 was stated in the provincial SCM bulletin; confirm payment instructions in the full bid pack.",
+      "intake_status": "INTAKE-UPCOMING",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-25",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Mpumalanga"
+      ],
+      "locations": [
+        "Carolina"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0011-A",
+          "label": "Compulsory briefing attendance",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0011",
+          "due_at": "2027-01-12T10:00:00+02:00"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Attend the compulsory briefing and follow the official bid pack's submission process."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [],
+      "evidence_items": [
+        {
+          "id": "SRC-0011",
+          "source_title": "Provincial SCM bulletin listing PWRT/2046/26/MP",
+          "source_issuer": "Mpumalanga Provincial Government",
+          "source_type": "official_procurement_bulletin",
+          "url": null,
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "locations",
+            "mandatory_gates"
+          ],
+          "evidence_note": "Research snapshot reports five-year Carolina accommodation, R150 document fee, compulsory briefing 12 January 2027 at 10:00 and close 25 January 2027 at 12:00. Full pack URL must be attached."
+        }
+      ],
+      "verification_level": "VER-DISCOVERY",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-21",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Do not publish as actionable until the official full pack and source URL are attached.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-12T10:00:00+02:00",
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0012",
+      "slug": "nsez-2026-10-civil-engineering-vendor-database",
+      "title": "NSEZ/2026/10: Civil engineering contractor vendor database EOI",
+      "issuer_name": "Nkomazi Special Economic Zone",
+      "issuer_aliases": [
+        "NSEZ"
+      ],
+      "opportunity_type": "TYPE-SUPPLIER-REGISTRATION",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-REGISTRATION"
+      ],
+      "summary": "Expression of interest for a civil engineering contractor vendor database, with a stated CIDB 4CE+ requirement.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": null,
+      "amount_conditions": "Database inclusion is not a contract award or guarantee of work.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-27",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Mpumalanga"
+      ],
+      "locations": [],
+      "sectors": [
+        "SEC-CONSTRUCTION"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0012-A",
+          "label": "CIDB grading 4CE or higher",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0012"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Obtain the complete official EOI pack and confirm the closing time before considering registration."
+        }
+      ],
+      "submission_method": "other",
+      "official_links": [],
+      "evidence_items": [
+        {
+          "id": "SRC-0012",
+          "source_title": "NSEZ/2026/10 civil engineering contractor vendor database EOI",
+          "source_issuer": "Nkomazi Special Economic Zone",
+          "source_type": "official_procurement_bulletin",
+          "url": null,
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "mandatory_gates",
+            "summary"
+          ],
+          "evidence_note": "Research snapshot reports CIDB 4CE+ and close 27 January 2027. Bulletin displays 12:00 AM, an ambiguous time; obtain full pack and confirm before any public listing."
+        }
+      ],
+      "verification_level": "VER-DISCOVERY",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-15",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Closing time ambiguous; keep out of actionable public results until confirmed.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0013",
+      "slug": "tia-institutional-early-stage-fund-of-funds-manager-call",
+      "title": "TIA Institutional Early-Stage Fund-of-Funds manager call",
+      "issuer_name": "Technology Innovation Agency",
+      "issuer_aliases": [
+        "TIA"
+      ],
+      "opportunity_type": "TYPE-FUND-MANAGER-CALL",
+      "primary_instrument": "FIN-EQUITY",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-CASH",
+        "SUP-MARKET-ACCESS"
+      ],
+      "summary": "Call for an institutional early-stage fund-of-funds manager, subject to specialist fund-management and regulatory requirements.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No amount should be inferred from the call title.",
+      "intake_status": "INTAKE-RESTRICTED",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2026-12-21",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [
+        {
+          "group": "black_owned_or_controlled",
+          "condition_type": "mandatory",
+          "threshold": "At least 51% Black ownership/control, as stated in call criteria",
+          "source_evidence_id": "SRC-0013"
+        }
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0013-A",
+          "label": "FAIS Category II authorisation",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0013"
+        },
+        {
+          "id": "GATE-0013-B",
+          "label": "At least 10 years of fund-management experience and R1bn cumulative AUM",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0013"
+        },
+        {
+          "id": "GATE-0013-C",
+          "label": "Compulsory briefing RSVP and attendance",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0013",
+          "due_at": "2026-12-09T00:00:00+02:00"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Obtain written issuer clarification on whether applicants who did not RSVP for or attend the compulsory briefing may still submit."
+        }
+      ],
+      "submission_method": "other",
+      "official_links": [
+        {
+          "label": "TIA IESFoF manager call",
+          "url": "https://www.tia.org.za/call-for-proposals-fund-of-funds-manager-institutional-early-stage-fund-of-funds-iesfof/",
+          "source_type": "issuer_call_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0013",
+          "source_title": "Institutional Early-Stage Fund-of-Funds manager call",
+          "source_issuer": "Technology Innovation Agency",
+          "source_type": "issuer_call_page",
+          "url": "https://www.tia.org.za/call-for-proposals-fund-of-funds-manager-institutional-early-stage-fund-of-funds-iesfof/",
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "target_groups",
+            "mandatory_gates"
+          ],
+          "evidence_note": "Research snapshot reports deadline 21 December 2026; compulsory briefing RSVP closed 7 December and briefing held 9 December. Confirm late participation with TIA."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-15",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Deadline has not passed, but compulsory briefing gate has. Not generally actionable.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    },
+    {
+      "id": "OPP-2026-1214-0014",
+      "slug": "dbsa-rfp213-2026-online-declaration-system",
+      "title": "DBSA RFP213/2026: Online Declaration System",
+      "issuer_name": "Development Bank of Southern Africa",
+      "issuer_aliases": [
+        "DBSA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Procurement for an online declaration system; closing date was extended, but compulsory briefing attendance is a pre-qualifying requirement.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": null,
+      "intake_status": "INTAKE-RESTRICTED",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2026-12-17",
+      "closing_time": "23:55 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-ICT"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-0014-A",
+          "label": "Must appear on attendance register for compulsory briefing held 26 November 2026",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-0014"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Only bidders recorded on the compulsory briefing attendance register should assess whether they can proceed."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "DBSA extension notice",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP213_2026%20Notice%20of%20Extension.pdf",
+          "source_type": "official_extension_notice"
+        },
+        {
+          "label": "DBSA tender volume",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-11/RFP213-2026%20Appointment%20of%20Service%20Provider%20for%20Online%20Disclosures%20161126.pdf",
+          "source_type": "official_tender_pack"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-0014",
+          "source_title": "RFP213/2026 extension notice and tender volume",
+          "source_issuer": "Development Bank of Southern Africa",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dbsa.org/sites/default/files/media/documents/2026-12/RFP213_2026%20Notice%20of%20Extension.pdf",
+          "published_date": "2026-12-07",
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "closing_date",
+            "closing_time",
+            "mandatory_gates"
+          ],
+          "evidence_note": "Extension to 17 December 2026 does not waive compulsory briefing attendance prequalification."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2026-12-17",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Restricted to briefing attendees; extension does not reopen the briefing gate.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2026-11-26",
+      "attendance_prequalification": true
+    },
+    {
+      "id": "OPP-2026-1214-0015",
+      "slug": "jobs-fund-13th-funding-round",
+      "title": "Jobs Fund 13th Funding Round",
+      "issuer_name": "National Treasury",
+      "issuer_aliases": [
+        "Jobs Fund"
+      ],
+      "opportunity_type": "TYPE-FUNDING-CALL",
+      "primary_instrument": "FIN-GRANT",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-CASH",
+        "SUP-MARKET-ACCESS"
+      ],
+      "summary": "Closed funding round for proposals focused on employment creation; retained as an archive fixture.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No amount included in this fixture; round is closed.",
+      "intake_status": "INTAKE-CLOSED",
+      "publication_status": "PUB-ARCHIVED",
+      "opening_date": null,
+      "closing_date": "2026-06-30",
+      "closing_time": "15:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-NONPROFIT",
+        "APP-COOPERATIVE"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [],
+      "submission_method": "online_portal",
+      "official_links": [],
+      "evidence_items": [
+        {
+          "id": "SRC-0015",
+          "source_title": "Jobs Fund 13th Funding Round announcement",
+          "source_issuer": "National Treasury",
+          "source_type": "official_call_announcement",
+          "url": null,
+          "published_date": null,
+          "accessed_at": "2026-12-14T00:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "intake_status"
+          ],
+          "evidence_note": "Research snapshot records closing 30 June 2026 at 15:00; exact official announcement URL must be attached if this archive record is retained."
+        }
+      ],
+      "verification_level": "VER-DISCOVERY",
+      "verified_at": "2026-12-14T00:00:00+02:00",
+      "next_review_at": "2027-01-14",
+      "created_at": "2026-12-14T00:00:00+02:00",
+      "updated_at": "2026-12-14T00:00:00+02:00",
+      "published_at": null,
+      "archived_at": "2026-12-14T00:00:00+02:00",
+      "supersedes_id": null,
+      "correction_note": "Archive fixture; do not display in active opportunity results.",
+      "sample_fixture": true,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false
+    }
+  ]
+}

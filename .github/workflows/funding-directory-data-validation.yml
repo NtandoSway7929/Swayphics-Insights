@@ -1,0 +1,50 @@
+name: Funding directory data validation
+
+on:
+  push:
+    branches:
+      - main
+      - docs/funding-opportunity-source-register
+    paths:
+      - "research/fixtures/**"
+      - "research/opportunities/**"
+      - "research/funding-directory-taxonomy-v1.json"
+      - "research/validate-funding-opportunities.cjs"
+      - "research/build-public-funding-feed.cjs"
+      - "research/test-publication-pipeline.cjs"
+      - "data/funding-opportunities.json"
+      - ".github/workflows/funding-directory-data-validation.yml"
+  schedule:
+    - cron: "0 6 * * *"
+  pull_request:
+    paths:
+      - "research/fixtures/**"
+      - "research/opportunities/**"
+      - "research/funding-directory-taxonomy-v1.json"
+      - "research/validate-funding-opportunities.cjs"
+      - "research/build-public-funding-feed.cjs"
+      - "research/test-publication-pipeline.cjs"
+      - "data/funding-opportunities.json"
+      - ".github/workflows/funding-directory-data-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate research sample fixture
+        run: node research/validate-funding-opportunities.cjs research/fixtures/funding-opportunities-sample-v0.1.json
+      - name: Validate canonical opportunity registry
+        run: node research/validate-funding-opportunities.cjs research/opportunities/records.json
+      - name: Test publication pipeline
+        run: node research/test-publication-pipeline.cjs
+      - name: Confirm committed public feed is current and publishable
+        run: node research/build-public-funding-feed.cjs --check
