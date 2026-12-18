@@ -1,0 +1,39 @@
+name: Validate InnerMe Insights widget
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "innerme.js"
+      - "innerme.css"
+      - "experience.js"
+      - "editorial-standards/index.html"
+      - "scripts/innerme-widget-contract.test.mjs"
+      - ".github/workflows/innerme-widget-validation.yml"
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "innerme.js"
+      - "innerme.css"
+      - "experience.js"
+      - "editorial-standards/index.html"
+      - "scripts/innerme-widget-contract.test.mjs"
+      - ".github/workflows/innerme-widget-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate JavaScript syntax
+        run: |
+          node --check innerme.js
+          node --check experience.js
+          node --check scripts/innerme-widget-contract.test.mjs
+      - name: Run InnerMe widget contract and accessibility tests
+        run: node --test scripts/innerme-widget-contract.test.mjs
