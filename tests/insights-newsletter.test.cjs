@@ -90,8 +90,8 @@ test("all published article pages load the shared signup client and stylesheet",
 });
 
 test("article signups are inserted after the reader community without replacing article content", () => {
-  assert.match(client, /document\.querySelector\("\\.article-content"\\)/);
-  assert.match(client, /document\.querySelector\\("\\.insights-community"\\)/);
+  assert.ok(client.includes('document.querySelector(".article-content")'));
+  assert.ok(client.includes('document.querySelector(".insights-community")'));
   assert.match(client, /community\.parentNode\.insertBefore\(section, community\)/);
   assert.match(client, /data-source="article"/);
   assert.match(client, /articleForm\.dataset\.sourcePath = window\.location\.pathname/);
