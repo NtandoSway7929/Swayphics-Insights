@@ -110,6 +110,9 @@ test("the client supports explicit confirmation, unsubscribe and retry-after fee
 
 test("the early URL guard removes one-time tokens before analytics can observe the page URL", () => {
   assert.match(linkGuard, /new URLSearchParams\(window\.location\.search\)/);
+  assert.match(linkGuard, /#newsletter-\(confirm\|unsubscribe\)/);
+  assert.match(linkGuard, /var fragmentMatch = hash\.match/);
+  assert.match(linkGuard, /var cleanHash = fragmentMatch \? "" : hash/);
   assert.match(linkGuard, /window\.swayphicsNewsletterLink = Object\.freeze/);
   assert.match(linkGuard, /params\.delete\("newsletter_action"\)/);
   assert.match(linkGuard, /params\.delete\("token"\)/);
