@@ -21,5 +21,8 @@ jobs:
       - name: Check analytics JavaScript syntax
         run: node --check analytics.js
 
+      - name: Check consent test syntax
+        run: node --check tests/consent-cookie.test.cjs
+
       - name: Test shared cookie consent
         run: node tests/consent-cookie.test.cjs
