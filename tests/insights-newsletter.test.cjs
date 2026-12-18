@@ -156,3 +156,38 @@ test("the homepage signup follows the complete article list and remains outside 
     "the final article and its list wrapper must close before the signup"
   );
 });
+
+
+test("Insights homepage labels, footer text and editorial links meet WCAG AA", () => {
+  const insightsCss = fs.readFileSync(path.join(root, "insights.css"), "utf8");
+  const brandCss = fs.readFileSync(path.join(root, "brand-gradient.css"), "utf8");
+
+  const luminance = (hex) => {
+    const channels = hex.replace("#", "").match(/../g).map((value) => parseInt(value, 16) / 255);
+    const linear = channels.map((value) =>
+      value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4
+    );
+    return 0.2126 * linear[0] + 0.7152 * linear[1] + 0.0722 * linear[2];
+  };
+  const contrast = (foreground, background) => {
+    const values = [luminance(foreground), luminance(background)].sort((a, b) => b - a);
+    return (values[0] + 0.05) / (values[1] + 0.05);
+  };
+
+  assert.ok(contrast("#8550e8", "#ffffff") >= 4.5, "editorial text links meet 4.5:1");
+  assert.ok(contrast("#6d737e", "#ffffff") >= 4.5, "topic labels and footer text meet 4.5:1");
+  assert.match(insightsCss, /\.topic-label\{color:#6d737e/);
+  assert.match(insightsCss, /\.insights-footer\{[^}]*color:#6d737e/);
+  assert.match(brandCss, /color: #8550e8 !important;/);
+  assert.match(brandCss, /linear-gradient\(90deg, #8c52ff 0%, #5ce1e6 100%\)/);
+
+  const pages = [
+    path.join(root, "index.html"),
+    ...articlePages.map((relativePath) => path.join(root, relativePath))
+  ];
+  for (const pagePath of pages) {
+    const html = fs.readFileSync(pagePath, "utf8");
+    assert.ok(html.includes('/insights.css?v=20261218-contrast-1'), pagePath + " must use the refreshed Insights stylesheet");
+    assert.ok(html.includes('/brand-gradient.css?v=20261218-contrast-1'), pagePath + " must use the refreshed brand stylesheet");
+  }
+});

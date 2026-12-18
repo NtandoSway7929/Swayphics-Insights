@@ -86,7 +86,7 @@ body.insights-site .division-link,
 body.insights-site .division-footer-nav a,
 body.insights-site .article-tools button,
 body.insights-site .community-text-button {
-  color: var(--insights-violet) !important;
+  color: #8550e8 !important;
   text-decoration-color: var(--insights-cyan) !important;
 }
 body.insights-site .article-tools button:hover,
@@ -155,4 +155,13 @@ body.insights-site .article-content .checklist li::before {
 }
 body.insights-site .toolkit-check-section input:checked {
   background: var(--insights-violet) !important;
+}
+
+/* Body text links use a darker violet than the logo gradient to meet WCAG AA. */
+body.insights-site .insights-tool-promo a:hover {
+  background-image: none !important;
+  background-clip: border-box !important;
+  color: #8550e8 !important;
+  -webkit-text-fill-color: #8550e8 !important;
+  text-decoration-color: #8550e8 !important;
 }
