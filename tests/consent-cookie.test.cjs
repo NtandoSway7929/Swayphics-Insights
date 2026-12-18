@@ -112,7 +112,7 @@ function assertSharedCookie(browser, value) {
   assertSharedCookie(browser, "accepted");
   assert.equal(browser.banner.hidden, true);
   assert.equal(browser.appendedScripts.length, 1);
-  assert.match(browser.appendedScripts[0].src, /googletagmanager\\.com\\/gtag\\/js/);
+  assert.match(browser.appendedScripts[0].src, /googletagmanager\.com\/gtag\/js/);
   assert.equal(browser.window.swayphicsInsightsTrack("consent_test_event"), true);
 
   const event = JSON.parse(browser.fetchCalls[0].init.body);
