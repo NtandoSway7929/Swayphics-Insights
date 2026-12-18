@@ -159,12 +159,13 @@
 
   function showConfirmation() {
     var params = new URLSearchParams(window.location.search);
-    if (params.get("newsletter_action") !== "confirm") return;
+    var newsletterLink = window.swayphicsNewsletterLink || {};
+    if ((newsletterLink.action || params.get("newsletter_action")) !== "confirm") return;
 
     var main = document.querySelector("main");
     if (!main) return;
 
-    var token = params.get("token") || "";
+    var token = newsletterLink.token || params.get("token") || "";
     var section = document.createElement("section");
     section.className = "newsletter-confirm-panel";
     section.setAttribute("aria-labelledby", "newsletter-confirm-title");
@@ -198,6 +199,7 @@
           result.message || "Your subscription is confirmed.",
           false
         );
+        window.swayphicsNewsletterLink = null;
         params.delete("newsletter_action");
         params.delete("token");
         var cleanUrl = window.location.pathname +
@@ -213,12 +215,13 @@
 
   function showUnsubscribe() {
     var params = new URLSearchParams(window.location.search);
-    if (params.get("newsletter_action") !== "unsubscribe") return;
+    var newsletterLink = window.swayphicsNewsletterLink || {};
+    if ((newsletterLink.action || params.get("newsletter_action")) !== "unsubscribe") return;
 
     var main = document.querySelector("main");
     if (!main) return;
 
-    var token = params.get("token") || "";
+    var token = newsletterLink.token || params.get("token") || "";
     var section = document.createElement("section");
     section.className = "newsletter-unsubscribe-panel";
     section.innerHTML =
@@ -246,6 +249,7 @@
       call({ action: "unsubscribe", token: token }).then(function (result) {
         setMessage(status, result.message, false);
         button.hidden = true;
+        window.swayphicsNewsletterLink = null;
         params.delete("token");
         params.delete("newsletter_action");
         var cleanUrl = window.location.pathname +
