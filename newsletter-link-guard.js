@@ -6,12 +6,10 @@
   if (action !== "confirm" && action !== "unsubscribe") return;
 
   var token = params.get("token") || "";
-  if (/^[A-Za-z0-9_-]{43}$/.test(token)) {
-    window.swayphicsNewsletterLink = Object.freeze({
-      action: action,
-      token: token
-    });
-  }
+  window.swayphicsNewsletterLink = Object.freeze({
+    action: action,
+    token: /^[A-Za-z0-9_-]{43}$/.test(token) ? token : ""
+  });
 
   params.delete("newsletter_action");
   params.delete("token");
