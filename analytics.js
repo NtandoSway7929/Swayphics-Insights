@@ -80,7 +80,11 @@
       return;
     }
 
-    storeConsent(value);
+    try {
+      window.localStorage.setItem(CONSENT_KEY, value);
+    } catch (error) {
+      console.warn("Insights cookie preference could not be saved.", error);
+    }
   }
 
   function getSessionId() {
@@ -202,11 +206,7 @@
 
   function setConsent(value, source) {
     var previousValue = getConsent();
-    try {
-      window.localStorage.setItem(CONSENT_KEY, value);
-    } catch (error) {
-      console.warn("Insights cookie preference could not be saved.", error);
-    }
+    storeConsent(value);
     recordConsent(value, previousValue, source || selectionSource);
     if (value === "accepted") loadAnalytics();
     else disableAnalytics();
