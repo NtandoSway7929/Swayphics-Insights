@@ -169,7 +169,7 @@
     section.className = "newsletter-confirm-panel";
     section.setAttribute("aria-labelledby", "newsletter-confirm-title");
     section.innerHTML =
-      '<h1 id="newsletter-confirm-title">Confirm your subscription.</h1>' +
+      '<h2 id="newsletter-confirm-title">Confirm your subscription.</h2>' +
       '<p class="newsletter-intro">Choose below to confirm that you want to receive The Swayphics Edit by email. Opening this page alone does not activate the subscription.</p>' +
       '<button class="newsletter-confirm-button" type="button">Confirm subscription</button>' +
       '<p class="newsletter-status" data-newsletter-status role="status" aria-live="polite"></p>';
@@ -222,7 +222,7 @@
     var section = document.createElement("section");
     section.className = "newsletter-unsubscribe-panel";
     section.innerHTML =
-      '<h1>Manage your subscription.</h1>' +
+      '<h2>Manage your subscription.</h2>' +
       '<p class="newsletter-intro">Confirm below if you no longer want to receive The Swayphics Edit.</p>' +
       '<button class="newsletter-unsubscribe-button" type="button">Confirm unsubscribe</button>' +
       '<p class="newsletter-status" role="status" aria-live="polite"></p>';
