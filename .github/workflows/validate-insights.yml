@@ -1,0 +1,20 @@
+name: Validate Swayphics Insights
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate Insights performance contracts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Test Insights critical resource discovery
+        run: node --test scripts/insights-performance-critical-path.test.cjs
