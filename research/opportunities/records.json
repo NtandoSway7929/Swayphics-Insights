@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,254 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1011",
+      "slug": "aidc-t09-2026-27-ict-equipment-supply",
+      "title": "AIDC_T09_2026/27: Supply and delivery of laptops, screens, desktops and ICT accessories",
+      "issuer_name": "Supplier Park Development Company SOC Ltd trading as Automotive Industry Development Centre",
+      "issuer_aliases": [
+        "AIDC",
+        "Automotive Industry Development Centre",
+        "GGDA subsidiary"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "AIDC invites bids for the supply and delivery of enterprise/business-grade laptops, screens, desktops and ICT accessories at Automotive Supplier Park in Rosslyn, on an as-and-when-required basis over 36 months. The quoted laptop, screen and mouse must be from the same OEM. The tender estimates 100 laptops and 100 desktops across the contract period, but actual quantities are communicated to the appointed supplier as equipment is required. No minimum order quantity or contract value is disclosed.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or guaranteed minimum work volume is published. The tender estimates 100 laptops and 100 desktops over 36 months; actual quantities are communicated to the appointed/awarded supplier as and when required.",
+      "amount_conditions": "The estimates are not guaranteed orders. The pricing schedule requires firm ZAR prices and the successful supplier must comply with applicable VAT registration requirements before award.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-01-25",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-UNSPECIFIED"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Automotive Supplier Park, 30 Helium Road, Rosslyn, Pretoria"
+      ],
+      "sectors": [
+        "SEC-ICT"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1011-A",
+          "label": "Attend the compulsory on-site briefing at Automotive Supplier Park, 30 Helium Road, Rosslyn, on 11 January 2027 at 10:00 and sign the attendance register. The tender states that bidders who fail to attend and sign the register will be disqualified.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1011-B",
+          "due_at": "2027-01-11T10:00:00+02:00"
+        },
+        {
+          "id": "GATE-1011-B",
+          "label": "Submit a valid OEM letter/certificate/accreditation signed by an OEM representative on OEM letterhead, or an authorised accredited-partner letter on partner letterhead. The accreditation must not have expired at bid submission and must remain valid for the entire supply period. The bidder must provide the accrediting person's contact phone number and email address so AIDC can verify the credential with the OEM/partner. This is a contact detail for issuer verification, not an instruction for the applicant to email AIDC.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1011-B"
+        },
+        {
+          "id": "GATE-1011-C",
+          "label": "The quoted laptops, screens and mouse must be from the same Original Equipment Manufacturer (OEM); the tender says bids that do not comply will be treated as non-responsive.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "technical_offer",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1011-B"
+        },
+        {
+          "id": "GATE-1011-D",
+          "label": "Complete, sign and date the SBD 3 pricing schedule; complete and sign the SBD 4 bidder disclosure; and submit the signed Integrity Pact for Businesses (Annexure E). The tender lists failure to complete these as grounds for disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1011-B"
+        },
+        {
+          "id": "GATE-1011-E",
+          "label": "Provide the CSD summary report and SARS Tax Compliance Status PIN. The tender states that bidders not registered on the Central Supplier Database will not be evaluated further. For a consortium, joint venture or subcontract arrangement, each party must provide its separate tax PIN/CSD number.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1011-B"
+        },
+        {
+          "id": "GATE-1011-F",
+          "label": "Bids will not be considered from persons in the service of the state, companies with directors who are persons in the service of the state, or close corporations with members who are persons in the service of the state.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1011-B"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [
+        {
+          "id": "PREF-1011-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "The tender applies the 80/20 preference-point system, with 80 points for price and 20 points for specified goals. Bidders must complete SBD 6.1 and attach the supporting evidence required for any goals claimed.",
+          "gate_type": "preference",
+          "applies_to": "applicant_and_bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1011-B"
+        }
+      ],
+      "exclusions": [
+        "Bids from persons in the service of the state, companies with directors who are persons in the service of the state, or close corporations with state-employed members will not be considered.",
+        "A bid that offers laptops, screens and mouse from different OEMs will be non-responsive.",
+        "Expired OEM authorisation/accreditation or documentation that AIDC cannot verify with the OEM will result in disqualification."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete tender document and Annexures A, B, C, D and E from the public GGDA/AIDC tender pages or the National Treasury eTender listing. No email request or application-pack access is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the bidder can supply the specified enterprise/business-grade laptops, screens, desktops and accessories over the 36-month term, and ensure the quoted laptop, screen and mouse are from the same OEM."
+        },
+        {
+          "step": 3,
+          "description": "Obtain valid OEM or authorised accredited-partner documentation on the required letterhead, covering the full supply period. Include the accrediting person's phone and email contact details for AIDC verification."
+        },
+        {
+          "step": 4,
+          "description": "Prepare CSD and SARS tax-compliance evidence, the signed SBD 3 pricing schedule, signed SBD 4 disclosure, Integrity Pact, SBD 6.1 and evidence supporting any specific-goal preference points."
+        },
+        {
+          "step": 5,
+          "description": "Attend the compulsory on-site briefing at Automotive Supplier Park, 30 Helium Road, Rosslyn, on 11 January 2027 at 10:00 and ensure the bidder representative signs the attendance register."
+        },
+        {
+          "step": 6,
+          "description": "Submit one printed original tender document plus one matching copy on USB/memory stick in a sealed envelope/package to the bid box at the Main Gate, Automotive Supplier Park, 30 Helium Road, Rosslyn X2, before closing. The tender pack says hard-copy bid-box submission is required and the USB must match the printed original."
+        },
+        {
+          "step": 7,
+          "description": "Do not rely on the envelope label in clauses 1.7 and 1.11 without an official public correction: those clauses say AIDC-T08-2026/27 although the invitation, cover and pricing schedule identify AIDC_T09_2026/27. The published closing time also conflicts between the tender pack/GGDA register (11:00) and the AIDC active-tenders page (18:42). Seek a public corrigendum through the issuer's published tender channels; do not email the issuer for clarification."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "GGDA official tenders register – AIDC_T09_2026/27",
+          "url": "https://ggda.co.za/tenders/",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "Official AIDC_T09_2026/27 50-page tender pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=498f1ab4-cc1d-4515-9e29-340525d71439.pdf&downloadedFileName=AIDC_T09_2026_27_Supply+and+Delivery+of+Laptops.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "AIDC official Active Tenders page",
+          "url": "https://aidc.co.za/active-tenders/",
+          "source_type": "issuer_tender_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1011-A",
+          "source_title": "GGDA Tenders register – AIDC_T09_2026/27",
+          "source_issuer": "Gauteng Growth and Development Agency",
+          "source_type": "issuer_procurement_index",
+          "url": "https://ggda.co.za/tenders/",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T17:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "official_links",
+            "intake_status"
+          ],
+          "evidence_note": "Current official GGDA tenders register accessed 21 December 2026. Lists AIDC_T09_2026/27 for laptop, screen, desktop and ICT-accessory supply, advertised 11 December 2026 at 08:00, with closing date 25 January 2027 at 11:00. The live public listing confirms an active advertised tender. The AIDC subsidiary's own active-tenders page also lists it but shows a conflicting 18:42 close-time field; intake status and exact closing time remain under verification."
+        },
+        {
+          "id": "SRC-1011-B",
+          "source_title": "AIDC Standard Bid Document – AIDC_T09_2026/27",
+          "source_issuer": "Supplier Park Development Company SOC Ltd trading as Automotive Industry Development Centre",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=498f1ab4-cc1d-4515-9e29-340525d71439.pdf&downloadedFileName=AIDC_T09_2026_27_Supply+and+Delivery+of+Laptops.pdf",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T17:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "preferences",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Official 50-page AIDC standard bid document, issued 11 December 2026. Cover and SBD1 identify AIDC_T09_2026/27, close on 25 January 2027 and show 11:00; require a compulsory on-site briefing on 11 January 2027 at 10:00 at Automotive Supplier Park, 30 Helium Road, Rosslyn; require attendance-register signature, signed SBD3, SBD4, Integrity Pact, OEM letter/accreditation or authorised accredited-partner letter valid throughout the supply period, CSD registration, SARS tax compliance, and same-OEM laptop/screen/mouse. The physical route is one printed original plus one identical USB copy in a sealed envelope delivered to the Rosslyn main-gate bid box. Clauses 1.7 and 1.11 incorrectly identify the envelope/amendment as AIDC-T08-2026/27 although the tender's cover, SBD1 and pricing schedule say AIDC_T09_2026/27. The scope is as-and-when required for 36 months; price schedule estimates 100 laptops and 100 desktops with actual quantities to be conveyed to the awarded supplier when required. The bid form says questions close 18 January and lists an email address for procedural enquiries, but does not make email a prerequisite for accessing the pack, receiving guidelines or submitting the bid. Contact details of the OEM accrediting person are requested for AIDC verification, not for an email application."
+        },
+        {
+          "id": "SRC-1011-C",
+          "source_title": "AIDC Official Active Tenders",
+          "source_issuer": "Automotive Industry Development Centre",
+          "source_type": "issuer_tender_index",
+          "url": "https://aidc.co.za/active-tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "official_links",
+            "intake_status"
+          ],
+          "evidence_note": "AIDC's own active-tenders page lists AIDC_T09_2026/27 as active, published 11 December 2026. It displays a close timestamp of 25 January 2027 at 18:42, conflicting with 11:00 in the full tender pack and the GGDA procurement register. The discrepancy is preserved; do not infer which closing time is operative or publish an exact closing time until official public correction is located."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:45:00+02:00",
+      "next_review_at": "2027-01-04",
+      "created_at": "2026-12-21T17:45:00+02:00",
+      "updated_at": "2026-12-21T17:45:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. It passes the no-email route filter: the complete official pack is publicly accessible and requires a physical sealed hard-copy plus matching USB in the Rosslyn bid box; the listed enquiry email is not made mandatory for access to guidelines, application documents or submission. The official pack contains a material bid-number error: clauses 1.7 and 1.11 state AIDC-T08-2026/27 for the sealed envelope and amended bid, while the cover, SBD1 and pricing schedule identify AIDC_T09_2026/27. The full tender pack and GGDA official register show a close time of 11:00 on 25 January 2027, but the AIDC active-tenders page shows 18:42 on that date. For audit safety, closing_time remains null and intake_status remains INTAKE-UNKNOWN pending a public corrigendum. No issuer email was sent.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-11T10:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Download the tender pack and all five annexures from the public official tender pages.",
+        "Confirm the ability to supply the specified enterprise/business-grade ICT equipment with a consistent OEM across laptops, monitors/screens and mouse.",
+        "Obtain a valid OEM or authorised accredited-partner letter, on the correct letterhead, covering the entire supply period; include the accrediting person's phone and email for AIDC validation.",
+        "Confirm active CSD registration and SARS tax compliance; prepare separate compliance references for each JV/consortium party where applicable.",
+        "Complete and sign SBD3, SBD4, Integrity Pact and SBD6.1, and prepare any supporting evidence for claimed preference points.",
+        "Attend the compulsory briefing on 11 January 2027 at 10:00 at Automotive Supplier Park, 30 Helium Road, Rosslyn, and sign the attendance register.",
+        "Prepare one printed original and one matching USB copy, sealed as required, and deliver them to the bid box at the Automotive Supplier Park Main Gate.",
+        "Obtain a public official correction of the AIDC-T08 versus AIDC_T09 envelope labelling error and reconcile the 11:00 versus 18:42 closing-time conflict before relying on submission instructions."
       ]
     }
   ]
