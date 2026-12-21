@@ -8,6 +8,7 @@ const root = path.resolve(__dirname, "..");
 const navigationSource = fs.readFileSync(path.join(root, "navigation.js"), "utf8");
 const css = fs.readFileSync(path.join(root, "insights.css"), "utf8");
 const stylesheetUrl = "/insights.css?v=20261221-mobile-nav-three-line-final-1";
+const homepageStylesheetUrl = "/insights.css?v=20261221-hero-four-edge-fade-1";
 const navigationUrl = "/navigation.js?v=20261221-mobile-nav-fix-1";
 
 function listHtmlFiles(directory) {
@@ -123,7 +124,8 @@ test("every Insights page uses a versioned stylesheet and the shared navigation 
   for (const file of navPages) {
     const html = fs.readFileSync(file, "utf8");
     const relative = path.relative(root, file);
-    assert.ok(html.includes('href="' + stylesheetUrl + '"'), relative + " must use the new CSS cache key");
+    const expectedStylesheetUrl = relative === "index.html" ? homepageStylesheetUrl : stylesheetUrl;
+    assert.ok(html.includes('href="' + expectedStylesheetUrl + '"'), relative + " must use its current CSS cache key");
     assert.ok(html.includes('<script src="' + navigationUrl + '" defer></script>'), relative + " must use shared navigation.js");
     assert.match(html, /<button class="menu-toggle"[^>]*aria-expanded="false"[^>]*aria-controls="primary-navigation"/, relative + " must expose an accessible toggle");
     assert.match(html, /<nav class="primary-navigation" id="primary-navigation"/, relative + " must provide the controlled navigation");

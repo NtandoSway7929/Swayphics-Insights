@@ -115,9 +115,13 @@ test("all published pages use refreshed stylesheet versions", () => {
 
   for (const file of htmlFiles(root)) {
     const html = fs.readFileSync(file, "utf8");
+    const relativePath = path.relative(root, file);
     for (const match of html.matchAll(/href="\/(insights|community|newsletter|brand-gradient|divisions)\.css\?v=([^"]+)"/g)) {
       const stylesheet = match[1] + ".css";
-      assert.equal(match[2], expected.get(stylesheet), path.relative(root, file) + " must load the refreshed " + stylesheet);
+      const expectedVersion = stylesheet === "insights.css" && relativePath === "index.html"
+        ? "20261221-hero-four-edge-fade-1"
+        : expected.get(stylesheet);
+      assert.equal(match[2], expectedVersion, relativePath + " must load the refreshed " + stylesheet);
     }
   }
 });
