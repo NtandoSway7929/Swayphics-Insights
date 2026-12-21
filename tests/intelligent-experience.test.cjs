@@ -22,19 +22,19 @@ test("article reading progress is calculated from the article content", () => {
   assert.match(experience, /initReadingProgress/);
   assert.match(experience, /insights-reading-progress/);
   assert.match(experience, /aria-valuetext/);
-  assert.match(experience, /content\\.scrollHeight/);
-  assert.match(styles, /\\.insights-reading-progress/);
+  assert.match(experience, /content\.scrollHeight/);
+  assert.match(styles, /\.insights-reading-progress/);
 });
 
 test("scroll reveals and hero motion respect reduced-motion preferences", () => {
-  assert.match(experience, /prefers-reduced-motion:\\s*reduce/);
+  assert.match(experience, /prefers-reduced-motion:\s*reduce/);
   assert.match(experience, /IntersectionObserver/);
-  assert.match(styles, /html\\.insights-motion-ready \\.insights-reveal/);
-  assert.match(styles, /@media\\(prefers-reduced-motion:reduce\\)/);
+  assert.match(styles, /html\.insights-motion-ready \.insights-reveal/);
+  assert.match(styles, /@media\(prefers-reduced-motion:reduce\)/);
   assert.match(styles, /animation:none!important/);
 });
 
 test("the shared experience script remains a progressive enhancement", () => {
-  assert.match(experience, /if \\(reducedMotion \\|\\| !\\(\"IntersectionObserver\" in window\\)\\) return/);
-  assert.match(experience, /document\\.documentElement\\.classList\\.add\\(\"insights-motion-ready\"\\)/);
+  assert.match(experience, /if \(reducedMotion \|\| !\("IntersectionObserver" in window\)\) return/);
+  assert.match(experience, /document\.documentElement\.classList\.add\("insights-motion-ready"\)/);
 });
