@@ -504,4 +504,6 @@ node research/build-public-funding-feed.cjs
 node research/build-public-funding-feed.cjs --check
 ```
 
+The structural validator fails records marked `PUB-PUBLISHED` or `publicly_publishable: true` when `submission_method: "email"`. The feed builder independently blocks any such email-submission record from the public feed, and a regression test verifies that the generated feed remains empty. Self-service portal registration, email-address login verification and automated notifications remain acceptable where applicants do not have to send an email to the issuer to obtain information or apply.
+
 The public feed is intentionally empty until a real record passes every publication gate. Sample fixtures are for testing only and must never be promoted into production data.
