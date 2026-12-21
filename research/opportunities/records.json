@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,325 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1022",
+      "slug": "city-ekurhuleni-af-01-2027-catering-services-panel",
+      "title": "A-F 01-2027: Catering services and related goods for City of Ekurhuleni meetings and events",
+      "issuer_name": "City of Ekurhuleni Metropolitan Municipality",
+      "issuer_aliases": [
+        "City of Ekurhuleni",
+        "CoE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "The City of Ekurhuleni invites catering service providers to supply breakfast and lunch catering, beverages and related goods for Council/house sittings, meetings, training sessions, workshops, seminars, conferences, stakeholder engagements and other special events at venues across the Ekurhuleni municipal area. Services include food preparation, delivery, setup and breakdown of serving stations, provision of serving staff, tableware and related items, safe food transport, event service and post-event clearing. The appointment runs from award until 30 June 2029. The City intends to appoint up to 30 providers to a ranked rotation panel. Work is allocated through quotations requested from the provider currently at the top of the rotation list; after receiving an order that provider moves to the bottom. Indicative BOQ quantities are for evaluation only and do not guarantee order volumes or revenue.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No fixed contract value, minimum order quantity or guaranteed expenditure is stated. The BOQ contains estimated quantities for evaluation only. The City intends to appoint up to 30 suppliers and allocate orders through a score-ranked rotation list, with providers returning to the bottom of the list after receiving an order.",
+      "amount_conditions": "Bidders must price all breakfast and lunch BOQ lines. Prices must include labour, transport, setup, equipment, consumables, clearing, cleaning, waste removal and applicable VAT. A confirmed event order generally carries at least three working days' notice, or 24 hours for urgent/ad hoc events; the bidder must acknowledge the order and confirm ability to perform within eight working hours.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-04",
+      "closing_date": "2027-02-25",
+      "closing_time": "10:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-COOPERATIVE",
+        "APP-TRUST-OTHER",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "City of Ekurhuleni Metropolitan Municipality, Gauteng",
+        "Golden Heights Building, 141 Victoria Street, Germiston"
+      ],
+      "sectors": [
+        "SEC-TOURISM-HOSPITALITY"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1022-A",
+          "label": "Submit a valid Certificate of Acceptability (CoA) issued by the Environmental Health Department of the relevant local authority for the food premises that will be used to prepare the catering services. The CoA must be valid on bid closing date and is a mandatory disqualification gate.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_food_premises",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-B",
+          "label": "Submit two signed, contactable client reference letters on the clients' letterheads confirming that the bidder successfully rendered catering services. The tender does not state a minimum historical project value or reference period in the cited minimum-requirement row.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-C",
+          "label": "Provide one Catering Manager/Person in Charge with a certificate of food-safety training for the Person in Charge under Regulation R638 of 2018, or equivalent food-safety/hygiene training from a QCTO-accredited provider, or training delivered by a local-authority Environmental Health Practitioner. The certificate/letter must identify the provider/inspector, course title or subjects and completion date. The person's CV must evidence at least three years' catering or food-service operations experience including supervision of catering staff.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-D",
+          "label": "Provide one driver with a valid Code B driver's licence and two kitchen assistants. Each kitchen assistant must provide a South African identity document and a CV showing at least one year of relevant food-handling or kitchen experience. Failure to submit the specified staffing documents results in disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-E",
+          "label": "Provide one enclosed light delivery vehicle (LDV/bakkie) or one enclosed panel van. The bidder must submit proof of ownership, a lease agreement, or a letter of intent to lease signed by both lessor and lessee. For leased/intended-to-be-leased equipment, submit proof of ownership by the lessor; the lease/letter must specifically identify the vehicle.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_equipment",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-F",
+          "label": "Demonstrate financial ability of at least R40,000 using one of three alternatives: (1) a financial-institution letter/statement not older than six months confirming access to credit/financing of at least R40,000 (overdraft, revolving credit, approved loan or available cash reserve); OR (2) a stamped bank statement not older than one month before closing showing available funds of at least R40,000; OR (3) a DFI confirmation/pre-approval letter not older than six months confirming funding of at least R40,000.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-G",
+          "label": "Provide the bidder's municipal account not older than three months, or a valid lease agreement, or an affidavit from the lessor confirming occupation. Municipal account arrears must be resolved or supported by a payment arrangement in the manner specified in the bid rules. Municipal accounts of the bidder and its directors/members may be checked.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-H",
+          "label": "Complete the required municipal forms and submit CSD/legal-compliance information, registration number, VAT registration number (marked compulsory), bidder/director particulars, and the complete signed bid response. The document lists Forms A, B, C, D, E, G, H, I, J, K, L, M and N (Parts 1 and 2) as documents to be completed and signed where applicable. Form H is explicitly marked 'MUST BE COMPLETED FOR THIS BID' for transactions expected to exceed R10 million.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-I",
+          "label": "Because Form H is expressly stated to be mandatory for this bid as a transaction expected to exceed R10 million, prepare three years of annual financial statements under the disqualification notice: the most recent financial statements plus those for the two immediately preceding years, prepared/reviewed/audited as applicable. The notice allows non-audited statements where the bidder is not legally required to have audited or independently reviewed statements; a newly established bidder must submit all financial statements for the years since commencement.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-J",
+          "label": "Comply with the state-employment and conflict-of-interest exclusions in the bid rules. The City will not award to persons in the service of the State, entities with directors/managers/principal shareholders/stakeholders who are in the service of the State, or advisors/consultants with a relevant conflict.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        },
+        {
+          "id": "GATE-1022-K",
+          "label": "Submit the sealed, correctly endorsed bid in Bid Box 5 on the Ground Floor, Golden Heights, 141 Victoria Street (corner of Victoria and F H Odendaal Streets), Germiston 1400, using the entrance at 65 F H Odendaal Street, no later than 25 February 2027 at 10:00 SAST. The bid document expressly requires sealed hard-copy submission and the City's listing says bids must be hand-delivered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-A"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [
+        {
+          "id": "PREF-1022-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "The tender advert confirms 80 price points and 20 specific-goal points. The bid pack allocates the specific-goal points as follows: at least 50% women ownership (4), at least 50% youth ownership (4), at least 50% ownership by people living with disabilities (4), EME status (2), and enterprise situated within Ekurhuleni (6). Evidence includes certified identity documents not older than six months, CIPC share/directorship or member-interest records, a qualifying medical certificate for disability ownership, EME sworn affidavit/B-BBEE certificate, and a municipal account not older than three months, valid lease or lessor affidavit for local enterprise.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1022-B"
+        }
+      ],
+      "exclusions": [
+        "The tender rejects bids that are not fully completed or signed, lack required municipal account/lease/affidavit evidence, omit the completed BOQ, use uninitialled price corrections or correction fluid, are lodged in the wrong bid box or are late.",
+        "The City will not award to persons in the service of the State or entities with state-employed directors/managers/principal shareholders/stakeholders, or where a relevant conflict of interest exists.",
+        "If the transaction is expected to exceed R10 million, three years of annual financial statements must be submitted under the stated conditions.",
+        "The successful bidder may not subcontract more than 30% of the contract value to another enterprise."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Open the City of Ekurhuleni's official A-F 01-2027 tender page and download the free 'A-F 01-2027- FINAL BID DOCUMENT CATERING' document. The pack is available through the public City website; no email request, login credential or email application is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm that the bidder has a valid Certificate of Acceptability for the food premises that will prepare the meals and can provide the required breakfast/lunch catering, beverages, tableware, serving staff, transport, setup and clearing across venues within Ekurhuleni."
+        },
+        {
+          "step": 3,
+          "description": "Prepare two signed, contactable client reference letters on the clients' letterheads confirming successful catering-service delivery."
+        },
+        {
+          "step": 4,
+          "description": "Nominate the Catering Manager/Person in Charge with Regulation R638 food-safety training evidence and at least three years' catering/food-service experience including supervision; nominate one Code B driver and two kitchen assistants with South African IDs and at least one year of food-handling/kitchen experience each."
+        },
+        {
+          "step": 5,
+          "description": "Prove access to one enclosed LDV/bakkie or enclosed panel van using ownership, lease or a fully signed letter of intent to lease and the lessor's ownership proof where applicable."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the R40,000 financial-capacity evidence through one of the three accepted routes: qualifying financial-institution credit/finance confirmation; stamped bank statement showing at least R40,000 available funds; or a qualifying DFI funding commitment/pre-approval."
+        },
+        {
+          "step": 7,
+          "description": "Prepare the bidder's municipal account issued within three months, or a valid lease agreement, or a lessor affidavit; resolve or document any municipal arrears/payment arrangement. Complete CSD and municipal procurement compliance, and prepare the compulsory VAT registration number and required declaration/forms."
+        },
+        {
+          "step": 8,
+          "description": "Prepare the three most recent annual financial statements under the tender's over-R10-million declaration (the form says it must be completed for this bid), with the applicable audit/independent-review status or non-audited form where law permits, plus the required Form H municipal-account declaration."
+        },
+        {
+          "step": 9,
+          "description": "Complete and sign the Form of Bid and Forms A, B, C, D, E, G, H, I, J, K, L, M and N Parts 1 and 2 as applicable. Complete every price/BOQ line; include the relevant municipal/SMME/ownership information and proof for any specific goals claimed. Do not use correction fluid or erasable ink; initial every permitted amendment."
+        },
+        {
+          "step": 10,
+          "description": "The City has an information session on 20 January 2027 at 10:00 at Ekurhuleni Finance Head Office, Ground Floor Conference Room, corner Victoria and F H Odendaal Streets, Germiston. The session is non-compulsory under the City's official open-tender rule, and no bidder can be disqualified for non-attendance."
+        },
+        {
+          "step": 11,
+          "description": "Place the completed bid in a sealed envelope and endorse it externally with contract number A-F 01-2027. Deliver it to Bid Box Number Five (05), Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, using the entrance at 65 F H Odendaal Street, before 25 February 2027 at 10:00 SAST."
+        },
+        {
+          "step": 12,
+          "description": "No email is required to obtain the bid document, apply or submit. The named email addresses are enquiry contacts only; the mandatory submission route is sealed physical hand delivery. Do not email the City to resolve the draft contract's unfinished bracketed clauses. Monitor the official City tender page for a public corrigendum."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official City of Ekurhuleni A-F 01-2027 tender notice and document-download page",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/a-f-01-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official City of Ekurhuleni Open Tenders page (free access and non-compulsory information-session rule)",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "source_type": "issuer_procurement_policy_page"
+        },
+        {
+          "label": "Readable copy of City-issued A-F 01-2027 tender pack used for full-pack inspection (third-party mirror)",
+          "url": "https://www.rfqguy.co.za/tenders/documents/33711/view#page=2",
+          "source_type": "tender_pack_copy_mirror"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1022-A",
+          "source_title": "A-F 01-2027 – City of Ekurhuleni official tender notice",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/a-f-01-2027/",
+          "published_date": "2026-12-04",
+          "accessed_at": "2026-12-21T19:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official City of Ekurhuleni A-F 01-2027 tender notice indexed and accessed 21 December 2026. It confirms the bid description, publication on 4 December 2026, closing 25 February 2027 at 10:00, 120-day bid validity, information session on 20 January 2027 at 10:00 at Ekurhuleni Finance Head Office in Germiston, free download of the bid document, and sealed hand-delivery to the Golden Heights Building, 141 Victoria Street (corner Victoria and F H Odendaal), Germiston. The full official notice text identifies the required bid-box location and says the bid is hand-delivered in a sealed envelope marked with the bid number and description. The listed contact email is an enquiry contact only. The public notice links to a free download titled 'A-F 01-2027- FINAL BID DOCUMENT CATERING'. The official City Open Tenders policy page separately states that, since 25 November 2016, all information/briefing sessions are non-compulsory and no bidder may be disqualified for non-attendance."
+        },
+        {
+          "id": "SRC-1022-B",
+          "source_title": "A-F 01-2027 Final Bid Document Catering – full tender-pack copy",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "tender_pack_copy_mirror",
+          "url": "https://www.rfqguy.co.za/tenders/documents/33711/view#page=2",
+          "published_date": "2026-12-04",
+          "accessed_at": "2026-12-21T19:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "mandatory_gates",
+            "preferences",
+            "exclusions",
+            "application_steps",
+            "submission_method",
+            "amount_description",
+            "amount_conditions",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "A full readable copy of the City-branded 82-page bid document was accessed through a third-party mirror because the official City listing rendered the file download link but its page/PDF could not be opened by the web reader in this review. The copy was read in full-text form and visually screenshot-checked at the cover/closing/submission page (printed page 2), the Person in Charge staffing requirement (printed page 36), the two references/food-premises CoA disqualification table (printed page 39), and the R40,000 financial-capacity evidence form (printed page 42). The copied document matches the official City bid number, title, closing date/time, physical Bid Box 5 address, 120-day validity and official web listing. It specifies two signed contactable catering references; a valid local-authority Certificate of Acceptability for food premises; a Catering Manager/Person in Charge with R638/QCTO/Environmental Health Practitioner training and 3 years of food-service/catering supervision experience; one Code B driver; two kitchen assistants with SA IDs and one year relevant experience; one enclosed LDV/bakkie or panel van with ownership/lease/intent evidence; and financial resources of R40,000 through credit/finance letter, current bank statement or DFI letter. The bid includes Forms A, B, C, D, E, G, H, I, J, K, L, M and N parts 1/2. Form H is explicitly marked mandatory for this bid and describes a procurement expected to exceed R10m; the disqualification notice calls for three annual financial statements where that threshold applies. The notice requires a municipal account no older than 3 months or lease or lessor affidavit and applies arrears rules. It applies an 80/20 price/specific-goals system; specific goals total 20 points (women 4, youth 4, people with disabilities 4, EME 2, enterprise situated in Ekurhuleni 6). The service scope includes breakfast/lunch, beverages, setup/breakdown, wait/service staff and venue delivery across municipal facilities. Food-safety provisions include Regulation R638, hot food at 60°C or above, cold food at 5°C or below, hygienic transport and protected food containers. Work is allocated to a panel of up to 30 suppliers by final-score rotation, and indicative quantities are expressly for evaluation only. Material uncompleted clauses include '[must / need not]' for whether a catering manager/supervisor must attend every event, '[must / need not]' for halal certification, and a bracketed '[24]' hour headcount-confirmation period. These are retained as unresolved and not silently completed."
+        },
+        {
+          "id": "SRC-1022-C",
+          "source_title": "City of Ekurhuleni Open Tenders – official information/briefing session policy",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_procurement_policy_page",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T19:00:00+02:00",
+          "supports_fields": [
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "Official City Open Tenders page accessed 21 December 2026. It states that, as at 25 November 2016, all information and briefing sessions are no longer compulsory and no bidder can be disqualified for not attending these sessions. It also says bid documents are downloadable from the City website free of charge."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T19:00:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T19:00:00+02:00",
+      "updated_at": "2026-12-21T19:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The City official A-F 01-2027 page says the full bid document is available for free download on the City website, and provides a physical sealed hand-delivery route to Bid Box 5 at Golden Heights, 141 Victoria Street, Germiston. Named emails are for optional enquiries only; no email is required to acquire the pack, apply or submit. The official City Open Tenders page states that all information and briefing sessions have been non-compulsory since 25 November 2016 and no bidder may be disqualified for non-attendance; this applies to the 20 January 2027 information session. The official City page confirms deadline 25 February 2027 at 10:00 and 120-day validity. Full document contents were reviewed from a third-party mirror of the City-branded bid pack because the official download did not open via the web reader; the mirror's copy matches the issuer notice particulars. No email was sent. Keep PUB-VERIFICATION-REQUIRED until an independent reviewer checks the exact official-hosted PDF/corrigenda and the following material drafting gaps are resolved publicly: (1) the service-level clause leaves '[must / need not]' unfinished regarding supervisor presence at events; (2) the dietary clause leaves '[must / need not]' unfinished regarding halal certification; (3) the headcount confirmation period appears as '[24]' hours in brackets. Form H says it must be completed for this bid as an over-R10m transaction, and the rejection notice requires three years of annual financial statements for such bids. Do not treat estimated quantities as guaranteed panel orders.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2027-01-20T10:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Obtain the official tender pack through the City of Ekurhuleni A-F 01-2027 web page and monitor that official page for corrigenda before close.",
+        "Confirm the food premises to be used for preparation has a valid local-authority Certificate of Acceptability under Regulation R638 of 2018, valid on 25 February 2027.",
+        "Prepare two signed, contactable client reference letters on client letterheads confirming successful catering service delivery.",
+        "Nominate a Catering Manager/Person in Charge with the required R638/QCTO/SETА (only for training before 1 July 2024)/Environmental Health Practitioner food-safety training evidence and at least three years of catering or food-service operations experience including supervision of catering staff.",
+        "Provide one Code B driver and two kitchen assistants with South African IDs and CVs showing at least one year of relevant food-handling/kitchen experience each.",
+        "Provide evidence for one enclosed light delivery vehicle (LDV/bakkie) or panel van through ownership, lease or a fully signed letter of intent to lease; if leased, include the lessor's proof of ownership.",
+        "Prepare R40,000 financial ability evidence via a registered financial institution's credit/facility letter within six months, a stamped bank statement no older than one month showing funds, or a DFI confirmation/pre-approval within six months.",
+        "Prepare a municipal account not older than three months, or a valid lease, or a lessor affidavit; check that the bidder and relevant directors/members are not in arrears beyond the thresholds, unless an accepted payment arrangement is evidenced.",
+        "Prepare Form H and three years of annual financial statements because Form H is expressly mandatory for this bid as a transaction expected to exceed R10 million; follow the bidder-specific audit/independent-review requirements or submit non-audited statements where legally permitted.",
+        "Complete the Form of Bid and all required forms A, B, C, D, E, G, H, I, J, K, L, M and N Parts 1 and 2 as applicable; provide CSD/compliance details and the compulsory VAT registration number.",
+        "Price every breakfast and lunch BOQ item; include food, beverage, labour, transport, setup, equipment, tableware, consumables, waste removal, cleaning and VAT. Check the food-temperature and safe-transport standards, including hot food at 60°C+ and cold food at 5°C or below.",
+        "Assess specific-goal points and compile evidence for women, youth, people with disabilities, EME and local Ekurhuleni enterprise criteria. The local-business criterion is worth 6 points and can be supported by a current municipal account, valid lease or lessor affidavit.",
+        "Review the unfinished clauses on supervisor attendance, halaal certification and the bracketed headcount notice period. Do not assume which option applies or email the City to ask; rely on a public corrigendum.",
+        "Attend the non-compulsory information session at Ekurhuleni Finance Head Office, Ground Floor Conference Room, corner Victoria and F H Odendaal Streets, Germiston, on 20 January 2027 at 10:00 if useful; non-attendance cannot disqualify a bidder.",
+        "Submit a sealed, externally endorsed bid in Bid Box 5 at Golden Heights, Ground Floor, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, entering via 65 F H Odendaal Street, by 25 February 2027 at 10:00 SAST."
       ]
     }
   ]
