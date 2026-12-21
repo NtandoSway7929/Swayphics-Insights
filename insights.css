@@ -229,7 +229,7 @@ body.insights-site .insights-footer .footer-link-group a:hover,body.insights-sit
 .insights-tool-promo p{max-width:670px;margin:0;color:var(--insights-muted);font-size:.86rem}
 .insights-tool-promo a,.presence-support a{color:#3156b8;font-size:.86rem;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .insights-tool-promo a:hover,.presence-support a:hover{color:#203e87}
-.footer-links button{padding:0;border:0;background:transparent;font:inherit;cursor:pointer;text-decoration:none}
+.footer-links button{padding:0;border:0;background:transparent;cursor:pointer;text-decoration:none}
 .footer-links button:hover{text-decoration:underline;text-underline-offset:4px}
 .insights-cookie-banner{position:fixed;z-index:100;right:22px;bottom:22px;left:22px;display:flex;max-width:900px;align-items:center;justify-content:space-between;gap:20px 28px;margin:0 auto;padding:18px 20px;border:1px solid #d9dce3;background:#fff;color:#242630;box-shadow:0 12px 32px rgba(20,28,44,.16)}
 .insights-cookie-banner[hidden]{display:none!important}
