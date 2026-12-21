@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,289 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1030",
+      "slug": "cbrta-office-furniture-panel-supply-delivery-assembly-60-months",
+      "title": "C-BRTA/HO/2026-2027/10: Panel of five suppliers for office-furniture supply, delivery, installation and assembly",
+      "issuer_name": "Cross-Border Road Transport Agency",
+      "issuer_aliases": [
+        "C-BRTA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "C-BRTA invites experienced furniture suppliers to form a panel of up to five service providers for a 60-month needs-based arrangement to supply, deliver, install and assemble new office furniture across its Centurion head office and regional offices, and where required disassemble existing furniture as part of installation. The catalogue includes boardroom tables, server units, desks, chairs, sofas and soft seating, cupboards, filing cabinets and related office furniture. Suppliers must provide current catalogues when updated; deviations from the published specifications must be approved by the Bid Adjudication Committee before procurement. Orders are issued as needs arise over the five-year panel term.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No total contract value, guaranteed minimum order volume or firm price schedule is stated in the panel RFB. The panel is needs-based for 60 months; suppliers are later engaged through task directives/quotations and specific orders. Appointment of up to five providers is based on functionality ranking. The evaluation furniture plan of 20 offices, each with a desk, chair, round table, four chairs, pedestal and cupboard, is expressly for project-plan evaluation only and is not a guaranteed order quantity.",
+      "amount_conditions": "Specific-goal/price evaluation applies at the later RFQ stage. The RFB requires price quotes and pricing schedules as part of task directives/quotations. A provider remains responsible for goods until C-BRTA completes assembly inspection and accepts delivery; provider must repair damage to C-BRTA premises/property caused during delivery/assembly.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-10",
+      "closing_date": "2027-02-10",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-COOPERATIVE",
+        "APP-TRUST-OTHER",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [
+        "Gauteng",
+        "Mpumalanga",
+        "KwaZulu-Natal",
+        "Limpopo",
+        "Northern Cape",
+        "North West",
+        "Free State"
+      ],
+      "locations": [
+        "C-BRTA Head Office, Eco Point Office Park, Block A, Eco Park, 350 Witch-Hazel Avenue, Centurion, Gauteng",
+        "44 Murray Street, Nelspruit/Mbombela, Mpumalanga",
+        "John Ross House, 16th Floor, Margaret Mncadi Avenue, Durban, KwaZulu-Natal",
+        "109 Ruiter Street, Mokopane, Limpopo",
+        "Stand 1070, De Drift Plaza, Louisvale Road, Upington, Northern Cape",
+        "No. 7 Bhyat Centre, corner Coetzee and Gerrit Maritz Street, Zeerust, North West",
+        "32 Voortrekker Street, Ladybrand, Free State",
+        "Traffic Control Centre, Weighbridge, National Road N1, Musina, Limpopo"
+      ],
+      "sectors": [
+        "SEC-RETAIL",
+        "SEC-MANUFACTURING",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1030-A",
+          "label": "Submit a sealed bid by hand delivery or courier to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, with receipt logged at reception. Main bid condition clause 3.42 prohibits internet/email submissions from bidders with offices in the Republic of South Africa; this prevails over the contradictory SBD1 line that says responses may be emailed.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-B",
+          "label": "Submit completed and signed bidder forms (including SBD1, SBD4 and the preference claim form) and CSD/tax compliance evidence. The Phase 1 administrative table marks these documents as non-submission items that do not trigger immediate disqualification on the initial YES/NO checklist, although tax non-compliance must be remedied within seven days before award and failure to provide complete/inaccurate bid documents may result in disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-C",
+          "label": "The provider must be capable of supplying, delivering, installing and assembling new furniture at C-BRTA's eight listed offices in South Africa and must assist with disassembly of existing furniture where required. Furniture items must match the published specifications or be equivalent; deviations/variations from the specifications require prior Bid Adjudication Committee authorisation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-D",
+          "label": "Provide the requested project lead/client-liaison CV and senior carpentry artisan CV, together with company furniture project references and signed warranty/guarantee confirmation, for the functionality evaluation. The documents are scored and the bidder must achieve at least 75/100 overall; failure to provide CVs/reference letters or warranty evidence reduces points and may prevent meeting the functionality threshold.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-E",
+          "label": "Submit a project plan and quality-management plan showing deliverables, activities, timelines and responsibilities, and submit a maintenance/repair/replacement plan showing the process and turnaround time from receipt of request to redelivery.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1030-A",
+          "label": "Functionality: 100 points; minimum threshold 75",
+          "description": "Past performance/experience 30 points: signed dated client reference letters on client letterheads for locally completed office-furniture supply/delivery/installation/assembly projects of similar scope during the previous six years; number of references (5+=10, 3–4=7, 1–2=5, none/irrelevant=0) and combined contract value (>R3m=20, R2,000,001–R3m=10, R1,000,001–R2m=5, below R1m or missing=0). Personnel capacity 20 points: project manager/client liaison with Matric/Grade 12+ and CV (more than 8 years=10, 6–8=7, 3–5=5, below 3=0); senior carpentry artisan CV (more than 8 years=10, 6–8=7, 3–5=5, below 3=0). Warranty 20 points: seating (5+ years=10, 2–4 years=5, 6–12 months=3, below 6 months/no guarantee=0); carpentry workmanship (more than 24 months=10, 12–24=5, 6–11=3, below 6/no warranty=0). Project and quality plan 20 points: activities=10, activities/timelines/deliverables=15, plus quality-management timelines and key-resource responsibilities=20. Maintenance plan 10 points: no plan or more than 10 working days=0; 5–10 working days=5; less than 5 working days=10. Bidders below 75/100 are not considered further.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1030-A",
+          "label": "80/20 price and specific-goals evaluation at RFQ stage",
+          "description": "The RFB states that Phase 3 price/specific-goals evaluation applies at the RFQ stage. The specific goals are B-BBEE Level 1–4 (10 points), women-owned enterprises (5 points) and enterprises owned by people with disabilities (5 points), with B-BBEE/sworn affidavit, CSD and medical-report verification as specified. These points are not the initial panel functionality ranking.",
+          "gate_type": "preference",
+          "applies_to": "subsequent_rfq",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        }
+      ],
+      "exclusions": [
+        "Bidders below the 75/100 functionality threshold are not considered further for panel appointment.",
+        "Bid submissions from bidders with offices in the Republic of South Africa may not be made via the internet or email under clause 3.42, notwithstanding the SBD1 option.",
+        "C-BRTA may appoint no more than five providers based on highest functionality scores; ties are resolved by drawing lots.",
+        "The panel is needs-based and does not guarantee minimum order volumes, values, frequency or revenue.",
+        "The supplier remains responsible for furniture/goods until C-BRTA's assembly inspection and acceptance and must repair any damage caused during delivery/assembly."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download and review the complete 66-page RFB from C-BRTA's public tender page. The bid pack is publicly accessible; no email request or login is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm capacity to supply, deliver, install and assemble office furniture at eight C-BRTA sites across Gauteng, Mpumalanga, KwaZulu-Natal, Limpopo, Northern Cape, North West and Free State, with removal/disassembly of existing items where required."
+        },
+        {
+          "step": 3,
+          "description": "Prepare five or more signed, dated client reference letters on different clients' letterheads for similar local furniture projects successfully completed in the last six years. To achieve full experience score, combined project value must exceed R3 million."
+        },
+        {
+          "step": 4,
+          "description": "Nominate a project manager/client liaison with Matric/Grade 12 or higher and prepare a detailed CV (more than eight years receives 10 points). Nominate a senior carpentry artisan and prepare a CV showing employment history and relevant experience (more than eight years receives 10 points)."
+        },
+        {
+          "step": 5,
+          "description": "Provide written/certified proof of seating warranties of five years or more and carpentry-workmanship warranties over 24 months to claim full warranty points."
+        },
+        {
+          "step": 6,
+          "description": "Prepare a project and quality-management plan with item specification controls, activities, responsibilities, timelines, deliverables, inspection/quality checks and site-by-site delivery/installation arrangements for the 20-office evaluation model. The model is for evaluation only, not guaranteed order quantities."
+        },
+        {
+          "step": 7,
+          "description": "Prepare a repair/replacement maintenance plan that completes the process from request receipt to redelivery within less than five working days for full 10 points."
+        },
+        {
+          "step": 8,
+          "description": "Prepare product catalogues/specifications for boardroom tables, desks, chairs, visitor/draughtsman chairs, couches/soft seating, cupboards, filing cabinets, server units and related office furniture. Submit updated catalogues when requested during the panel term; deviations from specifications require prior BAC approval."
+        },
+        {
+          "step": 9,
+          "description": "Complete and sign SBD1, SBD4, SBD6.1, CSD/tax information and all other bid forms. Tax non-compliance may be corrected within seven days before award; SBD6.1 omission leads to zero preference points."
+        },
+        {
+          "step": 10,
+          "description": "The non-compulsory Microsoft Teams briefing is scheduled for 13 January 2027; the official cover gives the date but no specific start time. Attendance is not compulsory and is not a disqualification condition."
+        },
+        {
+          "step": 11,
+          "description": "Physically hand-deliver or courier the signed bid to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, at the reception bid box before 10 February 2027 at 11:00. Sign the reception delivery register. Clause 3.42 expressly rejects email/internet bids from RSA-office bidders despite SBD1's contradictory email option."
+        },
+        {
+          "step": 12,
+          "description": "After panel appointment, anticipate order-specific quotations/task directives; the 80/20 price and specific-goal scoring is stated to apply at the RFQ stage. C-BRTA may appoint up to five providers based on functionality and use a draw of lots to resolve tied scores."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official C-BRTA/HO/2026-2027/10 tender page – office-furniture supply panel",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-appointment-of-a-panel-of-five-service-providers-to-supply-delivery-install-and-assemble-office-furniture-at-c-brta-offices-for-60-months",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official C-BRTA full 66-page office-furniture RFB",
+          "url": "https://www.cbrta.co.za/uploads/files/C-BRTA-HO-2026-2027-10.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official C-BRTA tender register",
+          "url": "https://www.cbrta.co.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1030-A",
+          "source_title": "C-BRTA/HO/2026-2027/10 – Panel of five service providers to supply, deliver, install and assemble office furniture (66-page RFB)",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://www.cbrta.co.za/uploads/files/C-BRTA-HO-2026-2027-10.pdf",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-21T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official 66-page C-BRTA PDF opened, text-reviewed and visually screenshot-inspected on 21 December 2026, including cover, scope and office addresses, product examples, administrative evaluation, functionality and SBD1/main submission clauses. Cover confirms bid C-BRTA/HO/2026-2027/10, publish 10 December 2026, non-compulsory Teams briefing on 13 January 2027 (date given but no time specified on cover), 120-day validity, close 10 February 2027 at 11:00, and physical hand delivery/courier to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, reception bid box; bidder must sign register on delivery. Main clause 3.42 expressly states RSA-office bidders' bids are not accepted via internet/email, despite contradictory SBD1 email line; main conditions prevail. Enquiries may be emailed. C-BRTA intends to appoint at most five highest-scoring providers for 60 months on a needs basis. Eight offices: Centurion (Gauteng); Nelspruit/Mbombela (Mpumalanga); Durban (KZN); Mokopane and Musina (Limpopo); Upington (Northern Cape); Zeerust (North West); Ladybrand (Free State). Scope includes new office furniture supply/delivery/install/assembly and disassembly of existing furniture when required. Product families include boardroom furniture, server units, soft seating, office chairs, desks, cupboards, filing cabinets and related goods. Suppliers must submit recent catalogues as they change; deviations require BAC approval. Functionality total 100, minimum 75. Past performance 30: 5+ client references=10; combined project value >R3m=20. References must concern local similar completed projects in last six years; same client counts once for number but project values are combined. Personnel 20: project manager/client liaison Matric/Grade 12+ and CV (more than 8 years=10, 6–8=7, 3–5=5); senior carpentry artisan CV (more than 8 years=10, 6–8=7, 3–5=5). Warranty 20: seating (5+ years=10) and carpentry workmanship (>24 months=10), certificates/written confirmations required. Project/quality plan 20: activities=10; activities, timelines and deliverables=15; plus quality management timelines and key-resource responsibilities=20. Project plan example for 20 offices (desk, chair, round table, four chairs, pedestal, cupboard each) is expressly for evaluation only. Maintenance plan 10: repair/replacement turnaround under five working days=10; 5–10 days=5; no plan or >10 days=0. Price/specific goals is 80/20 and expressly applies at later RFQ stage (not initial panel functionality); B-BBEE levels1–4=10, women-owned=5, disabled-owned=5. Administrative checklist: SBD1, CSD/tax (7 days to correct), SBD4 and SBD6.1 all marked NO on immediate-disqualification list; incomplete/inaccurate documentation and failure to meet requirements can still lead to rejection, SBD6.1 omission gives zero specific-goal points. No fixed panel value or guaranteed orders/quantity."
+        },
+        {
+          "id": "SRC-1030-B",
+          "source_title": "C-BRTA Official tender page – C-BRTA/HO/2026-2027/10 office furniture panel",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-appointment-of-a-panel-of-five-service-providers-to-supply-delivery-install-and-assemble-office-furniture-at-c-brta-offices-for-60-months",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-21T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official C-BRTA tender page accessed 21 December 2026. Lists C-BRTA/HO/2026-2027/10, published 10 December 2026, non-compulsory briefing 13 January 2027, close 10 February 2027 at 11:00, 120-day bid validity, physical bid-box/courier route to Centurion, and direct link to full RFB. Neither page nor cover gives a briefing start time."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T20:00:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T20:00:00+02:00",
+      "updated_at": "2026-12-21T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official 66-page PDF and C-BRTA opportunity page are publicly accessible; no email request or credentials are needed. Main bid condition clause 3.42 explicitly rejects internet/email bids from bidders with offices in South Africa despite SBD1's contradictory email submission line; physical hand-delivery/courier is required for RSA bidders. Optional enquiries by email are not required to access or submit. No issuer email was sent. Bid closes 10 February 2027 at 11:00; cover states non-compulsory briefing 13 January 2027 but no start time. C-BRTA aims to appoint up to five providers for 60 months on a needs basis across eight offices in Gauteng, Mpumalanga, KZN, Limpopo, Northern Cape, North West and Free State. Functionality 75/100 minimum; references, project lead and carpentry CVs, warranty, project/quality and maintenance plans scored. Price/specific goals (80/20) apply at later RFQ stage. No value or minimum quantities are guaranteed; 20-office project plan example is expressly for evaluation only, not guaranteed orders. The initial administrative table marks SBD1, CSD/tax, SBD4 and SBD6.1 as NO immediate-disqualification items; all required documents still need completion and tax non-compliance corrected within seven days before award. Updated catalogue requirement applies during panel term; deviations need BAC approval. Keep PUB-VERIFICATION-REQUIRED until an independent second review checks the 20-office evaluation model, reference value aggregation, warranty, maintenance turnaround and after-sales obligations. Do not present panel appointment as guaranteed revenue.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Download the full official 66-page RFB; confirm 10 February 2027 at 11:00 SAST and the 13 January 2027 non-compulsory briefing date. Official sources do not state the briefing time.",
+        "Confirm ability to supply, deliver, install and assemble office furniture at eight C-BRTA sites across Gauteng, Mpumalanga, KwaZulu-Natal, Limpopo, Northern Cape, North West and Free State.",
+        "Prepare five or more signed, dated client reference letters on distinct clients' letterheads for similar local furniture projects completed in the previous six years. Combined project value above R3m earns the maximum experience score.",
+        "Nominate a project manager/client liaison with Matric/Grade 12 or higher and a senior carpentry artisan; provide CVs with dated work histories. More than eight years earns full points for each role.",
+        "Provide documentary warranty confirmation: seating five years or longer and carpentry workmanship over 24 months for maximum warranty points.",
+        "Prepare a project and quality plan with deliverables, activities, timelines, quality management milestones and responsibilities. The 20-office model is only an evaluation example.",
+        "Prepare a maintenance plan that completes repair/replacement and redelivery within less than five working days for maximum points.",
+        "Prepare product catalogues/specifications for boardroom tables, desks, chairs, soft seating, cupboards, filing cabinets, server units and related furniture; keep catalogues updated and obtain BAC approval for deviations.",
+        "Complete SBD1, SBD4, SBD6.1, CSD/tax and all bid forms. Tax non-compliance may be corrected within seven days before award; lack of SBD6.1 results in zero preference points.",
+        "Understand that the panel has up to five providers, 75/100 functionality minimum and 80/20 price/specific-goals at RFQ stage; needs-based panel appointment guarantees no volume or revenue.",
+        "For a South African bidder, do not submit via email; clause 3.42 overrides the SBD1 email line. Hand-deliver/courier the signed bid to the Centurion reception bid box and sign the delivery register."
       ]
     }
   ]
