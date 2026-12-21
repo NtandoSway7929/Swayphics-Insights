@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,243 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1014",
+      "slug": "ggda-09-2026-27-impact-evaluation-study",
+      "title": "GGDA/09/2026-27: Impact evaluation of GGDA Group investments and interventions",
+      "issuer_name": "Gauteng Growth and Development Agency",
+      "issuer_aliases": [
+        "GGDA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "GGDA seeks a suitably qualified service provider to conduct a nine-month developmental impact, localisation, value-chain and impact-evaluation study of selected GGDA Holdings investments, infrastructure programmes and interventions. The evaluation covers implementation, economic and social outcomes, local procurement, supplier participation, township and MSME development, job creation, industrialisation, transformation, risks, benchmarking and policy/implementation recommendations. The assignment requires mixed-method research, statistical and qualitative analysis, physical site visits, investor/supplier/MSME interviews, stakeholder consultations, value-chain tracing and procurement mapping. This is a specialist professional-services contract, not a funding programme.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or budget is stated in the published tender pack. Bidders must submit a detailed costed proposal across the inception, evaluation design, status-quo analysis, fieldwork/data collection, analysis, draft report, rollout plan and final report/close-out stages.",
+      "amount_conditions": "The financial proposal is submitted in a separate sealed envelope from the technical proposal. The offer must remain valid for 120 days from the tender closing date.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-01-26",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1014-A",
+          "label": "Submit a fully completed and signed SBD1 Invitation to Bid and SBD4 Bidder Disclosure. Incomplete or unsigned mandatory bidding documents are liable to disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        },
+        {
+          "id": "GATE-1014-B",
+          "label": "Submit a valid CIPC certificate of incorporation/company registration documents or CSD report as accepted by the tender, the bidder's company profile and organisational structure, and a valid B-BBEE verification certificate or qualifying sworn affidavit.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        },
+        {
+          "id": "GATE-1014-C",
+          "label": "Submit the signed Integrity Pact for Businesses. A JV/consortium or primary bidder with a subcontractor must state that arrangement and include the fully signed agreement; a JV/consortium must submit a consolidated B-BBEE status-level verification certificate.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        },
+        {
+          "id": "GATE-1014-D",
+          "label": "Submit SARS Tax Compliance Status PIN and a CSD summary report. Each party in a JV/consortium must submit its own TCS PIN and CSD summary report.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        },
+        {
+          "id": "GATE-1014-E",
+          "label": "Submit a comprehensive technical proposal addressing the full scope, including the evaluation methodology, economic/social/environmental impact techniques, surveys/interviews/focus groups, data sources and collection, stakeholder engagement, value-chain and procurement mapping, reporting and recommendations; also include a detailed skills-transfer/development proposal.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        },
+        {
+          "id": "GATE-1014-F",
+          "label": "Provide a proposed specialist team and organogram with CVs and evidence of relevant postgraduate M&E/research and sector experience. The project manager is specified to have a Master's degree in Economic Management Sciences at NQF level 9 or above and relevant research/M&E qualifications; the project team is specified at Honours/NQF level 8 or above and the evaluation criteria require at least three CVs covering investment facilitation, infrastructure deployment and job creation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        },
+        {
+          "id": "GATE-1014-G",
+          "label": "Submit one original printed technical proposal and one matching USB copy in the first sealed envelope, and one original printed financial proposal and one matching USB copy in the second sealed envelope. Deposit both envelopes into the official bid box at The Innovation Centre, Reception, 1 Mark Shuttleworth Street, Lynnwood, Pretoria, before 26 January 2027 at 11:00. Email, fax and similar electronic submissions are not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1014-A",
+          "label": "Technical functionality: 100 points; minimum threshold 70",
+          "description": "Bidder experience 15 points: 1–5 relevant appointment/reference letters from the last seven years, at 3 points per letter. Methodology and proposal 39 points: impact-evaluation techniques, economic/social/environmental impacts, and data-collection methods. Skills transfer to GGDA staff 16 points. Key personnel experience and qualifications 30 points, including the project manager and at least three CVs in the focus areas. Bidders scoring below 70/100 are disqualified from the price/preference stage.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1014-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "Bidders that attain at least 70/100 in functionality proceed to the 80/20 evaluation: 80 price points and 20 specific-goal points. EME/QSE and other B-BBEE evidence requirements are specified in the pack; a consortium/JV requires a consolidated B-BBEE certificate.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1014-A"
+        }
+      ],
+      "exclusions": [
+        "Bids will not be considered from persons in the service of the State, companies with directors who are persons in the service of the State, or close corporations with state-employed members.",
+        "Incomplete pricing proposals or mandatory returnables may render the bid non-responsive or disqualified.",
+        "Electronic/email, fax, telegram or similar tender submissions are not accepted."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download and review the full official GGDA/09/2026-27 tender PDF from GGDA's public tender register. No email request, registration credential or application pack by email is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the organisation has demonstrable professional impact-evaluation, monitoring-and-evaluation and economic value-chain expertise relevant to GGDA investment, infrastructure, trade, localisation and job-creation programmes."
+        },
+        {
+          "step": 3,
+          "description": "Prepare a company profile and relevant impact-evaluation project history, appointment/reference letters from the previous seven years, a detailed technical proposal and mixed-method methodology, skills-transfer plan and comprehensive cost proposal."
+        },
+        {
+          "step": 4,
+          "description": "Assemble the project manager and specialist team: Master's degree in Economic Management Sciences (NQF 9+) and relevant M&E/research qualifications for the project manager; Honours/NQF 8+ project team CVs; at least three CVs covering investment facilitation, infrastructure deployment and job creation."
+        },
+        {
+          "step": 5,
+          "description": "Complete and sign SBD1, SBD4, SBD6.1 as applicable, Integrity Pact, CIPC/CSD, tax-compliance and B-BBEE evidence. For a JV/consortium or subcontract arrangement, include the signed agreement and applicable consolidated B-BBEE evidence."
+        },
+        {
+          "step": 6,
+          "description": "Prepare two separate sealed envelopes: technical proposal (one original hardcopy plus one USB copy) and financial proposal (one original hardcopy plus one USB copy). Keep the detailed pricing in the separate financial envelope."
+        },
+        {
+          "step": 7,
+          "description": "Deposit both sealed envelopes into the bid box at The Innovation Centre (Reception), 1 Mark Shuttleworth Street, Lynnwood, Pretoria, no later than 26 January 2027 at 11:00 SAST. Clearly endorse the envelope with the closing date, company name and return address; for courier submission, make sure the bid description is endorsed on the courier packaging and reaches the bid box by the closing time."
+        },
+        {
+          "step": 8,
+          "description": "Optional requests for written information must be directed only to the tender's nominated GGDA email addresses by 19 January 2027. The complete pack is publicly accessible and no email is required to obtain documents, apply or submit. Under the no-email research rule, do not email the issuer to clarify; rely only on public clarifications/corrigenda."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official GGDA/09/2026-27 full impact evaluation tender pack",
+          "url": "https://ggda.co.za/wp-content/uploads/2026/12/GGDA-09-2026-27-IMPACT-EVALUATION-STUDY.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "GGDA official tenders register",
+          "url": "https://ggda.co.za/tenders/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1014-A",
+          "source_title": "GGDA/09/2026-27 Impact Evaluation Study – Invitation to Bid and Terms of Reference",
+          "source_issuer": "Gauteng Growth and Development Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://ggda.co.za/wp-content/uploads/2026/12/GGDA-09-2026-27-IMPACT-EVALUATION-STUDY.pdf",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T18:05:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full 46-page official GGDA PDF visually inspected (cover page screenshot plus relevant requirements, TOR and evaluation sections) on 21 December 2026. The cover identifies GGDA/09/2026-27, issue date 11 December 2026, close 26 January 2027 at 11:00, bid validity 120 days and explicitly says there is no briefing. It specifies two sealed envelopes: a technical original hardcopy plus USB and a financial original hardcopy plus USB, deposited at The Innovation Centre reception, 1 Mark Shuttleworth Street, Lynnwood, Pretoria. The scope is a nine-month impact-evaluation study of GGDA Group investments/interventions with mixed-method research, site visits, interviews, stakeholder consultation, procurement mapping and value-chain tracing. Mandatory documents include completed signed SBD1 and SBD4, Integrity Pact, CIPC registration or CSD, company profile, B-BBEE evidence, tax/CSD, and signed JV/consortium agreement and consolidated B-BBEE where applicable. Functionality is 100 points with 70 minimum; bidder experience 15, methodology 39, skills transfer 16 and key personnel 30. It proceeds to 80/20 price/specific goals. The full pack is public. Enquiries must be submitted in writing to nominated GGDA emails by 19 January 2027, but no email is required to obtain the publicly accessible documents or to bid/submit. Clause 4.3 expressly rejects email, fax and similar bid submissions. The financial pricing schedule on printed page 21 incorrectly labels the bid number GGDA/09/2025-26/IMPACTEVALUATION, whereas cover and main documents identify GGDA/09/2026-27; that discrepancy is recorded for review. No bid bond requirement was found in the reviewed administrative checklist; generic GCC includes post-award performance security but the specified amount in special conditions was not identified, so no pre-bid bond is asserted."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:05:00+02:00",
+      "next_review_at": "2027-01-06",
+      "created_at": "2026-12-21T18:05:00+02:00",
+      "updated_at": "2026-12-21T18:05:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. Public full PDF and GGDA tender register are available without email. Applicants may optionally request written information from the three nominated GGDA email addresses by 19 January 2027, but the pack is already publicly accessible and the bid is submitted physically; no email is required to obtain the pack, start the bid or submit. The pack expressly rejects email/fax bids. Important document defect: the financial pricing schedule on printed page 21 uses bid number GGDA/09/2025-26/IMPACTEVALUATION while the cover identifies GGDA/09/2026-27; the same pricing schedule repeats the 26 January 2027 closing date, 11:00 time and 120-day validity. Record mismatch as unresolved; seek only an official public corrigendum and do not email GGDA. A second reviewer must recheck the full pack and any public addenda before approval.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Review the complete official tender pack and any public corrigendum/addendum.",
+        "Confirm ability to complete a nine-month mixed-method impact evaluation covering developmental impact, localisation, investment implementation, supplier value chains, MSMEs, township participation, job quality and industrialisation.",
+        "Prepare evidence of relevant impact-evaluation assignments from the last seven years and up to five appointment/reference letters, each identifying the project, dates, client and tenure.",
+        "Develop the technical proposal with economic/social/environmental impact analysis, data sources, surveys, interviews, focus groups, site visits, value-chain/procurement mapping and policy recommendations.",
+        "Develop a detailed skills-transfer plan including information-sharing tools, methodology transfer, staff workshops and GGDA staff involvement in fieldwork, analysis and validation.",
+        "Confirm the proposed project manager holds the specified Master's degree in Economic Management Sciences (NQF 9+) with research/M&E qualifications and prepare specialist CVs (NQF 8+), at least three across investment facilitation, infrastructure deployment and job creation.",
+        "Prepare CIPC or CSD, SARS TCS, CSD summary report, B-BBEE sworn affidavit/certificate, SBD1, SBD4, SBD6.1 and the signed Integrity Pact; include JV/consortium documents and consolidated B-BBEE where applicable.",
+        "Keep the technical and financial proposal separate; prepare one original printed copy and one USB copy for each envelope.",
+        "Do not omit the required company name, return address and closing date from the envelope; courier packaging must also clearly state the bid details.",
+        "Check the GGDA tender register for a public correction of the incorrect GGDA/09/2025-26 number in the financial pricing schedule."
       ]
     }
   ]
