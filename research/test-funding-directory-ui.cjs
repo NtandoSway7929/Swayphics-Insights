@@ -41,7 +41,7 @@ assert.match(detailJs, /e.key==="Escape"/);
 assert.match(detailCss, /\.detail-facts/);
 assert.match(detailCss, /@media\(max-width:680px\)/);
 assert.match(js, /event\.key === "Escape"/);
-assert.equal(data.version,"1.0.0");
+assert.equal(data.schema_version,"1.0.0");
 assert.deepEqual(data.records,[]);
 
 async function runDetail(record, query = "?slug=safe-test-record") {
