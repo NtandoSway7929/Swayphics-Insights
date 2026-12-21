@@ -48,7 +48,7 @@
     if (text) {
       toastTimer = window.setTimeout(function () {
         status.classList.remove("is-visible");
-      }, isError ? 7000 : 4500);
+      }, isError ? 10000 : 8000);
     }
   }
   function formatDate(value) {
