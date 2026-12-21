@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,290 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1013",
+      "slug": "gde-gt-gde-074-2026-potable-water-supply-delivery",
+      "title": "GDE GT/GDE/074/2026: Potable-water supply and delivery to GDE institutions",
+      "issuer_name": "Gauteng Department of Education",
+      "issuer_aliases": [
+        "GDE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "The Gauteng Department of Education seeks providers to supply and deliver potable water from approved municipal collection points to schools and other GDE institutions across the province for 36 months. One or more providers may be appointed per region/subregion, with an estimated service demand that can rise or fall during the contract. Bidders choose no more than two of six areas: Tshwane 1, Tshwane 2, Johannesburg, Ekurhuleni, Sedibeng 1 or Sedibeng 2. The pricing schedule is a rate per kilolitre for each selected region/subregion and year.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or guaranteed minimum water volume is stated. Water demand is an estimate and may increase or decrease according to institutional requirements. Pricing is quoted per kilolitre, VAT inclusive, for the selected region(s)/sub-region(s) across three years.",
+      "amount_conditions": "Rates must cover labour, tank/tanker cleaning, materials, transport, delivery, water-test results, preliminaries, price fluctuation, overhead, profit, Occupational Health and Safety requirements, risks and any other delivery cost. Successful bidders must provide a performance guarantee equal to 10% of annual contracted value within 14–30 days after award.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-03-05",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Tshwane 1",
+        "Tshwane 2",
+        "Johannesburg",
+        "Ekurhuleni",
+        "Sedibeng 1",
+        "Sedibeng 2"
+      ],
+      "sectors": [
+        "SEC-ENVIRONMENT-WATER-WASTE"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1013-A",
+          "label": "Submit a tender/bid guarantee (bid bond) of R350,000 issued by a South African registered commercial bank in the bidder's name. It must remain valid for at least 30 calendar days beyond the tender-validity period.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        },
+        {
+          "id": "GATE-1013-B",
+          "label": "Submit water-quality test results for both the municipal hydrant/source from which the bidder proposes to collect potable water and the bidder's own water tankers. Each set of results must be issued by a SANAS-accredited laboratory and demonstrate compliance with SANS 241: Drinking Water Quality.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "water_source_and_equipment",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        },
+        {
+          "id": "GATE-1013-C",
+          "label": "Provide at least two roadworthy water tankers. Each tanker must meet the stated vehicle-mass criteria (tare mass 3,500–8,000 kg; GVM 7,000–18,000 kg), have a valid roadworthy certificate/licence and carry a 5–12 kilolitre water tank. Ownership, financing or lease/letter-of-intent evidence must match the bidder's proposed arrangement.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_equipment",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        },
+        {
+          "id": "GATE-1013-D",
+          "label": "Provide a valid SARS Tax Compliance Status PIN and Central Supplier Database details. Consortium/JV/subcontracting participants must each provide the separate tax PIN/CSD information required by the tender.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        },
+        {
+          "id": "GATE-1013-E",
+          "label": "Do not fall within the tender's state-employment exclusions: bids are not considered from persons in the service of the state, companies with state-employed directors or close corporations with state-employed members.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        },
+        {
+          "id": "GATE-1013-F",
+          "label": "Submit the complete and signed original Section 1 bid pack and the completed/signed Section 2 pricing schedule, along with every required mandatory returnable. The document has conflicting packaging instructions (separate sections/envelopes versus both sections bound and indexed in one envelope); the correct packaging method needs an official public correction before relying on it.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        },
+        {
+          "id": "GATE-1013-G",
+          "label": "Select at least one and no more than two preferred regions/sub-regions in the prescribed selection table. The tender states that failing to select a region/sub-region causes disqualification, and a bidder cannot be awarded more than one selected area.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        },
+        {
+          "id": "GATE-1013-H",
+          "label": "The appointed bidder must obtain a valid permit/letter/registration certificate from the relevant local municipality or government institution authorising collection from approved potable-water collection points within 30 calendar days of award. The service-level agreement is signed only after provision of the permit.",
+          "gate_type": "post_award",
+          "applies_to": "successful_applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1013-A",
+          "label": "Functionality evaluation: 100 points; minimum threshold 80",
+          "description": "Capacity to deliver, including at least two qualifying water tankers: 40 points. Human resources: 40 points, covering a project manager with NQF Level 5 project-management certificate and at least three years' post-qualification experience, a health-and-safety officer with NQF Level 5 OHS qualification and at least three years' post-qualification experience, and at least two Code C drivers with PrDPs. Company experience: 20 points for evidence of at least two completed comparable potable-water tanker-delivery projects within the previous three years. Bids scoring below 80/100 are disqualified.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_operational_capacity",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1013-A",
+          "label": "Price and specific-goals evaluation",
+          "description": "After mandatory and functionality screening, the tender uses either an 80/20 or 90/10 price/specific-goals system. Specific goals shown in the tender include Black-owned, women-owned, youth-owned and disability-owned enterprises; the applicable weights depend on the final point system. Claim only goals supported by the prescribed evidence.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1013-A"
+        }
+      ],
+      "exclusions": [
+        "Bids from persons in the service of the state, companies with state-employed directors, or close corporations with state-employed members are excluded.",
+        "Bidders must not leave required form fields blank; the tender treats incomplete or unsigned required pages as grounds for disqualification."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download both official tender sections directly from the National Treasury eTender portal or the Gauteng Provincial Government advertised-open-tenders portal. The SBD1 provides a public self-service portal route; emailing Tender.admin@gauteng.gov.za is only an alternative method of obtaining the documents and is not required."
+        },
+        {
+          "step": 2,
+          "description": "Assess operational capacity to provide potable water across the selected Gauteng region(s), including collection permits, tankers, drivers, safety personnel, testing, cleaning and transport."
+        },
+        {
+          "step": 3,
+          "description": "Select at least one and no more than two of the six regions/sub-regions. Do not assume that appointment guarantees any minimum litres or revenue."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the R350,000 bank-issued bid bond, SANAS-accredited SANS 241 tests for the proposed source and each relevant tanker, CSD/TCS evidence, two qualifying tankers and associated ownership/lease records, and all signed official forms."
+        },
+        {
+          "step": 5,
+          "description": "Prepare proof for the functionality categories: tanker capacity, NQF Level 5 project manager, NQF Level 5 health-and-safety officer, two Code C/PrDP drivers and two comparable completed projects within the past three years."
+        },
+        {
+          "step": 6,
+          "description": "Complete the per-kilolitre pricing schedules for each chosen region, including all labour, tanker/tank cleaning, materials, transport, delivery, testing, OHSA, overhead and related costs."
+        },
+        {
+          "step": 7,
+          "description": "The tender documents require physical sealed submission through the tender box or posting to the address/tender-box location in SBD1. However, the SBD1 location field is blank and the pack's packaging instructions conflict: the SBD1 introduction says submit Sections 1 and 2 separately and marked, while the TOR says one envelope with Sections A and B bound and indexed. Obtain a public official correction/complete SBD1 before physically lodging the bid; do not email the issuer to resolve these gaps."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Treasury eTender Section 1 – 70-page full tender and terms of reference",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=ebea0935-d5a8-4ead-8195-4160afcf4a1c.pdf&downloadedFileName=GT+GDE+074+2026+-+Section+1.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official National Treasury eTender Section 2 – 14-page regional pricing and returnable forms",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=cf3ef412-4424-4a82-b683-dfddc1420ac7.pdf&downloadedFileName=GT+GDE+074+2026+-+Section+2.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Gauteng Provincial Government advertised-open-tenders portal",
+          "url": "https://e-tenders.gauteng.gov.za/Pages/Advertised-Open-Tenders.aspx",
+          "source_type": "official_submission_and_document_portal"
+        },
+        {
+          "label": "National Treasury eTender Publication Portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1013-A",
+          "source_title": "GT/GDE/074/2026 Section 1 – Invitation to Bid and Terms of Reference",
+          "source_issuer": "Gauteng Department of Education",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=ebea0935-d5a8-4ead-8195-4160afcf4a1c.pdf&downloadedFileName=GT+GDE+074+2026+-+Section+1.pdf",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-21T18:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "The complete 70-page official Section 1 PDF was accessed and reviewed on 21 December 2026. It contains the 31-page Terms of Reference plus prescribed bid and declaration forms. The TOR confirms a 36-month potable-water supply/delivery contract, six regions/subregions, a maximum of two selections, demand that can fluctuate, minimum two 5–12 kL roadworthy water tankers, 2 Code C/PrDP drivers, NQF Level 5 project manager and health/safety officer roles, two recent comparable projects, SANS 241 laboratory testing of both source and tanker water, a R350,000 bank-issued bid bond and an 80/100 functionality threshold. The pack states physical tender-box or postal submission and rejects bids sent by fax or email. SBD1 says the two sections must be submitted separately and marked; TOR section 5 says each RFP is one envelope containing Sections A and B bound and indexed. SBD1's form fields for closing date/time and tender-box location are blank. It also says the bid pack can be obtained through the public GPG advertised-open-tenders portal OR alternatively by email, so email is not necessary to access documents. No exact tender-box address can be verified from this completed pack."
+        },
+        {
+          "id": "SRC-1013-B",
+          "source_title": "GT/GDE/074/2026 Section 2 – Regional Price Schedule and Preference Forms",
+          "source_issuer": "Gauteng Department of Education / Gauteng Provincial Treasury",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=cf3ef412-4424-4a82-b683-dfddc1420ac7.pdf&downloadedFileName=GT+GDE+074+2026+-+Section+2.pdf",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-21T18:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "amount_description",
+            "amount_conditions",
+            "submission_method",
+            "application_steps",
+            "preferences"
+          ],
+          "evidence_note": "The complete 14-page official Section 2 was accessed and inspected. It contains annual per-kilolitre price schedules for Tshwane 1/2, Johannesburg, Ekurhuleni and Sedibeng 1/2, with VAT-inclusive pricing across three years. It says the rate must include labour, tank and tanker cleaning, materials, transport, delivery, water-test results, preliminaries, price fluctuation, overhead, profit, OHS, risk and all other costs. It provides the SBD 6.1 preference claim forms."
+        },
+        {
+          "id": "SRC-1013-C",
+          "source_title": "Tender notice index for GT/GDE/074/2026",
+          "source_issuer": "National Treasury eTender listing as republished by independent tender directories",
+          "source_type": "secondary_tender_index",
+          "url": "https://tenderbulletins.co.za/tender-bulletin/invitation-of-bidders-to-submit-proposals-to-render-the-services-of-supply-and-delivery-of-potable-water-to-the-gauteng-department-of-education-gde-institutions-for-a-fixed-term-period-of-thirty-six/",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T18:00:00+02:00",
+          "supports_fields": [
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "intake_status"
+          ],
+          "evidence_note": "Independent tender notice mirror reports publication on 11 December 2026, closing on 5 March 2027 at 11:00 and no briefing. This was not independently retrieved from the live GPG portal during this review. It is treated as secondary notice metadata only. The official SBD1 page has blank deadline and briefing fields, so the closing time and no-briefing position need confirmation on the official portal or a public corrigendum."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:00:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:00:00+02:00",
+      "updated_at": "2026-12-21T18:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate; no issuer email was sent. It passes the no-email access filter because Section 1 and Section 2 are directly downloadable from the National Treasury eTender portal, and the GDE document also gives a public GPG self-service tender portal as the primary document route; email is only an alternative route to request documents. Physical tender-box/postal submission is prescribed and email/fax submissions are not accepted. Do not publish yet: the official SBD1 fields for the closing date, closing time and tender-box location are blank; independent tender listing mirrors report 5 March 2027 at 11:00 but the deadline has not been independently verified from the live GPG listing in this review. The packaging instructions conflict internally (Section 1 front matter says Sections 1 and 2 are submitted separately and clearly marked; TOR page 18 says one envelope with Sections A and B bound and indexed). The official GPG open-tender portal could not be read automatically, so exact bid-box address, final packing instructions, closing time and any addenda remain unresolved. The official bid document also says no fax/email submission; no bidder email is required to get the pack or submit. Keep INTAKE-UNKNOWN and PUB-VERIFICATION-REQUIRED until public official documents correct the gaps and an independent second review is completed.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Read all pages of both official tender sections and the applicable tender amendments before deciding whether to bid.",
+        "Secure a bank-issued R350,000 bid bond in the bidder's name, valid at least 30 calendar days beyond the tender-validity period.",
+        "Obtain SANAS-accredited SANS 241 test reports for both the intended municipal hydrant/source water and tanker water.",
+        "Provide at least two roadworthy tankers in the specified mass bands, each with a 5–12 kL tank, valid roadworthiness/licence and ownership/finance/lease evidence.",
+        "Prepare CSD and SARS tax-compliance information, completed original forms, any JV/consortium documents and the required two-year financial statements.",
+        "Provide the project manager (NQF Level 5 and at least three years' post-qualification project-management experience), health-and-safety officer (NQF Level 5 and at least three years' experience), and at least two Code C drivers with PrDPs.",
+        "Compile two comparable completed potable-water tanker delivery project references from the past three years.",
+        "Select no more than two of the six regions/sub-regions and price the full delivered cost per kilolitre for the selected areas.",
+        "Check the official GPG advertised-open-tenders portal for the operative closing date/time, tender-box address, any compulsory briefing and all addenda.",
+        "Do not lodge a bid until the issuer publicly clarifies whether the two tender sections must be in one envelope or separate marked envelopes and completes the SBD1 submission-location fields."
       ]
     }
   ]
