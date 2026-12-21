@@ -44,6 +44,8 @@ jobs:
         run: node research/validate-funding-opportunities.cjs research/fixtures/funding-opportunities-sample-v0.1.json
       - name: Validate canonical opportunity registry
         run: node research/validate-funding-opportunities.cjs research/opportunities/records.json
+      - name: Validate Mogale City internal intake candidates
+        run: node research/validate-funding-opportunities.cjs research/opportunities/mogale-city-intake-2026-12-21.json
       - name: Test publication pipeline
         run: node research/test-publication-pipeline.cjs
       - name: Confirm committed public feed is current and publishable
