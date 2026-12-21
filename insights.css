@@ -289,9 +289,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
 [data-insights-card][hidden]{display:none!important}
 
 
-/* Homepage hero banner: display the supplied artwork in full, without cropping
-   or adding another overlay. The source image already contains its white duotone
-   and logo-gradient quotation. */
+/* Homepage hero banner: preserve the supplied artwork and add a restrained
+   white fade across all four edges without cropping or distorting the image. */
 .insights-hero-banner{
  position:relative;
  isolation:isolate;
@@ -299,7 +298,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
  max-width:none;
  margin:0 0 0 calc(50% - 50vw);
  overflow:hidden;
- background:#f8f9fc;
+ background:#fff;
  line-height:0;
 }
 .insights-hero-banner::before{
@@ -342,6 +341,28 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
  max-width:100%;
  height:auto;
  object-fit:contain;
+ -webkit-mask-image:linear-gradient(
+  90deg,
+  transparent 0%,
+  rgba(0,0,0,.18) 3%,
+  rgba(0,0,0,.72) 7%,
+  #000 11%,
+  #000 89%,
+  rgba(0,0,0,.72) 93%,
+  rgba(0,0,0,.18) 97%,
+  transparent 100%
+ );
+ mask-image:linear-gradient(
+  90deg,
+  transparent 0%,
+  rgba(0,0,0,.18) 3%,
+  rgba(0,0,0,.72) 7%,
+  #000 11%,
+  #000 89%,
+  rgba(0,0,0,.72) 93%,
+  rgba(0,0,0,.18) 97%,
+  transparent 100%
+ );
 }
 
 /* Keep the editorial banner from dominating wide desktop screens. */
