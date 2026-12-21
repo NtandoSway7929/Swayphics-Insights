@@ -1056,7 +1056,7 @@
       "summary": "Eskom invites eligible contractors to deliver low-voltage and medium-voltage normalisation works in the Winterveldt area within the Gauteng Cluster through multiple contracts on an as-and-when-required basis for three years. This is a procurement opportunity, not grant funding; the as-needed structure does not guarantee a minimum work volume or contract allocation.",
       "amount_min": null,
       "amount_max": null,
-      "amount_currency": "ZAR",
+      "amount_currency": null,
       "amount_description": "No estimated contract value or guaranteed minimum work volume is stated in the reviewed Invitation to Tender.",
       "amount_conditions": null,
       "intake_status": "INTAKE-OPEN",
@@ -1192,7 +1192,7 @@
             "submission_method",
             "application_steps"
           ],
-          "evidence_note": "Reviewed the official 60-page Eskom ITT. Page 1 states the 2 February 2027 10:00 deadline, electronic Eskom eTendering submission and 14 January 2027 clarification meeting; page 2 bears the Procurement Manager's signature date of 15 December 2026; page 7 requires portal uploads, PDF files, pricing in PDF and Excel, no ZIP files and no hard copy; page 8 states the clarification meeting is non-compulsory; page 9 records a 75-point functionality threshold; page 11 states CSD registration is a mandatory contractual requirement and estimates CIDB contractor grading 7EP or higher. Page 1 separately prints an issue date of 15 December 2025; that inconsistency is retained as an unresolved document-date anomaly rather than silently corrected. The separate scope, technical-evaluation, SDL&I and SHEQ attachments have not yet been fully reviewed."
+          "evidence_note": "Reviewed the official 60-page Eskom ITT. Page 1 states the 2 February 2027 10:00 deadline, electronic Eskom eTendering submission, a 90-day tender validity period and the 14 January 2027 clarification meeting; page 2 bears the Procurement Manager's signature date of 15 December 2026; page 7 requires portal uploads, PDF files, pricing in PDF and Excel, no ZIP files and no hard copy; page 8 states the clarification meeting is non-compulsory and describes the validity period as 12 weeks; page 9 records a 75-point functionality threshold; page 11 states CSD registration is a mandatory contractual requirement and estimates CIDB contractor grading 7EP or higher. Page 1 separately prints an issue date of 15 December 2025, inconsistent with the signed date and official listing date of 15 December 2026. The two stated tender-validity periods (90 days and 12 weeks) also conflict. The separate scope, technical-evaluation, SDL&I and SHEQ attachments have not yet been fully reviewed."
         },
         {
           "id": "SRC-1007-B",
@@ -1233,11 +1233,11 @@
       "verified_at": "2026-12-21T17:30:00+02:00",
       "next_review_at": "2027-01-04",
       "created_at": "2026-12-21T17:30:00+02:00",
-      "updated_at": "2026-12-21T17:30:00+02:00",
+      "updated_at": "2026-12-21T17:32:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal-only candidate, not approved for public publication. The official ITT's front page prints an issue date of 15 December 2025, while the signature page is dated 15 December 2026 and the National Treasury eTender listing records advertisement on 15 December 2026. Confirm the issuer's current operative copy or any corrigendum before publication. The 60-page ITT has been reviewed for headline dates, submission route, CIDB/CSD gates, functionality threshold and clarification-meeting status, but its separate Scope of Work, Technical Evaluation Criteria, SDL&I, SHEQ and BOQ attachments have not all been independently reviewed. A second reviewer must verify the complete pack, all amendments and the date discrepancy.",
+      "correction_note": "Internal-only candidate, not approved for public publication. The official ITT's front page prints an issue date of 15 December 2025, while the signature page is dated 15 December 2026 and the National Treasury eTender listing records advertisement on 15 December 2026. The ITT also conflicts on tender validity: page 1 states 90 days from closing, while page 8 states 12 weeks. Confirm the issuer's operative version or public corrigendum and the correct validity term before publication. The 60-page ITT has been reviewed for headline dates, submission route, CIDB/CSD gates, functionality threshold and clarification-meeting status, but its separate Scope of Work, Technical Evaluation Criteria, SDL&I, SHEQ and BOQ attachments have not all been independently reviewed. A second reviewer must verify the complete pack, all amendments and both discrepancies.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
