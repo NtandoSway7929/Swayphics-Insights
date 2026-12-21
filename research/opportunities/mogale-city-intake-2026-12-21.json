@@ -17,12 +17,12 @@
       "support_modalities": [
         "SUP-PROCUREMENT"
       ],
-      "summary": "Appointment of service provider(s) for co-sourced internal audit, ICT audit and forensic services on an as-and-when-required basis for 36 months. The pack requires specialist qualifications, certifications, experience, CVs and skills-transfer plans. Work allocation is at municipal discretion and volume is not guaranteed.",
+      "summary": "A three-year, as-and-when-required professional-services procurement for one or both of two separately evaluated categories: (1) Internal Audit Services, including ICT Audit; and (2) Forensic Investigation Services. The municipality may appoint multiple providers and allocate work by expertise, capacity, availability, performance and value for money; assignments are not guaranteed. Each category entered must independently meet its 25/65 functionality threshold and all category-specific minimum criteria.",
       "amount_min": null,
       "amount_max": null,
       "amount_currency": "ZAR",
       "amount_description": null,
-      "amount_conditions": "No grant amount is offered. This is a 36-month professional-services procurement on an as-and-when-required basis; work allocation is at municipal discretion and no volume is guaranteed. Price the complete prescribed rate schedule and provider-supplied resources.",
+      "amount_conditions": "No grant amount is offered. This is a 36-month professional-services framework with no guaranteed assignment volume or value. Bidders may price Category 1 (Internal Audit including ICT Audit), Category 2 (Forensic Investigation), or both; the tender provides separate hourly-rate schedules for the roles in each category, excluding and including VAT. The provider supplies its own staff, ICT equipment, software, tools and operating resources. Rates are firm for the first 12 months; subsequent annual adjustments are subject to prior written municipal approval and the tender's Stats SA CPI adjustment mechanism. Successful providers not based within Mogale City are subject to a separate 2% CSR contribution, deducted from payments. Continued poor performance may result in a separate 2.5% SLA penalty levy, credit note, non-payment, potential National Treasury greylisting report or termination.",
       "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": "2026-12-11",
@@ -70,13 +70,116 @@
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-CATEGORY-SELECTION",
+          "label": "Clearly identify whether the bid is for Category 1 (Internal Audit Services including ICT Audit), Category 2 (Forensic Investigation Services), or both. The categories have different team structures, project-leader qualifications, company-experience evidence, methodology requirements and hourly-rate schedules; complete all relevant sections for each category entered. The municipality evaluates the categories separately.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-INTERNAL-TEAM",
+          "label": "For Category 1, propose one named person and a complete CV for each role: Senior Manager/Manager; Assistant Manager; Senior Auditor; Internal Auditor; and ICT Audit Specialist. Attach SAQA-recognised qualification and current professional-certification evidence. Maintain the approved key team for the contract; replacements require prior written municipal approval and must meet or exceed the original qualification, certification and experience.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-FORENSIC-TEAM",
+          "label": "For Category 2, propose one named person and a complete CV for each role: Forensic Senior Manager/Manager; Forensic Assistant Manager; Senior Forensic Investigator; and Forensic Investigator. Attach SAQA-recognised qualification evidence and current relevant forensic professional-certification/registration evidence. Foreign qualifications require SAQA verification. Maintain approved key personnel; replacements require prior written municipal approval and must meet or exceed the original requirements.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-RESOURCES",
+          "label": "Provide and fund all resources needed to deliver the selected category/categories, including personnel, computers/laptops, software, scanners, printers, tools and other operating resources. The municipality does not provide these resources. Include separate category-specific skills-transfer and handover arrangements.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-FORENSIC-RESPONSE",
+          "label": "For Category 2, acknowledge each written forensic instruction within 24 hours and confirm acceptance/readiness to commence within 48 hours. The municipality may withdraw the instruction and allocate it to another appointed provider if these response obligations are not met.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
         }
       ],
       "scored_criteria": [
         {
-          "id": "SCORE-OPP-2026-1221-2001-FUNCTIONALITY",
-          "label": "Functionality: 65 points; minimum qualifying score 25 before 80/20 price/specific-goal scoring",
-          "description": "Functionality totals 65 points with a minimum qualifying score of 25. Specialist internal-audit, ICT-audit and forensic team roles require the prescribed qualifications, professional certifications, experience and CV evidence. Audit/ICT and forensic skills-transfer plans are required.",
+          "id": "SCORE-OPP-2026-1221-2001-IA-LEADER-QUAL",
+          "label": "Category 1 Internal Audit/ICT Audit — project leader qualifications/certifications: 20 points; minimum 5",
+          "description": "The project leader must be a Partner/Director. Internal Audit leadership requires a relevant NQF Level 8 qualification in Internal Audit/Audit/Accounting plus CIA or CA. ICT Audit leadership requires a relevant Internal Audit/Audit/Accounting/ICT academic qualification plus CISA or CISSP. Missing the relevant academic qualification or professional certificate scores zero. NQF8 plus one relevant certification scores 5; plus two scores 10; plus three scores 15; more than three scores 20. Attach qualification and current professional-certification evidence.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-IA-LEADER-EXP",
+          "label": "Category 1 Internal Audit/ICT Audit — project leader relevant experience: 15 points; minimum 5",
+          "description": "The proposed Partner/Director's relevant experience is scored: less than five years = zero; five to six years = 5; seven to nine years = 10; ten or more years = 15. CV must detail relevant assignments, role and dates.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-IA-FIRM-EXP",
+          "label": "Category 1 Internal Audit/ICT Audit — bidder company experience: 20 points; minimum 5",
+          "description": "Signed, dated, contactable client references for similar projects completed by the bidding entity during the last five years. No similar project = zero; one to two projects in at least one of Internal Audit or ICT Audit = 5; three to five projects in at least one = 10; six to ten projects with experience in both Internal Audit and ICT Audit = 20. The published table does not show a separate band above ten; do not invent one.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-IA-METHODOLOGY",
+          "label": "Category 1 Internal Audit/ICT Audit — methodology: 10 points; minimum 10",
+          "description": "A detailed, tailored methodology must cover both Internal Audit and ICT Audit scopes and all deliverables, including execution approach, quality assurance, reporting, skills transfer and handover. The criterion requires the full 10 points; no/partial/non-tailored methodology scores zero and fails the minimum.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-LEADER-QUAL",
+          "label": "Category 2 Forensic Investigation — project leader qualifications/certifications: 20 points; minimum 5",
+          "description": "The project leader must be a Partner/Director with the prescribed relevant NQF Level 8 or higher qualification in Policing/Police Science/Criminology/Forensics and a relevant professional forensic certification such as CFE, FP(SA), or another recognised forensic-body certification (the pack gives ICFP/ACFE examples). No relevant qualification/certification = zero; NQF8 and one relevant certification = 10; NQF8 and two or more relevant certifications = 20. Attach qualification and current professional-certification evidence.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-LEADER-EXP",
+          "label": "Category 2 Forensic Investigation — project leader relevant experience: 15 points; minimum 5",
+          "description": "The proposed Partner/Director's relevant forensic investigation experience is scored: less than five years = zero; five to six years = 5; seven to nine years = 10; ten or more years = 15. CV must describe relevant forensic assignments, role and dates.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-FIRM-EXP",
+          "label": "Category 2 Forensic Investigation — bidder company experience: 20 points; minimum 5",
+          "description": "Signed, dated and contactable client references for similar forensic investigation projects completed by the bidding entity during the last five years. No similar projects = zero; one to two = 5; three to five = 10; six to ten = 15; eleven or more = 20.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-METHODOLOGY",
+          "label": "Category 2 Forensic Investigation — methodology: 10 points; minimum 10",
+          "description": "A detailed, tailored forensic methodology must cover every stated investigation scope and deliverable, including allegation assessment, investigation planning, evidence gathering and chain-of-custody, analysis, reporting, management responses, skills transfer and handover. The criterion requires all 10 points; no/partial/non-tailored methodology scores zero and fails the minimum.",
           "gate_type": "scored",
           "applies_to": "proposal",
           "status": "confirmed",
@@ -87,7 +190,7 @@
         {
           "id": "PREF-80-20",
           "label": "80/20 price and specific-goals preference system",
-          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack.",
+          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack. The 80/20 price/specific-goals stage is reached only after the bidder has passed the 25/65 functionality minimum and every applicable criterion minimum in the category entered.",
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -98,23 +201,43 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Download the current official tender pack and every addendum/corrigendum; verify that the copy used is the latest issuer version."
+          "description": "Download the current official tender pack and all addenda/corrigenda. Decide whether the bidder is entering Category 1 (Internal Audit including ICT Audit), Category 2 (Forensic Investigation), or both; categories are scored separately."
         },
         {
           "step": 2,
-          "description": "Attend the compulsory in-person briefing on 2027-01-21 at 11:00 and retain proof of attendance."
+          "description": "Attend the compulsory in-person briefing on 21 January 2027 at 11:00 at the Mayoral Chamber, Mogale City Civic Centre, and complete/sign the attendance register."
         },
         {
           "step": 3,
-          "description": "Complete CSD, bidder/director municipal account, MBD, signatory-authority, pricing and any opportunity-specific returnables."
+          "description": "For each category entered, identify the Partner/Director project leader, prove the exact qualification/certification and relevant experience score, assemble the bidder's prior-five-year signed/dated/contactable references, and complete the category-specific detailed methodology."
         },
         {
           "step": 4,
-          "description": "Complete a bid/no-bid assessment against the functionality, technical, local-content, reference and commercial requirements in the pack."
+          "description": "For Category 1, provide one CV each for Senior Manager/Manager, Assistant Manager, Senior Auditor, Internal Auditor and ICT Audit Specialist, with prescribed NQF/professional-certification and minimum experience evidence."
         },
         {
           "step": 5,
-          "description": "Submit the complete physical bid to the Mogale City Civic Centre SCM Unit bid box before 2027-02-15 at 11:00 SAST; confirm any amendment to this route with the issuer."
+          "description": "For Category 2, provide one CV each for Forensic Senior Manager/Manager, Forensic Assistant Manager, Senior Forensic Investigator and Forensic Investigator, with prescribed NQF/professional-certification and minimum experience evidence."
+        },
+        {
+          "step": 6,
+          "description": "Prepare separate category hourly-rate schedules for every designated role, showing rates excluding and including VAT. Include full resource costs; municipality does not supply computers, laptops, software, scanners, printers or other operating resources."
+        },
+        {
+          "step": 7,
+          "description": "If entering Forensic Investigation, evidence capacity to acknowledge written instructions within 24 hours and confirm acceptance/readiness to commence within 48 hours. Prepare evidence-handling, chain-of-custody, reporting, progress-update, skills-transfer and quarterly-meeting arrangements."
+        },
+        {
+          "step": 8,
+          "description": "Complete CSD, bidder/director municipal account evidence, required MBDs, original tender pack, signed price schedules, signatory authority and mandatory briefing register. Use prescribed handwritten black-ink execution; no Tipp-Ex."
+        },
+        {
+          "step": 9,
+          "description": "Model the first 12 months' firm hourly rates, permitted annual CPI adjustments after 12 months with approval, 2% CSR for non-Mogale provider, and separate 2.5% SLA penalty/remedy exposure. Do not assume assignments or volumes are guaranteed."
+        },
+        {
+          "step": 10,
+          "description": "Submit the complete original physical bid to the Mogale City Civic Centre SCM Unit bid box by 15 February 2027 at 11:00 SAST, after checking current addenda and category-specific returnables."
         }
       ],
       "submission_method": "physical",
@@ -174,28 +297,60 @@
             "briefing_datetime"
           ],
           "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2001-DEEP-CLAUSES",
+          "source_title": "Mogale City MM (IA) 02/2027 — category selection, personnel, separate functionality scoring, KPIs, rates and performance terms (pp.55–84)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/MM%20%28IA%29%2001%20-%202027%20Readvert/TENDER%20DOCUMENT%20INTERNAL%20AUDIT%20%20FORENSIC%20SERVICES%20V1.pdf?_t=1796976937",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T06:30:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "evidence_items"
+          ],
+          "evidence_note": "Page-level review of the current issuer-linked 87-page V1 pack, pp.55–84. Bidder may tender for Category 1 Internal Audit Services (including ICT Audit), Category 2 Forensic Investigation, or both. Category performance is evaluated separately: each entered category requires at least 25/65 overall and each applicable criterion minimum; failure in one category does not automatically disqualify an independently qualifying second category. Category 1 scoring: project leader Partner/Director qualifications/certifications 20/min5; relevant experience 15/min5; company experience 20/min5; tailored internal audit + ICT audit methodology 10/min10. Category 2: forensic project leader qualifications/certifications 20/min5; experience 15/min5; company forensic experience 20/min5; detailed forensic methodology 10/min10. Category 1 company references must evidence similar Internal Audit/ICT work for bidder in prior five years; 1–2 projects in at least one category=5; 3–5 in at least one=10; 6–10 in both IA and ICT=20; the published table has no separate >10 band. Category 2 references: 1–2=5, 3–5=10, 6–10=15, 11+=20, in prior five years. Internal team: one CV each — Senior Manager/Manager (NQF7+, min8 years; NQF8 and CIA/CA preferred); Assistant Manager (NQF7+ and CIA/CA, min5 years); Senior Auditor (NQF7+, min2 years); Internal Auditor (NQF6 or NQF7+ with CIA/CA, min2 years); ICT Audit Specialist (NQF7+ in Audit/Accounting/ICT plus CISA/CISSP, min5 years). Forensic team: one CV each — Forensic Senior Manager/Manager (NQF7+ and recognised forensic certificate, min8 years; NQF8 preferred); Forensic Assistant Manager (NQF7+ and credential, min5 years); Senior Forensic Investigator (NQF7+ and credential, min2 years); Forensic Investigator (NQF7+ and credential, min2 years). Forensic leader certification such as CFE/FP(SA) or other recognised forensic-body credential is required per table; CVs and SAQA/certification evidence are required. Foreign qualifications require SAQA. Key team must remain available; replacement requires prior written approval and equal/higher qualifications, certification and experience. Category1 hourly price schedule: Partner/Director, Senior Manager/Manager, Assistant Manager, Senior Auditor, Internal Auditor, ICT Audit Specialist. Category2 hourly price schedule: Partner/Director, Senior Manager/Manager, Assistant Manager, Senior Forensic Investigator, Forensic Investigator. Rates are separately requested excluding and including VAT. No guaranteed work; municipality may appoint multiple providers and allocate by category, expertise, capacity, availability, performance and value-for-money; no guaranteed rotation. Written forensic instruction acknowledged within 24 hours and readiness/acceptance confirmed within 48 hours or municipality can withdraw and reallocate. KPIs include audit scoping/planning/procedures, evidence and chain-of-custody, draft reports within 3 working days after fieldwork, final reports within 3 working days after management responses, two-week progress updates on audit assignments, 100% quarterly meeting attendance, skills transfer and confidentiality/conflict-of-interest compliance. The tender specifies 2% CSR for successful non-Mogale City providers, deducted from all payments under T2.2.4. Separate 2.5% SLA penalty/credit note/non-payment/greylisting/termination under section 13.2. Annual rate adjustment after first 12 months is based on Consumer Price Index (CPI) as specified, only with required approval. Page-level findings are preparer-level, not independent."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:15:00+02:00",
-      "next_review_at": "2026-12-28",
+      "verified_at": "2026-12-21T06:30:00+02:00",
+      "next_review_at": "2026-12-22",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:15:00+02:00",
+      "updated_at": "2026-12-21T06:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep page-level source audit on 21 December 2026 separated Category 1 Internal Audit (including ICT Audit) from Category 2 Forensic Investigation. Each entered category requires independent 25/65 and per-criterion minimums; failure in one does not automatically disqualify the other category. Added two separate four-part scoring matrices, precise team positions/qualifications/experience, CV/SAQA, team retention/replacement, independent resources, forensic response SLAs, skills-transfer/reporting, distinct hourly-price schedules, 2% CSR and 2.5% SLA remedies. No guaranteed allocation or rotation.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
       "briefing_datetime": "2027-01-21T11:00:00+02:00",
       "attendance_prequalification": true,
       "preparation_checklist": [
-        "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
-        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
-        "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
-        "Check every addendum, price schedule, technical annexure and returnable before submission."
+        "Choose Category 1 Internal Audit (including ICT Audit), Category 2 Forensic Investigation, or both; the municipality evaluates each selected category separately.",
+        "Attend and sign the mandatory briefing register on 21 January 2027 at 11:00. Non-attendance/non-signature disqualifies the bid.",
+        "Category 1 project leader: Partner/Director with NQF8+ relevant IA/Audit/Accounting and CIA/CA; ICT Audit route requires related academic qualification plus CISA/CISSP. Leader experience scoring: <5 years=0; 5–6=5; 7–9=10; 10+=15. Leader qualification scoring: NQF8 +1 relevant certification=5; +2=10; +3=15; >3=20.",
+        "Category 1 team: one CV each for Senior Manager/Manager (NQF7+, min8 years; NQF8+ CIA/CA preferred), Assistant Manager (NQF7+ plus CIA/CA, min5 years), Senior Auditor (NQF7+, min2 years), Internal Auditor (NQF6 or NQF7+ plus CIA/CA, min2 years), and ICT Audit Specialist (NQF7+ in Audit/Accounting/ICT plus CISA/CISSP, min5 years). Attach SAQA and professional-certification evidence.",
+        "Category 1 company references: similar work completed by bidding entity in prior five years. 1–2 projects in at least one area=5; 3–5=10; 6–10 projects with both IA and ICT Audit=20. No similar work=0. Published table does not show an above-10 band.",
+        "Category 1 methodology: detailed, tailored separate IA and ICT Audit approach covering all scope/deliverables and skills transfer; 10/10 is the minimum, so partial/no methodology fails.",
+        "Category 2 project leader: Partner/Director, NQF8+ relevant Policing/Police Science/Criminology/Forensics qualification and CFE/FP(SA) or another recognised forensic-body credential. Experience scoring: <5=0; 5–6=5; 7–9=10; 10+=15; leader qualification scoring as detailed in tender.",
+        "Category 2 team: one CV each for Forensic Senior Manager/Manager (NQF7+ and recognised forensic credential, min8 years; NQF8 preferred), Forensic Assistant Manager (NQF7+ and credential, min5 years), Senior Forensic Investigator (NQF7+ and credential, min2 years), and Forensic Investigator (NQF7+ and credential, min2 years). Attach SAQA/current certification evidence.",
+        "Category 2 company references: similar forensic investigations by bidder in prior five years: 1–2=5; 3–5=10; 6–10=15; 11+=20. No similar work=0. References must be signed, dated and contactable.",
+        "Category 2 methodology: detailed forensic investigative method covering all stated scope/deliverables; 10/10 minimum, so partial/no method fails.",
+        "Each selected category requires at least 25/65 and every applicable criterion minimum. A failed category does not necessarily disqualify a separately qualifying second category; do not treat 25/65 as replacing per-criterion minima.",
+        "Prepare separate hourly rates excluding and including VAT for each category's stated positions. Do not combine or omit role rate lines.",
+        "Provide all delivery resources, software and equipment yourself; municipality provides no laptops, computers, scanners, printers or other operational resources.",
+        "If entering forensic category, meet instruction acknowledgement within 24 hours and readiness/acceptance within 48 hours; maintain evidence chain-of-custody and reporting obligations.",
+        "Provide category-specific skills-transfer plan, working papers/templates, practical training, handover and measurable transfer evaluation/report.",
+        "Prepare draft reports within 3 working days after fieldwork and final reports within 3 working days after management responses; internal-audit progress reports every two weeks during assignments; attend 100% quarterly contract meetings.",
+        "Model 2% non-local CSR (deducted from all payments) separately from 2.5% SLA penalty and potential credit note/non-payment/greylisting/termination. Rates firm 12 months, thereafter CPI adjustment subject to written approval.",
+        "Complete mandatory/essential MBD, CSD, bidder/director municipal account, signed pricing and signatory-authority documents; complete originals by hand in black ink, no Tipp-Ex, no missing pages."
       ]
     },
     {
