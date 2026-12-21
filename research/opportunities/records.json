@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,245 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1015",
+      "slug": "gde-gt-gde-065-2026-infrastructure-maintenance-prequalified-panel",
+      "title": "GDE GT/GDE/065/2026: Pre-qualified infrastructure-maintenance service-provider panel",
+      "issuer_name": "Gauteng Department of Education",
+      "issuer_aliases": [
+        "GDE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "The Gauteng Department of Education seeks to establish a three-year pre-qualified list of contractors at CIDB grades 3, 4, 5 and 6 for infrastructure maintenance and capital-infrastructure works at GDE schools, ECD centres, district offices and other institutions across Gauteng. The listed trades are general building (GB), plumbing (SO), electrical (EB), mechanical (ME), civil engineering (CE), horticulture (SH) and fencing (SQ). Contractors may select up to five preferred districts. Work is instructed when required; appointment to the list is not a promise of projects, volumes, revenue or guaranteed work.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No panel value or guaranteed project volume is stated. Work is awarded through later written project instructions, purchase orders/job cards and project contracts. Price and preference points are not evaluated when this pre-qualified list is formed.",
+      "amount_conditions": "A successful panel member must provide a performance guarantee equal to 10% of the value of each subsequently awarded purchase order/contract within 14–30 days after award. A bid bond is required at tender stage, scaled by CIDB grade: Grade 3 R60,000; Grade 4 R120,000; Grade 5 R200,000; Grade 6 R400,000.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-04",
+      "closing_date": null,
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Gauteng North",
+        "Tshwane North",
+        "Tshwane South",
+        "Tshwane West",
+        "Johannesburg Central",
+        "Johannesburg East",
+        "Johannesburg North",
+        "Johannesburg West",
+        "Johannesburg South",
+        "Ekurhuleni North",
+        "Ekurhuleni South",
+        "Gauteng East",
+        "Sedibeng East",
+        "Sedibeng West",
+        "Gauteng West"
+      ],
+      "sectors": [
+        "SEC-CONSTRUCTION",
+        "SEC-ENGINEERING-ENERGY",
+        "SEC-ENVIRONMENT-WATER-WASTE"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1015-A",
+          "label": "Hold a valid CIDB registration certificate in one of the eligible grades 3, 4, 5 or 6, in the correct class of work for the services offered. GDE states that CIDB validity/status as at bid closing will be checked on the CIDB website; joint ventures/consortia must provide the required combined CIDB grading.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_trade",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1015-A"
+        },
+        {
+          "id": "GATE-1015-B",
+          "label": "Submit trade-test certificates for each artisan required for the relevant CIDB class of work. The pack lists trade families for general building/civil, mechanical, fencing and horticulture; electrical and plumbing requirements must be checked against the applicable section of the full pack for the selected class.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "technical_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1015-A"
+        },
+        {
+          "id": "GATE-1015-C",
+          "label": "Bidders must submit a valid professional registration certificate with SACPCMP for one Construction Project Manager. Bidders applying for General Building (GB) or Civil Engineering (CE) must also submit valid ECSA registration and good-standing evidence for one Professional Civil Engineer/Technologist and one Professional Civil Structural Engineer/Technologist.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "technical_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1015-A"
+        },
+        {
+          "id": "GATE-1015-D",
+          "label": "Submit a tender/bid guarantee (bid bond) issued by a South African registered commercial bank in the bidder's name and valid at least 30 days beyond the bid-validity period, including extensions. Minimum amount depends on the applicable CIDB grade: Grade 3 R60,000; Grade 4 R120,000; Grade 5 R200,000; Grade 6 R400,000.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1015-A"
+        },
+        {
+          "id": "GATE-1015-E",
+          "label": "For a joint venture or consortium, include the signed partnership/JV agreement, completed and signed SBD4 for each member and a combined CIDB grading. The tender states incomplete tender packs or blank required fields may result in elimination; use N/A where a field is not applicable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1015-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1015-A",
+          "label": "Functionality: 100 points; minimum threshold 80",
+          "description": "Human resources/artisan capability: 40 points, based on one artisan CV aligned to the submitted trade test certificate, with at least two years' post-qualification experience. Company experience: 60 points, based on at least two client reference/testimonial letters or project-completion certificates for completed works in the relevant CIDB class, with client contact details, project name, value and start/completion dates. Fewer than two comparable references receives zero for that criterion. Bidders below 80/100 are eliminated.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_trade",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1015-A"
+        }
+      ],
+      "preferences": [],
+      "exclusions": [
+        "Only bidders registered in CIDB grades 3, 4, 5 or 6 and relevant classes of work are considered.",
+        "An appointed contractor cannot start a specific job until GDE issues the required purchase order, job card, signed project contract and site handover certificate.",
+        "A pre-qualified-list appointment does not guarantee an allocated project or minimum project value."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete GT/GDE/065/2026 document through the public Gauteng Provincial Government advertised-open-tenders portal. The tender pack states that the portal is the document access route and lists email as an alternative only; no email request is required to obtain the pack."
+        },
+        {
+          "step": 2,
+          "description": "Choose the relevant work classes from GB, SO, EB, ME, CE, SH and SQ and confirm that the bidder's current CIDB grading is 3, 4, 5 or 6 in each class being offered."
+        },
+        {
+          "step": 3,
+          "description": "Select no more than five preferred GDE districts from the 15 listed district options."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the original fully completed 58-page tender pack, CIDB certificate, trade-test certificates for each applicable artisan, SACPCMP Construction Project Manager registration and, for GB/CE, specified ECSA professional registration/good-standing evidence."
+        },
+        {
+          "step": 5,
+          "description": "Obtain the grade-specific bank-issued bid bond: Grade 3 R60,000; Grade 4 R120,000; Grade 5 R200,000; Grade 6 R400,000. Prepare at least two comparable completed-project references on client letterhead and an artisan CV evidencing at least two years' post-qualification experience."
+        },
+        {
+          "step": 6,
+          "description": "Prepare recent CSD registration, valid SARS TCS PIN and COIDA letter of good standing. If bidding as a JV/consortium, include the signed agreement, each party's SBD4 and combined CIDB grading."
+        },
+        {
+          "step": 7,
+          "description": "Compile the single-section original tender pack, bound and clearly indexed, in a sealed envelope. Mark the proposal with its description, RFP number and the operative closing date/time. The tender pack requires tender-box deposit or posting to the address/tender box shown on SBD1, but the official SBD1 location field is blank in the published PDF; do not deliver until the official tender box/postal address and closing date/time are verified from an official public notice or corrected SBD1."
+        },
+        {
+          "step": 8,
+          "description": "The SBD1 cover fields for the closing date/time and briefing/site-inspection options are blank. Third-party tender notice mirrors report closing on 19 February 2027 at 11:00 and no briefing, but the date/time and briefing position are not confirmed by the published official tender pack. Keep INTAKE-UNKNOWN and do not rely on the mirrored details without an official public confirmation."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official eTender full GT/GDE/065/2026 tender pack – Section 1",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=d9f0604e-43fc-44a0-99d5-9a7ec9545242.pdf&downloadedFileName=GT+GDE+065+2026+-+Section+1.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Gauteng Provincial Government advertised-open-tenders portal",
+          "url": "https://e-tenders.gauteng.gov.za/Pages/Advertised-Open-Tenders.aspx",
+          "source_type": "official_tender_document_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1015-A",
+          "source_title": "GT/GDE/065/2026 – Official Section 1 Invitation to Bid and Infrastructure Maintenance Prequalification RFP",
+          "source_issuer": "Gauteng Department of Education / Gauteng Provincial Treasury",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=d9f0604e-43fc-44a0-99d5-9a7ec9545242.pdf&downloadedFileName=GT+GDE+065+2026+-+Section+1.pdf",
+          "published_date": "2026-11-27",
+          "accessed_at": "2026-12-21T18:10:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "mandatory_gates",
+            "scored_criteria",
+            "submission_method",
+            "application_steps",
+            "preferences",
+            "briefing_required"
+          ],
+          "evidence_note": "Official 58-page eTender PDF (containing the 21-page main RFP and related prescribed forms) accessed and visually checked on 21 December 2026. The main RFP names GT/GDE/065/2026, issue date 27 November 2026, three-year prequalified infrastructure maintenance panel, CIDB grades 3–6 and classes GB/SO/EB/ME/CE/SH/SQ. The SBD1 cover page has blank bid-description, customer department, closing date/time, briefing/site-inspection, and tender-box location fields. Section 3 says tender documents are available through the public GPG advertised-open-tenders portal, with email as an alternative only. The pack requires sealed physical submission via the tender-box/posting route described by reference to SBD1; no fax or email tender submissions are accepted. A maximum of five preferred districts may be selected from 15 Gauteng districts. Administrative requirements include original complete signed forms, valid CIDB grading/class, trade-test certificates for each relevant artisan, SACPCMP Construction Project Manager, and for GB/CE ECSA professional civil and structural engineering registrations; JV/consortium agreements and combined CIDB grading apply. It requires grade-specific bid bonds: R60,000/120,000/200,000/400,000 for CIDB grades 3/4/5/6. CSD/TCS and COIDA are other required documents. Functionality is 100 with an 80 minimum; 40 points for an artisan CV (40 if >2 years post qualification, 30 if exactly 2, 0 if less) and 60 points for at least two comparable completed projects; fewer than two references receives 0. The tender says price/preference points are not evaluated during prequalification. Successful bidders must provide performance security equal to 10% of later project contract/PO value within 14–30 days. No fixed price or minimum work volume is stated."
+        },
+        {
+          "id": "SRC-1015-B",
+          "source_title": "GT/GDE/065/2026 listing metadata – OpenBids mirror of National Treasury eTender notice",
+          "source_issuer": "OpenBids (secondary tender listing; attributes data to eTender)",
+          "source_type": "secondary_tender_index",
+          "url": "https://www.openbid.co.za/tenders/ocds-9t57fa-180652",
+          "published_date": "2026-12-04",
+          "accessed_at": "2026-12-21T18:10:00+02:00",
+          "supports_fields": [
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "intake_status"
+          ],
+          "evidence_note": "Secondary mirror (not an official issuer publication) attributes the tender to National Treasury eTender and reports publication 4 December 2026, deadline 19 February 2027 at 11:00 SAST and one attached document. Its details are not confirmed in the downloaded official SBD1 because the official closing date/time and briefing fields are blank. Treat this as discovery/monitoring metadata only, not proof of the deadline or open status."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:10:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:10:00+02:00",
+      "updated_at": "2026-12-21T18:10:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate under verification. The full official 58-page document is directly downloadable through the public GPG advertised-open-tenders portal; the email route is expressly only an alternative way to obtain the documents, not a prerequisite. The bid is physical, not email. However, the official SBD1 has empty fields for the tender number/description, opening/closing date and time, briefing/site inspection and bid-box location. Secondary mirrors report 19 February 2027 at 11:00 and no briefing but this has not been confirmed in an official accessible notice. Do not publish the date/time, briefing status or bid delivery address based on the secondary mirror. The main RFP directs tender-box/postal delivery to the address shown on SBD1, which is blank. No issuer email was sent. Keep INTAKE-UNKNOWN / PUB-VERIFICATION-REQUIRED until an official public listing or corrected SBD1 fills the missing fields and an independent second review is complete.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Check the latest public GPG/ National Treasury tender listing and any corrigendum for the operative closing date/time, briefing status and tender-box/postal address.",
+        "Confirm CIDB grades 3–6 and exact class of work for each class offered.",
+        "Obtain the grade-specific bank-issued bid bond (Grade 3 R60,000; Grade 4 R120,000; Grade 5 R200,000; Grade 6 R400,000) with validity at least 30 days beyond bid-validity and any extensions.",
+        "Prepare valid artisan trade-test certificates for each proposed class, and an appropriate artisan CV demonstrating at least two years' post-qualification experience.",
+        "Prepare a valid SACPCMP-registered Construction Project Manager; for GB/CE, include the required ECSA professional civil and structural engineer/technologist registration and good-standing evidence.",
+        "Compile at least two qualifying project references/testimonials/completion certificates on client letterhead with contact details, project name/value/start date/completion date.",
+        "Prepare recent CSD, valid SARS TCS PIN and COIDA letter of good standing; if JV/consortium, include partnership agreement, each party SBD4 and combined CIDB grading.",
+        "Select up to five preferred districts; check availability of resources in each selected district and relevant classes.",
+        "Only start work after GDE issues a project-specific PO/job card, signed project contract and site handover certificate; budget for the 10% project-level performance guarantee due after subsequent award."
       ]
     }
   ]
