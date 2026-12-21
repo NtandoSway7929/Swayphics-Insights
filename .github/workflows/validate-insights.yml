@@ -18,3 +18,5 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Test Insights critical resource discovery
         run: node --test scripts/insights-performance-critical-path.test.cjs
+      - name: Test reader discussion fallback messaging
+        run: node --test tests/community-unavailable.test.cjs
