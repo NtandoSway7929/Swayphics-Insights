@@ -6,8 +6,24 @@
   var root = document.querySelector(".insights-community");
   if (!root) return;
   if (!window.supabase || !window.supabase.createClient) {
-    var unavailable = root.querySelector("[data-community-status]");
-    if (unavailable) unavailable.textContent = "The community is temporarily unavailable. Please try again later.";
+    root.classList.add("community-is-unavailable");
+    var unavailableNotice = document.createElement("div");
+    unavailableNotice.className = "community-unavailable";
+    unavailableNotice.setAttribute("role", "status");
+    var unavailableTitle = document.createElement("strong");
+    unavailableTitle.className = "community-unavailable-title";
+    unavailableTitle.textContent = "Reader feedback and discussion are temporarily unavailable.";
+    var unavailableCopy = document.createElement("p");
+    unavailableCopy.textContent = "We couldn't load reader comments or article reviews just now. The article itself is unaffected, so you can continue reading. Reload the page to try again, or check back later.";
+    var unavailableRetry = document.createElement("button");
+    unavailableRetry.type = "button";
+    unavailableRetry.className = "community-outline-button";
+    unavailableRetry.textContent = "Reload page";
+    unavailableRetry.addEventListener("click", function () { window.location.reload(); });
+    unavailableNotice.append(unavailableTitle, unavailableCopy, unavailableRetry);
+    var communityHeading = root.querySelector(".community-heading");
+    if (communityHeading) communityHeading.insertAdjacentElement("afterend", unavailableNotice);
+    else root.prepend(unavailableNotice);
     return;
   }
 
@@ -67,6 +83,38 @@
   function signedInPrompt() {
     message("Sign in with your email to take part in the discussion.");
     if (authPanel) authPanel.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  function showCommunityUnavailable() {
+    root.classList.add("community-is-unavailable");
+    if (root.querySelector("[data-community-unavailable]")) return;
+
+    var notice = el("div", "community-unavailable");
+    notice.setAttribute("data-community-unavailable", "");
+    notice.setAttribute("role", "status");
+    notice.appendChild(el("strong", "community-unavailable-title", "Reader feedback and discussion are temporarily unavailable."));
+    notice.appendChild(el("p", "", "We couldn't load reader comments or article reviews just now. The article itself is unaffected, so you can continue reading. Try again, or check back later."));
+
+    var retry = button("Try again", "community-outline-button", async function () {
+      retry.disabled = true;
+      retry.textContent = "Trying again...";
+      await loadCommunity();
+      if (notice.isConnected) {
+        retry.disabled = false;
+        retry.textContent = "Try again";
+      }
+    });
+    notice.appendChild(retry);
+
+    var anchor = authPanel || summary || status;
+    if (anchor) root.insertBefore(notice, anchor);
+    else root.appendChild(notice);
+  }
+
+  function clearCommunityUnavailable() {
+    root.classList.remove("community-is-unavailable");
+    var notice = root.querySelector("[data-community-unavailable]");
+    if (notice) notice.remove();
   }
 
   async function saveDisplayName(displayName) {
@@ -527,16 +575,26 @@
   }
 
   async function loadCommunity() {
-    var reviewResult = await client.from("insights_article_reviews")
-      .select("id,article_slug,author_id,rating,title,body,status,created_at,updated_at,insights_profiles!insights_article_reviews_author_id_fkey(display_name)")
-      .eq("article_slug", articleSlug).eq("status", "published").order("created_at", { ascending: false });
-    var commentResult = await client.from("insights_comments")
-      .select("id,article_slug,parent_id,author_id,body,status,created_at,updated_at,insights_profiles!insights_comments_author_id_fkey(display_name),insights_comment_likes(user_id)")
-      .eq("article_slug", articleSlug).eq("status", "published").order("created_at", { ascending: true });
-    if (reviewResult.error || commentResult.error) {
-      message("The discussion is temporarily unavailable. Please try again later.", true);
+    var reviewResult;
+    var commentResult;
+    try {
+      reviewResult = await client.from("insights_article_reviews")
+        .select("id,article_slug,author_id,rating,title,body,status,created_at,updated_at,insights_profiles!insights_article_reviews_author_id_fkey(display_name)")
+        .eq("article_slug", articleSlug).eq("status", "published").order("created_at", { ascending: false });
+      commentResult = await client.from("insights_comments")
+        .select("id,article_slug,parent_id,author_id,body,status,created_at,updated_at,insights_profiles!insights_comments_author_id_fkey(display_name),insights_comment_likes(user_id)")
+        .eq("article_slug", articleSlug).eq("status", "published").order("created_at", { ascending: true });
+    } catch (_error) {
+      showCommunityUnavailable();
       return;
     }
+
+    if (reviewResult.error || commentResult.error) {
+      showCommunityUnavailable();
+      return;
+    }
+
+    clearCommunityUnavailable();
     state.reviews = reviewResult.data || [];
     state.comments = commentResult.data || [];
     renderSummary();
