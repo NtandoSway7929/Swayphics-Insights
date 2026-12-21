@@ -7,7 +7,7 @@ const test = require("node:test");
 const root = path.resolve(__dirname, "..");
 const navigationSource = fs.readFileSync(path.join(root, "navigation.js"), "utf8");
 const css = fs.readFileSync(path.join(root, "insights.css"), "utf8");
-const stylesheetUrl = "/insights.css?v=20261221-footer-redesign-2";
+const stylesheetUrl = "/insights.css?v=20261221-mobile-nav-three-line-2";
 const navigationUrl = "/navigation.js?v=20261221-mobile-nav-fix-1";
 
 function listHtmlFiles(directory) {
@@ -180,6 +180,9 @@ test("mobile and small-tablet CSS gives the toggle a visible icon and layered dr
   assert.match(css, /\.menu-toggle\s*\{[^}]*min-width:\s*44px/);
   assert.match(css, /\.menu-toggle\s*\{[^}]*min-height:\s*44px/);
   assert.match(css, /\.menu-toggle span\s*\{[^}]*height:\s*2px/);
+  assert.match(css, /\.menu-toggle::before\s*\{[^}]*content:\s*""/);
+  assert.match(css, /\.insights-header\.menu-open \.menu-toggle::before\s*\{[^}]*rotate\(45deg\)/);
+  assert.match(css, /\.insights-header\.menu-open \.menu-toggle span:first-child\s*\{[^}]*opacity:\s*0/);
   assert.match(css, /\.insights-header\s*\{[^}]*z-index:\s*40/);
   assert.match(css, /\.insights-header \.primary-navigation\s*\{[^}]*z-index:\s*41/);
   assert.match(css, /\.insights-header\.menu-open \.primary-navigation\s*\{\s*display:flex\s*\}/);
