@@ -137,3 +137,15 @@ A reviewer outcome of **Approve for editorial review** does not itself publish a
 ```
 
 The public feed must remain unchanged until the approved records pass validation and the generated feed is reviewed.
+
+
+## Clarification channels for the unresolved records
+
+These are the issuer details printed in the current official documents. No request has been sent by this audit.
+
+- **CETA:** `StakeholderRelations@ceta.co.za`, +27 11 265 5901. The EOI's separate application mailbox is `ssp@ceta.co.za`; the enquiry channel should be used for clarification rather than treating the application mailbox as a query address. The official EOI lists both.  
+  Official EOI: https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf
+- **Nkomazi SCM:** Mr A Rana, `aziz.rana@nkomazi.gov.za`, 013 790 0286. Technical contact: Hendry Ngomane, `hendry.ngomane@nkomazi.gov.za`, 013 790 0245. These appear in the official NKO 61/2026 tender pack at MBD1, page 7.  
+  Official tender pack: https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf
+
+The exact written questions to issue to CETA and Nkomazi are tracked in [GitHub issue #56](https://github.com/NtandoSway7929/Swayphics-Insights/issues/56).
