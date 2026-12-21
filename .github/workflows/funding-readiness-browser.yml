@@ -74,3 +74,6 @@ jobs:
 
       - name: Run full-page browser tests
         run: node .github/tests/funding-readiness.browser.cjs
+
+      - name: Run responsive mobile navigation browser tests
+        run: node .github/tests/mobile-navigation.browser.cjs
