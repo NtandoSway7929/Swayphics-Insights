@@ -176,9 +176,14 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
 
   assert.ok(contrast("#6841bd", "#ffffff") >= 4.5, "editorial text links meet 4.5:1");
   assert.ok(contrast("#6d737e", "#ffffff") >= 4.5, "topic labels meet 4.5:1");
-  assert.ok(contrast("#5b626e", "#ffffff") >= 4.5, "footer text meets 4.5:1");
+  assert.ok(contrast("#c8d3e5", "#07132d") >= 4.5, "footer supporting copy meets 4.5:1");
+  assert.ok(contrast("#eaf0f8", "#07132d") >= 4.5, "footer links meet 4.5:1");
+  assert.ok(contrast("#77c1fc", "#07132d") >= 4.5, "footer section labels meet 4.5:1");
+  assert.ok(contrast("#07132d", "#ffffff") >= 4.5, "footer Studio CTA text meets 4.5:1");
   assert.match(insightsCss, /\.topic-label\{color:#6d737e/);
-  assert.match(insightsCss, /\.insights-footer\{[^}]*color:#5b626e/);
+  assert.match(insightsCss, /\.insights-footer\{[^}]*background:#07132d/);
+  assert.match(insightsCss, /\.footer-description\{[^}]*color:#c8d3e5/);
+  assert.match(insightsCss, /\.footer-link-group h2\{[^}]*color:#77c1fc/);
   assert.match(brandCss, /color: #6841bd !important;/);
   assert.match(brandCss, /linear-gradient\(90deg, #8c52ff 0%, #5ce1e6 100%\)/);
 

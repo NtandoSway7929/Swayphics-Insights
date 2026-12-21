@@ -42,7 +42,7 @@
 .guidance-grid article>span{color:#5a6474;font-size:.72rem;font-weight:800;letter-spacing:.08em}
 .guidance-grid h3{margin:7px 0;color:#2a303a;font-size:.9rem}
 .guidance-grid p{margin:0;color:#626a76;font-size:.82rem;line-height:1.7}
-.funding-directory-page .insights-footer{border-top:1px solid var(--directory-line)}
+.funding-directory-page .insights-footer{border-top:0}
 @media(max-width:760px){.directory-intro,.directory-workspace,.directory-guidance{width:calc(100% - 36px)}.directory-intro{padding:48px 0 32px}.directory-notice{width:calc(100% - 36px);padding:17px}.directory-section-heading{display:block}.directory-count{margin-top:9px}.directory-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.guidance-grid{grid-template-columns:1fr;gap:12px}.directory-meta{gap:8px 12px}.directory-meta span+span:before{margin-right:12px}}
 @media(max-width:440px){.directory-filter-grid{grid-template-columns:1fr}.directory-filters{padding:16px}.directory-filter-actions{align-items:flex-start;flex-direction:column;gap:10px}.directory-meta{flex-direction:column;gap:7px}.directory-meta span+span:before{content:"";margin:0}}
 @media(prefers-reduced-motion:reduce){.funding-directory-page *{scroll-behavior:auto!important;transition:none!important}}

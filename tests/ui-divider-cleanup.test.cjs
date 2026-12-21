@@ -121,3 +121,30 @@ test("all published pages use refreshed stylesheet versions", () => {
     }
   }
 });
+
+test("all Insights pages share the accessible redesigned footer", () => {
+  const pages = htmlFiles(root);
+  assert.ok(pages.length >= 30, "the publication page inventory should be covered");
+  for (const pagePath of pages) {
+    const html = fs.readFileSync(pagePath, "utf8");
+    const match = html.match(/<footer class="insights-footer">[\s\S]*?<\/footer>/);
+    const relativePath = path.relative(root, pagePath);
+    assert.ok(match, relativePath + " must contain the shared footer");
+    const footer = match[0];
+    assert.match(footer, /class="insights-footer-inner"/, relativePath + " must use the full-width footer container");
+    assert.match(footer, /class="footer-link-group"/, relativePath + " must group footer navigation");
+    assert.match(footer, /href="\/funding-business-opportunities\/"/, relativePath + " must link to the opportunities directory");
+    assert.match(footer, /href="\/funding-business-opportunities\/verification-method\/"/, relativePath + " must link to the verification method");
+    assert.match(footer, /href="https:\/\/swayphics\.co\.za\/"/, relativePath + " must retain the Studio destination");
+    assert.match(footer, /href="https:\/\/swayphics\.co\.za\/privacy-policy\/"/, relativePath + " must retain the privacy policy");
+    assert.match(footer, /href="https:\/\/swayphics\.co\.za\/cookie-policy\/"/, relativePath + " must retain the cookie policy");
+    assert.match(footer, /href="https:\/\/swayphics\.co\.za\/terms-and-conditions\/"/, relativePath + " must retain the terms");
+    assert.match(footer, /href="https:\/\/swayphics\.co\.za\/data-deletion\/"/, relativePath + " must retain the data-deletion destination");
+    if (html.includes('id="insights-cookie-banner"')) {
+      assert.match(footer, /id="insights-cookie-preferences"/, relativePath + " must retain working cookie preferences");
+    } else {
+      assert.doesNotMatch(footer, /id="insights-cookie-preferences"/, relativePath + " must not add an unsupported cookie control");
+    }
+    assert.match(footer, /class="footer-studio-link"/, relativePath + " must present a clear Studio CTA");
+  }
+});
