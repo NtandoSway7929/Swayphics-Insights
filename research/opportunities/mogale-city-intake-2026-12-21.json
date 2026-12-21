@@ -48,7 +48,7 @@
       "mandatory_gates": [
         {
           "id": "GATE-OPP-2026-1221-2001-BRIEF",
-          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-21 at 11:00. The pack states that no virtual briefing is available. Retain proof of attendance and confirm the issuer's attendance-record procedure.",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-21 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -57,7 +57,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2001-CSD",
-          "label": "Submit the required CSD registration report/summary and the municipal rates/taxes or service-charge compliance evidence for the bidder and directors, using only alternatives permitted by the tender pack.",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -65,7 +65,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2001-DOCS",
-          "label": "Submit the complete tender pack and prescribed MBD forms, signed pricing schedule, signatory authority/resolution and any JV documents/member evidence required by the checklist. Do not use correction fluid/Tipp-Ex; the tender states this causes disqualification.",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -173,18 +173,18 @@
             "briefing_required",
             "briefing_datetime"
           ],
-          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification."
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:00:00+02:00",
+      "verified_at": "2026-12-21T05:15:00+02:00",
       "next_review_at": "2026-12-28",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-21T05:15:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -192,8 +192,8 @@
       "attendance_prequalification": true,
       "preparation_checklist": [
         "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and retain attendance evidence.",
-        "Complete the CSD, bidder/director municipal account, prescribed MBD, signatory-authority and pricing requirements.",
+        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
+        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
         "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
         "Check every addendum, price schedule, technical annexure and returnable before submission."
       ]
@@ -243,7 +243,7 @@
       "mandatory_gates": [
         {
           "id": "GATE-OPP-2026-1221-2002-BRIEF",
-          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-25 at 11:00. The pack states that no virtual briefing is available. Retain proof of attendance and confirm the issuer's attendance-record procedure.",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-25 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -252,7 +252,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2002-CSD",
-          "label": "Submit the required CSD registration report/summary and the municipal rates/taxes or service-charge compliance evidence for the bidder and directors, using only alternatives permitted by the tender pack.",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -260,7 +260,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2002-DOCS",
-          "label": "Submit the complete tender pack and prescribed MBD forms, signed pricing schedule, signatory authority/resolution and any JV documents/member evidence required by the checklist. Do not use correction fluid/Tipp-Ex; the tender states this causes disqualification.",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -368,18 +368,18 @@
             "briefing_required",
             "briefing_datetime"
           ],
-          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification."
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:00:00+02:00",
+      "verified_at": "2026-12-21T05:15:00+02:00",
       "next_review_at": "2026-12-28",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-21T05:15:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -387,8 +387,8 @@
       "attendance_prequalification": true,
       "preparation_checklist": [
         "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and retain attendance evidence.",
-        "Complete the CSD, bidder/director municipal account, prescribed MBD, signatory-authority and pricing requirements.",
+        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
+        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
         "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
         "Check every addendum, price schedule, technical annexure and returnable before submission."
       ]
@@ -438,7 +438,7 @@
       "mandatory_gates": [
         {
           "id": "GATE-OPP-2026-1221-2003-BRIEF",
-          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-22 at 11:00. The pack states that no virtual briefing is available. Retain proof of attendance and confirm the issuer's attendance-record procedure.",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-22 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -447,7 +447,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2003-CSD",
-          "label": "Submit the required CSD registration report/summary and the municipal rates/taxes or service-charge compliance evidence for the bidder and directors, using only alternatives permitted by the tender pack.",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -455,7 +455,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2003-DOCS",
-          "label": "Submit the complete tender pack and prescribed MBD forms, signed pricing schedule, signatory authority/resolution and any JV documents/member evidence required by the checklist. Do not use correction fluid/Tipp-Ex; the tender states this causes disqualification.",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -563,18 +563,18 @@
             "briefing_required",
             "briefing_datetime"
           ],
-          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification."
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:00:00+02:00",
+      "verified_at": "2026-12-21T05:15:00+02:00",
       "next_review_at": "2026-12-28",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-21T05:15:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -582,8 +582,8 @@
       "attendance_prequalification": true,
       "preparation_checklist": [
         "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and retain attendance evidence.",
-        "Complete the CSD, bidder/director municipal account, prescribed MBD, signatory-authority and pricing requirements.",
+        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
+        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
         "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
         "Check every addendum, price schedule, technical annexure and returnable before submission."
       ]
@@ -633,7 +633,7 @@
       "mandatory_gates": [
         {
           "id": "GATE-OPP-2026-1221-2004-BRIEF",
-          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-18 at 11:00. The pack states that no virtual briefing is available. Retain proof of attendance and confirm the issuer's attendance-record procedure.",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-18 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -642,7 +642,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2004-CSD",
-          "label": "Submit the required CSD registration report/summary and the municipal rates/taxes or service-charge compliance evidence for the bidder and directors, using only alternatives permitted by the tender pack.",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -650,7 +650,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2004-DOCS",
-          "label": "Submit the complete tender pack and prescribed MBD forms, signed pricing schedule, signatory authority/resolution and any JV documents/member evidence required by the checklist. Do not use correction fluid/Tipp-Ex; the tender states this causes disqualification.",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -758,18 +758,18 @@
             "briefing_required",
             "briefing_datetime"
           ],
-          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification."
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:00:00+02:00",
+      "verified_at": "2026-12-21T05:15:00+02:00",
       "next_review_at": "2026-12-28",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-21T05:15:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -777,8 +777,8 @@
       "attendance_prequalification": true,
       "preparation_checklist": [
         "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and retain attendance evidence.",
-        "Complete the CSD, bidder/director municipal account, prescribed MBD, signatory-authority and pricing requirements.",
+        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
+        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
         "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
         "Check every addendum, price schedule, technical annexure and returnable before submission."
       ]
@@ -828,7 +828,7 @@
       "mandatory_gates": [
         {
           "id": "GATE-OPP-2026-1221-2005-BRIEF",
-          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-19 at 11:00. The pack states that no virtual briefing is available. Retain proof of attendance and confirm the issuer's attendance-record procedure.",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-19 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -837,7 +837,7 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2005-CSD",
-          "label": "Submit the required CSD registration report/summary and the municipal rates/taxes or service-charge compliance evidence for the bidder and directors, using only alternatives permitted by the tender pack.",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -845,7 +845,15 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2005-DOCS",
-          "label": "Submit the complete tender pack and prescribed MBD forms, signed pricing schedule, signatory authority/resolution and any JV documents/member evidence required by the checklist. Do not use correction fluid/Tipp-Ex; the tender states this causes disqualification.",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 6.2 (local production/content), MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2005-LOCAL-CONTENT",
+          "label": "Meet the tender's 100% minimum local-content threshold for plastic wheelie bins. Complete and submit MBD 6.2 and Annex C with a substantiated local-content calculation; the tender checklist includes MBD 6.2 and the local-content clauses state that missing required declaration/evidence may lead to disqualification. Retain the Annex D/E records for the contract as specified. Do not claim local-content compliance without documentary substantiation.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -953,18 +961,18 @@
             "briefing_required",
             "briefing_datetime"
           ],
-          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification."
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:00:00+02:00",
+      "verified_at": "2026-12-21T05:15:00+02:00",
       "next_review_at": "2026-12-28",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-21T05:15:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -972,10 +980,11 @@
       "attendance_prequalification": true,
       "preparation_checklist": [
         "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and retain attendance evidence.",
-        "Complete the CSD, bidder/director municipal account, prescribed MBD, signatory-authority and pricing requirements.",
+        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
+        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
         "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
-        "Check every addendum, price schedule, technical annexure and returnable before submission."
+        "Check every addendum, price schedule, technical annexure and returnable before submission.",
+        "Complete MBD 6.2 and Annex C and substantiate the tender's 100% local-content threshold for plastic wheelie bins; maintain Annex D/E records as required."
       ]
     }
   ]
