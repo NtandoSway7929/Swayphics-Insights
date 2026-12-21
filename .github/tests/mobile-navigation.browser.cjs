@@ -125,7 +125,7 @@ async function check(label, action) {
         stylesheet: document.querySelector('link[href*="/insights.css"]')?.getAttribute("href"),
         navigation: document.querySelector('script[src*="/navigation.js"]')?.getAttribute("src")
       }));
-      assert.match(assets.stylesheet || "", /20261221-mobile-nav-fix-1/);
+      assert.match(assets.stylesheet || "", /20261221-footer-redesign-2/);
       assert.match(assets.navigation || "", /20261221-mobile-nav-fix-1/);
     });
   } finally {
