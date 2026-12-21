@@ -26,7 +26,7 @@
       "amount_description": null,
       "amount_conditions": "No grant amount is offered in this EOI. It seeks strategic partnership, licensing, investment or commercialisation proposals.",
       "intake_status": "INTAKE-OPEN",
-      "publication_status": "PUB-SECOND-REVIEW",
+      "publication_status": "PUB-REJECTED",
       "opening_date": null,
       "closing_date": "2027-01-13",
       "closing_time": null,
@@ -62,24 +62,7 @@
       "scored_criteria": [],
       "preferences": [],
       "exclusions": [],
-      "application_steps": [
-        {
-          "step": 1,
-          "description": "Prepare a company or organisation profile and evidence of relevant experience."
-        },
-        {
-          "step": 2,
-          "description": "Explain the proposed licensing, acquisition, joint-development, investment, manufacturing, clinical, regulatory or market-access partnership interest."
-        },
-        {
-          "step": 3,
-          "description": "Describe technical capabilities, resources, market reach and the proposed commercialisation approach; include an authorised representative's contact details."
-        },
-        {
-          "step": 4,
-          "description": "Email the written EOI with the reference 'EOI: Commercialisation of Mechanical Expander Technology' to Eoi.mechanicalexpander@tia.org.za by 13 January 2027."
-        }
-      ],
+      "application_steps": [],
       "submission_method": "email",
       "official_links": [
         {
@@ -112,11 +95,11 @@
       "verified_at": "2026-12-15T00:00:00+02:00",
       "next_review_at": "2027-01-06",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-15T00:00:00+02:00",
+      "updated_at": "2026-12-21T04:17:14.574Z",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Second-reviewed against the current official TIA call. This is a specialist medical-device commercialisation/strategic-partner EOI, not a grant or ordinary supplier tender. TIA expressly reserves the right not to transact.",
+      "correction_note": "Excluded from the active shortlist under the public-access/no-email source rule adopted 2026-12-21. The official application instructions require submission by email. Original source evidence and issuer-reported intake status are retained for audit; do not contact the issuer or submit by email.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
@@ -144,7 +127,7 @@
       "amount_description": null,
       "amount_conditions": "The EOI does not state a universal grant amount. Do not infer an allocation; consult the applicable pathway and evaluation documents.",
       "intake_status": "INTAKE-OPEN",
-      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "publication_status": "PUB-REJECTED",
       "opening_date": "2026-12-03",
       "closing_date": "2027-01-17",
       "closing_time": null,
@@ -260,24 +243,7 @@
         }
       ],
       "exclusions": [],
-      "application_steps": [
-        {
-          "step": 1,
-          "description": "Confirm with CETA whether the linked Special Projects and Partnerships evaluation criteria and supporting policy apply to this specific Special DG EOI, given the conflicting closing dates."
-        },
-        {
-          "step": 2,
-          "description": "Select the relevant learning pathway and confirm that the applicant class is eligible under the EOI."
-        },
-        {
-          "step": 3,
-          "description": "Download the official EOI template and required declarations from CETA's call page; assemble supporting documents only after CETA confirms the applicable evaluation pack."
-        },
-        {
-          "step": 4,
-          "description": "Submit the completed EOI and required documents to ssp@ceta.co.za with subject '2026/27 Special DG Expression of Interest' by the deadline confirmed in writing by CETA."
-        }
-      ],
+      "application_steps": [],
       "submission_method": "email",
       "official_links": [
         {
@@ -333,11 +299,11 @@
       "verified_at": "2026-12-15T00:30:00+02:00",
       "next_review_at": "2026-12-16",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-15T00:30:00+02:00",
+      "updated_at": "2026-12-21T04:17:14.574Z",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Do not publish as fully verified. CETA's call page links the 2026/27 Special Projects and Partnerships evaluation criteria, but those criteria state a 15 December 2026 closing date while the specific 2026/27 Special DG EOI states 17 January 2027. CETA confirmation is required on whether the linked criteria and associated requirements govern this EOI. No funding amount should be inferred for the EOI from indicative per-unit figures in the linked criteria.",
+      "correction_note": "Excluded from the active shortlist under the public-access/no-email source rule adopted 2026-12-21. The official application instructions require submission by email. Original source evidence and issuer-reported intake status are retained for audit; do not contact the issuer or submit by email.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,

@@ -1,7 +1,7 @@
 # Funding & Business Opportunities: Publication Standard
 
 **Document status:** Internal operating standard  
-**Version:** 1.0  
+**Version:** 1.1  
 **Research context:** South Africa; national directory with a Johannesburg/Gauteng supplier pilot  
 **Applies to:** Funding calls, incentives, grants, loans, vouchers, public tenders, RFQs, RFPs, supplier registrations, corporate supplier-development programmes and market-linkage opportunities.
 
@@ -29,7 +29,31 @@ Use sources in this order:
 4. **Official government directory or partner page:** useful for context and cross-checking; not a substitute for the operative terms.
 5. **Third-party reporting or directories:** discovery leads only. Never sufficient as the sole basis for an active listing.
 
-When official sources conflict, pause publication, document the discrepancy and ask the issuing organisation for clarification. Do not resolve contradictions by selecting the most attractive amount or deadline.
+When official sources conflict, pause publication and document the discrepancy. Use only an official clarification publicly posted on the issuer's website or an official portal accessible to all applicants. Do not email the issuer or rely on a private response to resolve the discrepancy. If no public clarification is available, keep the candidate internal-only / Verification required or exclude it. Do not resolve contradictions by selecting the most attractive amount or deadline.
+
+### 2.1 Public-access and no-email source filter
+
+The directory's research and selection process must not depend on emailing a funder, procuring entity, administrator or intermediary. An opportunity is eligible for shortlisting only when its material information and route can be verified from public, official sources without sending an email.
+
+**Acceptable routes**
+- The current programme/call notice, eligibility rules, guidelines and required documents are publicly accessible on an official issuer website or designated public portal.
+- An applicant can independently progress through a published online application portal or official procurement portal without first emailing the issuer.
+- An optional email address for questions is acceptable only where sending a message is not necessary to obtain the rules, application pack, access to the process or submit. Ordinary self-service portal registration, an email address used as a login, automated email verification or portal notifications do not by themselves count as emailing the issuer.
+- A published physical or in-person submission route may be recorded where the official pack clearly describes it and it does not require an email to unlock the application process.
+
+**Exclude from the shortlist**
+- The issuer says applicants must send an email to request the application form, guidelines, eligibility details, invitation pack or access credentials.
+- The only way to express interest, start the application or submit an application is by email.
+- Material eligibility, financial terms, deadlines or application instructions are withheld until the applicant sends an email enquiry or makes direct contact.
+- The opportunity cannot be verified without sending an email to the issuer or relying on an unconfirmed private response.
+
+**Handling uncertainty**
+- Do not email the issuer to complete routine research or unlock a candidate opportunity.
+- If the public evidence is incomplete or contradictory, mark the candidate internal-only / `INTAKE-UNKNOWN` or exclude it from the shortlist. Do not describe it as open.
+- Record the exact public source and the access limitation. Reconsider only when the issuer publishes the missing information or an independently accessible online route.
+- This rule does not prevent recording a public contact email as optional reference information. It prevents making an outbound email or private contact a prerequisite for research, access or application.
+
+The filter is a source-selection rule, not a claim that email-based processes are illegitimate. It reflects the directory's operating constraint and must be applied consistently to funding, business-support, supplier-development and procurement opportunities.
 
 ## 3. Required listing fields
 
@@ -49,7 +73,7 @@ Every opportunity record must contain the following before publication:
 | Status | One controlled status from section 5. |
 | Opening date | Date and time where specified. |
 | Closing date | Exact date, time and time zone. If absent, state “not specified by issuer”. |
-| Application / tender route | Official portal or issuer-prescribed channel. |
+| Application / tender route | Publicly documented official online portal or other non-email route (including a clearly specified physical/in-person route); record whether an outbound email is mandatory. Email-dependent access or application routes are excluded. |
 | Source documents | Direct links to the official call, guideline, tender pack and amendments. |
 | Required documents | Only those explicitly required by the issuer's current documents. |
 | Date verified | Date the editor last checked all material details. |
@@ -99,6 +123,8 @@ A general programme page does not establish “Open”. “Rolling” must be ex
 The editor must confirm:
 
 - The source belongs to the issuer or an officially designated portal.
+- Material information, required documents and the application route are publicly accessible without emailing the issuer.
+- The applicant can initiate and submit through the publicly documented non-email route. A self-service account may use email for login, automated verification or notifications; mandatory outbound email to the issuer is disqualifying.
 - The opportunity is real and the notice has not been withdrawn or superseded.
 - Eligibility, ownership, geography, sector and entity-type conditions match the operative document.
 - Amounts, grant/loan split, matching contribution, repayment, security and eligible expenditure match the current terms.
@@ -109,7 +135,7 @@ The editor must confirm:
 - The disclaimer and anti-fraud warning are present.
 - The verification date and reviewer are recorded internally.
 
-For tenders, capture the procurement reference number exactly. Where the issuer requires CSD, eTendering or another supplier portal, link to that official process. Never substitute an email address or third-party tender mirror for the prescribed channel.
+For tenders, capture the procurement reference number exactly. Where the issuer requires CSD, eTendering or another supplier portal, link to that official process. Never substitute an email address or third-party tender mirror for the prescribed channel. Under the directory's no-email rule, do not shortlist an opportunity whose prescribed application channel is email-only or whose application pack/details must be requested by email.
 
 ## 7. Review cadence and expiry controls
 
@@ -419,11 +445,12 @@ Never call a potential match “eligible”, “pre-approved” or “likely to 
 |---|---|---|---|---|
 | NYDA Grant Programme | Grant | Cash plus mentorship, training and business support | Youth applicants/businesses aged 18–35; issuer's turnover and ownership rules apply | Programme route; confirm portal availability, do not invent a closing date |
 | NYDA Voucher Programme | Service voucher | Business-development services through accredited providers | 100% youth-owned operating business, members 18–35, South African operation | Programme route; confirm portal availability |
-| CETA 2026/27 Special DG EOI | Grant / discretionary sector funding, subject to operative terms | Construction-sector skills interventions | Eligible applicant classes in the advert; small businesses must operate in construction | Open only until 17 January 2027, subject to current notice |
 | SEDFA TREP | Blended finance, but terms require reconciliation | Finance plus business-development support | Township/rural micro and small enterprises; current sector and entity rules apply | Do not publish definitive amounts or percentages while the live official page contains conflicting financial structures |
 | Nkomazi NKO 61/2026 | No direct funding; procurement panel | Accredited training delivery under a municipal panel | Accredited training providers with relevant programmes and delivery capability | Tender deadline and non-compulsory briefing must be checked; appointment is as-and-when-required, not guaranteed volume |
 
 These examples demonstrate why the directory needs separate fields. A voucher is not a grant, a procurement panel is not funding, and a blended-finance product cannot be described by its grant component alone.
+
+The TIA Mechanical Expander Technology EOI and CETA 2026/27 Special DG EOI are retained in the internal registry for provenance but marked `PUB-REJECTED` from the active shortlist because their official instructions require applicants to submit by email. Their issuer-reported intake status is preserved separately from the directory's editorial exclusion.
 
 ### 13.13 Editorial quality gate
 
@@ -449,9 +476,9 @@ The canonical registry at `research/opportunities/records.json` is the internal 
 
 ### State transitions
 
-1. **Discovery:** create an internal record with `PUB-DRAFT`; retain the discovery URL and exact issuer/identifier.
-2. **Primary-source verification:** inspect the issuer page and full documents, amendments, corrigenda, briefing requirements and submission instructions. Record evidence items and the fields each source supports. Move to `PUB-VERIFICATION-REQUIRED` while gaps remain.
-3. **Full-pack review:** capture mandatory gates, scored criteria, preferences, exclusions, opening/closing details, timezone and application route. Resolve material contradictions with the issuer; do not guess.
+1. **Discovery:** create an internal record with `PUB-DRAFT`; retain the discovery URL and exact issuer/identifier. Apply the public-access/no-email filter before spending time on full verification; exclude email-dependent opportunities.
+2. **Primary-source verification:** inspect the issuer page and full documents, amendments, corrigenda, briefing requirements and submission instructions. Confirm that required information and application access are public and do not depend on email. Record evidence items and the fields each source supports. Move to `PUB-VERIFICATION-REQUIRED` while gaps remain.
+3. **Full-pack review:** capture mandatory gates, scored criteria, preferences, exclusions, opening/closing details, timezone and application route. Resolve material contradictions only through an official clarification published publicly for applicants; otherwise preserve the unresolved gate and do not guess or email the issuer.
 4. **Independent second review:** a second reviewer checks the source pack, each material claim, date/status, target applicants and gate classification. Record reviewer identity and review timestamp in internal review metadata; never expose private reviewer data in the public feed.
 5. **Editorial approval:** only after the second review may the editor set `verification_level: VER-SECOND-REVIEWED`, `publication_status: PUB-PUBLISHED` and `publicly_publishable: true`. The three controls are conjunctive; none substitutes for another.
 6. **Feed build:** run `node research/build-public-funding-feed.cjs`. The builder copies only approved public records and strips known internal-only fields.
@@ -476,5 +503,7 @@ node research/test-publication-pipeline.cjs
 node research/build-public-funding-feed.cjs
 node research/build-public-funding-feed.cjs --check
 ```
+
+The structural validator fails records marked `PUB-PUBLISHED` or `publicly_publishable: true` when `submission_method: "email"`. The feed builder independently blocks any such email-submission record from the public feed, and a regression test verifies that the generated feed remains empty. Self-service portal registration, email-address login verification and automated notifications remain acceptable where applicants do not have to send an email to the issuer to obtain information or apply.
 
 The public feed is intentionally empty until a real record passes every publication gate. Sample fixtures are for testing only and must never be promoted into production data.

@@ -8,6 +8,8 @@ on:
     paths:
       - "research/fixtures/**"
       - "research/opportunities/**"
+      - "research/funding-business-opportunities-source-register.md"
+      - "research/opportunity-publication-standard.md"
       - "research/funding-directory-taxonomy-v1.json"
       - "research/validate-funding-opportunities.cjs"
       - "research/build-public-funding-feed.cjs"
@@ -20,6 +22,8 @@ on:
     paths:
       - "research/fixtures/**"
       - "research/opportunities/**"
+      - "research/funding-business-opportunities-source-register.md"
+      - "research/opportunity-publication-standard.md"
       - "research/funding-directory-taxonomy-v1.json"
       - "research/validate-funding-opportunities.cjs"
       - "research/build-public-funding-feed.cjs"

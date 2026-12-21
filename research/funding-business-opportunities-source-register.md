@@ -2,6 +2,7 @@
 
 **Research snapshot:** 14 December 2026  
 **Coverage:** South African national funding and procurement sources, with Gauteng/Johannesburg supplier channels highlighted.  
+**Access filter:** As of 21 December 2026, candidates that require applicants to send an email to obtain material information, access application documents, initiate an application or submit are excluded from the shortlist. Self-service portal registration or automated email verification is acceptable; optional email support is acceptable only when not required.  
 **Purpose:** Internal editorial and verification register. This is not an endorsement, eligibility assessment, funding promise, tender alert, or legal opinion.
 
 ## Verification rules
@@ -16,7 +17,7 @@
 
 | Source / programme | Opportunity type and scope | Official source | Status / editorial notes |
 |---|---|---|---|
-| SEDFA | National MSME finance and non-financial support; direct and wholesale lending; supplier development and targeted programmes. | https://www.sedfa.org.za/ and https://www.sedfa.org.za/financial-support/ | **Official-current.** SEDFA says it was established 1 October 2024 through the merger of sefa, Seda and CBDA. Product terms vary. Its homepage and TREP page currently display conflicting TREP figures; do not publish a single definitive TREP ceiling or grant percentage until SEDFA confirms the applicable current terms in writing. |
+| SEDFA | National MSME finance and non-financial support; direct and wholesale lending; supplier development and targeted programmes. | https://www.sedfa.org.za/ and https://www.sedfa.org.za/financial-support/ | **Official-current.** SEDFA says it was established 1 October 2024 through the merger of sefa, Seda and CBDA. Product terms vary. Its homepage and TREP page currently display conflicting TREP figures; do not publish a single definitive TREP ceiling or grant percentage until SEDFA publishes the applicable current terms or clarification on its official website or portal. Do not request confirmation by email. |
 | SEDFA Township & Rural Entrepreneurship Programme (TREP) | Blended finance and business-development support for qualifying township/rural MSMEs and cooperatives. | https://www.sedfa.org.za/trep/ | **Official-check-required.** Page contains materially conflicting financial terms in different sections (up to R3m / 60:40 structure versus R1m / 50% grant capped at R100k). Treat amounts and repayment terms as unresolved. |
 | SEDFA Youth Fund / Peo Pele Youth Fund | Youth enterprise finance and business-development support. | https://www.sedfa.org.za/ | **Official-check-required.** Programme is listed on SEDFA's current homepage; obtain current detailed eligibility, thresholds, application status and guidelines before listing. |
 | SEDFA Construction Fund | Finance/support for small and medium construction enterprises. | https://www.sedfa.org.za/ | **Official-check-required.** Listed on current homepage; detailed criteria and current application availability require confirmation. |
@@ -54,7 +55,7 @@
 |---|---|---|---|
 | Absa Procurement Marketplace | Prospective SMMEs can create supplier profiles, upload value propositions and access Absa supply opportunities; qualifying SMMEs may access supplier-development support. | https://www.absa.co.za/business/procurement-marketplace/ | **Official-current.** Absa says supplier-development funding is linked to an offtake agreement or awarded procurement business. Do not describe profile registration as a grant application or guaranteed contract. |
 | Standard Bank Supplier Marketplace | Supplier database, possible tender consideration, procurement-readiness training, mentoring and financing support for selected/contracted suppliers. | https://www.standardbank.co.za/southafrica/personal/products-and-services/ways-to-bank/supplier-marketplace | **Official-current.** Standard Bank explicitly says registration does not guarantee a contract; opportunities depend on procurement needs and prequalification. |
-| Sasol supplier registration | Supplier registration and procurement onboarding. | https://www.sasol.com/suppliers/become-a-supplier | **Official-current, with restriction.** The page says SAP Ariba self-registration for new prospective suppliers is temporarily closed until further notice; it describes an interim contact route. Do not present the self-registration portal as open. |
+| Sasol supplier registration | Supplier registration and procurement onboarding. | https://www.sasol.com/suppliers/become-a-supplier | **Monitor only / not an actionable shortlist item.** The page says SAP Ariba self-registration for new prospective suppliers is temporarily closed until further notice and describes an interim contact route. Do not present the self-registration portal as open or direct applicants to an email/contact-dependent workaround. Reconsider only when public self-registration reopens. |
 | SEDFA Supplier Development | Capability and market-access support for suppliers seeking corporate/SOE opportunities. | https://www.sedfa.org.za/ | **Official-check-required.** Listed by SEDFA; confirm current intake, eligibility and delivery partners. |
 
 ## D. Listing policy and minimum verification record
@@ -69,15 +70,22 @@ Before publishing an individual opportunity, capture:
 6. Funding amount/range only where the current official guideline states it.
 7. Application status: open, upcoming, closed, rolling, invitation-only, registration-only, or unknown.
 8. Opening date, closing date, time zone and any amendments/corrigenda.
-9. Required documents and submission channel.
-10. Date last checked, reviewer and evidence notes.
-11. A clear disclaimer that the funder/procuring entity makes the decision and that listing is not an endorsement or guarantee.
+9. Required documents and submission channel, including whether email is mandatory for access, initiation or submission.
+10. Confirmation that the official information and application route are independently accessible without email; record the direct portal link where applicable.
+11. Date last checked, reviewer and evidence notes.
+12. A clear disclaimer that the funder/procuring entity makes the decision and that listing is not an endorsement or guarantee.
 
 ## E. Editorial exclusions and safeguards
 
+- **No-email access rule:** exclude any funding or business opportunity when applicants must email the issuer to obtain guidelines, eligibility details, application forms, access credentials or the application pack.
+- **No email-only application route:** exclude any opportunity whose only route to express interest, initiate or submit an application is email. Prefer an official self-service portal or a clearly published non-email route.
+- **No research-by-email:** do not email an issuer to verify routine facts, resolve missing public information or unlock a candidate. If material terms or application availability cannot be verified publicly, keep the candidate internal-only / `INTAKE-UNKNOWN` or omit it.
+- Optional published email contact details do not disqualify a source where the applicant can access all material information and complete the process without using email.
+- Record the direct public source, direct application portal and any access limitation so the decision is auditable.
+
 - Never mark a programme **open** merely because its general information page remains online.
 - Never treat historic PDFs, old media releases or third-party directories as proof of current programme terms.
-- Do not publish the conflicting TREP figures as a settled fact until SEDFA confirms the current operative guidelines.
+- Do not publish the conflicting TREP figures as a settled fact until SEDFA publishes a current operative guideline or public clarification on its official website/portal; do not request confirmation by email.
 - Do not use historic NEF product amounts as current values. The iMbewu R250,000–R15m range is supported by NEF's current product page; other fund amounts require their own current official pages.
 - Treat the Jobs Fund 13th Funding Round as closed on 30 June 2026. Do not publish an open call until a later official call is confirmed.
 - Do not say CSD, corporate marketplace or supplier-portal registration guarantees work.
