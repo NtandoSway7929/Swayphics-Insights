@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,303 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1032",
+      "slug": "dffe-b022-26-27-plantations-nurseries-security",
+      "title": "DFFE-B022 (26-27): Physical security services at DFFE plantations and nurseries in six provinces",
+      "issuer_name": "Department of Forestry, Fisheries and the Environment",
+      "issuer_aliases": [
+        "DFFE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "DFFE seeks security providers to supply physical guarding, access control, patrols and related security services at the Department's plantations and nurseries across six provinces for 36 months. The contract is site- and shift-based, with guard deployment, supervision, incident reporting, emergency response, site inspections, premises/access control, patrols and compliance with the Department's security requirements. Bidders may select one or more provincial project references, but each selected province requires a separate pricing schedule, evidence of operational presence/capacity in that province and a different proposed project leader. This is a specialist physical-security contract and is distinct from DFFE-B020 (Pretoria/Brits offices) and DFFE-B021 (regional offices in Eastern Cape, Western Cape, North West and Limpopo).",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No overall contract value or guaranteed minimum deployment is stated in the reviewed tender information. The pricing schedules are province-specific and require the bidder to price the required guarding posts/shifts, statutory labour rates and associated operating costs for the 36-month period.",
+      "amount_conditions": "36 months. Rates must follow the current applicable National Bargaining Council for the Private Security Sector (NBCPSS) Main Collective Agreement, and the bidder must include the relevant employment, uniforms, equipment, supervision and operating costs. Province-specific pricing and separate project leaders are required where more than one province is selected.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-02-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [],
+      "locations": [
+        "DFFE plantations and nurseries in six provinces; specific site schedules and provincial coverage are listed in the official tender pack"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1032-A",
+          "label": "Submit a valid PSIRA registration certificate for the security-service provider company.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-B",
+          "label": "Submit current individual PSIRA registration certificates for every company director/owner, each showing at least Grade B registration.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_ownership",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-C",
+          "label": "Submit a valid bank letter with bank date stamp and signature confirming a minimum Grade B bank rating.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-D",
+          "label": "Submit a valid COIDA/Workman's Compensation Letter of Good Standing.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-E",
+          "label": "Submit proof of registration and a current Letter of Good Standing with the National Bargaining Council for the Private Security Sector (NBCPSS) and Affinity Health, or the applicable valid Bargaining Council exception for an accepted alternative health-insurance arrangement.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-F",
+          "label": "Submit proof of valid Private Security Services Provident Fund (PSSPF) registration or an applicable exemption.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-G",
+          "label": "Provide pricing aligned with the latest applicable NBCPSS Main Collective Agreement, with a copy of the wage rates used attached to the provincial price schedule.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-H",
+          "label": "Provide a valid operational office in each province selected for bidding, using the official evidence types required in the tender (such as recent municipal property rates/taxes evidence, a valid lease or a stamped letter from the relevant traditional authority, as applicable). The office/premises may be physically verified by DFFE.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_province",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-I",
+          "label": "Submit valid public-liability insurance with the minimum cover stated in the tender's mandatory checklist.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-J",
+          "label": "For every selected provincial project, nominate a separate project leader with the required PSIRA physical-security-guarding qualification and a detailed CV evidencing relevant project-lead experience. A bidder applying for multiple provinces must not reuse one person as the project leader for more than one selected provincial reference.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-K",
+          "label": "Submit one master bid document for the selected provincial projects, separate pricing schedules for each province, and the matching original/USB and prescribed SBD, CSD/tax, B-BBEE, authority-to-sign and consent/indemnity returnables. The exact completed bid-box location is not reliably confirmed in the readable tender copy and must be verified from a public official source before delivery.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1032-A",
+          "label": "Functionality: 100 points; minimum threshold 60",
+          "description": "Proposed project plan/methodology/management (20 points), Project Leader qualification (25 points), Project Leader experience (25 points) and company security-guarding track record (30 points). The leader qualification score awards Grade A PSIRA five points and Grade B four points; below Grade B/no qualification scores zero. Project-lead experience is scored from less than one year through five or more years. Company track record requires successfully completed security-guarding projects of at least 36 months' duration, each supported by a positive client reference letter; five qualifying projects achieves the full 30 points, with progressively lower scores for fewer projects. A bidder must achieve at least 60/100 to proceed to price and specific-goals evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1032-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "The tender states an 80/20 preference-point system following the 60/100 functionality threshold. The specific-goal table awards points for the ownership percentage stated in the tender; bidders should use the issued SBD6.1 and supporting B-BBEE/ownership evidence rather than infer an entitlement from generic descriptions.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        }
+      ],
+      "exclusions": [
+        "Bids that do not satisfy the PSIRA, bank-rating, COIDA, NBCPSS/Affinity Health, PSSPF, wage-rate, provincial-office and public-liability mandatory requirements are rejected.",
+        "Bidders that fail to achieve 60/100 functionality do not proceed to price/specific-goals evaluation.",
+        "A bidder applying for more than one province must provide a different project leader for each selected provincial project and separate pricing for each province.",
+        "Appointment does not guarantee a minimum deployment or work volume."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the official DFFE-B022 (26-27) tender pack directly from the DFFE public tenders register. No email request, credential or email application is required."
+        },
+        {
+          "step": 2,
+          "description": "Review the six provincial project references and choose one or more provinces. Confirm an operational office and adequate guard, supervisor, vehicle, radio, equipment and management capacity for every selected province."
+        },
+        {
+          "step": 3,
+          "description": "Prepare the valid PSIRA company registration and Grade B or higher individual PSIRA registrations for every company owner/director."
+        },
+        {
+          "step": 4,
+          "description": "Obtain a Grade B bank-rating letter, COIDA Letter of Good Standing, NBCPSS and Affinity Health good-standing evidence (or the valid exception for accepted alternative health insurance), PSSPF registration/exemption and the required public-liability insurance."
+        },
+        {
+          "step": 5,
+          "description": "Prepare provincial operational-office evidence and ensure the nominated offices/premises can be physically verified by DFFE."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the security project methodology/plan, with structured work breakdown, objectives, milestones/deliverables, timelines, resource allocation and risk management for each selected provincial project."
+        },
+        {
+          "step": 7,
+          "description": "Nominate a different PSIRA-qualified project leader for each province selected. Prepare the PSIRA qualification evidence and CV; Grade A receives five qualification points, Grade B four, and five or more years of relevant experience earns full project-lead experience points."
+        },
+        {
+          "step": 8,
+          "description": "Prepare positive, signed, contactable client references for completed security-guarding contracts of at least 36 months each. Five qualifying projects yield the full 30 company track-record points."
+        },
+        {
+          "step": 9,
+          "description": "Complete the master bid, separate province-specific pricing schedules, SBD1/SBD3.3/SBD4/SBD6.1, CSD/SARS tax evidence, B-BBEE certificate or qualifying sworn affidavit, authority-to-sign and Consent and Indemnity Form, and JV/consortium documents where applicable."
+        },
+        {
+          "step": 10,
+          "description": "The non-compulsory Microsoft Teams briefing is scheduled for 18 January 2027. Attendance is not compulsory; if joining, provide supplier details in Teams chat as specified in the official instructions."
+        },
+        {
+          "step": 11,
+          "description": "Submit the bound original and matching USB using the physical bid-box route stated in the completed official bid document. The readable copy's SBD1 location field is not reliably populated in the source extract; independently confirm the exact official bid-box address from the official DFFE tender notice before delivery. The tender does not require email to access or submit."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official DFFE-B022 (26-27) physical security services tender pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb022.26.27physicalsecurityservices.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DFFE official tenders register",
+          "url": "https://www.dffe.gov.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1032-A",
+          "source_title": "DFFE-B022 (26-27) – Physical security services at plantations and nurseries in six provinces",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb022.26.27physicalsecurityservices.pdf",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T20:10:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official DFFE-B022 (26-27) RFB was text-extracted and reviewed on 21 December 2026, including its province selection, mandatory compliance, pricing and functionality sections. The official DFFE register lists DFFE-B022 (2026/2027), advert date 15 December 2026, date displayed as 02/15/2027 at 11:00 (DFFE register uses MM/DD/YYYY format, so this is 15 February 2027), and non-compulsory Teams briefing on 18 January 2027. The pack covers physical security/guarding at DFFE plantations and nurseries in six provinces over 36 months. Bidders may select one or more provinces; one bid document can cover the selected references, but separate province pricing schedules and a different project leader for each selected province are required. Mandatory requirements include PSIRA company registration, individual Grade B PSIRA for each director/owner, Grade B bank rating, COIDA good standing, NBCPSS and Affinity Health good standing or permitted exception, PSSPF registration/exemption, wage rate alignment to the current NBCPSS Main Collective Agreement, operational office evidence in every selected province, public liability insurance at the stated minimum, provincial project leaders and prescribed original/USB submission. Functionality is 100 with 60 minimum: project plan/methodology/management 20, project-leader qualification 25 (Grade A 5 points, Grade B 4 points), project-leader experience 25, and company track record 30. Track record requires successfully completed physical-security guarding projects of at least 36 months each, supported by positive signed client references; five qualifying projects scores full 30. The tender says non-compulsory briefing on 18 January 2027. The full pack PDF's screenshot renderer returned internal errors during visual page review, so a visual screenshot review could not be completed; extracted PDF text was reviewed, and close-date/briefing data cross-checked against the official DFFE register. The SBD1 copy in the readable extract does not reliably expose the completed tender-box street-address field; the exact bid-box address is therefore not populated in this internal record and must be checked against a public official notice before bidder delivery."
+        },
+        {
+          "id": "SRC-1032-B",
+          "source_title": "DFFE official tenders register – DFFE-B022 (2026/2027)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.dffe.gov.za/tenders",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T20:10:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "intake_status"
+          ],
+          "evidence_note": "Official DFFE tender register accessed 21 December 2026. It lists DFFE-B022 (2026/2027), advert date 15 December 2026, displayed closing date 02/15/2027 at 11:00 and the 18 January 2027 non-compulsory Teams briefing. The register uses US-style MM/DD/YYYY formatting, corroborated by adjacent DFFE-B020 (02/08/2027), B021 (02/12/2027), B025 (02/17/2027); the B022 deadline therefore means 15 February 2027, not 2 May or another locale interpretation."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T20:10:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T20:10:00+02:00",
+      "updated_at": "2026-12-21T20:10:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate, distinct from DFFE-B020 in PR #87 (Pretoria/Brits offices) and DFFE-B021 in PR #98 (regional offices in Eastern Cape, Western Cape, North West and Limpopo). DFFE-B022 covers plantations and nurseries in six provinces and is a separate 36-month security procurement. It passes the no-email route filter: the full tender is publicly downloadable from the DFFE site and the bid uses physical original/USB submission; no email is required to obtain or submit. Optional clarification email is not required and no issuer email was sent. The official DFFE tender register uses MM/DD/YYYY dates; B022 02/15/2027 means 15 February 2027 at 11:00, consistent with the published tender information. The non-compulsory Teams briefing is 18 January 2027. The PDF screenshot renderer returned an internal error, so no screenshot review was completed; the extracted text was checked. The readable SBD1/tender-box address field was not reliably populated in the extracted document, so no delivery address is invented. Keep PUB-VERIFICATION-REQUIRED until a second reviewer visually inspects the official PDF, independently confirms all six provincial scope/price schedules and security staff/equipment numbers, and obtains the exact official bid-box location from an issuer-published source.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-18T11:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the six province references and select one or more only where the company has office, staffing, vehicles, supervisors and security equipment capacity.",
+        "For multiple provinces, submit one master bid, separate province price schedules and a different project leader for each selected province.",
+        "Prepare current PSIRA company registration and Grade B or higher individual PSIRA certificates for all owners/directors.",
+        "Obtain a Grade B bank-rating letter, COIDA Letter of Good Standing, NBCPSS and Affinity Health good-standing evidence or accepted exception, PSSPF registration/exemption and the prescribed public-liability insurance.",
+        "Prepare operational-office proof for every selected province and ensure the premises are available for physical verification.",
+        "Develop the 20-point methodology/project plan covering work breakdown, objectives, milestones/deliverables, timetable, resources and risk management.",
+        "Nominate a separate PSIRA-graded project leader for each province, with CVs showing qualification and relevant years of security project-lead experience.",
+        "Compile positive signed client references for completed security-guarding projects that each ran at least 36 months; five qualifying projects earn the full 30 company track-record points.",
+        "Complete all provincial pricing schedules using current NBCPSS rates and include wages, uniforms, equipment, vehicles, radios, supervision and operating costs as required.",
+        "Complete the bound master document, matching USB, SBD1/SBD3.3/SBD4/SBD6.1, CSD/SARS, B-BBEE evidence, authority-to-sign and Consent and Indemnity Form; include JV/consortium documentation if applicable.",
+        "The non-compulsory Teams briefing is scheduled for 18 January 2027; attendance is not a pass/fail requirement.",
+        "Before delivery, confirm the exact bid-box address from a public official DFFE source because the tender-box location field could not be reliably extracted. The close is 15 February 2027 at 11:00 SAST."
       ]
     }
   ]
