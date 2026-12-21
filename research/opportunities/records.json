@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,291 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1026",
+      "slug": "cbrta-payment-gateway-five-year-services",
+      "title": "C-BRTA/HO/2026-2027/09: Payment Gateway Services for 60 months",
+      "issuer_name": "Cross-Border Road Transport Agency",
+      "issuer_aliases": [
+        "C-BRTA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "C-BRTA seeks a payment-gateway provider for a 60-month term to continue revenue collection through mission-critical systems including CrossEasy, Enforcer and SAGE. The solution must integrate with the existing Microsoft .NET-based CrossEasy platform, provide streamlined checkout, QR-code payments, instant EFT, domestic and international card/digital payment methods, direct settlement to a selected account, payment notifications, secure processing and storage, fraud screening, POPIA compliance, transaction validation, backend reporting and reconciliation. The gateway must support online and in-person credit/debit card payments, 48-hour net settlement, PCI DSS Level 1 compliance and integration with recognised local/international payment methods.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated overall contract value is stated. The pricing schedule requests once-off setup/handover costs, monthly fees and a fee per transaction for each of Years 1–5, plus other costs and a five-year grand total including applicable taxes. It lists 46,500 transactions per year as a pricing quantity. The background section states C-BRTA currently processes an average of 37,500 transactions annually, of which 9,000 are made by bank deposit; the relationship between those figures and the 46,500 pricing quantity is unclear.",
+      "amount_conditions": "Services run for 60 months. Pricing must be in South African rand and include all applicable taxes. The five-year pricing schedule has 12 monthly-fee units and 46,500 transaction-fee units for each year plus once-off setup/handover and any other applicable fees. The RFB states an 80/20 price/specific-goals system, but the attached SBD6.1 has blank point-allocation cells for price and specific goals. The pricing schedule is marked a YES mandatory submission item. No guaranteed transaction volume is separately stated beyond the evaluation quantity.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-02",
+      "closing_date": "2027-02-04",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [
+        "C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1026-A",
+          "label": "The Phase 1 mandatory-compliance table requires a valid licence as a bank with access to the National Payment System (NPS) settlement network regulated by the South African Reserve Bank. The tender later contains a separate row stating that a service provider must submit a banking licence but marking that row NO for immediate disqualification. It is unclear whether an applicant that is a payment-gateway service provider rather than a licensed bank may qualify through a bank/acquiring partner. Treat the NPS bank licence requirement as a stated YES gate, but keep its application to non-bank gateway providers unresolved pending a public official clarification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_banking_partner",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1026-A"
+        },
+        {
+          "id": "GATE-1026-B",
+          "label": "Submit a valid accreditation certificate or letter from the Payment Gateway Vendor or Original Equipment Manufacturer. The Phase 1 checklist marks this as YES, meaning non-submission is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1026-A"
+        },
+        {
+          "id": "GATE-1026-C",
+          "label": "Submit a valid Payment Gateway Vendor Partnership Certificate or Letter. The Phase 1 checklist repeats this requirement in two separate rows, each marked YES; the duplicated row is preserved as a document defect rather than interpreted as two different certificates.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1026-A"
+        },
+        {
+          "id": "GATE-1026-D",
+          "label": "Banks with their own payment gateways must submit the confirmation letter specified in the mandatory-compliance table, which is marked YES. The relationship between this bank confirmation letter, the NPS bank licence and a third-party gateway provider's vendor partnership evidence is not clarified in the pack.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_or_banking_partner",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1026-A"
+        },
+        {
+          "id": "GATE-1026-E",
+          "label": "Submit the completed pricing schedule with once-off setup/handover costs, annual monthly fees, transaction fees and other fees, broken down for all five years. The Phase 2 administrative-compliance table marks non-submission of the pricing schedule as YES, resulting in immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1026-A"
+        },
+        {
+          "id": "GATE-1026-F",
+          "label": "The bidder must demonstrate secure gateway services and compliance with POPIA, encryption of card/account/holder/CVV/password information, 3D Secure, credit-card tokenisation, fraud screening, validation of required payment fields, local and international payment capability, direct account settlement, reporting/reconciliation and net settlement every 48 hours. PCI DSS Level 1 is specified in the functionality requirements as a technical capability to be demonstrated and scored.",
+          "gate_type": "scored",
+          "applies_to": "solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1026-A"
+        },
+        {
+          "id": "GATE-1026-G",
+          "label": "Complete the supplied SBD1, SBD4 and SBD6.1 documents as applicable. The Phase 2 table marks SBD1 and SBD4 as NO immediate-disqualification items, CSD/tax as NO with seven days to correct tax non-compliance before award, and SBD6.1 as NO but omission results in zero specific-goal points. The pricing schedule remains the YES immediate-disqualification item.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1026-A"
+        },
+        {
+          "id": "GATE-1026-H",
+          "label": "Submit the bid through one of the two expressly permitted routes: (1) hand delivery/courier to the C-BRTA reception bid box at 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, with original signed hard-copy and matching USB and reception-register signature; or (2) the optional email route permitted in the attached SBD1. Email is not required because physical/courier submission is explicitly accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1026-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1026-A",
+          "label": "Functionality: 100 points; stated minimum 80, with a conflicting disqualification line at below 70",
+          "description": "Company track record 20 points: different-client reference letters for successfully completed payment-gateway services (1=5, 2=10, 3=15, 4+=20), including client, service title, years, contactable referee and authorised signature. Company experience 20 points: 10+ years=20, 8–10 years=15, 4–7 years=10, 1–3 years=5, 0 years=0. Technical approach 30 points: support for laptops/desktops/mobile devices (4), payment notifications (2), worldwide secure online payments (4), sensitive-data encryption (4), fraud screening (2), PCI DSS Level 1 (2), instant EFT (2), international payment capability (2), card/cheque/QR methods (2), backend reporting (2), geographic payment capability (2), and direct payment into the selected account (2). System demonstration 30 points: API integration with ERP/web application (4), checkout and payment methods (4), digital/international payments (4), instant EFT/direct payments (2), QR payments (2), email/SMS notifications (2), payment validation (2), security/data protection and POPIA (4), 3D Secure/tokenisation/fraud/PCI DSS Level 1 (2), secure online/in-person transaction processing (no distinct points visible in the table row), net settlement every 48 hours (2), and reporting/reconciliation dashboards (2). The scored rows total 100 points. One preceding sentence says 80/100 is required to proceed; the next says below 70/100 is disqualified, leaving bidders scoring 70–79 in an unresolved range.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_solution",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1026-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1026-A",
+          "label": "80/20 price and specific-goals evaluation stated; specific-goal allocations not completed",
+          "description": "The Terms of Reference states that the tender will use the 80/20 preference-point system. However, the attached SBD6.1 has empty point-allocation cells for price and specific goals and does not complete the applicable-system selection, leaving the specific-goal score allocation undefined. The bidder should not assume a specific B-BBEE or ownership weighting from this incomplete table.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1026-A"
+        }
+      ],
+      "exclusions": [
+        "Non-submission of a YES-marked mandatory Phase 1 licence/accreditation/partnership item or the mandatory pricing schedule results in immediate disqualification.",
+        "A bidder scoring below 70/100 in functionality is disqualified, but the same section says 80/100 is the minimum to progress; the treatment of scores from 70 to 79 is unclear.",
+        "The tender states the bidder must meet the named bank/NPS settlement licence condition; whether a non-bank gateway vendor can meet it through a bank partner is not stated.",
+        "The document repeats the payment-gateway partnership certificate requirement in two separate YES rows; no separate second certificate is defined."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official 55-page C-BRTA/HO/2026-2027/09 RFB directly from the C-BRTA public tender page or the official linked PDF. No email request, login or email application is needed to obtain the pack."
+        },
+        {
+          "step": 2,
+          "description": "Determine whether the bidding entity qualifies under the stated NPS/bank-licence condition. The mandatory-compliance table says the bidder must hold a valid bank licence with access to the SARB-regulated NPS settlement network; a separate line says the service provider's banking licence is not a YES disqualification item. The RFB does not explain how a non-bank payment-gateway service provider may satisfy the first requirement, including whether a participating/acquiring-bank partnership suffices. Do not assume eligibility until a public official clarification resolves this."
+        },
+        {
+          "step": 3,
+          "description": "Obtain the valid Payment Gateway Vendor/OEM accreditation letter or certificate and the required Payment Gateway Vendor Partnership Certificate/Letter. Banks with payment gateways must also prepare the confirmation letter listed in the Phase 1 checklist."
+        },
+        {
+          "step": 4,
+          "description": "Prepare four or more signed reference letters from different clients for successfully completed payment-gateway services, with service titles, years, contactable references and authorised signatures, to obtain the full 20 track-record points."
+        },
+        {
+          "step": 5,
+          "description": "Prepare a detailed company profile evidencing payment-gateway experience; 10+ years receives the full 20 experience points, 8–10 years 15, 4–7 years 10, 1–3 years 5."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the technical proposal and working system demonstration. Address integration into CrossEasy/.NET and future C-BRTA systems; card/debit/cheque and QR methods; instant EFT/Secure Internet Deposit; global platforms; direct settlement; 48-hour net settlement; transaction notification; POPIA, encryption, 3D Secure, tokenisation, fraud screening, payment validation, PCI DSS Level 1, backend reporting and reconciliation."
+        },
+        {
+          "step": 7,
+          "description": "Complete the full five-year pricing schedule: once-off setup/handover; 12 monthly fees per year; transaction-fee line with quantity 46,500 per year; other fees; annual totals; and the five-year grand total including all applicable taxes. Do not treat the listed 46,500 as an assured transaction volume; the RFB background separately says C-BRTA currently averages 37,500 transactions annually, of which 9,000 are bank deposits."
+        },
+        {
+          "step": 8,
+          "description": "Complete SBD1, SBD4 and SBD6.1 as applicable; submit CSD proof and tax compliance. The bid allows seven days before award to correct tax non-compliance. The pricing schedule is the YES administrative disqualification item; omission of SBD6.1 yields zero specific-goal points."
+        },
+        {
+          "step": 9,
+          "description": "The non-compulsory Microsoft Teams briefing was held on 9 December 2026 at 10:00 and has passed. Attendance is not required and does not disqualify a bidder."
+        },
+        {
+          "step": 10,
+          "description": "Submit by hand-delivery/courier the original hard-copy bid and a matching USB soft copy to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, bid box at reception. Sign the reception delivery register. The annexed SBD1 also expressly allows responses to be emailed to the official address on the cover, so email is an optional alternative, not a prerequisite; physical/courier is a complete valid route."
+        },
+        {
+          "step": 11,
+          "description": "The official tender page and cover state closing 4 February 2027 at 11:00 and questions by 27 January 2027 at 16:00. No issuer email is required for document access or for the physical submission route. Under the no-email research rule, do not email C-BRTA to resolve the banking-licence, threshold or specific-goal discrepancies; rely only on public official clarifications/corrigenda."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official C-BRTA payment gateway tender page – C-BRTA/HO/2026-2027/09",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-cross-border-road-transport-agency-c-brta-is-initiating-a-request-for-proposal-rfp-process-to-solicit-proposals-for-payment-gateway-services-for-a-period-of-sixty-60-months",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official full C-BRTA payment gateway RFB (55-page PDF)",
+          "url": "https://www.cbrta.co.za/uploads/files/TENDER-DOCUMENT.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "C-BRTA official tender register",
+          "url": "https://www.cbrta.co.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1026-A",
+          "source_title": "C-BRTA/HO/2026-2027/09 – Payment Gateway Services for 60 Months (full 55-page RFB)",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://www.cbrta.co.za/uploads/files/TENDER-DOCUMENT.pdf",
+          "published_date": "2026-12-02",
+          "accessed_at": "2026-12-21T19:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official 55-page C-BRTA PDF accessed, read and visually screenshot-inspected on 21 December 2026 (cover, scope, licensing/accreditation, administrative compliance, functionality threshold/scoring, specific-goal form and annual pricing schedule). Cover identifies C-BRTA/HO/2026-2027/09, publication 2 December 2026, non-compulsory MS Teams briefing 9 December 2026 at 10:00, 120-day validity, closing 4 February 2027 at 11:00, and hand delivery/courier of original hard copy plus matching USB to the C-BRTA reception bid box at 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria; delivery register must be signed. Cover says questions may be sent by email to tenders@C-BRTA.co.za by 27 January 2027 at 16:00. The attached SBD1 expressly says bid responses may be submitted by email via the official address, but this is an optional alternative because hand-delivery/courier is explicitly accepted. Background says the agency averages 37,500 payment transactions annually, of which 9,000 are made through bank deposit, and it uses Payfast/PayGate integrated with CrossEasy, SAGE Evolution and Enforcer. 60-month scope requires CrossEasy/.NET API integration, single-sign-on-style checkout, QR payments, instant EFT/Secure Internet Deposit, international payments/platforms, direct payment into selected accounts, email/SMS notification, recognised cards/mobile wallets, net settlements every 48 hours, encrypted transmission/storage, POPIA, 3D Secure, tokenisation, fraud screening, payment validation, PCI DSS Level 1 and reporting/reconciliation dashboards. Mandatory Phase 1 YES requirements include a valid bank licence with access to the SARB-regulated NPS settlement network, gateway vendor/OEM accreditation, Payment Gateway Vendor Partnership certification/letter (listed twice), and bank confirmation letter for banks with payment gateways. A later row says service-provider banking licence is NO for disqualification, inconsistent with the earlier YES bank/NPS licence item. Phase 2 SBD1, SBD4 and SBD6.1 are NO immediate disqualification, CSD/tax has seven days to remedy, pricing schedule is YES immediate disqualification; omission of SBD6.1 yields zero specific-goal points. The Phase 3 text states an 80/100 minimum to progress, then separately says below 70/100 is disqualified, leaving the 70–79 band unexplained. Functionality rows total 100: track record 20 (4+ client letters 20), company experience 20 (10+ years=20), technical approach 30, system demonstration 30. Technical approach includes device access, notifications, worldwide secure payments, encryption, fraud screening, PCI DSS Level 1, EFT, international payments, card/QR, reporting, geo-payments and direct account deposits. Demo includes API integration, checkout/payment methods, digital/international, instant EFT/direct, QR, notification, validation, POPIA/encryption, 3D Secure/tokenisation/fraud/PCI, online/in-person processing, 48-hour settlement, reporting/reconciliation. Terms of Reference states 80/20 system; the SBD6.1 specific-goal allocation cells and applicable system selection are blank, so specific goal scoring weight is not completed. Pricing schedule requests set-up/handover, 12 monthly fees and fee per transaction quantity 46,500 in each of five years; the background's 37,500 annual transactions (including 9,000 bank-deposit) does not reconcile with 46,500 pricing quantity without explanation. No contract value is disclosed."
+        },
+        {
+          "id": "SRC-1026-B",
+          "source_title": "C-BRTA official tender detail page – Payment Gateway Services",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-cross-border-road-transport-agency-c-brta-is-initiating-a-request-for-proposal-rfp-process-to-solicit-proposals-for-payment-gateway-services-for-a-period-of-sixty-60-months",
+          "published_date": "2026-12-02",
+          "accessed_at": "2026-12-21T19:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links"
+          ],
+          "evidence_note": "Official C-BRTA tender-detail page accessed on 21 December 2026. Confirms bid C-BRTA/HO/2026-2027/09, publication 2 December 2026, briefing 9 December 2026, close 4 February 2027 at 11:00, question deadline 27 January 2027 at 16:00, and links to the full 55-page PDF. Current listing remains accessible under the C-BRTA tender register."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T19:35:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T19:35:00+02:00",
+      "updated_at": "2026-12-21T19:35:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full 55-page tender pack and official C-BRTA tender page are public. The cover permits hand delivery/courier of original hard copy plus USB to the Centurion reception bid box and requires a signed delivery register. The annexed SBD1 also expressly permits bid responses via the official C-BRTA email address. Email is therefore an optional alternative, not a requirement; physical/courier submission is an expressly valid route. No issuer email was sent. Closing date/time and briefing particulars agree between official page and PDF. Important unresolved bid-document defects: (1) Phase 1 shows a valid bank licence with access to the SARB-regulated NPS settlement network as a YES immediate-disqualification item, while a separate line says the service provider must submit a banking licence but marks that requirement NO. The pack does not explain if a non-bank gateway vendor can qualify through a licensed bank/acquiring partner. (2) Functionality text says 80/100 is the minimum to progress to price, then says below 70/100 is disqualified; treatment of 70–79 is unclear. (3) The main Terms of Reference says 80/20 preference system, but SBD6.1 leaves price and specific-goal allocations/system selection blank. (4) Payment-gateway partnership certificate appears twice as identical YES rows. (5) The background notes 37,500 annual payment transactions of which 9,000 are bank deposits, while annual pricing quantity is 46,500; volume relationship is unclear. These inconsistencies are preserved; no values inferred. The bid is highly specialised and may require a bank/NPS settlement licence or structured bank partnership; it should not be advertised as an ordinary software vendor opportunity. Keep PUB-VERIFICATION-REQUIRED until a public official clarification/addendum and an independent second review.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2026-12-09T10:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm whether the bidding entity itself must be a bank with SARB-regulated NPS settlement access or whether a gateway service provider may satisfy the Phase 1 requirement through a licensed bank/acquiring partner; the full RFB contains conflicting licence wording.",
+        "Obtain valid Payment Gateway Vendor/OEM accreditation and a current vendor partnership certificate/letter. Confirm if the duplicated partnership-letter YES rows require a single document or two separate evidentiary items through an official public clarification.",
+        "Prepare four or more signed, contactable payment-gateway client reference letters to earn the full 20 company track-record points.",
+        "Prepare a company profile showing 10+ years of payment-gateway experience to earn the full 20 company experience points.",
+        "Demonstrate the technical solution against all 30 technical-approach points, covering multi-device payments, notifications, worldwide payments, encryption, fraud screening, PCI DSS Level 1, instant EFT, international payments, cards/QR, backend reporting, geo-payments and direct settlement to selected account.",
+        "Prepare a live or representative 30-point system demo covering CrossEasy/.NET API integration, checkout, card/wallet/instant EFT/QR and international methods, notifications, field validation, POPIA and encryption, 3D Secure, tokenisation/fraud screening, online/in-person transaction processing, 48-hour net settlement and reporting/reconciliation.",
+        "Complete the five-year pricing schedule: one-time setup/handover; 12 monthly fees per year; transaction fee with quantity 46,500 each year; other fees and annual totals. Do not treat the pricing quantity as an assured transaction volume until reconciled with background volumes.",
+        "Complete the full pricing schedule because it is a YES immediate-disqualification item. Complete SBD1/SBD4/SBD6.1 and CSD/tax evidence as well; although not marked immediate disqualification, SBD6.1 absence results in zero specific-goal points and tax non-compliance must be corrected within seven days before award.",
+        "Attend the non-compulsory Microsoft Teams briefing if useful; the scheduled 9 December 2026 session has already passed and non-attendance is not disqualifying.",
+        "Use the physical/courier route if not submitting by email: original signed bid and matching USB to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, reception bid box; sign the delivery register.",
+        "Before assuming qualification, resolve from publicly issued addendum the bank/NPS licence conflict, 70 versus 80 functionality threshold, blank preference point allocations and the 37,500 versus 46,500 transaction-volume mismatch. No email is required to obtain the public pack or submit physically, and no issuer email has been sent."
       ]
     }
   ]
