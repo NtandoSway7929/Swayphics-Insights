@@ -8,6 +8,7 @@ const test = require("node:test");
 const root = path.resolve(__dirname, "..");
 const experience = fs.readFileSync(path.join(root, "experience.js"), "utf8");
 const styles = fs.readFileSync(path.join(root, "insights.css"), "utf8");
+const brandStyles = fs.readFileSync(path.join(root, "brand-gradient.css"), "utf8");
 
 test("article discovery ranks relevant guides from the existing publication content", () => {
   assert.match(experience, /data-discovery-topic/);
@@ -52,4 +53,8 @@ test("business-priority topic buttons keep labels inside subtly rounded button s
   assert.match(rule, /white-space:normal/);
   assert.match(rule, /text-align:center/);
   assert.match(styles, /\.insights-discovery-topics\{[^}]*flex-wrap:wrap/);
+});
+test("discovery shortcuts are excluded from the global gradient action styling", () => {
+  const exclusions = brandStyles.match(/:not\(\.insights-discovery-topic\)/g) || [];
+  assert.equal(exclusions.length, 3);
 });
