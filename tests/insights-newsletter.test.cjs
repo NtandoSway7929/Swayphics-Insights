@@ -176,14 +176,18 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
 
   assert.ok(contrast("#6841bd", "#ffffff") >= 4.5, "editorial text links meet 4.5:1");
   assert.ok(contrast("#6d737e", "#ffffff") >= 4.5, "topic labels meet 4.5:1");
-  assert.ok(contrast("#c8d3e5", "#07132d") >= 4.5, "footer supporting copy meets 4.5:1");
-  assert.ok(contrast("#eaf0f8", "#07132d") >= 4.5, "footer links meet 4.5:1");
-  assert.ok(contrast("#77c1fc", "#07132d") >= 4.5, "footer section labels meet 4.5:1");
-  assert.ok(contrast("#07132d", "#ffffff") >= 4.5, "footer Studio CTA text meets 4.5:1");
+  for (const footerBackground of ["#f5efff", "#e8fbfc"]) {
+    assert.ok(contrast("#555b66", footerBackground) >= 4.5, "footer supporting copy meets 4.5:1 on the violet and cyan tints");
+    assert.ok(contrast("#343944", footerBackground) >= 4.5, "footer links meet 4.5:1 on the violet and cyan tints");
+    assert.ok(contrast("#6841bd", footerBackground) >= 4.5, "footer section labels meet 4.5:1 on the violet and cyan tints");
+    assert.ok(contrast("#242630", footerBackground) >= 4.5, "footer Studio CTA text meets 4.5:1 on the violet and cyan tints");
+  }
   assert.match(insightsCss, /\.topic-label\{color:#6d737e/);
-  assert.match(insightsCss, /\.insights-footer\{[^}]*background:#07132d/);
-  assert.match(insightsCss, /\.footer-description\{[^}]*color:#c8d3e5/);
-  assert.match(insightsCss, /\.footer-link-group h2\{[^}]*color:#77c1fc/);
+  assert.match(insightsCss, /\.insights-footer\{[^}]*background:var\(--insights-gradient-soft\)/);
+  assert.match(insightsCss, /\.insights-footer::before\{[^}]*background:var\(--insights-gradient\)/);
+  assert.match(insightsCss, /\.footer-description\{[^}]*color:#555b66/);
+  assert.match(insightsCss, /\.footer-link-group h2\{[^}]*color:#6841bd/);
+  assert.match(insightsCss, /\.footer-studio-link\{[^}]*var\(--insights-gradient\)/);
   assert.match(brandCss, /color: #6841bd !important;/);
   assert.match(brandCss, /linear-gradient\(90deg, #8c52ff 0%, #5ce1e6 100%\)/);
 
@@ -194,8 +198,8 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   for (const pagePath of pages) {
     const html = fs.readFileSync(pagePath, "utf8");
     const expectedInsightsStylesheet = pagePath === path.join(root, "index.html")
-      ? '/insights.css?v=20261221-footer-redesign-2'
-      : '/insights.css?v=20261221-footer-redesign-2';
+      ? '/insights.css?v=20261221-footer-brand-palette-1'
+      : '/insights.css?v=20261221-footer-brand-palette-1';
     assert.ok(html.includes(expectedInsightsStylesheet), pagePath + " must use the refreshed Insights stylesheet");
     assert.ok(html.includes('/brand-gradient.css?v=20261221-clean-ui-1'), pagePath + " must use the refreshed brand stylesheet");
   }
