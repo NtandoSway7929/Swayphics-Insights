@@ -438,7 +438,7 @@ html.insights-motion-ready .insights-hero-banner img{animation:insights-hero-ent
   padding:9px 22px;
   overflow:visible;
  }
- .insights-brand img{width:clamp(136px,42vw,168px)}
+ .insights-brand img{width:168px}
  .menu-toggle{
   appearance:none;
   -webkit-appearance:none;
