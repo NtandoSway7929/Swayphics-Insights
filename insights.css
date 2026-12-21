@@ -420,57 +420,6 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
 @media(max-width:760px){.insights-discovery{grid-template-columns:minmax(0,1fr);gap:13px;padding:17px 0 8px}.insights-discovery-intro{grid-column:auto}.insights-discovery-topics{gap:8px}.insights-discovery-topic{flex:1 1 132px}.insights-discovery-result{padding:15px 16px}}
 @media(prefers-reduced-motion:reduce){html.insights-motion-ready .insights-reveal{opacity:1!important;transform:none!important;transition:none!important}.insights-discovery-topic{transition:none}.insights-reading-progress span{will-change:auto}}
 
-/* A restrained, article-specific next step. This keeps the editorial reading
-   experience primary while making relevant Studio support easy to discover. */
-.article-service-next-step{
- width:min(710px,100%);
- margin:38px auto 0;
- padding-top:0;
-}
-.article-service-next-step-label{
- margin:0 0 7px;
- color:#747a84;
- font-size:.7rem;
- font-weight:700;
- letter-spacing:.11em;
- line-height:1.45;
- text-transform:uppercase;
-}
-.article-service-next-step h2{
- margin:0 0 9px;
- color:#343943;
- font-family:var(--insights-ui);
- font-size:1.04rem;
- font-weight:700;
- line-height:1.4;
- letter-spacing:-.015em;
-}
-.article-service-next-step p{
- max-width:650px;
- margin:0 0 10px;
- color:#646a75;
- font-size:.88rem;
- line-height:1.72;
-}
-.article-service-next-step a{
- display:inline-block;
- color:#5d3ca7;
- font-size:.84rem;
- font-weight:700;
- text-decoration:underline;
- text-decoration-color:var(--insights-violet);
- text-underline-offset:4px;
-}
-.article-service-next-step a:hover{color:#6841bd}
-.article-service-next-step a:focus-visible{
- outline:2px solid var(--insights-violet);
- outline-offset:4px;
-}
-@media(max-width:760px){
- .article-service-next-step{margin-top:30px;padding-top:18px}
- .article-service-next-step h2{font-size:1rem}
-}
-
 /* Shared mobile navigation: the toggle, menu icon and open panel use one breakpoint. */
 @media(max-width:900px){
  .skip-link:focus{z-index:100}
@@ -554,4 +503,55 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
 }
 @media(prefers-reduced-motion:reduce){
  .menu-toggle span{transition:none}
+}
+
+/* A restrained, article-specific next step. This keeps the editorial reading
+   experience primary while making relevant Studio support easy to discover. */
+.article-service-next-step{
+ width:min(710px,100%);
+ margin:38px auto 0;
+ padding-top:0;
+}
+.article-service-next-step-label{
+ margin:0 0 7px;
+ color:#747a84;
+ font-size:.7rem;
+ font-weight:700;
+ letter-spacing:.11em;
+ line-height:1.45;
+ text-transform:uppercase;
+}
+.article-service-next-step h2{
+ margin:0 0 9px;
+ color:#343943;
+ font-family:var(--insights-ui);
+ font-size:1.04rem;
+ font-weight:700;
+ line-height:1.4;
+ letter-spacing:-.015em;
+}
+.article-service-next-step p{
+ max-width:650px;
+ margin:0 0 10px;
+ color:#646a75;
+ font-size:.88rem;
+ line-height:1.72;
+}
+.article-service-next-step a{
+ display:inline-block;
+ color:#5d3ca7;
+ font-size:.84rem;
+ font-weight:700;
+ text-decoration:underline;
+ text-decoration-color:var(--insights-violet);
+ text-underline-offset:4px;
+}
+.article-service-next-step a:hover{color:#6841bd}
+.article-service-next-step a:focus-visible{
+ outline:2px solid var(--insights-violet);
+ outline-offset:4px;
+}
+@media(max-width:760px){
+ .article-service-next-step{margin-top:30px;padding-top:18px}
+ .article-service-next-step h2{font-size:1rem}
 }
