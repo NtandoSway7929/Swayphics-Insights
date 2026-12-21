@@ -7,7 +7,7 @@ const test = require("node:test");
 const root = path.resolve(__dirname, "..");
 const navigationSource = fs.readFileSync(path.join(root, "navigation.js"), "utf8");
 const css = fs.readFileSync(path.join(root, "insights.css"), "utf8");
-const stylesheetUrl = "/insights.css?v=20261221-mobile-nav-fix-1";
+const stylesheetUrl = "/insights.css?v=20261221-footer-redesign-2";
 const navigationUrl = "/navigation.js?v=20261221-mobile-nav-fix-1";
 
 function listHtmlFiles(directory) {
