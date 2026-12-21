@@ -864,12 +864,12 @@
       "support_modalities": [
         "SUP-PROCUREMENT"
       ],
-      "summary": "Supply and delivery of 240-litre refuse wheelie bins in various colours on an as-and-when-required basis for three years. Bins must meet SANS 1494:2023 Edition 2.1 and the pack's 100% local-content threshold for plastic wheelie bins, supported by MBD 6.2 and Annex C.",
+      "summary": "Three-year supply of 240-litre refuse wheelie bins in eight colours on an as-and-when-required basis, with no guaranteed volume. The V2 pack requires SANS 1494:2023 Edition 2.1 conformity and a 100% local-production/content threshold for plastic wheelie bins under MBD 6.2. Bidders must provide verifiable local-content declarations, manufacturer/SABS evidence and accept bidder-funded sample testing and possible whole-batch rejection.",
       "amount_min": null,
       "amount_max": null,
       "amount_currency": "ZAR",
       "amount_description": null,
-      "amount_conditions": "No grant or guaranteed minimum volume. Three-year supply is on an as-and-when-required basis. The pack requires the bidder to bear SABS sample-testing costs and provides for batch rejection/replacement if samples fail.",
+      "amount_conditions": "No grant and no guaranteed minimum order volume. The three-year arrangement is as-and-when-required. The schedule prices each bin colour, separate lids, a replacement axle and replacement wheels in units of one for rate comparison; those schedule quantities are not a forecast or minimum purchase commitment. Prices must include supply, delivery and off-loading. Rates are firm for the first 12 months; year-two/year-three adjustments require prior written municipal approval and may not exceed the published CPIX rate. The municipality may appoint multiple providers and allocate work by rotation and/or the Accounting Officer's discretion. A 2% CSR contribution applies to successful non-Mogale City providers, separate from the 2.5% performance/SLA penalty that may be applied for continued poor performance.",
       "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": "2026-12-03",
@@ -920,18 +920,26 @@
         },
         {
           "id": "GATE-OPP-2026-1221-2005-LOCAL-CONTENT",
-          "label": "Meet the tender's 100% minimum local-content threshold for plastic wheelie bins. Complete and submit MBD 6.2 and Annex C with a substantiated local-content calculation; the tender checklist includes MBD 6.2 and the local-content clauses state that missing required declaration/evidence may lead to disqualification. Retain the Annex D/E records for the contract as specified. Do not claim local-content compliance without documentary substantiation.",
+          "label": "Meet the 100% stipulated local-production/content threshold for the designated product 'Plastic Wheelie bins' under MBD 6.2, calculated using SATS 1286:2011: LC = [1 − x/y] × 100, where x is imported content in Rand and y is the bid price excluding VAT. MBD 6.2 must be completed and signed by the bidder's CFO or another legally responsible person formally nominated in writing by the CEO/senior member; this declaration cannot be delegated to an outside auditor/representative. Submit the signed MBD 6.2 certificate and Annex C summary schedule with the bid. Retain Annexures D and E (imported/local content supporting schedules) for at least five years for verification; if appointed, continuously update C, D and E using actual values through the contract. Any imported component/content must be fully disclosed and treated only as permitted by the SATS 1286:2011 exemption and calculation rules; do not assume unapproved imports are exempt. The municipality may verify local content, and incorrect/unverifiable declarations may trigger the stated procurement remedies. Do not subcontract in a way that reduces contract local content below 100%.",
           "gate_type": "mandatory_pass_fail",
           "applies_to": "applicant",
           "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2005-COMPONENTS",
+          "label": "Obtain written SCM clarification on how the 100% 'Plastic Wheelie bins' local-content threshold in MBD 6.2 applies to the separately priced lines in the pricing schedule: replacement plastic lids, solid rubber replacement wheels and the steel axle. The pack lists these as separate items but the MBD threshold names only plastic wheelie bins. Confirm whether local-content declarations are required per each separate product line or only the designated bin product, and how the exempted-imported-content fields in Annex C/D are to be applied to any non-plastic components. Do not infer the scope or assume imported spare components are exempt.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
           "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
         }
       ],
       "scored_criteria": [
         {
           "id": "SCORE-OPP-2026-1221-2005-FUNCTIONALITY",
-          "label": "Functionality: 30 points; minimum qualifying score 20 before 80/20 price/specific-goal scoring",
-          "description": "Functionality totals 30 and requires at least 20; zero in any functionality criterion rejects the bid. Prior experience, manufacturer relationship and SABS compliance evidence are scored. MBD 6.2 sets a 100% local-content threshold for plastic wheelie bins.",
+          "label": "Functionality: 30 points; minimum qualifying score 20; each criterion must score above zero before 80/20 price/specific-goal scoring",
+          "description": "Functionality totals 30 and requires at least 20. The pack states that a zero-rated criterion results in rejection even if the overall 20-point threshold is achieved. Prior experience: one to three signed purchase orders for 240-litre wheelie bins, each supported by a corresponding supplier-letterhead delivery note matching quantity, score 5; four or more supported orders score 10; no matching PO/delivery-note evidence scores zero. Manufacturer relationship: a reseller/distributor supplies a signed valid manufacturer agreement or signed letter of intent for 5 points; if the bidder is the manufacturer, it supplies its signed confirmation on company letterhead for 10; no such document scores zero. SABS accreditation/compliance evidence for SANS 1494:2023 Edition 2.1 scores 10.",
           "gate_type": "scored",
           "applies_to": "proposal",
           "status": "confirmed",
@@ -942,7 +950,7 @@
         {
           "id": "PREF-80-20",
           "label": "80/20 price and specific-goals preference system",
-          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack.",
+          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack. The 80/20 preference stage is reached only after a bidder meets functionality minimum 20/30 and avoids zero-rated criteria.",
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -1029,29 +1037,52 @@
             "briefing_datetime"
           ],
           "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2005-DEEP-CLAUSES",
+          "source_title": "Mogale City IEM (IWM) 02/2027 V2 — local content, product specification, sampling, evaluation, pricing and performance clauses (pp.22–30 and 67–78)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IEM%20%28IWM%29%2002%20-%202027/TENDER%20DOCUMENT%20IEM%20%28IWM%29%20%2002-2027%20240L%20REFUSE%20WHEELY%20BINS%20V2.pdf?_t=1796282897",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-21T05:50:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "evidence_items"
+          ],
+          "evidence_note": "Page-level reinspection of the V2 pack confirms MBD 6.2 threshold table specifies 100% for 'Plastic Wheelie bins'; MBD 6.2 formula under SATS 1286:2011 is LC=[1−x/y]×100 with x=imported content and y=bid price excluding VAT. Missing the declaration certificate and Annex C summary may result in disqualification; CFO or legally responsible person formally nominated in writing must sign and cannot delegate to external auditor/representative. Annex C submitted with bid; Annexures D/E supporting imported/local content schedules are retained for five years for verification, and successful bidder updates C/D/E actuals during contract. Subcontracting cannot reduce the overall content below threshold. MBD allows separately identifying exempted imported content; do not assume any product/component exemption without satisfying that process and tender/issuer requirements. Product specification: HDPE, impact-resistant, UV-stabilised, SANS 1494:2023 Edition 2.1; 4mm body wall ±0.5mm; date of manufacture and 6-digit serial moulded on both sides; white 'MOGALE CITY' engraving 70mm×50mm; minimum four reinforced webs plus honeycomb on lifting lip compatible with municipal compactor; width 580mm, height 1070mm, 240L; replaceable hinged same-material lids, two solid rubber wheels approx.200mm and solid galvanised tempered-steel axle; colours black/red/blue/green/yellow/white/grey/orange. No guaranteed quantities. Schedule prices eight colour variants, separate lids, axle and replacement wheel at unit quantity one; unit schedule is not volume commitment. Supply/delivery/offloading included. Delivery four weeks from official order; individual noncompliant/damaged bins replaced at supplier cost within two weeks. Up to four bins per colour per ordered batch may be SABS tested at bidder cost regardless of results; failed sample can cause entire batch to be rejected, collected and replaced in same quantity within four weeks. Functionality 30, min20, with zero rating in any criterion resulting in rejection. Experience scoring: 1–3 matching purchase order/delivery note pairs=5; 4+ =10. Manufacturer agreement/LOI=5 or manufacturer signed confirmation=10. SABS compliance evidence=10. Rates firm first 12 months; later CPIX adjustments require written approval. Municipality may appoint multiple providers and allocate work by rotation/Accounting Officer discretion. 2% nonlocal CSR and separate 2.5% performance penalty are in the pack. Continued poor performance can also lead to credit note, Treasury reporting for potential greylisting or termination."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:15:00+02:00",
-      "next_review_at": "2026-12-28",
+      "verified_at": "2026-12-21T05:50:00+02:00",
+      "next_review_at": "2026-12-22",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:15:00+02:00",
+      "updated_at": "2026-12-21T05:50:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep V2 source audit on 21 December 2026 refined MBD 6.2 signature, calculation, declaration C/D/E, 5-year retention and subcontract controls; identified a further clarification point on whether the local-content threshold applies to separately priced spare lids, replacement wheels and axles. Added exact technical marking/dimension/weight? (weight not specified), sample testing/batch rejection, rate validity/adjustment, volume and multi-provider allocation, functionality scoring and 2.5% SLA penalty consequences.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
       "briefing_datetime": "2027-01-19T11:00:00+02:00",
       "attendance_prequalification": true,
       "preparation_checklist": [
-        "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
-        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
-        "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
-        "Check every addendum, price schedule, technical annexure and returnable before submission.",
-        "Complete MBD 6.2 and Annex C and substantiate the tender's 100% local-content threshold for plastic wheelie bins; maintain Annex D/E records as required."
+        "Verify this tender is still open and the downloaded V2 tender pack is the latest version; check for every later addendum/corrigendum.",
+        "Attend the compulsory in-person briefing on 19 January 2027 at 11:00 and complete/sign the attendance register; a bidder who did not attend and sign the register will not be considered.",
+        "Prepare a SANS 1494:2023 Edition 2.1 compliant 240L HDPE bin design with exact dimensions, markings, wall tolerance, lid, wheels, axle and compactor compatibility; obtain the SABS certificate/mark evidence.",
+        "Complete MBD 6.2 and Annex C with a substantiated 100% local-content calculation for plastic wheelie bins; have it signed by the CFO or formally nominated legally responsible person, not an outside auditor/representative. Maintain Annex D/E supporting records for five years and update C/D/E actuals during contract if appointed.",
+        "Identify the manufacturer and country of manufacture; prepare signed manufacturer agreement/LOI (for reseller/distributor) or manufacturer confirmation letter; gather signed POs and matching delivery notes for 240L bins.",
+        "Obtain written SCM clarification on whether the 100% local-content requirement separately covers the price schedule lines for replacement lids, wheels and axles, and on what basis any imported non-plastic parts are to be declared.",
+        "Model testing expenses (up to four bins per colour, paid by bidder regardless of result), whole-batch collection/replacement within four weeks if selected samples fail, individual defect replacement within two weeks, and four-week normal delivery.",
+        "Price all 18 unit schedule rows (eight bin colours, eight separate lid colours, replacement axle and wheel) including supply, delivery and offloading; do not treat quantities of one per row as a forecast or guaranteed order volume.",
+        "Model the 2% non-Mogale City CSR contribution separately from the 2.5% performance/SLA penalty, and account for first-12-month rate lock and later CPIX adjustment only with prior written approval.",
+        "Complete CSD, current municipal account/tax evidence and prescribed original MBD documents; signed pricing schedule, signatory authority and complete page set; no correction fluid."
       ]
     }
   ]
