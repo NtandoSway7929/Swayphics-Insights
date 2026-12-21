@@ -716,23 +716,31 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Download the current official tender pack and every addendum/corrigendum; verify that the copy used is the latest issuer version."
+          "description": "Obtain the missing/referenced Annexure A (existing outlet schedule) and Annexure B (municipal data-ownership and backup SOP) from the official eTender portal or SCM. Request written clarification of clause 11.15's 90-outlet minimum, its 89 totalled geographic schedule, and the separate 80-outlet KPI minimum."
         },
         {
           "step": 2,
-          "description": "Attend the compulsory in-person briefing on 2027-01-18 at 11:00 and retain proof of attendance."
+          "description": "Confirm the 14-day implementation obligation, the 90% existing-outlet continuation measure, the ambiguous 'minimum ten (10) to nineteen (19)' historical/current outlet evidence list, and the remittance timing wording with SCM."
         },
         {
           "step": 3,
-          "description": "Complete CSD, bidder/director municipal account, MBD, signatory-authority, pricing and any opportunity-specific returnables."
+          "description": "Confirm the bidder has existing municipal water/electricity vending and third-party payment receipt capability, STS/STS6 and 2024 TID rollover compliance, >50,000 meter capacity, 24/7 support, Munsoft and bank/payment-provider integrations, disaster recovery and the required SOC/security controls."
         },
         {
           "step": 4,
-          "description": "Complete a bid/no-bid assessment against the functionality, technical, local-content, reference and commercial requirements in the pack."
+          "description": "Prepare qualifying references: three water-vending references at 10,000+ meters each and three electricity-vending references at 40,000+ meters each, or the alternative three combined references at 50,000+ meters for both, plus three municipal-account receipting references at 9,000+ accounts each. All references must be signed, dated, contactable and within the prior ten years."
         },
         {
           "step": 5,
-          "description": "Submit the complete physical bid to the Mogale City Civic Centre SCM Unit bid box before 2027-02-08 at 11:00 SAST; confirm any amendment to this route with the issuer."
+          "description": "Prepare a fully operating system demonstration for the face-to-face presentation: APIs/secure file transfer, transaction flow, payment reflection, offline and duplicate prevention, independent municipal access, reporting/master data/dashboard, 40% arrears deduction, Munsoft, bank and third-party payment integration."
+        },
+        {
+          "step": 6,
+          "description": "Model per-transaction and percentage-commission pricing, the 2% non-local CSR contribution, 2.5% performance/SLA penalty exposure, cash insurance, full remittance liability, 24-working-hour/one-working-day settlement requirements, 30-day invoice payment dependency and 12-month rate lock."
+        },
+        {
+          "step": 7,
+          "description": "Attend and sign the compulsory in-person briefing register on 18 January 2027 at 11:00; complete all original MBD forms, CSD, municipal-account evidence, pricing and signatory returnables; submit physical bid by 8 February 2027 at 11:00 SAST only after all tender ambiguities are resolved and the current pack/addenda are confirmed."
         }
       ],
       "submission_method": "physical",
@@ -821,7 +829,7 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep scope/security/service audit on 21 December 2026 added data-encryption, quarterly backup/restore, annual SOC, municipal data ownership, 24/7 support, 4–8 hour query SLA, maximum 4-hour interruption, full-loss remittance and insurance, 30-minute replication, 14-day implementation and detailed reference/presentation criteria. Two issuer clarifications remain mandatory: outlet count (90 vs 80; listed areas sum to 89) and the referenced but unindexed Annexures A and B.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep scope/security/service audit on 21 December 2026 added data-encryption, quarterly backup/restore, annual SOC, municipal data ownership, 24/7 support, 4–8 hour query SLA, maximum 4-hour interruption, full-loss remittance and insurance, 30-minute replication, 14-day implementation and detailed reference/presentation criteria. Two issuer clarifications remain mandatory: outlet count (90 vs 80; listed areas sum to 89) and the referenced but unindexed Annexures A and B. Advertised intake remains listed as open on the issuer index, but the record is not actionable for publication or bid-preparation sign-off until issuer clarifies the outlet-count conflict and supplies Annexures A/B. Do not present this as an unqualified open opportunity.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
