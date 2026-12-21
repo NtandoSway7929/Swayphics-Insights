@@ -97,3 +97,40 @@ This is a substantial municipal website redevelopment contract, not a small webs
 ## Scope limitation
 
 This refresh records the issuer material rechecked on 21 December 2026. It does not guarantee that an issuer will not publish a later addendum, cancellation or deadline change. Recheck the official source again immediately before any public release and continue the review cadence in the publication standard.
+
+
+## Second-pass source audit — 21 December 2026
+
+This separate source-level QA pass compared the six records against the linked official notices and complete tender documents. It found two additional material matters and corrected them in the internal registry. This is not a second-person review: it was performed within the same assistant session and does not satisfy the publication standard's requirement for a designated independent human reviewer.
+
+### Confirmed points
+
+- **TIA Mechanical Expander EOI:** The current TIA opportunity page confirms the specialist strategic-partner purpose, respondent capability requirements, EOI contents, submission email and 13 January 2027 closing date. It explicitly states that submitting an EOI does not commit TIA to a transaction. This is not a general-purpose grant.
+- **DBSA RFP225/2026:** DBSA's live official procurement page currently lists RFP225/2026 as an open RFP. It confirms the compulsory online briefing on 15 January 2027 at 11:00 and closing on 28 January 2027 at 23:55. The complete tender pack also requires CSD registration and sets the electronic submission process.
+- **Mpumalanga PWRT/2046/26/MP:** The official eTender bid form confirms the 25 January 2027, 12:00 closing. The official Provincial Treasury bulletin confirms the compulsory briefing on 12 January 2027 at 10:00 and R150 non-refundable document fee.
+- **Mogale City CORP CC 03/2027:** The complete official pack confirms the 20 January 2027, 11:00 compulsory in-person briefing and the 9 February 2027, 11:00 bid-box closing. It requires at least two signed, dated and contactable qualifying website-project reference letters issued within the two years before closing; a bidder with only one letter receives zero for the criterion. The tender also applies a 2% Corporate Social Responsibility contribution to successful providers not based within Mogale City, deducted from payments. Its 80/20 specific-goal allocation includes location (10/6/4/0), women-owned enterprise (5) and youth enterprise (5).
+
+### Additional blockers recorded
+
+#### Nkomazi NKO 61/2026 — closing-time contradiction
+
+The official tender pack itself contains conflicting instructions:
+- The specific MBD1 invitation to bid states **19 January 2027 at 12:00 PM**.
+- General Conditions clause 4.1 states that bids close at **12:00 AM** on the closing date.
+
+Because both provisions appear in the same issuer-issued tender pack, the registry now sets the public intake state to `INTAKE-UNKNOWN`. The record must not state a definitive closing time or be released as an actionable listing until Nkomazi confirms the controlling time in writing. The pack also confirms QCTO/QAP accreditation and a minimum technical threshold of 70/100.
+
+#### CETA 2026/27 Special DG EOI — conflicting application window
+
+The specific EOI states 3 December 2026 to 17 January 2027. The linked Evaluation Criteria state 1 December 2026 to 15 December 2026 and the EOI instructs applicants to read it with those criteria. No written clarification was obtained. Intake remains `INTAKE-UNKNOWN`; no assumption is made about which application deadline or evaluation requirements control.
+
+### Independent review still outstanding
+
+The registry is now more accurate, but publication remains blocked. A separate designated reviewer must independently examine:
+1. each controlling official source and any subsequent addendum/corrigendum;
+2. all material claims, dates and time zones;
+3. eligibility, accreditation, mandatory briefings and required returnables;
+4. unresolved source conflicts; and
+5. the commercial and public-facing caveats.
+
+Only after that review and separate editorial approval may any editor set `verification_level: VER-SECOND-REVIEWED`, `publication_status: PUB-PUBLISHED` and `publicly_publishable: true` together. No record was promoted in this pass.
