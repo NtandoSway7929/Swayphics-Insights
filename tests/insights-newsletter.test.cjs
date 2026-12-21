@@ -176,10 +176,12 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
 
   assert.ok(contrast("#6841bd", "#ffffff") >= 4.5, "editorial text links meet 4.5:1");
   assert.ok(contrast("#6d737e", "#ffffff") >= 4.5, "topic labels meet 4.5:1");
-  assert.ok(contrast("#555b66", "#ffffff") >= 4.5, "footer supporting copy meets 4.5:1");
-  assert.ok(contrast("#343944", "#ffffff") >= 4.5, "footer links meet 4.5:1");
-  assert.ok(contrast("#6841bd", "#ffffff") >= 4.5, "footer section labels meet 4.5:1");
-  assert.ok(contrast("#242630", "#ffffff") >= 4.5, "footer Studio CTA text meets 4.5:1");
+  for (const footerBackground of ["#f5efff", "#e8fbfc"]) {
+    assert.ok(contrast("#555b66", footerBackground) >= 4.5, "footer supporting copy meets 4.5:1 on the violet and cyan tints");
+    assert.ok(contrast("#343944", footerBackground) >= 4.5, "footer links meet 4.5:1 on the violet and cyan tints");
+    assert.ok(contrast("#6841bd", footerBackground) >= 4.5, "footer section labels meet 4.5:1 on the violet and cyan tints");
+    assert.ok(contrast("#242630", footerBackground) >= 4.5, "footer Studio CTA text meets 4.5:1 on the violet and cyan tints");
+  }
   assert.match(insightsCss, /\.topic-label\{color:#6d737e/);
   assert.match(insightsCss, /\.insights-footer\{[^}]*background:var\(--insights-gradient-soft\)/);
   assert.match(insightsCss, /\.insights-footer::before\{[^}]*background:var\(--insights-gradient\)/);
