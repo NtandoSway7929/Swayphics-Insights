@@ -119,8 +119,8 @@ test("homepage tool callouts use full-width content and inset padding on mobile"
 test("all published pages use refreshed stylesheet versions", () => {
   const expected = new Map([
     ["insights.css", "20261221-tool-promo-mobile-spacing-1"],
-    ["community.css", "20261221-clean-ui-1&feedback=1"],
-    ["newsletter.css", "20261221-clean-ui-1&feedback=1"],
+    ["community.css", "20261221-clean-ui-1&feedback=2"],
+    ["newsletter.css", "20261221-clean-ui-1&feedback=2"],
     ["brand-gradient.css", "20261221-clean-ui-1"],
     ["divisions.css", "20261221-clean-ui-1"]
   ]);
@@ -163,5 +163,26 @@ test("all Insights pages share the accessible redesigned footer", () => {
       assert.doesNotMatch(footer, /id="insights-cookie-preferences"/, relativePath + " must not add an unsupported cookie control");
     }
     assert.match(footer, /class="footer-studio-link"/, relativePath + " must present a clear Studio CTA");
+  }
+});
+
+test("feedback panels use the Insights palette without vertical accent strips", () => {
+  const feedbackRules = [
+    ["community.css", ".community-status {"],
+    ["newsletter.css", ".newsletter-status {"],
+    ["funding-readiness.css", ".readiness-status:not(:empty) {"],
+    ["assessment-feedback.css", ".presence-status:not(:empty) {"]
+  ];
+
+  for (const [file, selector] of feedbackRules) {
+    const css = readCss(file);
+    const start = css.lastIndexOf(selector);
+    assert.notEqual(start, -1, file + " must define its feedback panel");
+    const end = css.indexOf("}", start);
+    assert.notEqual(end, -1, file + " feedback panel rule must be complete");
+    const rule = css.slice(start, end + 1);
+    assert.doesNotMatch(rule, /border-left|box-shadow\s*:\s*inset/i, file + " must not draw a vertical feedback accent");
+    assert.match(rule, /#8c52ff|rgba\(140,82,255/i, file + " must use Insights violet");
+    assert.match(rule, /#5ce1e6|rgba\(92,225,230/i, file + " must use Insights cyan");
   }
 });
