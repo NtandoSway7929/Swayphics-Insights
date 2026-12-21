@@ -84,7 +84,7 @@ body.insights-site .division-link,
 body.insights-site .division-footer-nav a,
 body.insights-site .article-tools button,
 body.insights-site .community-text-button {
-  color: var(--insights-violet) !important;
+  color: #6841bd !important;
   text-decoration-color: var(--insights-cyan) !important;
 }
 body.insights-site .article-tools button:hover,
