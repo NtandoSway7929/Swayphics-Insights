@@ -313,12 +313,10 @@
     var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reducedMotion || !("IntersectionObserver" in window)) return;
 
+    // Motion is reserved for a small number of page-level entry points.
+    // Repeated cards, article body content and supporting detail stay still.
     var revealTargets = Array.prototype.slice.call(document.querySelectorAll([
-      ".publication-intro", ".section-heading", ".featured-read-card", ".insights-tool-promo",
-      ".insights-discovery", ".division-entry", ".story-row", ".newsletter-signup-inner",
-      ".practical-resources .resource-card", ".article-header", ".article-feature-image",
-      ".article-content > h2", ".article-content > h3", ".article-content > figure",
-      ".article-service-next-step", ".article-sources", ".article-related", ".presence-support"
+      ".publication-intro", ".insights-discovery", ".insights-tool-promo", ".article-header"
     ].join(",")));
 
     if (!revealTargets.length) return;
@@ -331,9 +329,8 @@
       });
     }, { threshold: 0.08, rootMargin: "0px 0px -5% 0px" });
 
-    revealTargets.forEach(function (element, index) {
+    revealTargets.forEach(function (element) {
       element.classList.add("insights-reveal");
-      element.style.setProperty("--insights-motion-delay", (index % 4) * 45 + "ms");
       observer.observe(element);
     });
   }
