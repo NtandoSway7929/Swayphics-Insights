@@ -435,7 +435,7 @@ html.insights-motion-ready .insights-hero-banner img{animation:insights-hero-ent
   z-index:40;
   isolation:isolate;
   min-height:72px;
-  padding:9px clamp(16px,4vw,22px);
+  padding:9px 22px;
   overflow:visible;
  }
  .insights-brand img{width:clamp(136px,42vw,168px)}
