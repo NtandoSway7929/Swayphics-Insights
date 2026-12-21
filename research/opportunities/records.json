@@ -609,7 +609,7 @@
       "amount_currency": "ZAR",
       "amount_description": null,
       "amount_conditions": "Tender document fee stated in the notice is R1,851.38. This is not the contract value. No minimum work volume is promised.",
-      "intake_status": "INTAKE-OPEN",
+      "intake_status": "INTAKE-UNKNOWN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": null,
       "closing_date": "2027-01-19",
@@ -709,19 +709,23 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Confirm that the organisation's accreditation covers each specific programme/qualification it intends to offer and remains valid for the implementation period."
+          "description": "Confirm the tender closing-time discrepancy in writing with Nkomazi Local Municipality before relying on either time: the MBD1 invitation states 12:00 PM on 19 January 2027, while General Conditions clause 4.1 states 12:00 AM."
         },
         {
           "step": 2,
-          "description": "Assemble the complete official bid, including current CSD and tax evidence, company registration, director/member IDs, B-BBEE evidence, authority to sign, municipal-account/address evidence, bank rating letter, appointment/reference evidence and completed schedule of rates."
+          "description": "Confirm that the organisation's QCTO/QAP accreditation covers each specific programme/qualification it intends to offer and remains valid throughout implementation."
         },
         {
           "step": 3,
-          "description": "Initial and sign all required pages, complete all official forms in black ink where required, and ensure all certified copies meet the stated age limits."
+          "description": "Assemble the complete official bid, including current CSD and tax evidence, company registration, director/member IDs, B-BBEE evidence, authority to sign, municipal-account/address evidence, bank rating letter, appointment/reference evidence and completed schedule of rates."
         },
         {
           "step": 4,
-          "description": "Submit the sealed, correctly marked bid to the tender box at the Civic Centre, 9 Park Street, Malalane, by 19 January 2027 at 12:00 SAST. Fax and email submissions are not accepted."
+          "description": "Initial and sign all required pages, complete all official forms in black ink where required, and ensure all certified copies meet the stated age limits."
+        },
+        {
+          "step": 5,
+          "description": "Only after the issuer confirms the controlling closing time, submit the sealed bid to the tender box at Civic Centre, 9 Park Street, Malalane, before the confirmed deadline. Fax and email submissions are not accepted."
         }
       ],
       "submission_method": "physical",
@@ -774,6 +778,23 @@
             "submission_method"
           ],
           "evidence_note": "Rechecked the full official eTender pack on 21 December 2026. The specific MBD1 invitation to bid states closing 19 January 2027 at 12:00 PM (12:00 SAST); the pack also contains a generic boilerplate 12:00 AM reference elsewhere, so the specific MBD1 invitation time is retained and the generic inconsistency is noted. Submission is a sealed physical bid at Civic Centre, 9 Park Street, Malalane; no email or fax. The 36-month panel is on an as-and-when-required basis and does not guarantee work."
+        },
+        {
+          "id": "SRC-1004-C",
+          "source_title": "NKO 61/2026 official tender pack — second-review check of conflicting closing-time provisions",
+          "source_issuer": "Nkomazi Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-21T04:57:59+02:00",
+          "supports_fields": [
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "application_steps",
+            "public_caveats"
+          ],
+          "evidence_note": "The official tender pack contains conflicting closing-time provisions: MBD1 invitation page 7 states closing 19/01/2027 at 12:00 PM; General Conditions clause 4.1 states bids close at 12:00 AM on the closing date. Both are issuer-issued provisions in the same pack. Written clarification from the municipality is required before the listing can state a definitive closing time."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
@@ -784,7 +805,7 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Full tender pack checked. Panel appointment is for up to ten providers over 36 months on an as-and-when-required basis; no minimum work volume is promised. Technical threshold is 70/100. Document fee is R1,851.38 if purchased at the municipality; the pack also states the document can be downloaded free. Refreshed 21 December 2026: the published tender is open for bids. The specific MBD1 invitation page states 19 January 2027 at 12:00 PM; retain 12:00 SAST rather than the generic 12:00 AM boilerplate clause. Still held for independent second review and editorial approval.",
+      "correction_note": "Full tender pack rechecked on 21 December 2026. Material closing-time conflict remains inside the issuer's own tender document: the specific MBD1 invitation to bid states 19 January 2027 at 12:00 PM, while General Conditions clause 4.1 states bids close at 12:00 AM on the closing date. Do not choose between those conflicting official terms without written clarification from Nkomazi Local Municipality. Intake is therefore recorded as INTAKE-UNKNOWN and the listing remains blocked from publication. The full pack confirms a panel of up to ten providers over 36 months on an as-and-when-required basis (no guaranteed work), QCTO/QAP accreditation gates, and a 70/100 technical threshold.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
@@ -800,7 +821,8 @@
         "Prepare project-leader and project-team CVs, certified IDs and relevant qualifications",
         "Evidence the training venue/infrastructure, tools, equipment, learning materials and administrative support systems",
         "Complete the schedule of rates/bill of quantities and check the 70/100 technical threshold criteria",
-        "Submit the sealed bid to the correct Civic Centre tender box by 19 January 2027 at 12:00 SAST; no email or fax submission"
+        "Submit the sealed bid to the correct Civic Centre tender box by 19 January 2027 at 12:00 SAST; no email or fax submission",
+        "Obtain written confirmation from Nkomazi Local Municipality of the controlling deadline time because the MBD1 invitation states 12:00 PM but General Conditions clause 4.1 states 12:00 AM."
       ]
     },
     {
@@ -1028,7 +1050,7 @@
       "amount_max": null,
       "amount_currency": "ZAR",
       "amount_description": null,
-      "amount_conditions": "No contract value or budget is stated in the tender pack. Bidders must submit an all-inclusive price for the full scope, training and manual.",
+      "amount_conditions": "No contract value or budget is stated in the tender pack. Bidders must submit an all-inclusive price for the full scope, training and manual. Successful bidders not based within Mogale City must also allow for a 2% contribution of contract value to Mogale City Corporate Social Responsibility, deducted from payments; this materially affects pricing.",
       "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-SECOND-REVIEW",
       "opening_date": "2026-12-03",
@@ -1088,6 +1110,14 @@
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-1006-A"
+        },
+        {
+          "id": "GATE-1006-E",
+          "label": "If the successful bidder is not based within Mogale City, accept the tender's 2% Corporate Social Responsibility contribution calculated on contract value and deducted from payments. This is a material contractual pricing condition; disclose the bidder's registered address and complete the prescribed declaration where applicable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1006-B"
         }
       ],
       "scored_criteria": [
@@ -1105,7 +1135,7 @@
         {
           "id": "PREF-1006-A",
           "label": "80/20 price and specific-goal preference points",
-          "description": "After passing the functionality threshold, the tender uses an 80/20 system. Specific goals include location (up to 10 points for Mogale City, 6 for West Rand outside Mogale City, 4 elsewhere in Gauteng, 0 outside Gauteng), women-owned enterprise (5) and youth enterprise (5). Evidence is required; the municipality states that the CSD will be used to verify women/youth ownership points.",
+          "description": "After passing the 25/50 functionality threshold, the tender uses an 80/20 system. Specific goals allocate up to 10 points for location (Mogale City 10; West Rand outside Mogale 6; elsewhere in Gauteng 4; outside Gauteng 0), women-owned enterprise 5 and youth enterprise 5. The municipality specifies municipal account/lease/rental evidence for location and CSD verification for women/youth ownership.",
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
@@ -1204,7 +1234,7 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Full official tender pack reviewed. This is a demanding municipal website redevelopment contract, not a small website-design job. Mandatory in-person briefing, minimum two recent contactable website-project references, handwritten original bid forms, municipal account compliance and physical bid submission apply. No contract value is disclosed; hosting is excluded. Keep unpublished until independent second review. Refreshed 21 December 2026 against the full official tender pack. Confirmed the compulsory in-person briefing on 20 January 2027 at 11:00, closing 9 February 2027 at 11:00 SAST and hard gate requiring at least two qualifying website-project references. Still not editor-approved for public release.",
+      "correction_note": "Full official tender pack reviewed. This is a demanding municipal website redevelopment contract, not a small website-design job. Mandatory in-person briefing, minimum two recent contactable website-project references, handwritten original bid forms, municipal account compliance and physical bid submission apply. No contract value is disclosed; hosting is excluded. Keep unpublished until independent second review. Refreshed 21 December 2026 against the full official tender pack. Confirmed the compulsory in-person briefing on 20 January 2027 at 11:00, closing 9 February 2027 at 11:00 SAST and hard gate requiring at least two qualifying website-project references. Still not editor-approved for public release. Additional material commercial condition recorded on 21 December 2026: non-Mogale City-based successful service providers must contribute 2% of contract value to Mogale City Corporate Social Responsibility, deducted from payments. The tender's 80/20 specific-goal allocation also includes location 10/6/4/0, women-owned enterprise 5 and youth enterprise 5.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -1220,7 +1250,8 @@
         "Complete all original MBD forms and pricing schedules by hand in black ink, attach signatory authority, and retain every tender-pack page and addendum",
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
-        "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+        "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted",
+        "Price the mandatory 2% Mogale City Corporate Social Responsibility contribution if the bidder is not based within Mogale City; it is deducted from payments and must be included in commercial modelling."
       ]
     }
   ]
