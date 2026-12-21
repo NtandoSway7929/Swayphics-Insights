@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,235 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1012",
+      "slug": "dsbd-rfp-002-2026-2027-national-msme-one-stop-shop",
+      "title": "DSBD RFP 002 (2026/2027): National Online One-Stop Shop for MSMEs and Cooperatives",
+      "issuer_name": "Department of Small Business Development",
+      "issuer_aliases": [
+        "DSBD"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "The Department of Small Business Development seeks a service provider to design, develop, test, deploy, implement and support a secure, scalable, interoperable National Online One-Stop Shop for MSMEs and cooperatives. The scope includes an initial minimum viable product and 36 months of contracted maintenance and support, with digital service journeys, integrations/APIs, identity and access management, data governance, workflow and document management, payment capabilities, notifications, analytics, cybersecurity and privacy requirements. This is a large national government ICT delivery contract, not a small-business grant or a basic brochure website.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or approved budget is stated in the reviewed 55-page terms of reference. The bidder must submit a quotation and comprehensive technical/financial proposal.",
+      "amount_conditions": null,
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-14",
+      "closing_date": "2027-01-21",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [
+        "Pretoria, Gauteng"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1012-A",
+          "label": "Attend the compulsory Microsoft Teams briefing on 14 January 2027 from 10:00 to 13:00. The tender explicitly marks the briefing as applicable and compulsory.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A",
+          "due_at": "2027-01-14T10:00:00+02:00"
+        },
+        {
+          "id": "GATE-1012-B",
+          "label": "The bidder must be registered on the National Treasury Central Supplier Database and comply with tax obligations, and must submit the required complete SBD4 and SBD6.1 forms together with the quotation and proposal.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        },
+        {
+          "id": "GATE-1012-C",
+          "label": "For a consortium or joint venture, the signed consortium/joint-venture agreement must be included with the bid proposal.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        },
+        {
+          "id": "GATE-1012-D",
+          "label": "The bidder must demonstrate relevant completed assignments delivered within the five years before bid closing, through verifiable evidence such as signed completion letters, acceptance certificates or purchase orders accompanied by completion proof. The criteria score comparable experience, including enterprise digital platforms, government digital services, workflow/case management and multi-institutional integrations.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        },
+        {
+          "id": "GATE-1012-E",
+          "label": "The bidder must achieve at least 65/90 in the written functionality phase to progress to the proof-of-capability demonstration, at least 5/10 in the demonstration, and at least 70/100 overall to progress to price and specific-goals evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        },
+        {
+          "id": "GATE-1012-F",
+          "label": "Submit one complete bid in a single sealed envelope containing both the comprehensive proposal and the financial proposal, clearly separated and identifiable. Deliver to the DSBD bid box at 77 Meintjies Street, the dtic Campus, Sunnyside, Pretoria, before the closing time; late bids are not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1012-A",
+          "label": "Written functionality: 90 points",
+          "description": "Bidder profile and comparable completed assignments (10); contactable references (10); organisational certifications and delivery assurance (10); key personnel and multidisciplinary team (20); technical solution and architecture (20); methodology, implementation, rollout and support plan (20). The bidder must achieve at least 65/90 to proceed to the demonstration.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        },
+        {
+          "id": "SCORE-1012-B",
+          "label": "Standardised proof-of-capability demonstration: 10 points",
+          "description": "A qualifying bidder must configure and demonstrate the proposed solution against DSBD's standardised use cases and evaluation scenarios, achieving at least 5/10. Combined written and demonstration functionality must total at least 70/100.",
+          "gate_type": "scored",
+          "applies_to": "technical_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1012-A",
+          "label": "Price and specific-goals evaluation",
+          "description": "Bids meeting the minimum functionality criteria proceed to Phase 3, covering price and specific goals. The detailed price/specific-goals weighting and evidence should be checked in the full tender pack before any bid decision.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1012-A"
+        }
+      ],
+      "exclusions": [
+        "Late submissions are not accepted.",
+        "Proposals from bidders that fail the CSD/tax/SBD administrative-compliance checks do not proceed to functionality evaluation.",
+        "A bidder that fails either the written functionality minimum, the proof-of-capability demonstration minimum or the combined 70/100 threshold does not progress to price and specific-goals evaluation."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download and review the complete 55-page official DSBD RFP 002 terms of reference directly from the public National Treasury eTender portal. No email request, application-pack request or access credential is required."
+        },
+        {
+          "step": 2,
+          "description": "Assess whether the organisation can deliver a national, secure and interoperable government digital-services platform, including architecture, integrations, data governance, identity/access management, payments, workflows, privacy/cybersecurity, implementation, rollout and 36 months of support."
+        },
+        {
+          "step": 3,
+          "description": "Prepare verifiable evidence of comparable completed assignments from the previous five years, contactable client references, organisational certifications, a multidisciplinary delivery team, technical architecture and implementation/support methodology."
+        },
+        {
+          "step": 4,
+          "description": "Attend the compulsory Microsoft Teams briefing on 14 January 2027 from 10:00 to 13:00."
+        },
+        {
+          "step": 5,
+          "description": "If clarification is necessary, the tender asks for written queries to the DSBD representative at least seven calendar days before closing. The tender also lists email and telephone contacts; no clarification email is required to obtain the publicly accessible RFP or to submit a bid."
+        },
+        {
+          "step": 6,
+          "description": "Complete CSD/tax checks, quotation, SBD4 and SBD6.1 forms and, if applicable, a signed consortium/joint-venture agreement."
+        },
+        {
+          "step": 7,
+          "description": "Submit one sealed physical bid to the Department of Small Business Development bid box at 77 Meintjies Street, the dtic Campus, Sunnyside, Pretoria, by 21 January 2027 at 11:00 SAST. The SBD1 cover table incorrectly says 21 January 2026, while the advert-details section and the dedicated proposal-submission section state 21 January 2027. Treat intake as unknown until an official public correction or confirmation is posted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Treasury eTender full RFP – DSBD RFP 002 OneStopShop 2026/2027",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=00467ed0-4481-45b4-bf9c-0623a6d52e97.pdf&downloadedFileName=DSBD+RFP+002+ONESTOPSHOP+20262027.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "National Treasury eTender Publication Portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1012-A",
+          "source_title": "DSBD RFP 002 OneStopShop (2026/2027) – Terms of Reference and Bid Document",
+          "source_issuer": "Department of Small Business Development",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=00467ed0-4481-45b4-bf9c-0623a6d52e97.pdf&downloadedFileName=DSBD+RFP+002+ONESTOPSHOP+20262027.pdf",
+          "published_date": "2026-12-14",
+          "accessed_at": "2026-12-21T17:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Official 55-page DSBD RFP accessed 21 December 2026 and visually checked at the bid-cover, briefing, evaluation and proposal-submission pages. The advert-details section on page 3 states advert date 14 December 2026 and closing 21 January 2027 at 11:00; the dedicated proposal-submission section on page 54 repeats 21 January 2027 at 11:00 and the physical bid-box address. However, the SBD1 cover table on page 1 states 21 January 2026 at 11:00, a year inconsistency. Page 36 confirms a compulsory Microsoft Teams briefing on 14 January 2027, 10:00–13:00, and written clarification requests if necessary at least seven calendar days before closing. Pages 36–39 require CSD/tax and complete SBD4/SBD6.1, a signed JV/consortium agreement where applicable, previous five-year comparable experience and contactable references, a multidisciplinary technical team, solution architecture, implementation/support method and a standardised proof-of-capability demonstration. Functionality is 90 written points plus 10 demo points: at least 65/90 to progress to the demo, 5/10 minimum in the demo and 70/100 overall to proceed to price/specific-goals evaluation. Pages 53–54 require one sealed physical envelope with clearly separated comprehensive and financial proposals delivered to DSBD, 77 Meintjies Street, the dtic Campus, Sunnyside, Pretoria. The pack is publicly accessible without email; clarification contact by email is listed but not a prerequisite to obtain the pack or apply."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T17:55:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T17:55:00+02:00",
+      "updated_at": "2026-12-21T17:55:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The RFP is publicly downloadable from National Treasury eTender without sending an email. Submission is a sealed physical bid at the DSBD bid box, not email. A compulsory Teams briefing is scheduled for 14 January 2027. Written clarification questions are optional (if necessary) and must be sent at least seven calendar days before closing; email is listed as a contact channel but is not required to obtain the pack, application route or submit the bid. Material source discrepancy: the SBD1 cover table states closing date 21 January 2026, while the detailed tender information and dedicated proposal-submission section state 21 January 2027 at 11:00. Given the inconsistency, intake_status is INTAKE-UNKNOWN and the record is not publishable pending an official public correction or independently verified public corrigendum. A second reviewer should also check all technical and security requirements, personnel schedules, service levels, price/specific-goal weighting and any addenda.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-14T10:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Review the full 55-page tender and its complete technical/functional scope before deciding whether to participate.",
+        "Confirm access to prior comparable national/public-sector digital-platform delivery evidence from the last five years and the contactable client references required for evaluation.",
+        "Assemble a multidisciplinary ICT team and evidence of organisational certifications/delivery assurance, relevant architecture, APIs/integrations, data management, identity/access, privacy, cybersecurity, workflow/payment, hosting, availability and support capability.",
+        "Prepare the technical solution, delivery methodology, 36-month maintenance/support plan and a working capability demonstration against DSBD use cases.",
+        "Confirm current CSD registration, tax compliance, SBD4 and SBD6.1 forms, pricing/quotation and signed JV/consortium agreement where applicable.",
+        "Attend the compulsory Microsoft Teams briefing on 14 January 2027 from 10:00 to 13:00.",
+        "Check whether a public corrigendum resolves the SBD1 2026 versus main-document 2027 closing-date inconsistency before committing bid resources.",
+        "Deliver the sealed bid with clearly separated technical/comprehensive and financial proposals to the DSBD bid box at 77 Meintjies Street, Sunnyside, Pretoria, by the operative published deadline."
       ]
     }
   ]
