@@ -121,16 +121,15 @@ body.insights-site .readiness-assessment #previous-question:disabled{
   cursor:not-allowed;
 }
 
-/* Make copy and assessment feedback easy to find beside the result actions. */
+/* Funding-readiness feedback uses the Insights violet and cyan palette. */
 .readiness-status:not(:empty) {
   min-height: 0;
   margin: 14px 0 0;
   padding: 15px 17px;
-  border: 1px solid #C6D8FA;
-  border-left: 4px solid #0152F4;
+  border: 1px solid rgba(140,82,255,.52);
   border-radius: 8px;
-  background: #F2F6FF;
-  color: #002096;
+  background: linear-gradient(105deg, rgba(140,82,255,.10), rgba(92,225,230,.15));
+  color: #242630;
   font-size: .96rem;
   font-weight: 650;
   line-height: 1.65;

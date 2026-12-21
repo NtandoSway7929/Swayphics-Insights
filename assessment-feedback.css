@@ -1,13 +1,12 @@
-/* Action feedback for browser-based self-assessment tools. */
+/* Business-presence feedback uses the Insights violet and cyan palette. */
 .presence-status:not(:empty) {
   min-height: 0;
   margin: 14px auto 0;
   padding: 15px 17px;
-  border: 1px solid #C6D8FA;
-  box-shadow: inset 4px 0 0 #0152F4;
+  border: 1px solid rgba(140,82,255,.52);
   border-radius: 8px;
-  background: #F2F6FF;
-  color: #002096;
+  background: linear-gradient(105deg, rgba(140,82,255,.10), rgba(92,225,230,.15));
+  color: #242630;
   font-size: .96rem;
   font-weight: 650;
   line-height: 1.65;

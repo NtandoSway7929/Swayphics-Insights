@@ -188,24 +188,23 @@
   .community-profile-actions{justify-content:flex-start;gap:22px;padding-left:47px}
 }
 
-/* Community feedback should read as a clear confirmation, not a disposable footnote. */
+/* Community feedback uses the Insights violet-to-cyan identity. */
 .community-status {
   width: min(600px, calc(100vw - 36px));
   padding: 17px 20px;
-  border: 1px solid rgba(119,193,252,.72);
-  border-left: 5px solid #77C1FC;
+  border: 1px solid #8c52ff;
   border-radius: 12px;
-  background: #081533;
+  background: #242630;
   color: #FFFFFF;
-  box-shadow: 0 16px 42px rgba(8,21,51,.3);
+  box-shadow: 0 16px 42px rgba(140,82,255,.22), inset 0 0 0 1px rgba(92,225,230,.18);
   font-size: 1rem;
   line-height: 1.6;
 }
 .community-status.is-error {
-  border-color: #F1A4A4;
-  border-left-color: #FFB4B4;
-  background: #842B33;
+  border-color: #5ce1e6;
+  background: #242630;
   color: #FFFFFF;
+  box-shadow: 0 16px 42px rgba(92,225,230,.18), inset 0 0 0 1px rgba(140,82,255,.2);
 }
 @media(max-width:680px) {
   .community-status {
