@@ -212,12 +212,12 @@
       "support_modalities": [
         "SUP-PROCUREMENT"
       ],
-      "summary": "Supply, delivery and off-loading of 200-litre SS60 anionic stablemix bitumen emulsion drums, compliant with SANS 4001:BT3, on an as-and-when-required basis for 36 months. Minimum order quantity is 20 drums; delivery is required within seven working days of an official order.",
+      "summary": "Three-year, as-and-when-required supply, delivery and off-loading of 200-litre anionic stablemix SS60 bitumen emulsion drums, compliant with SANS 4001:BT3. SS60 denotes 60% binder content; a quality certificate is required with every order. Minimum call-off quantity is 20 drums. Functionality is 12 points with an 8-point overall minimum, but supplier/manufacturer evidence must score 6/6 and company experience at least 2/6; a zero in either criterion rejects the bid.",
       "amount_min": null,
       "amount_max": null,
       "amount_currency": "ZAR",
       "amount_description": null,
-      "amount_conditions": "No grant. Three-year supply framework is as-and-when-required, with a minimum order of 20 drums per order; no overall guaranteed volume is asserted. Price must include transport, loading, off-loading and stacking at Chamdor Municipal Yard. Later contract-year price adjustments are subject to written approval and the tender's CPIX cap.",
+      "amount_conditions": "No grant. Three-year as-and-when-required call-off framework. The price schedule asks a unit rate per 200-litre drum and shows quantity one for rate comparison; minimum order is 20 drums per order. The pack states no total contract volume. Unit rates include transport, delivery, loading, off-loading and stacking at the designated Chamdor Municipal Yard storage facility. Offer valid 120 days from closing. Year 2 and 3 rates may adjust annually by published CPIX only with prior written municipal approval and may not exceed the applicable CPIX. Municipality may benchmark/standardise and negotiate rates, and allocate work among multiple appointed providers by rotation and/or Accounting Officer discretion. Non-Mogale City successful providers pay a separate 2% CSR contribution; continued poor performance may trigger a 2.5% SLA penalty levy and other remedies.",
       "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": "2026-12-11",
@@ -269,11 +269,20 @@
       ],
       "scored_criteria": [
         {
-          "id": "SCORE-OPP-2026-1221-2002-FUNCTIONALITY",
-          "label": "Functionality: 12 points; minimum qualifying score 8 before 80/20 price/specific-goal scoring",
-          "description": "The functionality assessment totals 12 points and requires at least 8 points. The pack warns that a zero in a functionality criterion can disqualify. The technical standard is SANS 4001:BT3 and a quality certificate is required for each order.",
+          "id": "SCORE-OPP-2026-1221-2002-SUPPLIER",
+          "label": "Supplier/manufacturer relationship: 6 points, minimum 6",
+          "description": "Bidder must identify whether it is supplier or manufacturer. Supplier route: signed confirmation letter and/or Letter of Intent on the manufacturer's letterhead, confirming the bidder has a relationship with the manufacturer that will supply SANS 4001:BT3-compliant anionic Stable-Mix Bitumen Emulsion (SS60). It must be signed and dated and no older than twelve months calculated from the tender closing date. Manufacturer route: signed confirmation on the manufacturer's letterhead confirming the bidder is the manufacturer and will supply product compliant with SANS 4001:BT3 (SS60), signed/dated and no older than twelve months at closing. This criterion is 6 points with minimum 6. If the letter is unsigned, undated, older than 12 months or not on manufacturer letterhead, bidder scores zero and fails the criterion minimum.",
           "gate_type": "scored",
-          "applies_to": "proposal",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2002-EXPERIENCE",
+          "label": "Company experience: 6 points, minimum 2",
+          "description": "Submit signed, dated and contactable reference letters on the clients' letterhead from previous or existing clients confirming successful supply and delivery of bitumen emulsion drums, with or without off-loading. One reference letter scores 2 points; two or more reference letters score 6 points. The pack expressly says copies of purchase orders, delivery notes, completion certificates or appointment letters will not be considered for this scoring criterion. This criterion has a 2-point minimum; no qualifying reference letter scores zero and rejects the bid.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
         }
@@ -293,23 +302,39 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Download the current official tender pack and every addendum/corrigendum; verify that the copy used is the latest issuer version."
+          "description": "Verify the official tender page and eTender record still show closing on 12 February 2027 at 11:00 and confirm V1 remains the latest operative tender pack; check every addendum/corrigendum."
         },
         {
           "step": 2,
-          "description": "Attend the compulsory in-person briefing on 2027-01-25 at 11:00 and retain proof of attendance."
+          "description": "Attend the compulsory in-person briefing on 25 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Krugersdorp, and complete/sign the mandatory attendance register."
         },
         {
           "step": 3,
-          "description": "Complete CSD, bidder/director municipal account, MBD, signatory-authority, pricing and any opportunity-specific returnables."
+          "description": "Identify the bidder as supplier/direct distributor or manufacturer and obtain the appropriate manufacturer-letterhead relationship letter/LOI or manufacturer self-confirmation, signed/dated and issued within the 12 months before closing. This is a strict 6/6 criterion minimum."
         },
         {
           "step": 4,
-          "description": "Complete a bid/no-bid assessment against the functionality, technical, local-content, reference and commercial requirements in the pack."
+          "description": "Obtain at least one signed, dated, contactable reference letter on a prior/existing client's letterhead confirming successful supply and delivery of bitumen emulsion drums. One reference earns the 2-point minimum; two or more earn 6. Do not substitute purchase orders, delivery notes, completion certificates or appointment letters for the required reference letter."
         },
         {
           "step": 5,
-          "description": "Submit the complete physical bid to the Mogale City Civic Centre SCM Unit bid box before 2027-02-12 at 11:00 SAST; confirm any amendment to this route with the issuer."
+          "description": "Confirm the source of 200L SS60 (60% binder) drums compliant with SANS 4001:BT3, ability to provide a quality certificate with every order, and ability to supply a minimum call-off of 20 drums and deliver within seven working days."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the unit-price-per-drum schedule with transport, loading, off-loading and stacking at Chamdor Municipal Yard included; model 120-day offer validity, 12-month fixed pricing and year 2/3 CPIX changes only with prior written approval. Quantity one in the schedule is not a volume commitment."
+        },
+        {
+          "step": 7,
+          "description": "Complete CSD, bidder/director municipal account proof, prescribed MBD1/4/6.1/8/9 forms, signed price schedule, signatory authority, complete original pages and briefing register; use black ink and no Tipp-Ex."
+        },
+        {
+          "step": 8,
+          "description": "Plan to provide a quality certificate with each order, meet seven-working-day delivery and replacement KPIs, maintain full attendance at quarterly contract-management meetings, and model the 2% CSR contribution and separate 2.5% SLA penalty exposure."
+        },
+        {
+          "step": 9,
+          "description": "Submit the complete original physical bid to the Mogale City Civic Centre bid box by 12 February 2027 at 11:00 SAST, after the current pack and any amendments are checked."
         }
       ],
       "submission_method": "physical",
@@ -369,28 +394,53 @@
             "briefing_datetime"
           ],
           "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2002-DEEP-CLAUSES",
+          "source_title": "Mogale City IDS (R&T) 04/2027 V1 — product specification, special conditions, functionality, price and performance requirements (pp.47–52)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IDS%20%28R%26T%29%2004%20-%202027/TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS%20%20V1.pdf?_t=1796969266",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T06:15:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "official_links"
+          ],
+          "evidence_note": "Page-level review of the official 54-page V1 pack. Product: 200-litre anionic Stablemix SS60 bitumen emulsion drums compliant with SANS 4001:BT3; SS60 denotes 60% binder content. Quality certificate confirming compliance is required with every order. Delivery within seven working days of receipt of a works/official order number. Substandard product must be replaced at supplier cost; special condition 3.3 says written notice will be issued and failure to remedy allows termination, while the performance KPI specifies replacement within seven working days after notification. Minimum order quantity is 20 drums. Unit rate includes transportation/delivery, loading/off-loading and stacking at the designated storage facility within Chamdor Municipal Yard, with provider staff/equipment. Municipality may benchmark/standardise and negotiate rates; non-market highest scorer may not be awarded and next-highest may be considered; cost breakdown requests cannot amend original tendered rates; more than one provider may be appointed and work allocated by rotation/Accounting Officer discretion. Functionality totals 12 points; minimum overall 8; a zero in either criterion rejects regardless of aggregate. Supplier/manufacturer criterion 1.1 is 6 points/minimum 6: supplier's signed/dated manufacturer-letterhead confirmation or LOI establishing the manufacturer relationship to supply SANS 4001-BT3 SS60, not older than 12 months at closing; or manufacturer-bidder signed/dated self-confirmation on its letterhead. Company-experience criterion 1.2 is 6 points/minimum 2: one signed, dated, contactable client-letterhead reference confirming successful delivery of bitumen emulsion drums scores 2; two or more score 6. Purchase orders, delivery notes, completion certificates and appointment letters alone are expressly not considered for this scoring. Price schedule is a unit rate per 200-litre drum, quantity one for pricing, valid 120 days. Minimum order is 20 drums per call-off. Year 2/3 escalation may follow CPIX only with prior written approval and may not exceed published CPIX. Performance KPIs include delivery within seven working days, SANS certificate, quantity matching order, 100% provider attendance at quarterly contract management meetings (attendance registers/signed minutes), and replacement of inferior product within seven working days. Continued poor performance may trigger 2.5% SLA penalty, credit note, non-payment, Treasury report for potential greylisting and termination. CSR is 2% for non-Mogale City providers. Index lists MBD 6.1 preference points, not MBD 6.2; no product-specific local-content threshold was identified in the scope. The GCC contains generic definitions only. Findings are preparer-level, not independent."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:15:00+02:00",
-      "next_review_at": "2026-12-28",
+      "verified_at": "2026-12-21T06:15:00+02:00",
+      "next_review_at": "2026-12-22",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:15:00+02:00",
+      "updated_at": "2026-12-21T06:15:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Detailed page-level V1 audit on 21 December 2026 separates the 6/6 supplier/manufacturer criterion from the 6/2 company-experience criterion; a single valid experience reference earns the minimum 2 points, and a PO/delivery note alone does not count. Both criteria must score above zero, with total functionality >=8/12. Added exact 20-drum order minimum, seven-working-day delivery/replacement KPIs, 100% quarterly contract-meeting attendance, product certificate per order, rate benchmarking/negotiation, 120-day bid validity and no MBD 6.2/designated local-content threshold identified.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
       "briefing_datetime": "2027-01-25T11:00:00+02:00",
       "attendance_prequalification": true,
       "preparation_checklist": [
-        "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
-        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
-        "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
-        "Check every addendum, price schedule, technical annexure and returnable before submission."
+        "Attend and sign the compulsory in-person briefing register on 25 January 2027 at 11:00; non-attendance/non-signature means the bid will not be considered.",
+        "Supplier/direct distributor: obtain signed and dated manufacturer-letterhead confirmation/LOI proving the relationship and the manufacturer's commitment to supply SANS 4001:BT3 SS60 emulsion. Manufacturer-bidder: provide equivalent signed/dated own confirmation. Letter must be no older than 12 months at closing. This is 6 points with a 6-point minimum.",
+        "Obtain at least one signed, dated, contactable client-letterhead reference confirming successful delivery of bitumen emulsion drums (2 points); two or more earn 6. Do not rely on POs, delivery notes, completion certificates or appointment letters alone for this criterion.",
+        "Price the 200-litre SS60 (60% binder) drum on a per-drum basis, minimum order quantity 20 drums per order. Include transport, delivery, loading/off-loading and stacking at the designated Chamdor Municipal Yard facility.",
+        "Prepare a SANS 4001:BT3 quality certificate for every order and ensure defective/substandard drums can be replaced at own cost within the KPI's seven working days after notification.",
+        "Ensure an operating/logistics plan for seven working days from works/official order number, and 100% attendance of provider representatives at quarterly contract-management meetings.",
+        "Offer validity is 120 days from closing. Year 2/3 price escalation only on prior written municipal approval and not above published CPIX; municipality can benchmark, negotiate and standardise within accepted bidder rates.",
+        "Do not claim a total quantity or revenue forecast: this is a three-year as-and-when-required supply contract with a 20-drum minimum call-off and no total volume disclosed.",
+        "The indexed forms list MBD 6.1 preference points, not MBD 6.2 local-content declaration; no product-specific local-content threshold identified in scope. Do not infer a 100% local-content rule.",
+        "Model the 2% non-local CSR contribution separately from the 2.5% SLA penalty/credit note/non-payment/greylisting/termination mechanism.",
+        "Complete all original MBDs, CSD, bidder/director municipal-account evidence, signed price schedule, signatory authority and all pages; black ink, no Tipp-Ex."
       ]
     },
     {
