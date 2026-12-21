@@ -21,6 +21,9 @@ jobs:
       - name: Check analytics JavaScript syntax
         run: node --check analytics.js
 
+      - name: Check shared experience JavaScript syntax
+        run: node --check experience.js
+
       - name: Check consent test syntax
         run: node --check tests/consent-cookie.test.cjs
 
@@ -32,3 +35,6 @@ jobs:
 
       - name: Test UI divider cleanup
         run: node --test tests/ui-divider-cleanup.test.cjs
+
+      - name: Test intelligent discovery and motion
+        run: node --test tests/intelligent-experience.test.cjs
