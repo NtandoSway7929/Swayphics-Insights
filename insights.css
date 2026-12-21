@@ -411,3 +411,37 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
  .article-service-next-step{margin-top:30px;padding-top:18px}
  .article-service-next-step h2{font-size:1rem}
 }
+
+
+/* Featured Reads: five curated editorial previews on the Insights homepage. */
+.featured-reads-section{width:min(1160px,calc(100% - 56px));margin:0 auto;padding:46px 0 48px;border-bottom:1px solid var(--insights-line)}
+.featured-reads-section .section-heading{margin-bottom:23px}
+.featured-reads-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 26px}
+.featured-read-card{min-width:0;padding-top:15px;border-top:1px solid var(--insights-line)}
+.featured-read-image{display:block;overflow:hidden;background:var(--insights-soft)}
+.featured-read-image img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .25s ease}
+.featured-read-image:hover img{transform:scale(1.025)}
+.featured-read-copy{padding-top:14px}
+.featured-read-copy .story-meta{gap:5px 12px;font-size:.7rem}
+.featured-read-copy h3{margin:9px 0 8px;color:#20232c;font-family:var(--insights-reading);font-size:1.34rem;font-weight:500;line-height:1.22}
+.featured-read-copy h3 a:hover{color:#6841bd;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.featured-read-copy p{min-height:5.1em;margin:0 0 12px;color:var(--insights-muted);font-size:.82rem;line-height:1.7}
+.featured-read-copy .read-link{display:inline-block;font-size:.78rem}
+@media(max-width:860px){
+ .featured-reads-section{width:min(calc(100% - 48px),760px)}
+ .featured-reads-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 22px}
+ .featured-read-copy p{min-height:0}
+}
+@media(max-width:680px){
+ .featured-reads-section{width:calc(100% - 40px);padding:36px 0 38px}
+ .featured-reads-section .section-heading{margin-bottom:18px}
+ .featured-reads-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+ .featured-read-card{padding-top:13px}
+ .featured-read-copy{padding-top:11px}
+ .featured-read-copy h3{font-size:1.28rem}
+ .featured-read-copy p{margin-bottom:9px;font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){
+ .featured-read-image img{transition:none}
+ .featured-read-image:hover img{transform:none}
+}
