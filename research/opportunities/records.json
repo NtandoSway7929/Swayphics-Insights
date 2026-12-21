@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,306 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1021",
+      "slug": "hct-scmu-05-2026-27-pretoria-security-services-panel",
+      "title": "HCT-SCMU 05/2026/27: Three-year security services panel for Housing Company Tshwane sites",
+      "issuer_name": "Housing Company Tshwane",
+      "issuer_aliases": [
+        "HCT"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Housing Company Tshwane re-advertises a three-year panel of security service providers to safeguard its social-housing and other managed sites across the greater Tshwane area. Scope includes access and egress control, screening and searching people/vehicles/goods, guarding, security patrols, asset movement monitoring, incident reporting, emergency and contingency response, crime-prevention measures, support to SAPS investigations, monitoring of illegal dumping/occupation, event or emergency ad-hoc guarding, K-9 support where required, vehicle patrols and 24/7 control-room monitoring. HCT may appoint more than one provider and allocate sites and guard numbers through later written task orders; panel appointment does not guarantee any minimum number of sites, guards, hours or revenue.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No guaranteed panel value, site allocation or minimum hours/guard count are stated. Bidders submit hourly, daily and monthly rates for guarding, dog handlers/K-9, vehicle patrol and quadbike patrol. Rates are applied per site, and HCT may increase/decrease sites according to budget. HCT reserves the right to appoint more than one panel member.",
+      "amount_conditions": "All security officers must be PSIRA-registered at the grade required by the site. The successful provider supplies uniforms, equipment, radios, registers, patrol clocking/monitoring, control-room operations, transport, staff files and screening at own cost. The panel is 36 months. Work is placed via task orders and quotation/insourcing strategy; it is not a guaranteed revenue stream.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-01-29",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "City of Tshwane Metropolitan Municipality, Pretoria"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1021-A",
+          "label": "Submit a valid PSIRA certificate and original certified copy of the company's registration with the Private Security Industry Regulatory Authority.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-B",
+          "label": "All company members/directors must each submit an original certified copy of their individual PSIRA registration certificate (Grade A, B, C or D as stated in the tender). Certified copies must be no older than three months.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_ownership",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-C",
+          "label": "Submit a valid PSIRA company Letter of Good Standing, certified copy; the tender states this letter is valid for 90 days and confirms overall company compliance.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-D",
+          "label": "Submit certified CVs and IDs for all directors. The tender requires an original certified copy of each director's identity document and a CV for every director.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_directors",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-E",
+          "label": "Submit firearm business licences and Central Firearm Registry licences for all company firearms where applicable; submit the firearm authority permit required for armed guarding. Armed officers must hold relevant SASSETA training and valid firearm proficiency certificates.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_armed_services",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-F",
+          "label": "Submit public-liability insurance with minimum cover of R10 million.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-G",
+          "label": "Submit an original certified copy or original Letter of Good Standing with the Private Security Sector Provident Fund (PSSPF) or applicable recognised provident fund.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-H",
+          "label": "Submit a valid ICASA radio frequency licence for all handheld radios. A bidder without its own licence must submit a signed letter of intent to lease an ICASA licence together with proof that the proposed leased licence is valid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_equipment",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-I",
+          "label": "Submit an original bank-stamped letter and/or letter from the banking institution confirming financial support of at least R1,000,000; the letter must be signed/stamped, state the amount and be accompanied by bank statements.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-J",
+          "label": "Submit an inventory list of the security provider's tools of trade and proof of the operational/control-room location, including address and proof of ownership, valid lease/rental or bond. The control room must be located within the boundaries of Tshwane and be staffed 24/7, 365 days a year.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_operational_capacity",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        },
+        {
+          "id": "GATE-1021-K",
+          "label": "Complete the administrative returnables, including company registration documents, certified IDs for all directors, CSD registration summary (not older than three months), valid SARS TCS PIN/certificate, proof of residence for both company and directors appearing in the CIPC record or acceptable lease/municipal/tribal documentation, signed MBD forms, authority-to-sign resolution/Power of Attorney and signed JV agreement/lead-member authority where applicable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1021-A",
+          "label": "Stage 4 technical evaluation: 100 points; minimum threshold 70",
+          "description": "PSIRA control room physical verification (30 points): radio base station, at least one two-way radio, at least four hours' UPS backup, successful radio call/answer test, two new occurrence books, communications lines, emergency-service contact list and functional radios in emergency response vehicles. Past relevant security-service experience (25): appointment letters/POs from the previous five years, with five or more scoring full points. Contactable reference letters linked to those orders (25): five or more score full points. Fleet assessment (20): vehicles on site, condition and vehicle-management system; five vehicles score full points, four score 15, three score 10, two score five and zero/one scores zero.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_operational_capacity",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1021-A",
+          "label": "80/20 price and specific-goals evaluation at the quotation stage",
+          "description": "The 80/20 stage is applied when HCT obtains quotations/allocates work from the panel. The specified goals include at least 51% women-owned (5 points), ownership by people with disabilities (4), youth ownership (4) and local economic participation in the City of Tshwane (7). Supporting B-BBEE/sworn affidavit, ownership, ID, medical and local residence/rates/lease/PTO/councillor-letter evidence is specified. The tender says work allocation is based on HCT's insourcing strategy and that this specific-goals stage applies at quotation stage.",
+          "gate_type": "preference",
+          "applies_to": "quotation_and_site_allocation",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1021-A"
+        }
+      ],
+      "exclusions": [
+        "The tender says bids from persons in the service of the State will not be considered.",
+        "The required certified company/director documents must not be older than three months where specified.",
+        "Bidders that do not provide all mandatory documentation in Stage 2 will not be considered.",
+        "Failure to score at least 70/100 in the Stage 4 technical evaluation results in immediate disqualification."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full 82-page official HCT-SCMU 05/2026/27 tender document from Housing Company Tshwane's public website. The tender notice and pack are publicly available; no email request or login credential is needed."
+        },
+        {
+          "step": 2,
+          "description": "Confirm valid PSIRA company registration, PSIRA Letter of Good Standing, and individual PSIRA registrations for every member/director. Obtain certified copies not older than three months."
+        },
+        {
+          "step": 3,
+          "description": "Prepare R10 million public-liability insurance, PSSPF/provident-fund good standing, ICASA licence or compliant lease-intent evidence for radios, firearm licences/authorisations where applicable, and a bank-stamped financial-support letter of at least R1 million with bank statements."
+        },
+        {
+          "step": 4,
+          "description": "Prove that the provider operates a 24/7, 365-day control room within Tshwane and submit the premises/lease/ownership proof, tools-of-trade inventory, control-room staff training records, radio network, four-hour UPS, communication lines, occurrence books, emergency-service contacts, emergency response vehicle and vehicle-management evidence."
+        },
+        {
+          "step": 5,
+          "description": "Compile at least five security-service appointment letters/POs from the last five years and matching contactable client reference letters if aiming for full experience points. The scoring schedule awards points progressively from one to five references/orders."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the fleet for physical assessment: five vehicles score the maximum 20 points, with lower scores for four, three, two or zero/one vehicles. Evidence should show the vehicle-management system and roadworthy, available fleet."
+        },
+        {
+          "step": 7,
+          "description": "Complete CIPC/company registration, director IDs and CVs, CSD and SARS tax compliance, company/director residence evidence, the MBD forms, signed authority-to-sign resolution/Power of Attorney and JV agreement/lead-member authority where applicable. Confirm all certification dates are within three months where required."
+        },
+        {
+          "step": 8,
+          "description": "Complete the official tender form and pricing schedules for Grade C guarding, dog handlers/K-9, vehicle patrol and quadbike patrol, including hourly, daily and monthly rates where applicable. Rates are per site, and allocation of sites/guards occurs through later written task orders; no minimum sites or work volume are guaranteed."
+        },
+        {
+          "step": 9,
+          "description": "There is no compulsory briefing. Deposit the completed tender into the bid box at Bitts Center Building, 24 Parliament Street, Pretoria, by 29 January 2027 at 12:00 SAST. The tender states bids may be deposited in the box and provides no mandatory email application or submission route; optional procedural/technical enquiries are listed by email only as a contact channel."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official HCT-SCMU 05/2026/27 full security-services panel tender document (82-page PDF)",
+          "url": "https://hct.tshwane.gov.za/wp-content/uploads/2026/12/FINAL-TENDER-DOCUMENT-FOR-SECURITY-SERVICES-15DEC.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Housing Company Tshwane official Notice 4 – Tenders 2026/27 (17 December 2026)",
+          "url": "https://hct.tshwane.gov.za/?p=3970",
+          "source_type": "issuer_procurement_notice"
+        },
+        {
+          "label": "Housing Company Tshwane official tenders page",
+          "url": "https://hct.tshwane.gov.za/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1021-A",
+          "source_title": "HCT-SCMU 05/2026/27 – Re-advertisement: Three-year security services panel",
+          "source_issuer": "Housing Company Tshwane",
+          "source_type": "official_tender_pack",
+          "url": "https://hct.tshwane.gov.za/wp-content/uploads/2026/12/FINAL-TENDER-DOCUMENT-FOR-SECURITY-SERVICES-15DEC.pdf",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T18:50:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official 82-page Housing Company Tshwane security panel tender PDF accessed and visually inspected on 21 December 2026, including the cover page, mandatory requirements (printed pages 46–48), technical scoring (pages 49–50), pricing schedules and site-allocation provisions. Cover page and MBD1 state HCT-SCMU 05/2026/27, 36-month security panel, no compulsory briefing, closing 29 January 2027 at 12:00 and physical tender-box deposit at Bitts Center Building, 24 Parliament Street, Pretoria 0001. The public notice dated 17 December 2026 confirms publication 15 December, same date/time/address and briefing N/A. Full 82-page pack is linked publicly from the official HCT notice. Bids may be deposited in the tender box; SBD1 says may be deposited or submitted online but gives no required email application or email submission route. Mandatory Stage 2 documents require valid PSIRA company registration; PSIRA certificates for each member/director (grades A, B, C or D); PSIRA Letter of Good Standing (90-day validity); all director CVs and certified IDs; firearm business and registry licences/authority where applicable; public-liability insurance minimum R10m; PSSPF/provident-fund good standing; ICASA licence for each handheld radio or signed letter of intent to lease valid licence; bank stamped financial-support letter for at least R1m plus bank statements; tools inventory; proof of control-room ownership/lease within Tshwane. Administrative documents include CIPC/company registration, CSD less than three months, SARS TCS, company/director proof of residence, full MBD forms and authorisation; JV agreement and lead partner mandate if applicable. The operations specification requires the control room to be manned 24/7/365 and radio coverage throughout Tshwane; security guards must have valid PSIRA registration/ID, and armed staff must have SASSETA/firearms competence. Stage 4 technical functionality is 100 with 70 minimum: control-room physical inspection 30; security-service orders/appointment letters from last five years 25; matching contactable reference letters 25; fleet/vehicle-management assessment 20 (five vehicles gives maximum). Stage 5 80/20 specific-goal weighting occurs at later quotation stage; HCT can appoint multiple panel members, allocate sites based on its insourcing strategy and issue site/guard quantities by task order. The pricing schedule has hourly, daily and monthly rates for general guarding, K-9/dog handlers, vehicle patrols and quadbike patrols. Work/site quantity is not guaranteed."
+        },
+        {
+          "id": "SRC-1021-B",
+          "source_title": "Housing Company Tshwane Notice 4 – Tenders 2026/27",
+          "source_issuer": "Housing Company Tshwane",
+          "source_type": "issuer_procurement_notice",
+          "url": "https://hct.tshwane.gov.za/?p=3970",
+          "published_date": "2026-12-17",
+          "accessed_at": "2026-12-21T18:50:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method"
+          ],
+          "evidence_note": "Official HCT notice posted 17 December 2026. Lists HCT-SCMU 05/2026/27 re-advertisement, advertised 15 December 2026, no briefing, three-year security services panel, PSIRA registration requirement, free tender documents, closing 29 January 2027 at 12:00 and address Housing Company Tshwane, Bitts Center Building, 24 Parliament Street, Pretoria."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:50:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:50:00+02:00",
+      "updated_at": "2026-12-21T18:50:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official HCT tender pack is publicly downloadable from the HCT website; email is listed for optional administrative/technical enquiries only, not to obtain the pack, access the application process or submit. SBD1 explicitly allows the tender response to be deposited in the Bitts Center tender box, and the cover page requires the documents to be deposited. No compulsory briefing is specified. The official Notice 4 and full pack agree on close date 29 January 2027 at 12:00 and the Pretoria bid-box address. This re-advertisement is distinct from the previous HCT-SCMU 05/2026/27 notice that closed on 22 October 2026; do not use the old deadline. Internal verification note: SBD1 permits a bid to be deposited in the box or submitted online, but no online procurement portal or email submission route is identified in the tender pack; physical submission is the fully specified route. The scoring criterion describes a 'PSIRA accredited control room' but the tender does not state a separate named PSIRA accreditation document for the control room; the explicit control-room requirements concern 24/7 operation within Tshwane, communications/equipment and proof of premises. No extra accreditation requirement is inferred. Keep record PUB-VERIFICATION-REQUIRED pending independent second review and confirmation of the HCT insourcing strategy that determines later site allocations.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the company and every director/member hold current PSIRA registration and obtain the company's valid PSIRA Letter of Good Standing.",
+        "Prepare the certified IDs and CVs of all directors/members; ensure all required certified copies are dated within three months.",
+        "Confirm R10 million public-liability cover, PSSPF/provident-fund good standing, valid business firearm licence/authority where relevant, and ICASA licence or valid letter of intent to lease radio licences.",
+        "Obtain the bank-issued financial-support letter stating at least R1,000,000 and prepare current bank statements.",
+        "Confirm a staffed control room within Tshwane boundaries, manned 24/7/365, and prepare proof of premises/lease, radio base station, two-way radios, four-hour UPS, emergency communications, radios fitted in response vehicles, registers, control-room staff and SOPs.",
+        "Prepare at least five recent security-service appointment letters/POs and matching contactable reference letters from the previous five years for maximum experience points.",
+        "Prepare a fleet of five vehicles with ownership/lease evidence, roadworthiness and an operating vehicle-management system for maximum fleet points.",
+        "Complete CIPC/company registration, director IDs, CSD (not older than three months), SARS TCS, company/director proof of residence, MBD forms, authorisation resolution and any JV agreement/lead-member authority.",
+        "Complete and sign the full pricing schedules for Grade C guarding, K-9/dog handlers, vehicle and quadbike patrols, with hourly/daily/monthly rates as applicable.",
+        "Assess whether the business can deliver the 70/100 functionality minimum; the physical control-room inspection alone is 30 points.",
+        "Check HCT's insourcing strategy and later task-order/quotation process; the panel appointment itself does not guarantee sites, posts, hours or revenue.",
+        "Deposit the complete tender response in the HCT tender box at Bitts Center Building, 24 Parliament Street, Pretoria, by 29 January 2027 at 12:00 SAST."
       ]
     }
   ]
