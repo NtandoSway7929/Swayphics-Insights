@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,273 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1020",
+      "slug": "prasa-sgr-east-corridor-cleaning-hygiene-horticulture-07-11-2026",
+      "title": "PRASA SGR/EAST/CLEAN-HYGIEN-HORT-07/11/2026: Cleaning, hygiene and horticultural services at East Corridors 1, 3 and 4",
+      "issuer_name": "Passenger Rail Agency of South Africa",
+      "issuer_aliases": [
+        "PRASA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "PRASA invites proposals for three-year daily station-precinct cleaning, hygiene and horticultural services in the South Gauteng East Area Corridors 1, 3 and 4. Work includes offices, mess rooms, staff and commuter ablutions, waiting rooms, platforms, bridges/subways, access roads, concourses, station facilities, sanitary/waste services, horticultural maintenance and site safety/environmental requirements. Bidders must tick the corridor(s) they wish to bid for; PRASA intends to appoint three service providers and states no bidder will receive more than one contract. The RFP uses station-by-station staffing, service and pricing schedules. This is a large-scale labour-intensive operations contract, not a small cleaning call-out.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No contract value, minimum expenditure or minimum monthly revenue is stated in the reviewed RFP. Bidders must price the selected corridor(s) using the specified labour, cleaning, hygiene, horticulture and operating schedules for a 36-month term. The RFP indicates PRASA intends to appoint three providers and will award no more than one contract to any provider.",
+      "amount_conditions": "Pricing must comply with the latest applicable gazetted labour-rate circular for contract cleaners. Bidders must include labour costs for the detailed shift complement and the full cost of hygiene consumables/equipment, horticulture, PPE, safety and cleaning operations. Offer validity is 90 working days from closing.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-09",
+      "closing_date": "2027-02-02",
+      "closing_time": "12:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "PRASA East Area South Gauteng – East Corridor 1",
+        "PRASA East Area South Gauteng – East Corridor 3",
+        "PRASA East Area South Gauteng – East Corridor 4"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES",
+        "SEC-ENVIRONMENT-WATER-WASTE"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1020-A",
+          "label": "Submit the Tender Form C and complete Price Schedule/Bill of Quantities in the second sealed envelope only; financial information must not be inserted into the technical envelope.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-B",
+          "label": "If bidding as a joint venture, consortium or trust, submit a fully signed JV/consortium agreement or trust deed and identify the lead partner. The bidder must indicate the corridor(s) being bid for in the specified corridor-selection table.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-C",
+          "label": "Sign the tender closing/submission register when delivering the bid. Tender envelopes must be sealed together in an outer package addressed to PRASA and marked confidential with the RFP number.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-D",
+          "label": "Provide valid CSD registration and remain tax compliant; each party in a JV/consortium/subcontracting arrangement must provide its own CSD registration and tax-compliance information.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-E",
+          "label": "Provide company registration documents, director IDs, a valid SARS tax PIN/certificate, COIDA Letter of Good Standing, CSD summary/reference, UIF registration, bank-account proof, and all completed/signed RFP documents including required declarations and commissioner-of-oaths signatures. PRASA may request missing Stage 1B documents within five working days; failure to provide them disqualifies the bid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-F",
+          "label": "For the Company Track Record technical criterion, submit completed cleaning, hygiene and horticultural/gardening or cleaning-and-hygiene service project evidence from the last five years (2021–2026). Only completed contracts with a minimum value of R3,000,000 are considered. Each scored project requires both its appointment letter/purchase order/contract and a matching client reference letter or completion certificate on letterhead with contract description, value, duration, contact person and completion confirmation.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-G",
+          "label": "Provide two relevant contract-supervisor profiles. Each supervisor must have Matric/NQF Level 4 or higher (certified qualification copies not older than six months), and a CV demonstrating cleaning, hygiene and horticultural/gardening or cleaning-and-hygiene contract supervision experience, supported by contactable references.",
+          "gate_type": "scored",
+          "applies_to": "technical_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-H",
+          "label": "Submit complete financial statements for the current and preceding financial years, prepared and signed by an independent registered accounting professional and signed by a company director, including cash-flow statement and balance sheet. In a trust/consortium/JV the lead contractor supplies the financial statements.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        },
+        {
+          "id": "GATE-1020-I",
+          "label": "The bid response must be physically delivered in a sealed envelope to the PRASA tender box at Umjantshi House, Ground Floor, 30 Wolmarans Street, Braamfontein, Johannesburg, by 2 February 2027 at 12:00 noon. PRASA explicitly states it will not accept tender submissions by email, fax, telegraph or telephone.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1020-A",
+          "label": "Technical/functionality: 100 points; minimum 70",
+          "description": "Company track record 35 points: completed comparable cleaning/hygiene/horticulture or cleaning-and-hygiene projects from 2021–2026, with minimum R3m contract value per project and the appointment/contract plus completion/reference evidence. Supervisor 1 competency/experience 15 points: Matric/NQF Level 4+ and CV/references for relevant work, with up to five points for five or more years. Supervisor 2 competency/experience 15 points on the same basis. Financial capability 35 points: complete recent/current and preceding financial statements signed by a registered accounting professional and director, including cash-flow statement and balance sheet; operating cash-flow ratio scoring applies. Bidders below 70/100 do not proceed to price/specific-goals evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1020-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "Bidders that meet the 70% functionality threshold are evaluated on 80 points for price and 20 points for corridor-specific goals. The RFP includes specific-goal tables for black women-owned, black youth-owned and local-community participation linked to the relevant corridor municipalities. Claim points only with the supporting ownership and location evidence required by the applicable table.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1020-A"
+        }
+      ],
+      "exclusions": [
+        "A bidder that does not achieve 70/100 in technical/functionality is disqualified before price and specific-goals evaluation.",
+        "Track-record evidence limited to cleaning only, hygiene only or horticultural services only is described as incomplete; the qualifying project track record must cover cleaning/hygiene/horticulture combinations or cleaning/hygiene or cleaning/horticulture as defined in the RFP.",
+        "Ongoing contracts are not included for the track-record scoring; the projects must be successfully executed and completed in the last five years.",
+        "PRASA will award no more than one contract to a service provider.",
+        "The RFP expressly rejects bid submissions by email, fax, telegraph or telephone; a sealed physical bid is required."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete 109-page RFP free of charge from the National Treasury eTender Publication Portal. No email request, credential, email application or emailed submission is required."
+        },
+        {
+          "step": 2,
+          "description": "Decide which of East Corridor 1, East Corridor 3 and/or East Corridor 4 to bid for and tick the selected corridor(s) in the RFP corridor-selection table. PRASA intends to appoint three service providers and states no service provider will receive more than one contract."
+        },
+        {
+          "step": 3,
+          "description": "Check operational capacity to provide daily station cleaning, hygiene and horticulture across the full selected corridor, including station offices, mess rooms, staff/public ablutions, waiting rooms, platforms, bridges/subways, access roads, concourses, waste facilities, horticulture and the required shift coverage and equipment."
+        },
+        {
+          "step": 4,
+          "description": "Compile company track-record evidence for comparable completed contracts from 2021–2026, where each included contract is worth at least R3,000,000. For every scored project attach both the appointment letter/PO/contract and a matching reference/completion letter confirming value, duration and completion, with contact details."
+        },
+        {
+          "step": 5,
+          "description": "Nominate two relevant supervisors. Each must have Matric/NQF Level 4 or higher, certified qualifications not older than six months, a CV detailing relevant contract-supervision experience and contactable references."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the current and preceding financial-year financial statements, independently prepared/signed by a registered accounting professional and signed by the company director. Ensure the complete set contains cash-flow statement and balance sheet; the lead contractor supplies financials for a JV/consortium."
+        },
+        {
+          "step": 7,
+          "description": "Complete CSD and tax registration, company incorporation evidence, director IDs, COIDA good standing, UIF registration, bank-account proof, SBD4/SBD6.1 as applicable, the required PRASA returnables, JV/consortium agreement and all commissioner-of-oaths declarations. PRASA may request certain Stage 1B omissions within five working days, but bidders should submit complete documentation at first lodgement."
+        },
+        {
+          "step": 8,
+          "description": "Prepare the technical proposal and first envelope separately from the financial proposal. Place Tender Form C and all pricing/BOQ material only in the second financial envelope. Seal original and copies in the outer package, mark it confidential, and include the RFP number and PRASA address."
+        },
+        {
+          "step": 9,
+          "description": "Physically deposit the sealed outer package in the PRASA tender box at Umjantshi House Ground Floor, 30 Wolmarans Street, Braamfontein, Johannesburg, no later than 2 February 2027 at 12:00 midday. PRASA warns against postal delay and does not accept email/fax/telegraph/telephone submissions."
+        },
+        {
+          "step": 10,
+          "description": "The non-compulsory briefing took place at Kempton Park Station on 14 December 2026 at 10:00 and has passed; attendance was not compulsory. The RFP lists a clarification-question deadline of 19 January 2027 at 16:00 and responses on 26 January 2027 at 16:00. One clause mistakenly says the briefing minutes/clarification answers will issue on 26 January 2026, while the timetable says 26 January 2027. Do not email the issuer under the no-email research rule; check only for public eTender updates/addenda."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official PRASA SGR/EAST/CLEAN-HYGIEN-HORT-07/11/2026 full 109-page RFP",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=2f7bd162-090f-4126-8984-1ab8a408d866.pdf&downloadedFileName=RFP+East+corridor+Station+Tender+09.12.26.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "National Treasury eTender Publication Portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_document_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1020-A",
+          "source_title": "PRASA SGR/EAST/CLEAN-HYGIEN-HORT-07/11/2026 – RFP for cleaning, hygiene and horticultural services at East Corridor 1, 3 and 4",
+          "source_issuer": "Passenger Rail Agency of South Africa",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=2f7bd162-090f-4126-8984-1ab8a408d866.pdf&downloadedFileName=RFP+East+corridor+Station+Tender+09.12.26.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-21T18:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full 109-page official PRASA PDF was opened, relevant sections read and PDF screenshot rendering attempted (screenshot engine returned an internal inaccessible-PDF error) on 21 December 2026. Page 1 and pages 12–15 identify bid SGR/EAST/CLEAN-HYGIEN-HORT-07/11/2026 for 36 months, East Area Corridors 1, 3 and 4 in South Gauteng, closing 2 February 2027 at 12:00 midday, non-compulsory physical briefing at Kempton Park Station on 14 December 2026, and a sealed physical bid deposited at Umjantshi House, Ground Floor, 30 Wolmarans Street, Braamfontein, Johannesburg. The full RFP is freely downloadable from National Treasury eTender. It explicitly states PRASA will not accept bid submissions by telephone, fax, email or telegraph. The clarification-question deadline is 19 January 2027 at 16:00 and responses are listed for 26 January 2027 at 16:00. One clause says briefing minutes/clarification responses will issue 26 January 2026, a past date; another timetable says 26 January 2027. Another timetable row says issue date 09 December 2027, whereas cover page, invitation table and eTender listing show issue 09 December 2026. The 36-month scope covers daily station precinct cleaning, hygiene and horticulture services, including offices, mess rooms, staff and public ablutions, waiting rooms, platforms, bridges/subways, access roads and concourses. Three providers intended; no service provider receives more than one contract; bidders select Corridors 1, 3 and/or 4. Mandatory Stage 1A includes Tender Form C/BOQ only in the second financial envelope, signed JV/consortium/trust deed where relevant, and a signed submission register. Stage 1B includes registration, director IDs, tax, COIDA, CSD, UIF, bank-account proof and all signed RFP declarations; PRASA may allow five working days to supply omissions but absence after request disqualifies. Technical functionality is 70/100: company track record 35 (completed comparable projects in 2021–2026, contract min R3m, both appointment/PO/contract plus matching completion/reference evidence), Supervisor 1 15, Supervisor 2 15 (each Matric/NQF 4+ with relevant experience) and financial capability 35 (complete current and preceding financial statements, signed by independent registered accounting professional and company director, including cash flow and balance sheet, operating cash-flow ratio scoring). 80/20 price/specific-goals after threshold. The RFP has a notable scope ambiguity: its title/corridor tables cover East Corridors 1, 3 and 4, but a horticulture paragraph states gardening around Pretoria Station precinct; confirm through a public addendum before assigning that sub-scope. Pricing schedules contain corridor-level staffing and cleaning/hygiene/horticulture costs, including daily staffing and labour compliance."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:45:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:45:00+02:00",
+      "updated_at": "2026-12-21T18:45:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official 109-page RFP is publicly downloadable from National Treasury eTender, and the specified submission route is physical sealed bid delivery at the PRASA tender box. No emailed request or email submission is required; the RFP expressly rejects emailed/fax/telegraph/telephone submissions. Optional clarification questions have a stated deadline of 19 January 2027 at 16:00; PRASA communicates responses to bidders via the contact details they provide. The non-compulsory briefing took place on 14 December 2026 at Kempton Park Station and has passed, but attendance was explicitly not compulsory. Material date discrepancies: the cover/advert and closing instructions identify issue date 9 December 2026, while one row in the timetable incorrectly says 9 December 2027; clause 3.1 says clarification/briefing notes will issue 26 January 2026, but the timetable says 26 January 2027. Scope ambiguity: the tender is explicitly for East Corridors 1, 3 and 4, yet a horticultural services paragraph says horticultural services around Pretoria Station precinct. Keep PUB-VERIFICATION-REQUIRED pending a public clarification/addendum on the scope phrase and the date errors, and independent second review. No email to PRASA was sent.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the company can deliver daily cleaning, hygiene and horticultural services to the selected corridor(s) for 36 months, including the station-level staff complement, shifts, PPE, consumables, waste, hygiene equipment, horticulture and safety file.",
+        "Select the corridor(s) from East Corridor 1, East Corridor 3 and East Corridor 4; note PRASA intends to appoint three service providers and will award no more than one contract per provider.",
+        "Prepare completed comparable cleaning/hygiene/horticulture contract references from 2021–2026; only contracts worth at least R3 million are scored, and each requires the contract/appointment/PO plus corresponding completion/reference letter.",
+        "Prepare two supervisor CVs with Matric/NQF Level 4+ certified qualifications (not older than six months), relevant supervision experience and contactable references.",
+        "Prepare complete current and preceding financial statements, independently signed by a registered accounting professional and company director, including balance sheet and cash-flow statement; the lead contractor submits statements for a JV/consortium.",
+        "Compile CSD, valid SARS tax compliance, company registration, director IDs, COIDA, UIF, bank-account proof, completed PRASA returnables and signed SBD/declaration forms.",
+        "Prepare technical and financial proposals in separate sealed envelopes; include the BOQ/Tender Form C and pricing only in the financial envelope.",
+        "Check public eTender updates for a corrigendum on the issue date, 26 January 2026/2027 clarification-note date and the Pretoria Station horticulture scope reference.",
+        "Deposit the sealed confidential package in the PRASA tender box at Umjantshi House Ground Floor, 30 Wolmarans Street, Braamfontein, Johannesburg, by 2 February 2027 at 12:00 midday.",
+        "Do not send email or telephone clarification requests; no email is required to access the public RFP or submit the bid."
       ]
     }
   ]
