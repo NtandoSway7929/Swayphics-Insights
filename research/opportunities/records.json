@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,291 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1018",
+      "slug": "dffe-b020-2026-27-physical-security-pretoria-brits",
+      "title": "DFFE-B020 (2026/27): Physical security and access control at Pretoria and Brits offices",
+      "issuer_name": "Department of Forestry, Fisheries and the Environment",
+      "issuer_aliases": [
+        "DFFE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "DFFE seeks a suitably qualified security provider to deliver physical guarding, access control, gate and visitor management, parking-area monitoring and patrols at its Environment House and 110 Hamilton Street offices in Arcadia, Pretoria, and its Brits office in North West for 36 months. The contract requires a compliant security operation with trained PSIRA-graded personnel, supervisory/project-management capacity, statutory sector registrations, staff welfare/medical arrangements, equipment, training, reporting and operational coverage at each named site.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or minimum monthly spend is stated in the published invitation. The bidder must complete a detailed professional-services pricing schedule for all applicable taxes and statutory employment costs.",
+      "amount_conditions": "Rates must align with the latest applicable National Bargaining Council for the Private Security Sector (NBCPSS) Main Collective Agreement, including statutory/collective employment costs. The contract is for 36 months.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-02-08",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng",
+        "North West"
+      ],
+      "locations": [
+        "Environment House, 473 Steve Biko Road, Arcadia, Pretoria",
+        "110 Hamilton Street, Arcadia, Pretoria",
+        "DFFE Brits Office, North West"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1018-A",
+          "label": "Submit a valid PSIRA company registration certificate issued by the Private Security Industry Regulatory Authority.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-B",
+          "label": "Every company owner/director must submit a valid individual PSIRA registration certificate confirming at least Grade B registration.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-C",
+          "label": "Submit a valid bank letter, bearing the bank's date stamp and signature, confirming a minimum Grade B bank rating.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-D",
+          "label": "Submit a COIDA/Workman's Compensation letter of good standing.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-E",
+          "label": "Submit proof of registration and a valid letter of good standing with the National Bargaining Council for the Private Security Sector (NBCPSS) and Affinity Health. If alternative health insurance is used, provide the valid letter of exception from the bargaining council required by the tender.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-F",
+          "label": "Submit proof of valid Private Security Services Provident Fund (PSSPF) registration or an applicable exemption.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-G",
+          "label": "Submit a pricing schedule aligned to the latest applicable NBCPSS Main Collective Agreement, including a copy of the rates used.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-H",
+          "label": "Provide proof of an operational office in each province in which the bidder is bidding. The tender accepts recent municipal property rates/taxes evidence in the company/directors' names, a valid lease agreement or a stamped letter from the relevant traditional authority. This tender covers Gauteng and North West sites.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_geography",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-I",
+          "label": "Submit valid public liability insurance with minimum cover of R5 million.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        },
+        {
+          "id": "GATE-1018-J",
+          "label": "Provide current SARS tax/CSD evidence and all required SBD1, SBD3.3, SBD4 and SBD6.1 forms, authority-to-sign documents, consent/indemnity form and matching electronic copy on USB.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1018-A",
+          "label": "Functionality: minimum threshold 60%",
+          "description": "The functionality evaluation considers the proposed security project plan/methodology (20 points), PSIRA qualification of the project team leader (20 points), project-team leader security-guarding experience (30 points), and the company's track record in security-management projects (30 points). The tender states that a bidder must achieve at least 60% to progress to price and preference-point evaluation. The team-leader qualification scoring gives 5 points for Grade A, 4 for Grade B, and zero for below Grade B/no qualification; experience is scored from under one year to five years or more. Company experience requires comparable security projects and positive, contactable client references.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1018-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "After passing the 60% functionality threshold, the tender applies an 80/20 preference-point system. The specific-goal table awards the 20-point allocation to qualifying bidders meeting the stated greater-than-50% ownership condition for the applicable designated group; claim points only with the SBD6.1 and supporting B-BBEE/CSD evidence specified in the pack.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1018-A"
+        }
+      ],
+      "exclusions": [
+        "Failure to submit any of the mandatory PSIRA, bank-rating, COIDA, NBCPSS/Affinity Health, PSSPF, provincial office, wage-rate or public-liability requirements results in disqualification.",
+        "Security officers deployed at site must hold valid PSIRA ID cards and Grade C accreditation and wear the prescribed uniform."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official DFFE-B020 (26/27) bid document directly from the DFFE public tender page. No email request or access credential is required to obtain the bid pack."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the bidding entity has valid PSIRA company registration and that every owner/director holds a PSIRA Grade B or higher individual registration."
+        },
+        {
+          "step": 3,
+          "description": "Confirm the business has operational offices in both provinces covered by the tender (Gauteng and North West) and prepare the acceptable recent rates/taxes, lease or traditional-authority evidence."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the Grade B bank-rating letter, COIDA good-standing letter, NBCPSS/Affinity Health registration and good-standing evidence (or permitted health-insurance exception), PSSPF registration/exemption, and R5 million public-liability insurance certificate."
+        },
+        {
+          "step": 5,
+          "description": "Prepare the security project plan, project-team leader PSIRA qualification and CV, positive contactable client reference letters, company security-management track record and the detailed deployment/training/equipment approach."
+        },
+        {
+          "step": 6,
+          "description": "Complete and sign SBD1, SBD3.3, SBD4, SBD6.1, the required authority-to-sign and consent/indemnity forms; include CSD/SARS tax evidence and an electronic copy of the master bid document on USB."
+        },
+        {
+          "step": 7,
+          "description": "The non-compulsory online briefing is scheduled for 20 January 2027 from 11:00 to 12:00 on Microsoft Teams. Attendance is not a mandatory prequalification condition; the tender says bidders should identify themselves in Teams chat if they attend."
+        },
+        {
+          "step": 8,
+          "description": "Deposit the single master original bid document and matching USB copy in the DFFE bid box at Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, by 8 February 2027 at 11:00 SAST. The tender submission is physical, not email."
+        },
+        {
+          "step": 9,
+          "description": "If a clarification is necessary, the tender directs written queries to Tenders@dffe.gov.za at least seven calendar days before closing. This is an optional clarification route; the full pack is publicly accessible and no email is required to apply or submit. Under the no-email research rule, no issuer email was sent."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official DFFE-B020 (26/27) full physical security tender pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb020.26.27physicalsecurityservices.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DFFE official tenders register",
+          "url": "https://www.dffe.gov.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1018-A",
+          "source_title": "DFFE-B020 (26/27) – Physical Security Services and Access Control at Pretoria and Brits Offices",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb020.26.27physicalsecurityservices.pdf",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T18:25:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official DFFE-B020 (26/27) PDF was accessed and inspected on 21 December 2026. Cover and SBD1 identify the 36-month physical-security/access-control contract for the Brits office (North West) and 110 Hamilton Street plus Environment House, Arcadia, Pretoria (Gauteng); it closes 8 February 2027 at 11:00, is valid for 120 days and requires physical bid-box deposit at Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria. A non-compulsory MS Teams briefing is scheduled for 20 January 2027, 11:00–12:00. Clarification questions, if needed, must be emailed to Tenders@dffe.gov.za at least seven calendar days before closing, but the full pack is publicly downloadable and no email is required to obtain the pack, make an application or submit the bid. Mandatory requirements include PSIRA company registration; Grade B PSIRA registration for all owners/directors; bank letter rating at least Grade B; COIDA good standing; NBCPSS and Affinity Health registration/good standing (or an allowed alternative-health-insurance exception); PSSPF registration/exemption; pricing aligned to the current NBCPSS Main Collective Agreement; proof of operational offices in every province being bid for; and R5 million public-liability insurance. Admin pack requires the master document and matching USB, B-BBEE evidence, CSD/TCS, SBD1/SBD3.3/SBD4/SBD6.1, signed authority-to-sign and consent/indemnity. Functionality requires 60% minimum; weighted categories include project plan/methodology (20), team-leader PSIRA qualification (20), team-leader security experience (30), and company security-management experience (30), then 80/20 price/specific goals. Deployed officers need PSIRA Grade C, valid ID cards and uniform; service-provider training, equipment, statutory labour rates, and reporting obligations are specified."
+        },
+        {
+          "id": "SRC-1018-B",
+          "source_title": "DFFE Official Tender Register – DFFE-B020 (2026/2027)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.dffe.gov.za/tenders",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T18:25:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "intake_status"
+          ],
+          "evidence_note": "Official DFFE tenders register accessed on 21 December 2026. Lists DFFE-B020 (2026/2027), advert date 15 December 2026, closing date 8 February 2027 at 11:00, the three-year Pretoria/Brits physical-security contract and a non-compulsory briefing on 20 January 2027, 11:00–12:00 via MS Teams with a published link."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:25:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:25:00+02:00",
+      "updated_at": "2026-12-21T18:25:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official tender PDF and DFFE tender register are publicly accessible. Email is used only for optional written clarifications; no email is required to obtain the pack, access the bid route or submit. The tender explicitly directs physical bid-box delivery and not email submission. No issuer email was sent. Keep this record PUB-VERIFICATION-REQUIRED until an independent second reviewer checks the staffing deployment schedule, scope, shift/coverage requirements, wage schedule, evaluation scoring and all annexures. The notice and full PDF agree on the 8 February 2027 11:00 deadline, non-compulsory 20 January MS Teams briefing, 120-day validity and physical bid-box address. DFFE requires evidence of operational offices in each province the bidder is bidding for, and this contract includes sites in both Gauteng and North West; ensure both areas are addressed.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-20T11:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm PSIRA company registration and Grade B or higher individual PSIRA registration for every company owner/director.",
+        "Secure a Grade B bank-rating letter, COIDA good standing, NBCPSS/Affinity Health registration and good standing (or accepted health-insurance exception), PSSPF registration/exemption and R5 million public-liability insurance.",
+        "Prepare evidence of operational offices in both Gauteng and North West in the forms accepted by the tender.",
+        "Compile CSD/TCS, B-BBEE, SBD1, SBD3.3, SBD4, SBD6.1, authority-to-sign and consent/indemnity forms.",
+        "Prepare the detailed pricing schedule using current NBCPSS Main Collective Agreement rates and include statutory employment costs and required equipment/uniforms.",
+        "Prepare the security project plan and CV/PSIRA qualification for the project team leader, plus positive contactable security-project references and company track record evidence.",
+        "Confirm the staffing deployment, site coverage, security officer numbers and schedules against the full scope and annexures.",
+        "Attend the non-compulsory Teams briefing on 20 January 2027, 11:00–12:00 if useful; attendance is not a mandatory bid gate.",
+        "Deposit the signed master original and matching USB copy at the DFFE bid box, Environment House, 473 Steve Biko Road, Arcadia, Pretoria, by 8 February 2027 at 11:00 SAST."
       ]
     }
   ]
