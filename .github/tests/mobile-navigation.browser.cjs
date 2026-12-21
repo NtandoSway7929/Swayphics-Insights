@@ -87,6 +87,14 @@ async function check(label, action) {
             await navigation.waitFor({ state: "visible" });
             assert.equal(await toggle.getAttribute("aria-expanded"), "true");
             assert.equal(await toggle.getAttribute("aria-label"), "Close navigation");
+            const iconState = await toggle.evaluate(node => ({
+              top: getComputedStyle(node, "::before").transform,
+              middleOpacity: getComputedStyle(node.querySelector("span")).opacity,
+              bottom: getComputedStyle(node.querySelectorAll("span")[1]).transform
+            }));
+            assert.notEqual(iconState.top, "none");
+            assert.equal(iconState.middleOpacity, "0");
+            assert.notEqual(iconState.bottom, "none");
             assert.equal(await page.locator(".insights-header").evaluate(node => node.classList.contains("menu-open")), true);
             assert.equal(await navigation.evaluate(node => node.classList.contains("is-open")), false);
             const zIndexes = await page.evaluate(() => ({
