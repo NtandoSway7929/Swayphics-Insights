@@ -9,27 +9,6 @@
   const status = document.getElementById("filter-status");
   const province = document.getElementById("filter-province");
   const sector = document.getElementById("filter-sector");
-  const menuToggle = document.querySelector(".menu-toggle");
-  const navigation = document.getElementById("primary-navigation");
-  const header = document.querySelector(".insights-header");
-  if (menuToggle && navigation) {
-    menuToggle.addEventListener("click", () => {
-      const expanded = menuToggle.getAttribute("aria-expanded") === "true";
-      menuToggle.setAttribute("aria-expanded", String(!expanded));
-      menuToggle.setAttribute("aria-label", expanded ? "Open navigation" : "Close navigation");
-      navigation.classList.toggle("is-open", !expanded);
-      if (header) header.classList.toggle("menu-open", !expanded);
-    });
-    document.addEventListener("keydown", event => {
-      if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation");
-        navigation.classList.remove("is-open");
-        if (header) header.classList.remove("menu-open");
-        menuToggle.focus();
-      }
-    });
-  }
   const statusLabels = {
     "INTAKE-OPEN":"Open","INTAKE-UPCOMING":"Upcoming","INTAKE-ROLLING":"Rolling intake",
     "INTAKE-REGISTRATION":"Registration only","INTAKE-RESTRICTED":"Restricted",
