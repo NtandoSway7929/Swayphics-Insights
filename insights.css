@@ -612,3 +612,21 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
  .footer-description{margin-top:12px}
 }
 @media(max-width:420px){.footer-links{grid-template-columns:minmax(0,1fr);gap:20px}}
+/* Action feedback for browser-based self-assessment tools. */
+.presence-status:not(:empty) {
+  min-height: 0;
+  margin: 14px auto 0;
+  padding: 15px 17px;
+  border: 1px solid #C6D8FA;
+  border-left: 4px solid #0152F4;
+  border-radius: 8px;
+  background: #F2F6FF;
+  color: #002096;
+  font-size: .96rem;
+  font-weight: 650;
+  line-height: 1.65;
+}
+.presence-status:empty { display: none; }
+@media(max-width:680px) {
+  .presence-status:not(:empty) { padding: 13px 14px; font-size: .91rem; }
+}
