@@ -26,3 +26,6 @@ jobs:
 
       - name: Test shared cookie consent
         run: node tests/consent-cookie.test.cjs
+
+      - name: Test homepage Featured Reads
+        run: node --test tests/featured-reads.test.cjs
