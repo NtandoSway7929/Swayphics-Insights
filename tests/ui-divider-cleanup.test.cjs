@@ -63,6 +63,9 @@ test("shared publication layouts avoid unnecessary decorative separators", () =>
   ]) assertNoDivider(css, selector, "insights.css");
 
   assert.doesNotMatch(css, /\.insights-header::before\s*\{/);
+  assert.doesNotMatch(css, /\.footer-brand::after\s*\{/);
+  assert.doesNotMatch(findRule(css, ".footer-link-group h2"), /border-left/);
+  assert.match(findRule(css, ".footer-group-note"), /color:#6841bd/);
   assert.doesNotMatch(css, /\.community-auth-divider::(?:before|after)/);
 });
 
@@ -106,7 +109,7 @@ test("interactive controls keep their visible boundaries and keyboard focus indi
 
 test("all published pages use refreshed stylesheet versions", () => {
   const expected = new Map([
-    ["insights.css", "20261221-mobile-nav-three-line-final-1"],
+    ["insights.css", "20261221-footer-group-polish-1"],
     ["community.css", "20261221-clean-ui-1"],
     ["newsletter.css", "20261221-clean-ui-1"],
     ["brand-gradient.css", "20261221-clean-ui-1"],
@@ -119,7 +122,7 @@ test("all published pages use refreshed stylesheet versions", () => {
     for (const match of html.matchAll(/href="\/(insights|community|newsletter|brand-gradient|divisions)\.css\?v=([^"]+)"/g)) {
       const stylesheet = match[1] + ".css";
       const expectedVersion = stylesheet === "insights.css" && relativePath === "index.html"
-        ? "20261221-hero-four-edge-fade-1"
+        ? "20261221-footer-group-polish-1"
         : expected.get(stylesheet);
       assert.equal(match[2], expectedVersion, relativePath + " must load the refreshed " + stylesheet);
     }
@@ -137,6 +140,7 @@ test("all Insights pages share the accessible redesigned footer", () => {
     const footer = match[0];
     assert.match(footer, /class="insights-footer-inner"/, relativePath + " must use the full-width footer container");
     assert.match(footer, /class="footer-link-group"/, relativePath + " must group footer navigation");
+    assert.match(footer, /<h2>Explore<\/h2>\s*<p class="footer-group-note">The Swayphics Edit<\/p>/, relativePath + " must place The Swayphics Edit inside the Explore group");
     assert.match(footer, /href="\/funding-business-opportunities\/"/, relativePath + " must link to the opportunities directory");
     assert.match(footer, /href="\/funding-business-opportunities\/verification-method\/"/, relativePath + " must link to the verification method");
     assert.match(footer, /href="https:\/\/swayphics\.co\.za\/"/, relativePath + " must retain the Studio destination");

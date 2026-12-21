@@ -187,6 +187,9 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   assert.match(insightsCss, /\.insights-footer::before\{[^}]*background:var\(--insights-gradient\)/);
   assert.match(insightsCss, /\.footer-description\{[^}]*color:#555b66/);
   assert.match(insightsCss, /\.footer-link-group h2\{[^}]*color:#6841bd/);
+  assert.doesNotMatch(insightsCss, /\.footer-brand::after\s*\{/);
+  assert.doesNotMatch(insightsCss, /\.footer-link-group h2\{[^}]*border-left/);
+  assert.match(insightsCss, /\.footer-group-note\{[^}]*color:#6841bd/);
   assert.match(insightsCss, /\.footer-studio-link\{[^}]*var\(--insights-gradient\)/);
   assert.match(brandCss, /color: #6841bd !important;/);
   assert.match(brandCss, /linear-gradient\(90deg, #8c52ff 0%, #5ce1e6 100%\)/);
@@ -198,8 +201,8 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   for (const pagePath of pages) {
     const html = fs.readFileSync(pagePath, "utf8");
     const expectedInsightsStylesheet = pagePath === path.join(root, "index.html")
-      ? '/insights.css?v=20261221-hero-four-edge-fade-1'
-      : '/insights.css?v=20261221-mobile-nav-three-line-final-1';
+      ? '/insights.css?v=20261221-footer-group-polish-1'
+      : '/insights.css?v=20261221-footer-group-polish-1';
     assert.ok(html.includes(expectedInsightsStylesheet), pagePath + " must use the refreshed Insights stylesheet");
     assert.ok(html.includes('/brand-gradient.css?v=20261221-clean-ui-1'), pagePath + " must use the refreshed brand stylesheet");
   }
