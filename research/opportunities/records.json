@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,221 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1010",
+      "slug": "dpwi-jhb-26-14-horticultural-services-magistrate-courts",
+      "title": "DPWI JHB 26/14: Horticultural services at five magistrates' courts",
+      "issuer_name": "National Department of Public Works and Infrastructure",
+      "issuer_aliases": [
+        "DPWI",
+        "Public Works"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "The Department of Public Works and Infrastructure invites bids for a 36-month contract covering horticultural services, supply of gardening materials, garden upgrades, irrigation repairs and invasive-plant control at the Roodepoort, Randfontein, Westonaria, Fochville and Carletonville Magistrates' Courts. The work includes grounds-maintenance labour, horticultural staff, equipment, materials and scheduled garden services. No contract value or minimum monthly payment is stated in the reviewed invitation.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value is stated in the reviewed tender pack. The pricing schedule requires monthly and 36-month pricing, including labour, uniforms and materials.",
+      "amount_conditions": null,
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-08",
+      "closing_date": "2027-01-22",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-NONPROFIT",
+        "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+        "APP-TRUST-OTHER",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Roodepoort",
+        "Randfontein",
+        "Westonaria",
+        "Fochville",
+        "Carletonville"
+      ],
+      "sectors": [
+        "SEC-ENVIRONMENT-WATER-WASTE"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1010-A",
+          "label": "The bidder must hold an active CIDB contractor grading designation of 5SH or higher at tender closing. For a joint venture, the tender pack requires a consolidated CIDB grading of 5SH or higher.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1010-A"
+        },
+        {
+          "id": "GATE-1010-B",
+          "label": "The bidder must submit evidence of two comparable completed projects, each valued at R900,000 or above, in horticultural services, gardening services or landscaping services, with the appointment letter and client completion certificate for each.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1010-A"
+        },
+        {
+          "id": "GATE-1010-C",
+          "label": "The tender pack lists National Treasury Central Supplier Database registration as a required returnable and requires the supplier-information, tax-compliance and banking information needed for verification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1010-A"
+        },
+        {
+          "id": "GATE-1010-D",
+          "label": "The bidder must provide the required COIDA evidence: a valid tender-purpose letter from the Department of Employment and Labour if it has never employed workers or has no employees, or a valid Letter of Good Standing if it has or has had employees.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1010-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1010-A",
+          "label": "Functionality assessment: 100 points, minimum qualifying threshold 50",
+          "description": "The invitation applies a 50/100 minimum functionality score. The scored areas include key personnel and their horticultural qualifications/experience, a 36-month project execution plan, availability of specified horticultural equipment and a recent bank rating letter. The tender pack provides the detailed scoring schedule; a bidder below 50 is disqualified from further evaluation.",
+          "gate_type": "scored",
+          "applies_to": "technical_and_operational_capacity",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1010-A"
+        },
+        {
+          "id": "SCORE-1010-B",
+          "label": "80/20 price and preference-points evaluation",
+          "description": "The tender pack selects the 80/20 preference-points system after responsiveness and functionality screening. The detailed applicable preference evidence and rules should be checked directly in the full pack.",
+          "gate_type": "scored",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1010-A"
+        }
+      ],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete official JHB 26/14 tender pack free from the National Treasury eTender portal; the R300 non-refundable amount applies where the pack is collected in person rather than downloaded."
+        },
+        {
+          "step": 2,
+          "description": "Confirm active CIDB 5SH or higher grading, National Treasury CSD registration and the ability to provide two comparable completed horticultural/gardening/landscaping projects, each valued at R900,000 or above."
+        },
+        {
+          "step": 3,
+          "description": "Confirm availability of the specified full-time key staff, their required qualifications and experience, the project organogram, specified equipment and the required bank-rating evidence."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the complete priced cost breakdown for the 36-month service, all returnable tender documents, COIDA evidence, tax-compliance information and required signed undertakings."
+        },
+        {
+          "step": 5,
+          "description": "The non-compulsory site inspection took place on 18 December 2026 at 11:00. The tender pack states attendance is not compulsory and does not make it a bidder prequalification requirement."
+        },
+        {
+          "step": 6,
+          "description": "Submit the original sealed bid by post or into the Department of Public Works and Infrastructure tender box in Braamfontein. Electronic, email, fax, telephonic and late tenders are not accepted. The date is 22 January 2027; the exact closing time is unresolved because the official tender pack says 11:00 while the official CIDB tender notice says 09:00. Do not rely on either time until an official public correction is located."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Treasury eTender full tender pack – JHB 26/14",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=9c89bf4f-ad01-41a2-97a6-94c038f4a8b6.pdf&downloadedFileName=Bid+document+JHB+26+14.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official CIDB tender notice – JHB 26/14",
+          "url": "https://jointventurecalculator.cidb.org.za/TenderSearch/ViewTenderPDF?tenderId=1a513a8e-e0f2-f111-84e9-6045bd9e1f03",
+          "source_type": "official_cidb_tender_notice"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1010-A",
+          "source_title": "Bid Document JHB 26/14 – horticultural services at five Magistrates' Courts",
+          "source_issuer": "National Department of Public Works and Infrastructure",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=9c89bf4f-ad01-41a2-97a6-94c038f4a8b6.pdf&downloadedFileName=Bid+document+JHB+26+14.pdf",
+          "published_date": "2026-12-08",
+          "accessed_at": "2026-12-21T17:40:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Official eTender tender pack, advertised 8 December 2026. The opening page and PA-04 notice state closing 22 January 2027 at 11:00. The pack requires CIDB grading 5SH or higher, two completed comparable projects valued at R900,000 or more, CSD registration and COIDA evidence; it sets a 50/100 functionality threshold and an 80/20 preference-points method. Key staff include a horticulturist, two supervisors, pest-control officer, safety officer, driver, irrigation specialist, 12 horticultural machine operators and tree feller, with stated qualifications/experience and supporting CVs. Equipment, project execution plan and bank-rating evidence are evaluated. The site inspection on 18 December 2026 is expressly non-compulsory. The tender pack says electronic/fax/telephonic submissions will not be accepted and provides postal and tender-box delivery routes."
+        },
+        {
+          "id": "SRC-1010-B",
+          "source_title": "CIDB Tender Notice – JHB 26/14",
+          "source_issuer": "Construction Industry Development Board",
+          "source_type": "official_cidb_tender_notice",
+          "url": "https://jointventurecalculator.cidb.org.za/TenderSearch/ViewTenderPDF?tenderId=1a513a8e-e0f2-f111-84e9-6045bd9e1f03",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:40:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates"
+          ],
+          "evidence_note": "Official CIDB tender-search notice for the same employer tender number JHB 26/14 and project description. It shows the closing date as 22 January 2027 at 09:00, whereas the official eTender tender pack states 11:00. The conflict is material and unresolved; closing_time is intentionally not populated and intake_status remains INTAKE-UNKNOWN until a public official correction is available."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:40:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T17:40:00+02:00",
+      "updated_at": "2026-12-21T17:40:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. No issuer email was sent. The route is physical: the eTender pack allows posting or deposit into the Braamfontein tender box and explicitly rejects electronic, email, fax and telephonic tenders. The site inspection on 18 December 2026 is non-compulsory. Do not mark the intake open or publish a closing time because the official tender pack gives 11:00 but the official CIDB tender notice gives 09:00 on 22 January 2027. Recheck for a public official correction/corrigendum; absent that, keep INTAKE-UNKNOWN and do not publish.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm a current CIDB contractor grading of 5SH or higher; for a JV, check the consolidated CIDB rule.",
+        "Prepare at least two comparable completed horticulture/gardening/landscaping project references, each valued at R900,000 or more, with appointment letter and completion certificate.",
+        "Check the full staff specification: full-time assigned personnel, qualifications and experience; prepare CVs, certification and ID evidence.",
+        "Confirm availability of the specified equipment through ownership, lease agreement or letter of intent.",
+        "Prepare the 36-month project execution plan and complete equipment schedule.",
+        "Obtain the current bank-rating letter, CSD and tax-compliance evidence and applicable COIDA Letter of Good Standing/tender-purpose letter.",
+        "Price the complete 36-month service, including labour, uniforms, equipment, materials, chemicals and other costs in the official schedules.",
+        "Check for a public official correction of the 09:00 versus 11:00 closing-time conflict before preparing or delivering a bid."
       ]
     }
   ]
