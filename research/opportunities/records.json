@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,330 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1023",
+      "slug": "city-ekurhuleni-ps-hr-07-2027-accredited-skills-providers",
+      "title": "PS-HR 07-2027: Panel of Accredited Skills Development Providers",
+      "issuer_name": "City of Ekurhuleni Metropolitan Municipality",
+      "issuer_aliases": [
+        "City of Ekurhuleni",
+        "CoE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TRAINING"
+      ],
+      "summary": "The City of Ekurhuleni seeks to appoint a panel of accredited Skills Development Providers (SDPs) to deliver municipal employee training interventions on an as-and-when-required basis from appointment until 30 June 2029. The programme catalogue has four categories: (1) QCTO full occupational qualifications; (2) QCTO occupational skills programmes and part qualifications; (3) legacy pre-2009 SETA-accredited qualifications; and (4) professional/Continuing Professional Development (CPD) programmes, including finance/accounting, engineering, HR/governance and legal/compliance offerings. Depending on the selected category and programme, services include learner registration, training planning and delivery, facilitation, assessment, moderation, external integrated or other required assessments, certification, Recognition of Prior Learning (RPL)/Artisan RPL where applicable and close-out reporting. This is a specialist accredited-provider panel, not a training grant and not a guaranteed course allocation.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No fixed contract value or guaranteed number of learners/interventions is stated. Categories 1–3 are priced per learner in Form K using the estimated quantities printed for evaluation; these quantities are explicitly not guaranteed and do not determine appointment. Category 4 programmes are not priced in Form K and are priced later through competitive Requests for Quotations (RFQs). Appointment to the panel does not guarantee any specific volume, frequency or value of work.",
+      "amount_conditions": "For Categories 1–3, the per-learner price includes learning materials/learner guides/portfolio of evidence, facilitation, assessment and moderation including one reassessment, off-site venue/equipment where required, learner registration, external assessment/EISA or trade test and quality-assurance/certification fees. Learner salaries/stipends and protective clothing are excluded. Category 4 pricing is sought through later RFQs. Categories 1–3 use approved tender/City rates and rotational allocation; Category 4 uses RFQ evaluation (90/10).",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-02-10",
+      "closing_time": "10:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-COOPERATIVE",
+        "APP-TRUST-OTHER",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "City of Ekurhuleni Metropolitan Municipality; submission at Golden Heights, 141 Victoria Street, Germiston"
+      ],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING"
+      ],
+      "target_groups": [
+        "City of Ekurhuleni employees and departments; municipal Workplace Skills Plan beneficiaries"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1023-A",
+          "label": "Bid only for qualifications/programmes for which the provider has the required valid accreditation/recognition, and attach evidence for each qualification/programme selected. Category 1 QCTO full qualifications and Category 2 QCTO occupational skills/part qualifications require valid QCTO accreditation for the specific qualification/programme, valid at bid closing (and/or an applicable permission letter). Category 3 legacy pre-2009 qualifications require valid SETA accreditation for the specific qualification/programme, valid on closing, and the qualification must remain open for enrolment/extended under the stated rules. Category 4 CPD programmes require proof of recognition/accreditation from the relevant professional/CPD body and the CPD points per programme; starred regulated programmes require valid permission/authorisation from the regulator or certifying body.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_selected_programmes",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-B",
+          "label": "For each Category 1–3 qualification/programme, provide at least one suitably qualified facilitator. The facilitator must meet the qualification curriculum/accreditation conditions or, where those specify no requirement, hold a subject-matter qualification at or above the NQF level being delivered, and must have at least three years' facilitation experience. For Category 4, provide at least one suitably qualified facilitator per programme with the same curriculum/subject qualification and three-year facilitation-experience requirements.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-C",
+          "label": "For each Category 1–3 qualification/programme, nominate one assessor with valid registration through the relevant SETA/Quality Assurance Body and at least three years' assessment experience, plus one moderator with valid registration through the relevant SETA/Quality Assurance Body. Category 4's stated staffing table requires a facilitator; it does not list a separate assessor/moderator minimum for that category.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-D",
+          "label": "Submit two signed, contactable client reference letters on the bidder's client letterhead from clients for whom the bidder has successfully delivered similar training services.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-E",
+          "label": "Demonstrate access to financial resources of at least R50,000 using one of three alternatives: (1) a letter/statement from a registered financial institution dated within six months before bid closing confirming access to an overdraft, revolving credit, approved loan or available cash reserves of at least R50,000; OR (2) a stamped bank statement not older than one month before closing showing available funds of at least R50,000; OR (3) a confirmation/pre-approval letter from a registered DFI (including SEFA, IDC, NEF, Land Bank or DBSA) issued within six months before closing and confirming at least R50,000 in funding.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-F",
+          "label": "Submit three annual financial statements because the bid data states that the estimated contract value exceeds R50 million and the bid rules require three years of annual financial statements where the transaction is expected to exceed R10 million (VAT included). Companies required by law to audit or independently review must submit those statements for the most recent and two preceding years; close corporations follow the stated close-corporation requirements. Bidders not legally required to have audited/independently reviewed accounts may submit unaudited statements where permitted. A bidder established within the previous three years must submit all available annual financial statements since commencement.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-G",
+          "label": "Complete and sign the prescribed City bid forms and supporting documentation, including the Form of Bid, Forms A–N as applicable, proof of CSD/tax compliance, bidder/company registration information, authorised-signatory documents and municipal-account declarations. For a joint venture/consortium, attach the JV/consortium agreement and written authority from each partner for the authorised signatory; complete partner details and the relevant municipal/bank information required in the pack.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-H",
+          "label": "Submit one complete sealed envelope with the compulsory bid documents, the required programme/category evidence and one completed Form K. Also submit a memory stick containing an Excel list of programmes bid for: Categories 1–3 must identify item number, qualification title, SAQA ID, NQF level and credits; Category 4 must identify item number and programme name. Where the spreadsheet differs from printed Form K, the printed Form K prevails.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        },
+        {
+          "id": "GATE-1023-I",
+          "label": "Physically deposit the sealed and externally endorsed bid in Bid Box 1 on the Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, using the entrance at 65 F H Odendaal Street, by 10 February 2027 at 10:00 SAST. The official notice and cover page require the sealed hard-copy bid box route; no email submission is specified.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [
+        {
+          "id": "PREF-1023-A",
+          "label": "90/10 price and specific-goals evaluation",
+          "description": "The bid-specific data estimates the contract value above R50 million (VAT inclusive) and explicitly applies 90 points for price and 10 for specific goals. The 10 specific-goal points are: at least 50% women-owned enterprise (3); at least 50% youth-owned enterprise (3); EME (2); and enterprise situated within Ekurhuleni (2). Required evidence includes certified IDs not older than six months plus CIPC share/directorship or CC member-interest documentation for ownership claims; a qualifying sworn affidavit/B-BBEE certificate for EME; and an enterprise municipal account issued within three months, valid lease or lessor affidavit for the local-enterprise claim. All evidence must be submitted and valid at bid closing.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1023-A"
+        }
+      ],
+      "exclusions": [
+        "Bidders that fail any category-specific minimum requirement (qualification accreditation/recognition, facilitator/assessor/moderator profile as applicable, R50,000 financial ability or two similar-service references) are rejected and not evaluated further for the affected category/qualification.",
+        "No obsolete or deregistered qualification may be offered; learners may not be enrolled after the last enrolment date.",
+        "Category 3 legacy qualifications may be delivered only where the qualification is extended and open for enrolment.",
+        "Programmes marked with an asterisk in Category 4 may only be offered by an SDP authorised by the relevant regulator/certifying body.",
+        "An SDP may not subcontract delivery or assessment without the City's written approval; any approved subcontractor must meet the same programme criteria and the prime SDP remains responsible.",
+        "The panel does not guarantee any specific volume, frequency or value of work.",
+        "No award may be made to persons in the service of the State, entities with directors/managers/principal shareholders/stakeholders who are persons in the service of the State, or a conflicted advisor/consultant as described in the bid rules."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the free official PS-HR 07-2027 bid document from the City of Ekurhuleni tender page or the National Treasury eTender PDF. The document is publicly available; no email request, access credential or email application is required."
+        },
+        {
+          "step": 2,
+          "description": "Select only the qualifications/programmes for which the provider has the relevant current accreditation or professional-body/regulator recognition. The four categories are: QCTO full qualifications; QCTO occupational skills/part qualifications; pre-2009 SETA-accredited qualifications; and professional/CPD or other regulated programmes."
+        },
+        {
+          "step": 3,
+          "description": "For each selected Category 1–3 qualification/programme, assemble valid QCTO or SETA accreditation and one suitable facilitator, one registered assessor with at least three years' assessment experience and one registered moderator. For Category 4, prepare facilitator evidence, professional-body CPD recognition and CPD points or regulator authorisation for each starred regulated programme."
+        },
+        {
+          "step": 4,
+          "description": "Prepare two signed, contactable client reference letters on clients' letterheads confirming successful delivery of similar training services."
+        },
+        {
+          "step": 5,
+          "description": "Prepare R50,000 financial-ability evidence using a qualifying financial-institution facility letter, recent stamped bank statement or DFI pre-approval/funding letter."
+        },
+        {
+          "step": 6,
+          "description": "Prepare three years of annual financial statements in the form required by the bidder's legal structure because the bid data estimates the contract above R50 million and the bid rules require three years for transactions expected to exceed R10 million. If the bidder began business within the past three years, submit all statements available since establishment; non-audited statements are acceptable only where the bidder is not legally required to have audited or independently reviewed statements."
+        },
+        {
+          "step": 7,
+          "description": "Complete the Form of Bid and all required City forms (Forms A–N as applicable), municipal-account declarations, CSD/tax-compliance information, company/bidder-registration information, authority-to-sign documentation and JV/consortium documents if applicable."
+        },
+        {
+          "step": 8,
+          "description": "Complete Form K for only those Categories 1–3 qualifications/programmes being bid for, quoting a rand price per learner; a blank line is treated as not bid for, and R0.00/non-rand pricing is non-responsive for that line. For Category 4, tick the programmes bid for; do not price in Form K because those programmes will be priced through subsequent RFQs."
+        },
+        {
+          "step": 9,
+          "description": "Prepare one sealed envelope containing the complete bid documents and Form K. Add a memory stick with an Excel list of all programmes bid for, including the specified item details for Categories 1–3 and item number/name for Category 4. The printed Form K prevails if there is a discrepancy with the spreadsheet."
+        },
+        {
+          "step": 10,
+          "description": "There is no briefing or information session. Physically deposit the sealed, externally endorsed bid in Bid Box 1, Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, entering at 65 F H Odendaal Street, no later than 10 February 2027 at 10:00 SAST. The City tender page and tender cover both identify this route; although a standard SBD1 line mentions forms may be submitted online, no online submission portal or electronic tender route is identified for this specific bid."
+        },
+        {
+          "step": 11,
+          "description": "The tender lists an issuer email address for enquiries only; it is not required to download the documents, apply or submit. Under the no-email research rule, do not email the City to seek clarification. Check the official City notices/tender page for publicly issued addenda, especially any correction to the publication-date difference between the City page (26 November 2026) and the advert printed in the PDF (27 November 2026)."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official City of Ekurhuleni PS-HR 07-2027 tender notice and free document download",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/ps-hr-07-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official National Treasury eTender PS-HR 07-2027 full bid document",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=1534bbdf-f378-4df0-9632-5944b3f36059.pdf&downloadedFileName=PS-HR+07-+2027-+FINAL+BID+DOCUMENT+ACCREDITED+SKILLS+DEVELOPMENT+PROVIDERS+(SDPs).pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "City of Ekurhuleni official open-tenders list",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "City of Ekurhuleni official notices to bidders",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/notices-to-bidders/",
+          "source_type": "issuer_notice_register"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1023-A",
+          "source_title": "PS-HR 07-2027 Final Bid Document – Appointment of Accredited Skills Development Providers",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=1534bbdf-f378-4df0-9632-5944b3f36059.pdf&downloadedFileName=PS-HR+07-+2027-+FINAL+BID+DOCUMENT+ACCREDITED+SKILLS+DEVELOPMENT+PROVIDERS+(SDPs).pdf",
+          "published_date": "2026-11-27",
+          "accessed_at": "2026-12-21T19:15:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "Full official 96-page National Treasury eTender PDF accessed and visually inspected on 21 December 2026, including PDF screenshots of the cover, closing/submission instructions, staffing/accreditation requirements and specific-goal table (screened pages corresponding to printed pages 1, 2, 36, 40, 88 and 19). The cover identifies contract PS-HR 07-2027 for a panel of Skills Development Providers to deliver qualifications and skills programmes as required until 30 June 2029. The cover says bid closing 10 February 2027 at 10:00; supporting documents must be sealed, externally endorsed with the contract number/description and deposited in Bid Box 1 on the Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, entering via 65 F H Odendaal Street. The City's official tender page states information session N/A, free download, 120-day validity and physical hand-delivery; no email request or emailed submission is required. The printed PDF advert says published 27 November 2026 while the City listing is dated 26 November 2026; this one-day issue-date discrepancy is retained. The four programme categories are: (1) QCTO full occupational qualifications; (2) QCTO occupational skills programmes/part qualifications; (3) legacy pre-2009 SETA-accredited qualifications; and (4) professional/CPD programmes and regulated programmes. Examples include commercial cleaner, food handler, cloud administrator, construction trades, JavaScript programmer, environmental practice, finance/accounting, engineering, HR/governance and legal/compliance CPD. Categories 1–3 require QCTO or relevant SETA accreditation valid for the selected qualification/programme and bid closing (with the category-specific details); Category 4 requires CPD recognition with clearly stated CPD points and authorisation for programmes marked as regulated. Each Category 1–3 qualification needs one facilitator meeting its curriculum/NQF requirements and at least 3 years' experience, one relevant SETA/quality-body registered assessor with at least 3 years' assessment experience and one registered moderator. Category 4 requires one facilitator per programme with a qualification meeting the programme requirements and 3 years' facilitation experience. All categories require at least R50,000 financial ability using a registered financial institution credit/facility letter within 6 months, a stamped bank statement within 1 month with funds, or a DFI pre-approval/commitment within 6 months, and two signed/contactable references for similar successfully delivered training. The tender data says estimated total bid value exceeds R50m, expressly applying 90 price / 10 specific goals. Specific goals are women-owned 3, youth-owned 3, EME 2 and Ekurhuleni-located 2, totalling 10; printed-page-19 screenshot confirms the evidence for women/youth and the total. The generic procurement clauses require three years of annual financial statements if the contract exceeds R10m; the specific bid data estimates over R50m. Categories 1–3 are priced per learner in Form K; blank lines are considered not bid and R0.00/non-rand lines are non-responsive for that line. Category 4 is not priced in Form K and is priced later through RFQs. The price includes material, facilitation, assessment/moderation (including one reassessment), off-site venue/equipment, registrations, external assessment/EISA/trade test and quality/certification fees, but excludes learner salaries/stipends and protective clothing. Panel appointments are per qualification/programme and do not guarantee work; estimated quantities are not a guarantee or evaluation/appointment determinant. Categories 1–3 use approved rates and rotational allocation; Category 4 uses RFQs, evaluated 90/10. Training can be on-site, off-site, blended or virtual depending on RFQ; practical components are in-person. One sealed envelope must contain compulsory docs, required docs and Form K; memory stick Excel programme list must accompany."
+        },
+        {
+          "id": "SRC-1023-B",
+          "source_title": "City of Ekurhuleni PS-HR 07-2027 official tender notice",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/ps-hr-07-2027/",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T19:15:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official City of Ekurhuleni tender page retrieved via fresh web search on 21 December 2026. It lists PS-HR 07-2027 as an open tender, describes appointment of a panel of Accredited Skills Development Providers to deliver qualifications/programmes until 30 June 2029, gives the closing date 10 February 2027 at 10:00, information session N/A, contact person Zamatshali Zikalala, 120-day bid validity, a free document download and sealed physical bid hand-delivery to Golden Heights, 141 Victoria Street (corner Victoria and Odendaal), Germiston. The enquiry email is provided as a contact address only."
+        },
+        {
+          "id": "SRC-1023-C",
+          "source_title": "City of Ekurhuleni open tenders list",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T19:15:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status"
+          ],
+          "evidence_note": "Official City Open Tenders index searched on 21 December 2026. It lists PS-HR 07-2027 among currently open tenders and records the listing date as 26 November 2026."
+        },
+        {
+          "id": "SRC-1023-D",
+          "source_title": "City of Ekurhuleni Notices to Bidders",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_notice_register",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/notices-to-bidders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T19:15:00+02:00",
+          "supports_fields": [
+            "intake_status"
+          ],
+          "evidence_note": "Official City notices-to-bidders index searched on 21 December 2026. The current visible list includes an urgent fraud warning (18 December), a different bid cancellation (A-EWM 03-2025, 15 December) and earlier validity extensions. No PS-HR 07-2027-specific corrigendum/addendum appeared in the visible notice list at the time of checking; absence from this visible list is not a guarantee that no separate tender-specific update exists."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T19:15:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T19:15:00+02:00",
+      "updated_at": "2026-12-21T19:15:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official 96-page bid pack is publicly downloadable from the National Treasury eTender page and the City's own tender page offers a free download. The specified route is one sealed physical bid deposited in Bid Box 1 at Golden Heights, 141 Victoria Street, Germiston; the named issuer email is an enquiry contact only, not a prerequisite to obtain the documents, apply or submit. No compulsory information session is scheduled. The standard SBD1 wording contains a general line referring to forms submitted on official documents or online, but no online submission portal is identified for this specific tender; the operative cover and City notice give the sealed physical Bid Box 1 route, which is recorded as submission_method physical. Date discrepancy: City tender page/open-tender index records publication/listing on 26 November 2026 while the tender's own advert inside the PDF states 27 November 2026. The close date/time (10 February 2027 at 10:00) agree on the City notice and tender cover. The bid data explicitly estimates total value above R50m and selects 90/10; the generic procurement clauses give 80/20 up to R50m and 90/10 above R50m, so the selected 90/10 is consistent with the bid-specific estimate. This is a broad accreditation-led panel: no single provider should claim accreditation across programme lines it does not hold. Categories 1–3 use Form K prices, Category 4 is RFQ-priced later, and appointment is per qualification/programme. The document states no guarantee of work or volume; estimated quantities are not guaranteed. It also requires three annual financial statements due to estimated tender value above R50m (the rejection clause applies above R10m). No issuer email was sent. Keep PUB-VERIFICATION-REQUIRED until an independent second reviewer checks category-specific accreditation, staffing and financial-statement requirements and the programme list/any updated programme withdrawal or replacement; the City's open notice and tender cover agree on deadline and physical route.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Open the official City PS-HR 07-2027 tender page and download the free bid pack. Monitor the official tender page and notices for public corrigenda; the City page date (26 November 2026) differs by one day from the tender advert date printed in the PDF (27 November 2026).",
+        "Choose exact programme item numbers in the relevant category and bid only where the SDP holds the matching current QCTO, SETA/quality-body, professional-body CPD recognition or regulator authorisation. Do not claim generic accreditation across programmes not covered by the certificate/scope.",
+        "For Categories 1–3, prepare one facilitator per programme, a relevant registered assessor with at least three years' assessment experience and a registered moderator per programme. The facilitator must meet the qualification curriculum/approval rules and have at least three years' facilitation experience. For Category 4, provide a facilitator and the programme recognition/CPD/regulator evidence stated in the tender.",
+        "Prepare two signed, contactable client references on client letterhead for similar successfully delivered training services.",
+        "Obtain R50,000 financial capacity evidence by a registered bank/financial institution facility letter within six months, stamped bank statement within one month showing available funds, or a registered DFI pre-approval/funding letter within six months.",
+        "Prepare three annual financial statements. The bid data says the estimated contract is above R50m; the generic rejection rule requires three years where the transaction is expected to exceed R10m. Follow the audit/independent-review requirements for the entity's legal structure and submit all available years if the entity began within the previous three years.",
+        "Complete the full City form set (Forms A–N as applicable), CSD/tax-compliance and bidder/entity data, municipal account declarations, authority-to-sign and any JV/consortium agreement and partner signatories.",
+        "Complete Form K per learner for the Categories 1–3 qualifications/programmes being offered. Do not enter R0.00 or leave an intended bid line blank. For Category 4, tick the relevant programmes but do not price in Form K; pricing is obtained through later RFQs.",
+        "Provide a memory-stick Excel list of programmes bid for: Categories 1–3 item number, qualification title, SAQA ID, NQF level and credits; Category 4 item number and programme name. The printed Form K prevails if the spreadsheet differs.",
+        "Confirm all proposed facilitators, assessors and moderators are available and meet the qualifications and registration conditions for each selected programme; foreign nationals need valid work permits and foreign qualifications need SAQA recognition.",
+        "Budget prices to cover learning materials/PoE, facilitation, assessment/moderation and one reassessment, off-site venue/equipment, learner registration, EISA/trade-test/quality partner and certification fees; learner salaries/stipends and PPE are excluded from the Form K price.",
+        "Understand the work-allocation method: Categories 1–3 use approved tender/City rates and rotational allocation; Category 4 programmes are called through competitive RFQs. Appointment is per qualification/programme and guarantees no volume/frequency/value of work.",
+        "Submit one sealed envelope in Bid Box 1 on the Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, via 65 F H Odendaal Street, by 10 February 2027 at 10:00 SAST. There is no briefing session and no email application or submission is required."
       ]
     }
   ]
