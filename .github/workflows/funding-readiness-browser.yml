@@ -1,0 +1,66 @@
+name: Funding and procurement readiness browser tests
+
+on:
+  push:
+    branches:
+      - "feat/funding-procurement-readiness-check"
+    paths:
+      - "funding-procurement-readiness-check/**"
+      - "funding-readiness.css"
+      - "funding-readiness.js"
+      - "insights.css"
+      - "brand-gradient.css"
+      - "analytics.js"
+      - "experience.js"
+      - ".github/workflows/funding-readiness-browser.yml"
+      - ".github/tests/funding-readiness.browser.cjs"
+  pull_request:
+    paths:
+      - "funding-procurement-readiness-check/**"
+      - "funding-readiness.css"
+      - "funding-readiness.js"
+      - "insights.css"
+      - "brand-gradient.css"
+      - "analytics.js"
+      - "experience.js"
+      - ".github/workflows/funding-readiness-browser.yml"
+      - ".github/tests/funding-readiness.browser.cjs"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  chromium:
+    name: Full-page Chromium checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out pull request
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Playwright
+        run: npm install --no-save --no-package-lock playwright@1.65.2 axe-core@4.14.1
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Start the local site
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/readiness-http.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/readiness-http.log
+          exit 1
+
+      - name: Run full-page browser tests
+        run: node .github/tests/funding-readiness.browser.cjs
