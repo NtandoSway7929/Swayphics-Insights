@@ -58,11 +58,15 @@ async function check(label, action) {
               const style = getComputedStyle(node);
               const bar = node.querySelector("span");
               const barStyle = getComputedStyle(bar);
+              const topBarStyle = getComputedStyle(node, "::before");
+              const spans = node.querySelectorAll("span");
               return {
                 width: rect.width,
                 height: rect.height,
                 barWidth: Number.parseFloat(barStyle.width),
                 barHeight: Number.parseFloat(barStyle.height),
+                barCount: spans.length + Number(topBarStyle.content !== "none" && topBarStyle.display !== "none"),
+                topBarHeight: Number.parseFloat(topBarStyle.height),
                 barColor: barStyle.backgroundColor,
                 border: style.borderTopWidth
               };
@@ -71,6 +75,8 @@ async function check(label, action) {
             assert.equal(dimensions.height, 44);
             assert.equal(dimensions.barWidth, 18);
             assert.equal(dimensions.barHeight, 2);
+            assert.equal(dimensions.barCount, 3);
+            assert.equal(dimensions.topBarHeight, 2);
             assert.notEqual(dimensions.barColor, "rgba(0, 0, 0, 0)");
             assert.equal(dimensions.border, "1px");
           });
@@ -125,7 +131,7 @@ async function check(label, action) {
         stylesheet: document.querySelector('link[href*="/insights.css"]')?.getAttribute("href"),
         navigation: document.querySelector('script[src*="/navigation.js"]')?.getAttribute("src")
       }));
-      assert.match(assets.stylesheet || "", /20261221-mobile-nav-fix-1/);
+      assert.match(assets.stylesheet || "", /20261221-mobile-nav-three-line-1/);
       assert.match(assets.navigation || "", /20261221-mobile-nav-fix-1/);
     });
   } finally {
