@@ -57,6 +57,7 @@ for (const r of records) {
     continue;
   }
   const checks = [];
+  if (r.submission_method === "email") checks.push("Email-only submission routes are excluded by the no-email source rule.");
   if (r.sample_fixture === true) checks.push("Internal sample fixture cannot be published.");
   if (r.verification_level !== "VER-SECOND-REVIEWED") checks.push("Second independent review is required.");
   if (!r.verified_at || Number.isNaN(Date.parse(r.verified_at))) checks.push("Missing or invalid verification timestamp.");
