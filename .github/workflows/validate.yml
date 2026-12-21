@@ -18,6 +18,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Test shared mobile navigation behaviour and cache-busting
+        run: node --test tests/mobile-navigation.test.cjs
+
       - name: Check analytics JavaScript syntax
         run: node --check analytics.js
 
