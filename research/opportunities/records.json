@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,275 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1017",
+      "slug": "ggda-12-2026-27-event-management-services",
+      "title": "GGDA/12/2026-27: Event management services",
+      "issuer_name": "Gauteng Growth and Development Agency",
+      "issuer_aliases": [
+        "GGDA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "GGDA seeks an event-management company for a 24-month appointment covering internal and external events, including trade and investment engagements, conferences, exhibitions, stakeholder events, launches, media events, employee wellness programmes, roadshows, workshops and community outreach. The scope includes event planning/project management, venues, staging and infrastructure, branding/decor, audio-visual and livestreaming, catering, entertainment, delegate management, promotional materials, photography/video and post-event evaluation. The service provider may be required to deliver a maximum of four investor and trade events per quarter, each for up to 50 participants. Other event services are assigned as needed against approved budgets and purchase orders.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No fixed contract value or guaranteed minimum expenditure is stated. The 24-month appointment does not guarantee a minimum value or volume of work, except for the specified quarterly investor/trade event requirement (up to four events per quarter, up to 50 participants each). Other assignments are as-and-when required and subject to an approved budget and purchase order.",
+      "amount_conditions": "A detailed ZAR cost breakdown is required for the event deliverables, inclusive of applicable taxes and disbursements. Offer validity is 120 days from the tender closing date.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-01-22",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "The Innovation Centre / TIH bid box, 1 Mark Shuttleworth Street, Lynnwood, Pretoria"
+      ],
+      "sectors": [
+        "SEC-TOURISM-HOSPITALITY",
+        "SEC-CREATIVE-MEDIA-DESIGN",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1017-A",
+          "label": "The bidding company must have more than five years' relevant event-management experience. The company profile must explicitly state the number of years in the eventing industry; failure to meet this pre-qualification criterion results in disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        },
+        {
+          "id": "GATE-1017-B",
+          "label": "Attend the compulsory briefing on 14 January 2027 at 13:00 and ensure the bidding entity is recorded on the attendance register. The tender pack lists The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria as the venue. GGDA's official tender page calls it an 'online' briefing while displaying the same physical address; the required attendance mode and connection/venue details are unresolved and need an official public correction.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1017-A",
+          "due_at": "2027-01-14T13:00:00+02:00"
+        },
+        {
+          "id": "GATE-1017-C",
+          "label": "Complete and sign SBD1 and SBD4, the required pricing schedule, and the Integrity Pact for Businesses. The bidder's company profile and certified identity documents for all current shareholders/members are also required. A JV/consortium/partnership must include a signed agreement stating the revenue split and participation percentages.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        },
+        {
+          "id": "GATE-1017-D",
+          "label": "Submit SARS Tax Compliance Status PIN, National Treasury Central Supplier Database registration report, valid B-BBEE verification certificate or applicable EME/QSE sworn affidavit, and SBD6.1 preference claim form with supporting evidence. Each JV/consortium member must submit its own TCS PIN and CSD report; a JV/consortium must provide a consolidated B-BBEE certificate.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        },
+        {
+          "id": "GATE-1017-E",
+          "label": "Prepare the technical and financial proposals in two separate sealed envelopes. Each envelope must contain one original hardcopy and one matching USB copy: Envelope 1 technical proposal; Envelope 2 financial/pricing proposal. Deliver both to the bid box at The Innovation Centre reception, 1 Mark Shuttleworth Street, Lynnwood, Pretoria, by 22 January 2027 at 11:00 SAST. Email, fax, telegram and similar electronic tender submissions are not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1017-A",
+          "label": "Section A written functionality: 70 points; minimum 50",
+          "description": "Delegate relations/delegate-management methodology (15); look-and-feel concepts for trade/investment dinners, breakfasts and hybrid events, with themes/programmes (15); proposed MCs, facilitators, guest speakers and performers (15); company experience and up to five dated reference letters no older than three years (10); CVs and personnel experience for the events manager, brand manager and photographer (15). The table specifies at least five years' experience for the photographer but omits the numeric years required for the events manager and brand manager; do not infer those missing thresholds.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        },
+        {
+          "id": "SCORE-1017-B",
+          "label": "Section B face-to-face presentation: 30 points; minimum 20",
+          "description": "End-to-end execution/operational plan and visual mockups (10); PR, communications and media-partner strategy (10); automated RSVP, guest-relations and stakeholder-survey system/demo (5); event-management experience, resources, comparable event case studies, organogram and supplier-readiness proof (5). The pack requests at least three comparable event case studies showing participant scale, VIP/international attendance, scope, budget range and measurable outcomes. Presentation is 30 minutes plus 15 minutes for questions.",
+          "gate_type": "scored",
+          "applies_to": "technical_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        },
+        {
+          "id": "SCORE-1017-C",
+          "label": "Overall functionality: 100 points; minimum 70",
+          "description": "A bidder must achieve at least 50/70 in Section A to progress to presentation, then at least 20/30 in Section B. Only bidders meeting the combined 70/100 threshold proceed to the 80/20 price and specific-goals stage.",
+          "gate_type": "scored",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1017-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "After passing the 70/100 functionality threshold, GGDA applies 80 points for price and 20 points for specific goals. The relevant B-BBEE evidence/affidavit and SBD6.1 form must be submitted to substantiate claims.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1017-A"
+        }
+      ],
+      "exclusions": [
+        "The tender excludes bids from persons in the service of the State, companies with directors who are persons in the service of the State, and close corporations with state-employed members.",
+        "Failure to attend the compulsory briefing and have attendance recorded results in disqualification.",
+        "Email, fax, telegram and similar electronic bid submissions are not accepted.",
+        "Bidders that fail the written or presentation functionality minimums are disqualified before price/specific-goals evaluation."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete 59-page official GGDA/12/2026-27 tender pack from GGDA's public tender page. The pack is publicly accessible; no email request, application-pack request or portal credentials are required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the bidding entity has more than five years' relevant event-management experience and can document this in its company profile. This is a mandatory pre-qualification gate."
+        },
+        {
+          "step": 3,
+          "description": "Attend the compulsory briefing on 14 January 2027 at 13:00 and ensure the bidder is recorded on the compulsory attendance register. The PDF states a physical venue at The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria; GGDA's official page describes the session as online while displaying that same address. The attendance method needs public clarification before relying on it."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the technical proposal: delegate-management methodology; event concepts/look-and-feel for trade/investment dinners, breakfasts and hybrid events; four event themes and draft programmes; proposed MCs, facilitators, guest speakers and performers; company profile; up to five signed reference letters for similar work completed within the preceding three years; and CVs for the events manager, brand manager and photographer."
+        },
+        {
+          "step": 5,
+          "description": "Prepare the presentation: end-to-end execution plan, mockups/3D renders, run-of-show, Gantt/project plan, risk register and contingency matrix, PR/communications and media-partner plan, RSVP/survey-system demonstration and at least three comparable event case studies. The presentation is 30 minutes plus 15 minutes Q&A."
+        },
+        {
+          "step": 6,
+          "description": "Complete SBD1, SBD4, SBD6.1, the signed Integrity Pact, CSD report, SARS TCS PIN, valid B-BBEE certificate or applicable EME/QSE affidavit, company profile, certified shareholder/member IDs and any signed JV/consortium agreement with revenue participation split."
+        },
+        {
+          "step": 7,
+          "description": "Prepare two separate sealed envelopes. The technical envelope contains one original hardcopy plus one matching USB copy; the financial envelope contains one original hardcopy plus one matching USB copy. Keep price information in the separate financial envelope."
+        },
+        {
+          "step": 8,
+          "description": "Deposit both envelopes into the TIH bid box at The Innovation Centre reception, 1 Mark Shuttleworth Street, Lynnwood, Pretoria, by 22 January 2027 at 11:00 SAST. Clearly endorse the envelope with the bid description, closing date, company name and return address. Email, fax and similar electronic tenders are rejected."
+        },
+        {
+          "step": 9,
+          "description": "The tender allows requests for information in writing to the nominated GGDA email addresses by 19 January 2027; this is an optional enquiry route, not a requirement to obtain the publicly accessible tender documents or submit a bid. Under the no-email research rule, do not email GGDA to resolve the briefing-mode or missing personnel-threshold details; wait for an official public correction."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official GGDA/12/2026-27 Event Management tender page",
+          "url": "https://ggda.co.za/tender/appointment-of-an-event-management-company-to-provide-event-management-services-to-the-gauteng-growth-and-development-agency-ggda-for-a-period-of-twenty-four-24-months/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official GGDA/12/2026-27 full tender pack (59-page PDF)",
+          "url": "https://ggda.co.za/wp-content/uploads/2026/12/GGDA-12-2026-27-EVENTS-MANAGEMENT.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "GGDA official tender register",
+          "url": "https://ggda.co.za/tenders/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1017-A",
+          "source_title": "GGDA/12/2026-27 Event Management – Invitation to Bid and Terms of Reference",
+          "source_issuer": "Gauteng Growth and Development Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://ggda.co.za/wp-content/uploads/2026/12/GGDA-12-2026-27-EVENTS-MANAGEMENT.pdf",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T18:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full 59-page official GGDA tender PDF accessed and visually reviewed on 21 December 2026 (including cover page, administrative checklist, terms of reference, functionality tables and Section B presentation table). Cover identifies GGDA/12/2026-27/EVENT MANAGEMENT, issue date 11 December 2026, closing 22 January 2027 at 11:00, 120-day offer validity and compulsory briefing on 14 January 2027 at 13:00; it gives The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria as the briefing venue and physical bid-box location. The tender is a 24-month as-and-when event-management appointment for up to four investor/trade events per quarter, each up to 50 participants; the contract expressly states no guaranteed minimum value or volume of work, other than its stated quarterly event requirement. Scope includes event planning, venues, staging/infrastructure, branding/decor, audio-visual/hybrid/livestreaming, catering, entertainment, delegate management, promotional goods, photography/video and post-event close-out. A company must have more than five years' event-management experience to pass pre-qualification. Admin requirements include SBD1, SBD4, pricing schedule, compulsory briefing attendance register, Integrity Pact, TCS PIN, CSD registration report, B-BBEE certificate or qualifying EME/QSE affidavit, SBD6.1, certified current shareholder/member IDs and signed JV/consortium agreement where applicable. Section A functionality is 70 points, minimum 50; it scores delegate-management methodology (15), event look-and-feel concepts/programmes (15), MC/guest speaker/performer options (15), company experience and references (10), and personnel experience/CVs (15). Section B presentation is 30, minimum 20; overall minimum 70/100, followed by 80/20 price/specific-goals. Technical/presentation details request a 30-minute pitch plus 15-minute Q&A, at least three comparable event case studies, event mockups, run-of-show, project Gantt and risk plan, PR/media-partner plan and RSVP/survey system. Company experience scoring asks for five signed reference letters not older than three years. The staff table gives 5 years for the photographer but omits the numeric experience thresholds for the events manager and brand manager; this was confirmed from the PDF page image. Two sealed envelopes are required, each with an original hardcopy and matching USB copy, deposited physically at the TIH bid box, 1 Mark Shuttleworth Street, Lynnwood, Pretoria. The pack rejects email/fax/telegram bid submissions. The full tender is publicly accessible directly. It allows optional written requests for information only to the nominated GGDA email addresses by 19 January 2027; no email is required to obtain the pack or submit the tender. Material briefing-mode inconsistency: PDF says compulsory briefing at the physical Innovation Centre venue, while the official GGDA webpage labels it 'online' while showing the same address. Record the time/date and compulsory status but keep the mode unresolved."
+        },
+        {
+          "id": "SRC-1017-B",
+          "source_title": "GGDA/12/2026-27 Event Management official tender detail page",
+          "source_issuer": "Gauteng Growth and Development Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://ggda.co.za/tender/appointment-of-an-event-management-company-to-provide-event-management-services-to-the-gauteng-growth-and-development-agency-ggda-for-a-period-of-twenty-four-24-months/",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T18:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "Official GGDA tender detail page accessed 21 December 2026. Confirms publication on 11 December 2026, closing 22 January 2027 at 11:00 and the 14 January 2027 13:00 compulsory briefing. It labels the session 'Compulsory Online Briefing Session' but lists The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria as its venue. This conflicts with the full tender PDF's explicit physical venue field; no link/meeting credentials or publicly posted clarification resolving the mode were visible."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:20:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:20:00+02:00",
+      "updated_at": "2026-12-21T18:20:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full tender pack and event page are publicly accessible directly; no email, access credential or application pack request is required. The pack allows written requests for information only through specified GGDA email addresses by 19 January 2027, but this is optional clarification contact, not a condition of obtaining the published tender or submitting the physical bid. The tender rejects email/fax/telegram bids. No issuer email was sent. Keep the record PUB-VERIFICATION-REQUIRED because the compulsory briefing mode is materially inconsistent: the PDF lists The Innovation Centre as venue for 14 January 2027 at 13:00, while the GGDA webpage calls it an online briefing and lists the same physical address. The technical scoring table on printed page 17 also leaves the required years of experience for the Events Manager and Brand Manager blank, although it specifies 5+ years for Photographer; do not infer the missing numerical criteria. The official PDF and GGDA webpage agree on the 22 January 2027 at 11:00 closing deadline, so the issuer intake is recorded as INTAKE-OPEN. A public correction and independent second review are required before publication.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-14T13:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Confirm the bidder's company has more than five years of relevant event-management experience and prepare the company profile showing the years of eventing experience.",
+        "Check for a public official clarification of whether the compulsory 14 January 2027 13:00 briefing is in person, online or hybrid, and how attendance will be recorded.",
+        "Prepare a full 24-month event-management capability plan, including quarterly investor/trade event formats for up to 50 participants and the broader on-demand event-service categories.",
+        "Prepare delegate-management methodology, four event concepts/programmes, creative look-and-feel concepts, proposed MCs/guest speakers/performers and details of Gauteng-based performers where required.",
+        "Prepare five dated/signed reference letters for comparable event-management work completed within the previous three years, with prior trade/investment events, periods and budgets.",
+        "Prepare CVs in Annexure A1 for the Events Manager, Brand Manager and Photographer. The PDF specifies 5+ years for the Photographer but omits numeric years for the Events Manager and Brand Manager; do not assume a value.",
+        "Prepare at least three comparable event case studies and the required event mockups/3D renders, draft programme/run-of-show, project Gantt chart, risk register/contingency matrix, PR/media-partner plan and RSVP/survey demonstration.",
+        "Complete SBD1, SBD4, SBD6.1, Integrity Pact, SARS TCS PIN, CSD registration, applicable B-BBEE certificate/sworn affidavit, certified shareholder/member IDs and any signed JV/consortium agreement with participation/revenue split.",
+        "Prepare two sealed envelopes, each with one original printed proposal and a matching USB copy: technical envelope and separate financial envelope.",
+        "Deliver both envelopes to the TIH bid box at The Innovation Centre reception, 1 Mark Shuttleworth Street, Lynnwood, Pretoria, by 22 January 2027 at 11:00 SAST. Mark envelopes with tender number, closing date, company name and return address."
       ]
     }
   ]
