@@ -95,6 +95,7 @@ for (const r of records) {
   }
   if (r.sample_fixture === true || r.publicly_publishable === false) add(blockers,id,"Record is marked internal-only / non-publishable.");
   if (r.publicly_publishable === true && r.publication_status !== "PUB-PUBLISHED") add(errors,id,"Publicly publishable record must have PUB-PUBLISHED status.");
+  if (r.submission_method === "email" && (r.publicly_publishable === true || r.publication_status === "PUB-PUBLISHED")) add(errors,id,"Email-only submission routes cannot be published under the no-email source rule.");
   if (r.publication_status === "PUB-PUBLISHED" && r.verification_level !== "VER-SECOND-REVIEWED") add(blockers,id,"Published record has not reached second-reviewed verification.");
   if (r.publication_status === "PUB-PUBLISHED" && r.intake_status === "INTAKE-UNKNOWN") add(warnings,id,"Published record has unknown intake; public display must state this clearly.");
 }
