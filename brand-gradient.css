@@ -137,10 +137,6 @@ body.insights-site .pricing-checklist input,
 body.insights-site .toolkit-check-section input {
   accent-color: var(--insights-violet) !important;
 }
-body.insights-site .presence-result {
-  border-top: 2px solid transparent !important;
-  border-image: var(--insights-gradient) 1 !important;
-}
 body.insights-site .pricing-results div {
   border-bottom: 2px solid transparent !important;
   border-image: var(--insights-gradient) 1 !important;
