@@ -455,6 +455,16 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
   cursor:pointer;
   touch-action:manipulation;
  }
+ .menu-toggle::before{
+  content:"";
+  display:block;
+  width:18px;
+  height:2px;
+  flex:0 0 2px;
+  border-radius:2px;
+  background:#343943;
+  transition:transform .18s ease;
+ }
  .menu-toggle span{
   display:block;
   width:18px;
@@ -464,8 +474,9 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
   background:#343943;
   transition:transform .18s ease;
  }
- .insights-header.menu-open .menu-toggle span:first-child{transform:translateY(3.5px) rotate(45deg)}
- .insights-header.menu-open .menu-toggle span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+ .insights-header.menu-open .menu-toggle::before{transform:translateY(7px) rotate(45deg)}
+ .insights-header.menu-open .menu-toggle span:first-child{opacity:0;transform:none}
+ .insights-header.menu-open .menu-toggle span:last-child{transform:translateY(-7px) rotate(-45deg)}
  .insights-header .primary-navigation{
   position:absolute;
   z-index:41;
@@ -502,7 +513,7 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
  }
 }
 @media(prefers-reduced-motion:reduce){
- .menu-toggle span{transition:none}
+ .menu-toggle::before,.menu-toggle span{transition:none}
 }
 
 /* A restrained, article-specific next step. This keeps the editorial reading
