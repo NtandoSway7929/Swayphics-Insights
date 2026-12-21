@@ -68,7 +68,7 @@ test("Insights homepage has one complete, explicit-consent newsletter form", () 
   assert.match(home, /name="website" type="text" tabindex="-1" autocomplete="off"/);
   assert.match(home, /data-newsletter-status role="status" aria-live="polite"/);
   assert.match(home, /You will be asked to confirm your email address before the subscription becomes active/);
-  assert.match(home, /newsletter\.css\?v=20261218-double-opt-in-1/);
+  assert.match(home, /newsletter\.css\?v=20261221-clean-ui-1/);
   assert.match(home, /newsletter\.js\?v=20261218-double-opt-in-1/);
   assert.match(home, /newsletter-link-guard\.js\?v=20261218-1/);
   assert.ok(home.indexOf("newsletter-link-guard.js") < home.indexOf("/analytics.js"));
@@ -79,7 +79,7 @@ test("all published article pages load the shared signup client and stylesheet",
   for (const relativePath of articlePages) {
     const html = fs.readFileSync(path.join(root, relativePath), "utf8");
     assert.match(html, /class="article-content"/, relativePath + " must retain its article reading container");
-    assert.match(html, /newsletter\.css\?v=20261218-double-opt-in-1/, relativePath + " must load newsletter styling");
+    assert.match(html, /newsletter\.css\?v=20261221-clean-ui-1/, relativePath + " must load newsletter styling");
     assert.match(html, /newsletter\.js\?v=20261218-double-opt-in-1/, relativePath + " must load the shared newsletter client");
     assert.match(html, /newsletter-link-guard\.js\?v=20261218-1/, relativePath + " must load the early token guard");
     const guardIndex = html.indexOf("newsletter-link-guard.js");
@@ -188,9 +188,9 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   for (const pagePath of pages) {
     const html = fs.readFileSync(pagePath, "utf8");
     const expectedInsightsStylesheet = pagePath === path.join(root, "index.html")
-      ? '/insights.css?v=20261221-remove-top-line-1'
-      : '/insights.css?v=20261218-contrast-1';
+      ? '/insights.css?v=20261221-clean-ui-1'
+      : '/insights.css?v=20261221-clean-ui-1';
     assert.ok(html.includes(expectedInsightsStylesheet), pagePath + " must use the refreshed Insights stylesheet");
-    assert.ok(html.includes('/brand-gradient.css?v=20261218-contrast-1'), pagePath + " must use the refreshed brand stylesheet");
+    assert.ok(html.includes('/brand-gradient.css?v=20261221-clean-ui-1'), pagePath + " must use the refreshed brand stylesheet");
   }
 });

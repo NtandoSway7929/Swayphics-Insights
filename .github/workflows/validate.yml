@@ -29,3 +29,6 @@ jobs:
 
       - name: Test homepage Featured Reads
         run: node --test tests/featured-reads.test.cjs
+
+      - name: Test UI divider cleanup
+        run: node --test tests/ui-divider-cleanup.test.cjs

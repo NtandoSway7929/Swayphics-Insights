@@ -21,7 +21,7 @@ test("Insights preloads its above-the-fold hero image at high priority", () => {
 test("Insights brand gradient stylesheet is loaded once without an @import chain", () => {
   assert.equal((html.match(/brand-gradient\.css/g) || []).length, 1);
   assert.doesNotMatch(css, /@import\s+url\(["']\/brand-gradient\.css/i);
-  assert.ok(html.includes('href="/brand-gradient.css?v=20261218-contrast-1"'));
+  assert.ok(html.includes('href="/brand-gradient.css?v=20261221-clean-ui-1"'));
 });
 
 test("Insights hero banner is capped and centred on wide desktop screens", () => {

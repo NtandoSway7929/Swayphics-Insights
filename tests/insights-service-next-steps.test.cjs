@@ -80,7 +80,7 @@ test("the contextual link styling remains restrained and readable", () => {
   for (const selector of [
     ".article-service-next-step{",
     "width:min(710px,100%);",
-    "border-top:1px solid var(--insights-line);",
+    "margin:38px auto 0;",
     "color:#646a75;",
     "color:#5d3ca7;",
     "text-underline-offset:4px;"
@@ -89,5 +89,6 @@ test("the contextual link styling remains restrained and readable", () => {
   assert.ok(contrastRatio("#646A75", "#FFFFFF") >= 4.5, "body and label text must meet WCAG AA on white");
   assert.ok(contrastRatio("#5D3CA7", "#FFFFFF") >= 4.5, "the service link must meet WCAG AA on white");
   const sectionStyle = css.slice(css.lastIndexOf(".article-service-next-step{"));
+  assert.doesNotMatch(sectionStyle, /border-(?:top|bottom|left|right)\s*:/, "the service link must not use a decorative divider");
   assert.doesNotMatch(sectionStyle, /background:|box-shadow:|border-radius:/, "the service link must not become a promotional card");
 });
