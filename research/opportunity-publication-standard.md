@@ -29,7 +29,7 @@ Use sources in this order:
 4. **Official government directory or partner page:** useful for context and cross-checking; not a substitute for the operative terms.
 5. **Third-party reporting or directories:** discovery leads only. Never sufficient as the sole basis for an active listing.
 
-When official sources conflict, pause publication, document the discrepancy and ask the issuing organisation for clarification. Do not resolve contradictions by selecting the most attractive amount or deadline.
+When official sources conflict, pause publication and document the discrepancy. Use only an official clarification publicly posted on the issuer's website or an official portal accessible to all applicants. Do not email the issuer or rely on a private response to resolve the discrepancy. If no public clarification is available, keep the candidate internal-only / Verification required or exclude it. Do not resolve contradictions by selecting the most attractive amount or deadline.
 
 ### 2.1 Public-access and no-email source filter
 
@@ -476,7 +476,7 @@ The canonical registry at `research/opportunities/records.json` is the internal 
 
 1. **Discovery:** create an internal record with `PUB-DRAFT`; retain the discovery URL and exact issuer/identifier. Apply the public-access/no-email filter before spending time on full verification; exclude email-dependent opportunities.
 2. **Primary-source verification:** inspect the issuer page and full documents, amendments, corrigenda, briefing requirements and submission instructions. Confirm that required information and application access are public and do not depend on email. Record evidence items and the fields each source supports. Move to `PUB-VERIFICATION-REQUIRED` while gaps remain.
-3. **Full-pack review:** capture mandatory gates, scored criteria, preferences, exclusions, opening/closing details, timezone and application route. Resolve material contradictions with the issuer; do not guess.
+3. **Full-pack review:** capture mandatory gates, scored criteria, preferences, exclusions, opening/closing details, timezone and application route. Resolve material contradictions only through an official clarification published publicly for applicants; otherwise preserve the unresolved gate and do not guess or email the issuer.
 4. **Independent second review:** a second reviewer checks the source pack, each material claim, date/status, target applicants and gate classification. Record reviewer identity and review timestamp in internal review metadata; never expose private reviewer data in the public feed.
 5. **Editorial approval:** only after the second review may the editor set `verification_level: VER-SECOND-REVIEWED`, `publication_status: PUB-PUBLISHED` and `publicly_publishable: true`. The three controls are conjunctive; none substitutes for another.
 6. **Feed build:** run `node research/build-public-funding-feed.cjs`. The builder copies only approved public records and strips known internal-only fields.
