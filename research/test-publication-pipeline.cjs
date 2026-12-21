@@ -14,7 +14,7 @@ const base={
  verified_at:"2026-12-14T09:00:00+02:00",next_review_at:"2026-12-20",closing_date:"2027-01-15",
  official_links:[{label:"Official call",url:"https://issuer.example/call"}],
  evidence_items:[{id:"SRC-1",source_title:"Official call notice",source_issuer:"Test issuer",url:"https://issuer.example/notice"}],
- sample_fixture:false,internal_notes:"Do not publish this note.",unknown_private_field:"Never expose this."
+ sample_fixture:false,submission_method:"online_portal",internal_notes:"Do not publish this note.",unknown_private_field:"Never expose this."
 };
 const run=(records,extra=[])=>{
  fs.writeFileSync(input,JSON.stringify({records}));
@@ -23,6 +23,8 @@ const run=(records,extra=[])=>{
 try {
  let r=run([base]);assert.equal(r.status,0,r.stderr);let feed=JSON.parse(fs.readFileSync(output,"utf8"));
  assert.equal(feed.records.length,1);assert.equal(feed.records[0].slug,"test-open-call");assert.equal("internal_notes" in feed.records[0],false);assert.equal("unknown_private_field" in feed.records[0],false);
+ r=run([{...base,id:"OPP-TEST-0011",slug:"email-only-call",submission_method:"email"}]);
+ assert.equal(r.status,1);assert.match(r.stdout,/Email-only submission routes/);assert.equal(JSON.parse(fs.readFileSync(output,"utf8")).records.length,0);
  r=run([{...base,id:"OPP-TEST-0002",slug:"expired-call",closing_date:"2026-12-13"}]);
  assert.equal(r.status,1);assert.match(r.stdout,/Closing date has passed/);assert.equal(JSON.parse(fs.readFileSync(output,"utf8")).records.length,0);
  r=run([{...base,id:"OPP-TEST-0003",slug:"overdue-review",next_review_at:"2026-12-13"}]);
@@ -49,5 +51,5 @@ try {
  fs.writeFileSync(output,"{}\n");
  const mismatch=spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14","--check"],{encoding:"utf8"});
  assert.equal(mismatch.status,1);assert.match(mismatch.stdout,/out of date/);
- console.log("Publication pipeline tests: 15 passed.");
+ console.log("Publication pipeline tests: 16 passed.");
 } finally { fs.rmSync(temp,{recursive:true,force:true}); }
