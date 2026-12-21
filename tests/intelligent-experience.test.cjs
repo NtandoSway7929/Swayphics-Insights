@@ -27,12 +27,28 @@ test("article reading progress is calculated from the article content", () => {
   assert.match(styles, /\.insights-reading-progress/);
 });
 
-test("scroll reveals and hero motion respect reduced-motion preferences", () => {
+test("page-level motion respects reduced-motion preferences", () => {
   assert.match(experience, /prefers-reduced-motion:\s*reduce/);
   assert.match(experience, /IntersectionObserver/);
   assert.match(styles, /html\.insights-motion-ready \.insights-reveal/);
   assert.match(styles, /@media\(prefers-reduced-motion:reduce\)/);
-  assert.match(styles, /animation:none!important/);
+  assert.match(styles, /transition:none!important/);
+  assert.doesNotMatch(styles, /insights-hero-enter|@keyframes/);
+});
+
+test("scroll reveals are limited to high-level page sections, not reading content", () => {
+  const motionStart = experience.indexOf("function initMotion()");
+  const motionEnd = experience.indexOf("\n  var articleSlug", motionStart);
+  const motionSetup = experience.slice(motionStart, motionEnd);
+  assert.match(motionSetup, /\.publication-intro/);
+  assert.match(motionSetup, /\.insights-discovery/);
+  assert.match(motionSetup, /\.insights-tool-promo/);
+  assert.match(motionSetup, /\.article-header/);
+  assert.doesNotMatch(motionSetup, /\.article-content|\.article-feature-image|\.article-sources|\.article-related/);
+  assert.doesNotMatch(motionSetup, /\.story-row|\.featured-read-card|\.section-heading|\.resource-card|\.division-entry/);
+  assert.doesNotMatch(motionSetup, /motion-delay|index %/);
+  assert.match(styles, /translate3d\(0,8px,0\)/);
+  assert.doesNotMatch(styles, /featured-read-image:hover img/);
 });
 
 test("the shared experience script remains a progressive enhancement", () => {
