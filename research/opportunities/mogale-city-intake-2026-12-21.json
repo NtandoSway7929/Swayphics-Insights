@@ -29,10 +29,7 @@
       "closing_date": "2027-02-15",
       "closing_time": "11:00 SAST",
       "no_fixed_deadline": false,
-      "applicant_types": [
-        "APP-PRIVATE-COMPANY",
-        "APP-CONSORTIUM-JV"
-      ],
+      "applicant_types": [],
       "business_stages": [
         "STG-UNSPECIFIED"
       ],
@@ -94,7 +91,7 @@
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-MOG-INDEX"
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
         }
       ],
       "exclusions": [],
@@ -227,10 +224,7 @@
       "closing_date": "2027-02-12",
       "closing_time": "11:00 SAST",
       "no_fixed_deadline": false,
-      "applicant_types": [
-        "APP-PRIVATE-COMPANY",
-        "APP-CONSORTIUM-JV"
-      ],
+      "applicant_types": [],
       "business_stages": [
         "STG-UNSPECIFIED"
       ],
@@ -292,7 +286,7 @@
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-MOG-INDEX"
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
         }
       ],
       "exclusions": [],
@@ -425,10 +419,7 @@
       "closing_date": "2027-02-11",
       "closing_time": "11:00 SAST",
       "no_fixed_deadline": false,
-      "applicant_types": [
-        "APP-PRIVATE-COMPANY",
-        "APP-CONSORTIUM-JV"
-      ],
+      "applicant_types": [],
       "business_stages": [
         "STG-UNSPECIFIED"
       ],
@@ -490,7 +481,7 @@
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-MOG-INDEX"
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
         }
       ],
       "exclusions": [],
@@ -623,10 +614,7 @@
       "closing_date": "2027-02-08",
       "closing_time": "11:00 SAST",
       "no_fixed_deadline": false,
-      "applicant_types": [
-        "APP-PRIVATE-COMPANY",
-        "APP-CONSORTIUM-JV"
-      ],
+      "applicant_types": [],
       "business_stages": [
         "STG-UNSPECIFIED"
       ],
@@ -688,7 +676,7 @@
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-MOG-INDEX"
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
         }
       ],
       "exclusions": [],
@@ -821,10 +809,7 @@
       "closing_date": "2027-02-10",
       "closing_time": "11:00 SAST",
       "no_fixed_deadline": false,
-      "applicant_types": [
-        "APP-PRIVATE-COMPANY",
-        "APP-CONSORTIUM-JV"
-      ],
+      "applicant_types": [],
       "business_stages": [
         "STG-UNSPECIFIED"
       ],
@@ -886,7 +871,7 @@
           "gate_type": "preference",
           "applies_to": "applicant",
           "status": "confirmed",
-          "source_evidence_id": "SRC-MOG-INDEX"
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
         }
       ],
       "exclusions": [],
