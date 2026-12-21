@@ -175,9 +175,9 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   };
 
   assert.ok(contrast("#8550e8", "#ffffff") >= 4.5, "editorial text links meet 4.5:1");
-  assert.ok(contrast("#6d737e", "#ffffff") >= 4.5, "topic labels and footer text meet 4.5:1");
+  assert.ok(contrast("#5b626e", "#ffffff") >= 4.5, "topic labels and footer text meet 4.5:1");
   assert.match(insightsCss, /\.topic-label\{color:#6d737e/);
-  assert.match(insightsCss, /\.insights-footer\{[^}]*color:#6d737e/);
+  assert.match(insightsCss, /\.insights-footer\{[^}]*color:#5b626e/);
   assert.match(brandCss, /color: #8550e8 !important;/);
   assert.match(brandCss, /linear-gradient\(90deg, #8c52ff 0%, #5ce1e6 100%\)/);
 
@@ -188,8 +188,8 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   for (const pagePath of pages) {
     const html = fs.readFileSync(pagePath, "utf8");
     const expectedInsightsStylesheet = pagePath === path.join(root, "index.html")
-      ? '/insights.css?v=20261221-intelligent-motion-1'
-      : '/insights.css?v=20261221-intelligent-motion-1';
+      ? '/insights.css?v=20261221-topic-buttons-1'
+      : '/insights.css?v=20261221-topic-buttons-1';
     assert.ok(html.includes(expectedInsightsStylesheet), pagePath + " must use the refreshed Insights stylesheet");
     assert.ok(html.includes('/brand-gradient.css?v=20261221-clean-ui-1'), pagePath + " must use the refreshed brand stylesheet");
   }
