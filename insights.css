@@ -449,3 +449,56 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
  .article-service-next-step{margin-top:30px;padding-top:18px}
  .article-service-next-step h2{font-size:1rem}
 }
+
+/* Mobile navigation: prevent cramped tablet layouts and keep the open menu above page content. */
+.insights-header{z-index:30}
+@media(max-width:900px){
+ .insights-header{min-height:72px;padding:9px clamp(16px,4vw,22px)}
+ .insights-brand img{width:clamp(136px,42vw,168px)}
+ .menu-toggle{
+  display:flex;
+  width:44px;
+  min-width:44px;
+  height:44px;
+  min-height:44px;
+  flex:0 0 44px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  border:1px solid var(--insights-line);
+  background:#fff;
+  cursor:pointer;
+  touch-action:manipulation;
+ }
+ .primary-navigation{
+  position:absolute;
+  z-index:31;
+  top:100%;
+  right:0;
+  left:0;
+  display:none;
+  flex-direction:column;
+  align-items:stretch;
+  gap:0;
+  padding:8px clamp(18px,5vw,30px) 18px;
+  border-top:1px solid #eef0f4;
+  background:#fff;
+  box-shadow:0 14px 28px rgba(36,38,48,.12);
+ }
+ .menu-open .primary-navigation{display:flex}
+ .primary-navigation a{
+  display:flex;
+  min-height:48px;
+  align-items:center;
+  padding:10px 0;
+  border-bottom:1px solid #f0f1f4;
+ }
+ .primary-navigation .studio-link{
+  margin:6px 0 0;
+  padding:14px 0 4px;
+  border-top:1px solid #e6e8ed;
+  border-bottom:0;
+  border-left:0;
+ }
+}
