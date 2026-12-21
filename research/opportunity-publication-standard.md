@@ -38,22 +38,23 @@ The directory's research and selection process must not depend on emailing a fun
 **Acceptable routes**
 - The current programme/call notice, eligibility rules, guidelines and required documents are publicly accessible on an official issuer website or designated public portal.
 - An applicant can independently progress through a published online application portal or official procurement portal without first emailing the issuer.
-- An optional email address for questions is acceptable only where using it is not necessary to obtain the rules, application pack, access to the process or submission.
+- An optional email address for questions is acceptable only where sending a message is not necessary to obtain the rules, application pack, access to the process or submit. Ordinary self-service portal registration, an email address used as a login, automated email verification or portal notifications do not by themselves count as emailing the issuer.
 - A published physical or in-person submission route may be recorded where the official pack clearly describes it and it does not require an email to unlock the application process.
 
 **Exclude from the shortlist**
-- The issuer says applicants must email to request the application form, guidelines, eligibility details, invitation pack or access credentials.
+- The issuer says applicants must send an email to request the application form, guidelines, eligibility details, invitation pack or access credentials.
 - The only way to express interest, start the application or submit an application is by email.
-- Material eligibility, financial terms, deadlines or application instructions are withheld until an email enquiry or direct contact.
-- The opportunity cannot be verified without emailing the issuer or relying on an unconfirmed response.
+- Material eligibility, financial terms, deadlines or application instructions are withheld until the applicant sends an email enquiry or makes direct contact.
+- The opportunity cannot be verified without sending an email to the issuer or relying on an unconfirmed private response.
 
 **Handling uncertainty**
 - Do not email the issuer to complete routine research or unlock a candidate opportunity.
 - If the public evidence is incomplete or contradictory, mark the candidate internal-only / `INTAKE-UNKNOWN` or exclude it from the shortlist. Do not describe it as open.
 - Record the exact public source and the access limitation. Reconsider only when the issuer publishes the missing information or an independently accessible online route.
-- This rule does not prevent recording a public contact email as optional reference information; it prevents making contact a prerequisite for research, access or application.
+- This rule does not prevent recording a public contact email as optional reference information. It prevents making an outbound email or private contact a prerequisite for research, access or application.
 
 The filter is a source-selection rule, not a claim that email-based processes are illegitimate. It reflects the directory's operating constraint and must be applied consistently to funding, business-support, supplier-development and procurement opportunities.
+
 ## 3. Required listing fields
 
 Every opportunity record must contain the following before publication:
@@ -72,7 +73,7 @@ Every opportunity record must contain the following before publication:
 | Status | One controlled status from section 5. |
 | Opening date | Date and time where specified. |
 | Closing date | Exact date, time and time zone. If absent, state “not specified by issuer”. |
-| Application / tender route | Publicly documented official online or other self-service route; record whether an email is mandatory. Email-dependent access or application routes are excluded. |
+| Application / tender route | Publicly documented official online portal or other non-email route (including a clearly specified physical/in-person route); record whether an outbound email is mandatory. Email-dependent access or application routes are excluded. |
 | Source documents | Direct links to the official call, guideline, tender pack and amendments. |
 | Required documents | Only those explicitly required by the issuer's current documents. |
 | Date verified | Date the editor last checked all material details. |
@@ -123,7 +124,7 @@ The editor must confirm:
 
 - The source belongs to the issuer or an officially designated portal.
 - Material information, required documents and the application route are publicly accessible without emailing the issuer.
-- The applicant can initiate and submit through the publicly documented route without a mandatory email. Optional email support is not disqualifying.
+- The applicant can initiate and submit through the publicly documented non-email route. A self-service account may use email for login, automated verification or notifications; mandatory outbound email to the issuer is disqualifying.
 - The opportunity is real and the notice has not been withdrawn or superseded.
 - Eligibility, ownership, geography, sector and entity-type conditions match the operative document.
 - Amounts, grant/loan split, matching contribution, repayment, security and eligible expenditure match the current terms.
