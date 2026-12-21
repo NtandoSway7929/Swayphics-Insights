@@ -175,9 +175,10 @@ test("Insights homepage labels, footer text and editorial links meet WCAG AA", (
   };
 
   assert.ok(contrast("#8550e8", "#ffffff") >= 4.5, "editorial text links meet 4.5:1");
-  assert.ok(contrast("#6d737e", "#ffffff") >= 4.5, "topic labels and footer text meet 4.5:1");
+  assert.ok(contrast("#6d737e", "#ffffff") >= 4.5, "topic labels meet 4.5:1");
+  assert.ok(contrast("#5b626e", "#ffffff") >= 4.5, "footer text meets 4.5:1");
   assert.match(insightsCss, /\.topic-label\{color:#6d737e/);
-  assert.match(insightsCss, /\.insights-footer\{[^}]*color:#6d737e/);
+  assert.match(insightsCss, /\.insights-footer\{[^}]*color:#5b626e/);
   assert.match(brandCss, /color: #8550e8 !important;/);
   assert.match(brandCss, /linear-gradient\(90deg, #8c52ff 0%, #5ce1e6 100%\)/);
 
