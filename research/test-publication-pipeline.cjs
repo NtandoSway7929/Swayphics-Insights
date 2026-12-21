@@ -25,6 +25,15 @@ try {
  assert.equal(feed.records.length,1);assert.equal(feed.records[0].slug,"test-open-call");assert.equal("internal_notes" in feed.records[0],false);assert.equal("unknown_private_field" in feed.records[0],false);
  r=run([{...base,id:"OPP-TEST-0011",slug:"email-only-call",submission_method:"email"}]);
  assert.equal(r.status,1);assert.match(r.stdout,/Email-only submission routes/);assert.equal(JSON.parse(fs.readFileSync(output,"utf8")).records.length,0);
+ const canonical = JSON.parse(fs.readFileSync(path.join(__dirname,"opportunities","records.json"),"utf8"));
+ const canonicalRecords = Array.isArray(canonical) ? canonical : canonical.records;
+ const emailRecord = canonicalRecords.find(record => record.submission_method === "email");
+ assert.ok(emailRecord,"canonical registry must retain an email-submission example for this guard test");
+ const invalidPublishedEmailRecord = {...emailRecord,id:"OPP-TEST-0012",slug:"published-email-only",publication_status:"PUB-PUBLISHED",publicly_publishable:true,verification_level:"VER-SECOND-REVIEWED"};
+ fs.writeFileSync(input,JSON.stringify({records:[invalidPublishedEmailRecord]}));
+ const validator = path.join(__dirname,"validate-funding-opportunities.cjs");
+ const validatorResult = spawnSync(process.execPath,[validator,input,"--require-publishable"],{encoding:"utf8"});
+ assert.equal(validatorResult.status,1);assert.match(validatorResult.stdout,/Email-only submission routes cannot be published/);
  r=run([{...base,id:"OPP-TEST-0002",slug:"expired-call",closing_date:"2026-12-13"}]);
  assert.equal(r.status,1);assert.match(r.stdout,/Closing date has passed/);assert.equal(JSON.parse(fs.readFileSync(output,"utf8")).records.length,0);
  r=run([{...base,id:"OPP-TEST-0003",slug:"overdue-review",next_review_at:"2026-12-13"}]);
@@ -51,5 +60,5 @@ try {
  fs.writeFileSync(output,"{}\n");
  const mismatch=spawnSync(process.execPath,[script,"--input",input,"--output",output,"--as-of","2026-12-14","--check"],{encoding:"utf8"});
  assert.equal(mismatch.status,1);assert.match(mismatch.stdout,/out of date/);
- console.log("Publication pipeline tests: 16 passed.");
+ console.log("Publication pipeline tests: 17 passed.");
 } finally { fs.rmSync(temp,{recursive:true,force:true}); }
