@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,324 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1031",
+      "slug": "coe-ps-f-03-2027-primary-banking-cash-management",
+      "title": "PS-F 03-2027: Appointment of a primary bank for banking, cash collection, cash management and cash-handling services",
+      "issuer_name": "City of Ekurhuleni Metropolitan Municipality",
+      "issuer_aliases": [
+        "City of Ekurhuleni",
+        "CoE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "The City of Ekurhuleni seeks to appoint one bank as its primary banker for a three-year period, from 1 July 2027 to 30 June 2030, to provide core banking, municipal collections and payment facilities, cash collection/cash-in-transit, cash management, cash handling, electronic banking and inter-account transfer services. The successful bank must integrate electronically with the City's systems, provide APIs for transfers and statements, manage cash received at municipal sites, supply and maintain cash-securing devices and cash-counting machines, operate/serve a cash office at the Ekurhuleni Fresh Produce Market in Springs, provide cash-in-transit pickup and insurance, and provide a dedicated relationship-banking team and SLA. This is a bank-only institutional procurement, not an SME funding opportunity or a general fintech/software tender.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated overall three-year contract value is stated in the reviewed RFB. Form K and the price summary evaluate the three-year total, including bidder escalation for periods 2 and 3. Pricing covers banking and electronic banking services, cash collections, devices, cash counting machines, cash-in-transit, deposit books, on-site cash office, API integration and other value-added services. Some quantities (for example 59 cash-securing devices, about 145 cash-counting machines and 1,500 deposit books) are current or indicative and may vary with operational need; they are not guaranteed purchase volumes.",
+      "amount_conditions": "The successful bidder must provide the City with an overdraft maximum facility of R500 million for the duration of the tender period, subject to the bank's standard annual credit review and MFMA section 45(4)(a) requirements. The facility must be available from 1 July to the end of each financial year and be redeemed at each financial year-end. The City expects banking facilities/services to be ready for parallel running by 1 May 2027 and implemented by 1 July 2027; transition and setup costs are borne by the bidder and priced into Form K.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-11-26",
+      "closing_date": "2027-02-09",
+      "closing_time": "10:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "City of Ekurhuleni Metropolitan Municipality, Gauteng",
+        "Golden Heights Building, Ground Floor, 141 Victoria Street, Germiston"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES",
+        "SEC-ICT",
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [
+        "City of Ekurhuleni residents, ratepayers, service users, suppliers and employees"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1031-A",
+          "label": "The bidder must be registered as a bank in terms of the Banks Act 94 of 1990 and submit proof of registration issued/recognised by the Prudential Authority. Bidders that do not meet this minimum requirement are rejected and not evaluated further.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-B",
+          "label": "The bidder must be a member of and participate in the clearing system of the Payments Association of South Africa (PASA), with proof of valid PASA membership and related approved certification/legislated compliance for cash-handling services (including applicable South African Reserve Bank requirements). Bidders that do not meet this minimum requirement are rejected before evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-C",
+          "label": "Provide a written confirmation letter committing to make an overdraft maximum facility of R500 million available to the City of Ekurhuleni for the tender period. The facility is subject to the bank's standard annual credit review, must not be reduced below R500 million without informing the City, must be available from 1 July to the end of each financial year, and must be redeemed at each financial year-end in accordance with MFMA section 45(4)(a). The facility is part of the banking service being procured, not a financing requirement for a non-bank applicant.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-banking-service",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-D",
+          "label": "Submit two signed, contactable reference letters on the clients' letterheads from public-sector or large corporate clients for whom the bank has previously provided the combined banking services required: banking, cash collection, cash management and cash-handling. Each letter must state the client contact details and the relevant services delivered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-E",
+          "label": "Submit a draft banking Service Level Agreement with terms and conditions, and provide an approved organisational structure/list and CVs for the dedicated relationship-banking/contract-management team. Include relevant professional-body good-standing evidence for team members where registered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-project-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-F",
+          "label": "Submit a written confirmation that the bank will participate in the City's multi-banking arrangements alongside other major banks. The City intends to appoint one primary bank while retaining multi-bank facilities for frictionless payments and collections; failure to confirm participation results in disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-G",
+          "label": "Submit a banking services implementation plan with project milestones, timeframes, systems installation and testing, working systems interfaces, documented user procedures/manuals, and staff training. Facilities must be ready for parallel running from 1 May 2027 and fully implemented by 1 July 2027; transition costs from award to 30 June 2027 are for the bank's account and must be priced into Form K.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-implementation",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-H",
+          "label": "Complete Form K with a three-year price proposal, including the applicable banking service, cash collection/management/handling, cash devices and cash-in-transit items. The bid is evaluated using the three-year total including applicable VAT and the bidder's proposed escalation for periods 2 and 3. The cover states 90 points for price and 10 for specific goals.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-I",
+          "label": "Submit required City bid forms, CSD/tax-compliance information, insurance cover details, draft SLA, relationship-team structure/CVs, multi-banking confirmation and supporting implementation plan. Bids must use the City's issued documents and be complete, sealed and endorsed with the contract number and description.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-J",
+          "label": "Lodge a sealed hard-copy bid in Bid Box 7, Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, entering via 65 F H Odendaal Street, no later than 9 February 2027 at 10:00 SAST. The official notice states that email and telefax bids are not acceptable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [
+        {
+          "id": "PREF-1031-A",
+          "label": "90/10 price and specific-goals evaluation",
+          "description": "The official invitation states that the bid is evaluated using 90 points for price and a maximum of 10 points for specific goals. The three-year total including applicable VAT and bidder escalation for periods 2 and 3 is the evaluated price. The applicable specific-goal requirements should be completed using the issued forms; no extra ownership weighting is inferred beyond the bid's stated 10-point maximum.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        }
+      ],
+      "exclusions": [
+        "Bidders that are not registered under the Banks Act 94 of 1990 or are not PASA members participating in the clearing system are rejected before further evaluation.",
+        "The bank must commit to a R500 million overdraft facility for the duration of the contract in accordance with the stated availability/redemption arrangements.",
+        "Bidders without the two required references for public-sector or large corporate banking/cash services, dedicated relationship team evidence, multi-banking confirmation or implementation plan may fail minimum requirements.",
+        "Bids submitted by email or telefax are not accepted.",
+        "The City will appoint one bank as primary banker; estimated quantities are for evaluation purposes only and no separate minimum banking/cash service volumes are guaranteed."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official PS-F 03-2027 bid pack free from the City of Ekurhuleni tender page or the National Treasury eTender portal. No email request, access credential or email application is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm that the bidding institution is registered as a bank under the Banks Act 94 of 1990 and is a current PASA member participating in the South African clearing system. This tender is not open to ordinary non-bank suppliers, fintech developers or SMEs without the required bank status."
+        },
+        {
+          "step": 3,
+          "description": "Prepare proof of valid bank registration and PASA membership/related regulatory cash-handling compliance. Include the written undertaking to provide the City with a R500 million overdraft maximum facility for the contract period, subject to the stated annual credit review, annual availability and financial-year-end redemption."
+        },
+        {
+          "step": 4,
+          "description": "Compile two signed reference letters from public-sector or large corporate clients on their letterheads confirming the bank delivered banking, cash collection, cash management and cash-handling services. Include contactable referees and service details."
+        },
+        {
+          "step": 5,
+          "description": "Prepare the dedicated relationship-banking/contract-management team structure, named staff list and CVs, professional-board good-standing evidence where relevant, and the draft SLA with terms and conditions."
+        },
+        {
+          "step": 6,
+          "description": "Prepare a written confirmation that the bank will participate in CoE's multi-banking arrangements alongside other major banks. The City will appoint one primary bank but requires frictionless multi-bank payment and collection operations."
+        },
+        {
+          "step": 7,
+          "description": "Prepare the banking implementation plan with milestones and timeframes for systems installation/testing, API/network interfaces, manuals, training and parallel running by 1 May 2027; fully implement services on 1 July 2027. The successful bank bears transition/setup costs to 30 June 2027, so include these in pricing."
+        },
+        {
+          "step": 8,
+          "description": "Assess and price the cash-management scope: 59 existing cash-securing devices (quantity may vary), about 145 cash-counting machines, CIT collection once per day/five times per week at specified sites with insurance, an on-site cash office at the Ekurhuleni Fresh Produce Market, deposit books, POS/card terminals and all relevant electronic-banking services/APIs."
+        },
+        {
+          "step": 9,
+          "description": "Complete Form K for the three-year period. The evaluated price is the three-year total including applicable VAT and the bidder's proposed escalation for periods 2 and 3. Include all fees/charges for banking, cash handling, collection, devices, CIT, API integration and transition; unpriced costs may be deemed included in quoted rates."
+        },
+        {
+          "step": 10,
+          "description": "Complete City-issued forms and declarations, CSD/tax evidence, insurance details and the required bid submissions. The generic financial-capability evaluation asks for evidence of access to credit/financing, bank statements or DFI funding commitments, but the RFB does not provide a numeric amount for that separate bidder-financial-evidence criterion in the excerpt reviewed."
+        },
+        {
+          "step": 11,
+          "description": "The information session was held on 24 November 2026 at 11:00 at Ekurhuleni Finance Head Office, 4th Floor Boardroom, East Wing, Germiston. Under the City's official open-tenders policy all information sessions are non-compulsory, so not attending does not disqualify."
+        },
+        {
+          "step": 12,
+          "description": "Submit the sealed, externally endorsed hard-copy bid to Bid Box 7, Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, entering via 65 F H Odendaal Street, before 9 February 2027 at 10:00 SAST. Email and telefax bids are explicitly not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official City of Ekurhuleni PS-F 03-2027 tender page",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/ps-f-03-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official National Treasury eTender full PS-F 03-2027 banking bid document (approx. 100 pages)",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=afe834e4-30f7-496b-b147-77aeb98ebb1b.pdf&downloadedFileName=PS-F+03-+2027-+FINAL+BID+DOCUMENT+BANKING.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "City of Ekurhuleni official open-tenders information-session policy",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "source_type": "issuer_procurement_policy_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1031-A",
+          "source_title": "PS-F 03-2027 – Appointment of a Bank for Banking, Cash Collection, Cash Management and Cash-Handling Services",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=afe834e4-30f7-496b-b147-77aeb98ebb1b.pdf&downloadedFileName=PS-F+03-+2027-+FINAL+BID+DOCUMENT+BANKING.pdf",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T20:05:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official City of Ekurhuleni PS-F 03-2027 bid document on National Treasury eTender opened and screenshot-inspected at cover, banking requirements, minimum requirements, references and service requirements (including cash devices, cash counting, CIT and APIs) on 21 December 2026. Cover identifies Department of Finance/Treasury, PS-F 03-2027, appointment of a bank from 1 July 2027 to 30 June 2030, close 9 February 2027 at 10:00, 120-day validity, 90 price points/10 specific-goal points, free City website download, and physical sealed bid in Bid Box 7 at Golden Heights, Ground Floor, 141 Victoria Street, corner F H Odendaal, Germiston 1400, entrance at 65 F H Odendaal; email and telefax bids are not acceptable. Information session was 24 November 2026 at 11:00 at Ekurhuleni Finance Head Office, 4th Floor Boardroom, Germiston; the City's official procurement policy says information/briefing sessions are non-compulsory and non-attendance cannot disqualify. The RFB states one primary bank will be appointed and it must participate in City's multi-banking arrangements. Minimum eligibility: registration under Banks Act 94 of 1990 (Prudential Authority) and PASA membership/participation in the clearing system with related regulatory compliance; bidders failing are rejected before further evaluation. Required documents: insurance cover; written commitment to provide R500m maximum overdraft facility; two signed/contactable references from public-sector or large corporate clients for banking, cash collection, cash management and cash handling; draft SLA; dedicated relationship-banking team structure/list/CVs and professional good-standing if relevant; multi-banking participation letter; implementation plan. R500m overdraft must be available each financial year from 1 July to FY-end and redeemed at year-end per MFMA section 45(4)(a), subject to standard annual review; it cannot be reduced below R500m without informing City. Banking services include deposit/payment facilities, interest on net aggregated balances, municipal bill-payment at all bidder branches, deposit error/rejected electronic payment resolution/report within 48h, 1,500 specialized triplicate deposit books over three years, VPN and electronic APIs for inter-bank transfer via EFT/RTC/PayShap/SWIFT, real-time balance/statement download, single/batch EFT, consolidated debits, fleet/travel card, account statements, card/POS terminals and API integration. Cash-securing devices: current 59, volume may vary; bank must ensure high-speed counting/validation, same-day full value on cash acceptance, take transport risk and insure all cash losses, and supply CIT. Around 145 cash-counting/counterfeit-detection machines are present; pricing includes sale and post-warranty maintenance. CIT pickups at close of business: 1 per day, 5 per week, including insurance; exact locations/frequencies are in Annexure D. An on-site cash office is required at CoE Fresh Produce Market in Springs, with cash office setup/monthly costs and cash/cash-device/CIT services (other official page references support it). Form K covers three-year total inclusive applicable VAT, including proposed escalation for periods 2 and 3; estimated quantities are evaluation only; award is one primary bank. Generic evaluation considers facilities/equipment, turnover, staffing, references and financial ability; financial ability options include proof of credit/financing, bank statements or DFI commitments. No explicit overall contract value is given."
+        },
+        {
+          "id": "SRC-1031-B",
+          "source_title": "Official City of Ekurhuleni PS-F 03-2027 tender page",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/ps-f-03-2027/",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T20:05:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "intake_status",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official City tender listing identifies PS-F 03-2027 for appointment of a bank for banking, cash collection, management and cash handling from 1 July 2027 to 30 June 2030; closing 9 February 2027 at 10:00; information session 24 November 2026 at 11:00 in Germiston; free document download; 90/10 price/specific-goal system; sealed physical deposit in Bid Box 7 at Golden Heights, Ground Floor, 141 Victoria Street, Germiston. The notice says email and telefax bids are not acceptable."
+        },
+        {
+          "id": "SRC-1031-C",
+          "source_title": "City of Ekurhuleni Open Tenders – information-session attendance rule",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_procurement_policy_page",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T20:05:00+02:00",
+          "supports_fields": [
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Official City Open Tenders policy page states that from 25 November 2016 all information/briefing sessions are non-compulsory and bidders cannot be disqualified for non-attendance. This applies to PS-F 03-2027's 24 November 2026 information session."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T20:05:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T20:05:00+02:00",
+      "updated_at": "2026-12-21T20:05:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. This is a specialist bank-only tender, not a general SME or fintech opportunity. The official City page and full National Treasury PDF are publicly accessible; no email request or login is required. Submission is a sealed physical bid in Bid Box 7 in Germiston; the notice explicitly rejects email and telefax bids. The information session took place 24 November 2026 at 11:00 and is non-compulsory under the City's official Open Tenders policy. Close date/time is 9 February 2027 at 10:00. Minimum eligibility requires a bank registered under Banks Act 94 of 1990 and PASA membership/clearing participation; non-compliant bidders are rejected before evaluation. Additional required documents include a written commitment to make a R500 million overdraft available to the City in accordance with the stated fiscal-year availability/redemption arrangements, two references from public-sector/large corporate clients covering the combined banking/cash services, draft SLA, dedicated relationship team with CVs, multi-banking participation commitment and implementation plan. One primary bank is appointed and must participate in multi-banking. The contract term is 1 July 2027–30 June 2030. No estimated overall contract value or guaranteed volumes are published; Form K evaluates three-year total including escalation. Quantities such as 59 cash-secure devices and about 145 counting machines are current/indicative and may vary. A 90/10 price/specific-goals evaluation is stated on the cover. No issuer email was sent. Keep PUB-VERIFICATION-REQUIRED pending independent second review of banking eligibility, R500m overdraft terms, full Form K and the separate site-level cash/CIT/branch requirements. This candidate is not appropriate for general SMEs; it is only relevant to eligible banks meeting the specific legal/regulatory and infrastructure requirements.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2026-11-24T11:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the institution is a bank registered under the Banks Act 94 of 1990 and a PASA member participating in the South African clearing system. This is a minimum eligibility gate.",
+        "Prepare the written commitment to make the City an overdraft facility of R500 million for the three-year contract, available from 1 July to each financial year-end and redeemed at each year-end under MFMA section 45(4)(a), subject to annual credit review.",
+        "Obtain two signed, contactable client reference letters from public-sector or large corporate clients confirming previous delivery of banking, cash collection, cash management and cash-handling services.",
+        "Prepare insurance cover details, draft SLA, dedicated relationship-banking team structure/list/CVs and relevant professional-body good-standing evidence, plus a written commitment to the City's multi-banking arrangements.",
+        "Develop the complete implementation plan to run facilities in parallel from 1 May 2027 and implement by 1 July 2027: system installation/testing, VPN/API interconnection, procedures/user manuals and City staff training. Include transition costs through 30 June 2027 in Form K.",
+        "Plan for CoE banking products: cash deposits/payments, electronic banking, net interest calculation across accounts, municipal bill payment at branches, electronic transfers (EFT/RTC/PayShap/SWIFT), real-time statement/balance APIs, single/batch EFT, consolidated debit, deposit error correction and 48-hour reporting.",
+        "Assess and price the physical cash infrastructure: 59 existing cash-securing devices (quantity may vary), approximately 145 cash-counting machines, counterfeit detection, high-speed cash validation, same-day full value after cash device acceptance and full cash-loss risk insurance.",
+        "Price and operationalise CIT cash pickups at close of business, one pickup daily/five weekly as stated in Form K, with insurance; check Annexure D for exact sites/frequency.",
+        "Include the on-site cash office at the Ekurhuleni Fresh Produce Market in Springs, including set-up, monthly operating cost, cash services, terminals/counting/protection devices and CIT arrangement.",
+        "Complete Form K for the three-year period, include escalations for periods 2 and 3 and make all charges explicit; evaluated price is the three-year total including applicable VAT. Estimated quantities are for evaluation only.",
+        "Complete the City forms and CSD/tax/compliance material; confirm the information in the bid is complete and sealed, and externally endorse it with contract number and description.",
+        "The 24 November 2026, 11:00 Germiston information session has passed and is non-compulsory. Attendance is not required and cannot disqualify a bidder.",
+        "Deliver the sealed bid to Bid Box 7, Ground Floor, Golden Heights, 141 Victoria Street, Germiston 1400, via 65 F H Odendaal Street, before 9 February 2027 at 10:00 SAST. Email and telefax bids are not accepted."
       ]
     }
   ]
