@@ -38,3 +38,18 @@ test("the shared experience script remains a progressive enhancement", () => {
   assert.match(experience, /if \(reducedMotion \|\| !\("IntersectionObserver" in window\)\) return/);
   assert.match(experience, /document\.documentElement\.classList\.add\("insights-motion-ready"\)/);
 });
+
+test("business-priority topic buttons keep labels inside subtly rounded button shapes", () => {
+  const start = styles.indexOf(".insights-discovery-topic{");
+  const end = styles.indexOf("}", start);
+  assert.notEqual(start, -1);
+  const rule = styles.slice(start, end + 1);
+  assert.match(rule, /display:inline-flex/);
+  assert.match(rule, /min-width:0/);
+  assert.match(rule, /max-width:100%/);
+  assert.match(rule, /padding:8px 13px/);
+  assert.match(rule, /border-radius:6px/);
+  assert.match(rule, /white-space:normal/);
+  assert.match(rule, /text-align:center/);
+  assert.match(styles, /\.insights-discovery-topics\{[^}]*flex-wrap:wrap/);
+});
