@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,262 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1019",
+      "slug": "dffe-b025-26-27-empower-youth-new-venture-creation-training",
+      "title": "DFFE-B025 (26-27): New Venture Creation training for Empower Youth Incubator projects",
+      "issuer_name": "Department of Forestry, Fisheries and the Environment",
+      "issuer_aliases": [
+        "DFFE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TRAINING"
+      ],
+      "summary": "DFFE invites suitably qualified and accredited training providers to implement the Occupational Skills Programme: New Venture (SMME), NQF Level 2, SP-210401 (32 credits), for exited EPWP graduates participating in Empower Youth Incubator projects. The six-month implementation is split into three separately evaluated project application references: Mpumalanga, North West and Limpopo. Each provincial project specifies 300 participants across 12 venues, with at least 20 training days, registration with QCTO/Services SETA, facilitation, assessment/moderation, six monthly progress reports and close-out deliverables including statements of results, competency certificates for participants declared competent and a completion report/database. One tender response may apply for one or more provincial references; each reference is evaluated and may be awarded separately.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No budget or contract value is disclosed. Bidders must provide an all-inclusive price for each provincial project reference they select, using SBD 3.3 and the matching Annexure A1 (Mpumalanga), A2 (North West) and/or A3 (Limpopo) schedule. Each reference is separately evaluated and priced.",
+      "amount_conditions": "The project schedules allocate 10% of budget to inception, 55% to implementation and 35% to close-out. Each provincial reference specifies 300 learners and 12 venues; if bidding for all three references, the aggregate stated planning quantity is 900 learners across 36 venues. Training implementation must be completed within six months after approval of the Training Implementation Plan; close-out is due within six months after training delivery. A competency rate below 80% among participants who completed training with 100% attendance may result in forfeiture of 10% of the total project value.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-02-17",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Mpumalanga",
+        "North West",
+        "Limpopo"
+      ],
+      "locations": [
+        "Mpumalanga: Ehlanzeni, Nkangala and Gert Sibande districts",
+        "North West: Ngaka Modiri Molema, Dr Ruth Segomotsi Mompati and Dr Kenneth Kaunda districts",
+        "Limpopo: Vhembe, Capricorn, Mopani and Waterberg districts"
+      ],
+      "sectors": [
+        "SEC-EDUCATION-TRAINING"
+      ],
+      "target_groups": [
+        "Exited Expanded Public Works Programme (EPWP) graduates",
+        "Empower Youth Incubator project participants"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1019-A",
+          "label": "The service provider must be accredited with Services SETA and/or the Quality Council for Trades and Occupations (QCTO) as a training provider and must submit a valid accreditation certificate or accreditation letter specifically for the Occupational Skills Programme: New Venture, NQF Level 02, SP-210401 (32 credits). The tender states that, in a joint venture, all parties must hold the required accreditation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_programme",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        },
+        {
+          "id": "GATE-1019-B",
+          "label": "Submit the completed and signed master bid document, one matching electronic copy on USB, SBD1, SBD3.3 and the relevant Annexure A pricing schedules, SBD4, SBD6.1, CSD registration report or MAAA/CSD number, SARS TCS PIN or acceptable tax evidence, valid B-BBEE certificate/sworn affidavit, letter of authority to sign and completed/signed Annexure D consent and verification form. A signed JV/consortium agreement is required where applicable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        },
+        {
+          "id": "GATE-1019-C",
+          "label": "If applying for more than one provincial project application reference, submit one bid document covering all selected references and state each province/reference in Annexure B. Company ETD project references may be used for each selected project, but the proposed project team leader(s) and facilitators/subject-matter experts must be different for each provincial project reference.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        },
+        {
+          "id": "GATE-1019-D",
+          "label": "Do not fall within the state-employment exclusions: no bid will be considered from a person in the service of the State, a company with directors who are persons in the service of the State, or a close corporation with members who are persons in the service of the State.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        },
+        {
+          "id": "GATE-1019-E",
+          "label": "Submit the completed and signed SBD 3.3 pricing schedule and Annexure A1/A2/A3 price schedule for each provincial project application reference selected. Pricing must include all project costs, expenses and applicable taxes; if there is a discrepancy between the Annexure A pricing schedule and SBD 3.3, the SBD 3.3 price takes precedence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "bid_and_pricing",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        },
+        {
+          "id": "GATE-1019-F",
+          "label": "For each provincial project application reference, provide a dedicated project team leader and distinct facilitators/subject-matter experts with CVs in the DFFE template. The project leader and facilitators submitted for one selected provincial reference cannot be reused as the team for another selected reference.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1019-A",
+          "label": "Functionality: 100 points; minimum qualifying score 60 for each provincial project reference",
+          "description": "Three separate functionality evaluations apply: Method 1 Mpumalanga, Method 2 North West and Method 3 Limpopo. For each reference the weighted categories are company ETD experience/track record (30 points), project team leader's project-management experience (30 points) and facilitators/subject-matter experts' experience in ETD within the Business Management field (40 points). The company must submit signed, contactable client reference letters on ETD projects successfully completed within the previous 10 years; three or more such projects earns the top indicator, while zero receives zero in that category. The project leader CV must detail project-management experience with start/end month and year; five or more years earns the top indicator, three to under four years earns a lower indicator, and under three years earns zero. The facilitator category requires at least two facilitators/subject-matter experts with at least three years' facilitation experience in Business Management; four or more qualifying facilitators earn the top indicator. A score below 60/100 for a chosen provincial reference does not progress to price/preference evaluation for that reference.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1019-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "After the mandatory and functionality phases, each selected provincial project reference is evaluated using 80 points for price and 20 points for specific goals. The full pack awards 20 specific-goal points where the bidder has more than 50% ownership by Black people, women or people with disabilities; 50% or less receives zero. Submit a complete signed SBD 6.1 and the supporting SANAS-accredited B-BBEE certificate, CIPC B-BBEE certificate or properly commissioned EME/QSE sworn affidavit as applicable, plus CSD evidence.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1019-A"
+        }
+      ],
+      "exclusions": [
+        "A bidder that lacks the specific current Services SETA/QCTO accreditation for New Venture Occupational Skills Programme SP-210401 (32 credits) is disqualified at the mandatory phase.",
+        "All members of a joint venture must individually hold the required programme accreditation.",
+        "A single team leader and facilitator team cannot be submitted for multiple provincial project references; separate project leaders and facilitators are required per selected province.",
+        "DFFE may forfeit 10% of the total project value if the competency rate is below 80% among participants who completed the training with 100% attendance, subject to the stated review of reasons and contributing factors."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete official DFFE-B025 (26-27) tender pack directly from the DFFE public tenders page or the published PDF URL. The full pack is publicly available; no email request, application-pack request or login credential is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm current Services SETA and/or QCTO training-provider accreditation and obtain a valid certificate or letter specifically covering Occupational Skills Programme: New Venture, NQF Level 2, SP-210401 (32 credits). For a JV, confirm each member individually meets this requirement."
+        },
+        {
+          "step": 3,
+          "description": "Choose one or more project application references: Mpumalanga, North West and/or Limpopo. Each selected reference is separately evaluated and priced; each provides for 300 participants across 12 venues. If applying for more than one, complete Annexure B accordingly and provide separate project leaders and facilitator teams for each selected reference. Company ETD reference letters may be shared across references."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the technical offer for each selected project reference, including a training implementation plan for the 12 sites, venue and learner numbers, dates, facilitator deployment, programme delivery for at least 20 days, learner registration, assessment and moderation, monthly progress reporting and close-out."
+        },
+        {
+          "step": 5,
+          "description": "Prepare signed, contactable ETD project reference letters on client letterheads for projects successfully completed within the previous 10 years, a detailed project-team leader CV showing project-management assignments and dates, and facilitator/subject-matter-expert CVs showing Business Management facilitation experience. At least two qualifying facilitators with at least three years' facilitation experience are needed to score in that category; four or more achieve its top indicator. Sites need not operate simultaneously."
+        },
+        {
+          "step": 6,
+          "description": "Complete the master tender document, contents page, SBD1, SBD3.3, the relevant Annexure A1/A2/A3 pricing schedule(s), SBD4, SBD6.1, valid B-BBEE evidence, CSD/TCS, signed authority to sign and Annexure D consent/verification form; include the signed JV/consortium agreement if applicable."
+        },
+        {
+          "step": 7,
+          "description": "Submit one master original bid document and one identical electronic copy on USB. If applying for multiple provincial references, use the single bid document and Annexure B selection/pricing fields for every chosen reference. The bid is physically deposited at the DFFE bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, by 17 February 2027 at 11:00 SAST."
+        },
+        {
+          "step": 8,
+          "description": "No bidder information or compulsory briefing session is scheduled. If a clarification is necessary, the pack permits written email enquiries to Tenders@dffe.gov.za at least seven calendar days before closing; the cover page also says enquiries are only allowed at least 10 days before closing. This optional enquiry-window wording conflicts, but it is not a condition of accessing the public tender pack or submitting a bid. Under the no-email research rule, do not email DFFE; look only for a public official clarification or corrigendum."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official DFFE-B025 (26-27) full tender pack – New Venture Creation training",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb025.26.27implementation_newventurecreationstraining_empoweryouthincubatorprojects.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DFFE official tenders register",
+          "url": "https://www.dffe.gov.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1019-A",
+          "source_title": "DFFE-B025 (26-27) – New Venture Creation Training in Empower Youth Incubator Projects: Invitation to Bid and Terms of Reference",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb025.26.27implementation_newventurecreationstraining_empoweryouthincubatorprojects.pdf",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T18:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full 2,634-line official DFFE PDF accessed and visually inspected on 21 December 2026. It identifies the opportunity as DFFE-B025 (26-27), advert date 15 December 2026, closing 17 February 2027 at 11:00 and the physical bid box at DFFE Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane. Bid validity is 120 days. Section 8 explicitly states no information session and no compulsory briefing. Full pack is available at the direct public DFFE PDF URL; optional written clarifications are by email at least seven days before closing, while the SBD1 cover note says enquiries only allowed at least 10 days before close; the enquiry window wording is inconsistent but email is not required for access or submission. The programme is Occupational Skills Programme: New Venture (NQF Level 2), SP-210401, 32 credits. There are three project application references: Mpumalanga, North West and Limpopo; each provincial project specifies 300 participants, 12 venues and a minimum 20-day training programme; total across all three projects is 900 EPWP graduate participants. Project implementation must be completed within six months after approval of the Training Implementation Plan; close-out is due within six months after training delivery. One bid document can cover multiple project references; company ETD reference letters apply across selected references, but different team leaders and facilitators must be proposed for each province. Mandatory accreditation: Services SETA and/or QCTO as a training provider with valid certificate/letter for SP-210401; all JV members must be accredited. Administrative requirements include master bid document bound, identical USB copy, SBD1, B-BBEE certificate/affidavit, CSD/TCS, SBD3.3 and selected Annexure A1/A2/A3 pricing schedule(s), SBD4, SBD6.1, signed JV agreement if applicable, authority-to-sign and Annexure D consent/verification. Functionality is independently scored for each project at 60/100 minimum: company ETD track record 30, project manager experience 30, business-management facilitators/SMEs 40. Company references must evidence completed ETD work in the past ten years; project leader CV records PM experience (5+ years top score; under 3 years receives 0); facilitators require at least 3 years' Business Management field facilitation for points, with four or more achieving top indicator. Four facilitators are sufficient because sites need not be simultaneous. Price and preferences are evaluated per selected project on 80/20 basis; more than 50% Black, women or disability ownership receives the 20 specific-goal points. Each schedule breaks the budget into 10% inception, 55% implementation and 35% close-out. The tender may forfeit 10% of a project value if competency is below 80% among 100%-attending participants who completed training."
+        },
+        {
+          "id": "SRC-1019-B",
+          "source_title": "DFFE official tenders register – DFFE-B025 (2026/2027)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.dffe.gov.za/tenders",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T18:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status"
+          ],
+          "evidence_note": "Current official DFFE tender register accessed through public search on 21 December 2026. It lists DFFE-B025 (2026/2027), advert date 15 December 2026, closing 17 February 2027 at 11:00, and the same Empower Youth New Venture Creation training description. The register separately lists DFFE-B025 (2025/2026) for a different strategic environmental assessment project with a previous 30 April 2026 close; the two bid references are distinguished by fiscal year, description and closing date and must not be conflated."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:35:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:35:00+02:00",
+      "updated_at": "2026-12-21T18:35:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. This is DFFE-B025 (26-27) for Empower Youth New Venture Creation training, not the distinct earlier DFFE-B025 (2025/2026) strategic environmental assessment tender. The DFFE 2026/2027 official tenders register lists this new bid as published 15 December 2026 with closing 17 February 2027 at 11:00, consistent with the full SBD1 and SBD3.3. It meets the no-email rule: the complete bid document is publicly downloadable, there is no briefing session, and bid submission is a physical bid-box delivery at Environment House in Arcadia, Pretoria. Optional written enquiries by email are allowed at least seven calendar days before closing, but the cover page states enquiries only at least ten days before close; this optional enquiry deadline conflict is retained and is not a prerequisite for access or submission. No issuer email was sent. This is a specialist accredited provider procurement tender, not a grant. Keep PUB-VERIFICATION-REQUIRED until an independent reviewer checks all three provincial evaluation schedules, specific programme accreditation, the 80% competency/10% deduction provision, and the delivery/payment schedules.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the provider has valid Services SETA and/or QCTO training-provider accreditation specifically for Occupational Skills Programme: New Venture, NQF Level 2, SP-210401 (32 credits); each JV party must be accredited.",
+        "Choose one or more provincial references (Mpumalanga, North West, Limpopo). Each reference requires a dedicated project leader and different facilitator team; the company reference letters can be shared across all selected references.",
+        "Prepare a six-month implementation plan for 12 venues and 300 learners per selected provincial project, covering learner registration, at least 20 days of training, facilitation, assessment/moderation and six monthly progress reports.",
+        "Compile signed and contactable client reference letters for ETD projects successfully completed within the previous ten years, with client identity/contact information, project description, contract dates and successful-completion confirmation.",
+        "Prepare a separate DFFE-template project leader CV for every selected province, evidencing project-management experience with dates, and facilitator/subject-matter expert CVs for every selected province showing Business Management facilitation experience.",
+        "Provide at least two facilitators/subject-matter experts with at least three years' Business Management facilitation experience per selected province; four or more qualifying facilitators receive the top indicator and are considered sufficient because locations are not simultaneous.",
+        "Complete one bound master bid document and one matching USB, the Annexure B bid cover for selected references, SBD1, SBD3.3, the applicable Annexure A pricing schedule(s), SBD4, SBD6.1, CSD/TCS, B-BBEE evidence, authority-to-sign and Annexure D consent/verification; attach signed JV agreement if applicable.",
+        "Price all work in the selected provincial schedule(s), including 10% inception, 55% implementation and 35% close-out; note no guaranteed budget is published.",
+        "Assess the performance consequence: a competency rate below 80% among participants who completed training with full attendance may lead to forfeiture of 10% of the total project value.",
+        "Deposit the master original and matching USB in the DFFE bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, no later than 17 February 2027 at 11:00 SAST.",
+        "No bidder briefing is scheduled. If optional written clarification is considered, the document conflicts between a 7-day and a 10-day minimum-before-close rule; no email is required to obtain the documents or submit the bid, and Swayphics will not email the issuer."
       ]
     }
   ]
