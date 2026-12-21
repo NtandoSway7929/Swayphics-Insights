@@ -24,7 +24,7 @@ function assertNoDivider(css, selector, file) {
   const rule = findRule(css, selector);
   assert.doesNotMatch(
     rule,
-    /border-(?:top|bottom|left|right)\\s*:\\s*(?!0(?:[;\\s]))/i,
+    /border-(?:top|bottom|left|right)\s*:\s*(?!0(?:[;\s]))/i,
     file + " " + selector + " should not draw a decorative separator"
   );
 }
@@ -62,8 +62,8 @@ test("shared publication layouts avoid unnecessary decorative separators", () =>
     ".resource-card"
   ]) assertNoDivider(css, selector, "insights.css");
 
-  assert.doesNotMatch(css, /\\.insights-header::before\\s*\\{/);
-  assert.doesNotMatch(css, /\\.community-auth-divider::(?:before|after)/);
+  assert.doesNotMatch(css, /\.insights-header::before\s*\{/);
+  assert.doesNotMatch(css, /\.community-auth-divider::(?:before|after)/);
 });
 
 test("community, newsletter and division layouts use spacing instead of separator lines", () => {
@@ -89,7 +89,7 @@ test("community, newsletter and division layouts use spacing instead of separato
     ".division-principles li",
     ".division-status"
   ]) assertNoDivider(divisions, selector, "divisions.css");
-  assert.doesNotMatch(divisions, /\\.insights-header::before\\s*\\{/);
+  assert.doesNotMatch(divisions, /\.insights-header::before\s*\{/);
 });
 
 test("interactive controls keep their visible boundaries and keyboard focus indicators", () => {
@@ -101,7 +101,7 @@ test("interactive controls keep their visible boundaries and keyboard focus indi
   assert.match(findRule(insights, ".menu-toggle"), /border:1px solid/);
   assert.match(findRule(community, ".community-social-button"), /border:1px solid/);
   assert.match(findRule(newsletter, ".newsletter-input-row input"), /border:1px solid/);
-  assert.match(insights, /:focus-visible\\{outline:2px solid/);
+  assert.match(insights, /:focus-visible\{outline:2px solid/);
 });
 
 test("all published pages use refreshed stylesheet versions", () => {
@@ -115,7 +115,7 @@ test("all published pages use refreshed stylesheet versions", () => {
 
   for (const file of htmlFiles(root)) {
     const html = fs.readFileSync(file, "utf8");
-    for (const match of html.matchAll(/href="\\/(insights|community|newsletter|brand-gradient|divisions)\\.css\\?v=([^"]+)"/g)) {
+    for (const match of html.matchAll(/href="\/(insights|community|newsletter|brand-gradient|divisions)\.css\?v=([^"]+)"/g)) {
       const stylesheet = match[1] + ".css";
       assert.equal(match[2], expected.get(stylesheet), path.relative(root, file) + " must load the refreshed " + stylesheet);
     }
