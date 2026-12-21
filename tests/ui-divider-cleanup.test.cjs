@@ -176,7 +176,7 @@ test("feedback panels use the Insights palette without vertical accent strips", 
 
   for (const [file, selector] of feedbackRules) {
     const css = readCss(file);
-    const start = css.lastIndexOf(selector);
+    const start = css.indexOf(selector);
     assert.notEqual(start, -1, file + " must define its feedback panel");
     const end = css.indexOf("}", start);
     assert.notEqual(end, -1, file + " feedback panel rule must be complete");
