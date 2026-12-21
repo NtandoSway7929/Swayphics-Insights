@@ -602,12 +602,12 @@
       "support_modalities": [
         "SUP-PROCUREMENT"
       ],
-      "summary": "Three-year appointment for municipal account payment-receipting outlets and prepaid water/electricity vending, including vending system supply, installation, maintenance and support. This is a high-capability payment-platform contract requiring STS meter compatibility, large-scale vending operations, ERP/bank integrations, payment settlement and 24/7 support.",
+      "summary": "Three-year appointment for municipal account payment-receipting outlets and prepaid water/electricity vending, including vending-system supply, installation, maintenance and support. The provider must demonstrate an existing operating system, STS/STS6 and 2024 TID-rollover compatibility, capacity for more than 50,000 meters, Munsoft/bank/payment-provider integration, 24/7 outlets and support, secure handling of municipal-owned consumer data, quarterly backup/restore tests, annual independent-auditor SOC reporting and encryption at rest and in transit. The pack contains unresolved outlet-count and missing-annexure ambiguities; keep on hold pending issuer clarification.",
       "amount_min": null,
       "amount_max": null,
       "amount_currency": "ZAR",
       "amount_description": null,
-      "amount_conditions": "No grant. Commercial remuneration is through the tender's per-transaction fee and percentage commission model. The pricing schedule uses indicative reference assumptions of 9,000 statements/month, R12m external vending sales/month and R1m internal vending sales/month; these are not guaranteed volumes. Proceeds must be transferred to the municipality's primary account within the tender's 24-working-hour requirement.",
+      "amount_conditions": "No grant. Commercial remuneration is through the tender's per-transaction fee and percentage-commission model. The pricing schedule uses indicative reference assumptions of about 9,000 municipal-account statements/month, R12m external vending sales/month and R1m internal vending sales/month; these are not guaranteed transaction volumes. The provider must transfer all municipal account-payment receipts and vending proceeds to the municipality's primary bank account within 24 working hours and daily no later than one working day after each day. The provider carries cash-loss risk, must insure all outlets, and remains responsible for full remittance even after theft, robbery or natural disaster. Rates are fixed for the first 12 months and subsequently adjust by CPI as prescribed. Payment is 30 days from invoice only after proof of prepaid sales and full municipal transfer; no set-off against municipal payments is allowed. A separate 2% CSR contribution and 2.5% performance/SLA penalty mechanism also apply under their respective contractual triggers.",
       "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": "2026-12-03",
@@ -655,13 +655,46 @@
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-SECURITY",
+          "label": "Demonstrate the mandatory system-security and assurance controls: encrypt data at rest and in transit; provide quarterly backup-and-restore simulations with evidence of successful tests; provide a valid annual System and Organization Controls (SOC) report issued by an independent auditor; give municipal ICT administrators appropriate oversight access; and comply with the municipality's data-ownership and backup SOP. Mogale City owns the customer information supplied to the provider. These controls must be evidenced in the technical submission.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-OUTLET-COUNT",
+          "label": "The tender contains an unresolved conflict in its outlet requirements: clause 2.2.1.6 / section 11.15 specifies a minimum of 90 outlets and lists geographic quantities that total 89; the performance-monitoring table on pages 64–65 states a minimum of 80 outlets. Clause 3.8 additionally requires at least 90% of the existing outlets listed in Annexure A to continue within 14 calendar days after appointment acceptance. Obtain an official written clarification identifying the controlling total, geographic schedule and the existing outlet list before using this as an actionable opportunity or preparing a compliant bid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-ANNEXURES",
+          "label": "The pack requires compliance with Annexure A (existing outlet schedule) and Annexure B (municipal data-ownership and backup SOP), but the 67-page PDF's own index lists the scope/technical/pricing section through page 63, performance criteria on pages 64–65 and checklist on pages 66–67, without separately listing either annexure. Obtain both referenced annexures from the issuer/eTender portal and confirm whether they are separately issued attachments or omitted from the pack before proceeding.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
         }
       ],
       "scored_criteria": [
         {
           "id": "SCORE-OPP-2026-1221-2004-FUNCTIONALITY",
           "label": "Two-stage technical evaluation: functionality 65 points/minimum 35, then presentation 35 points/minimum 22; 80/20 price/specific-goal scoring follows",
-          "description": "The pack applies a first functionality threshold of 35/65 and a presentation threshold of 22/35. Zero in a criterion/sub-criterion disqualifies. The bidder must demonstrate an existing operating vending system, relevant municipal vending/account-receipting references, STS compatibility, APIs/secure file transfer, Munsoft ERP and banking/third-party integrations.",
+          "description": "The initial functionality stage is 65 points with a minimum 35; any zero in a criterion/sub-criterion or falling below a criterion minimum disqualifies. Experience requirements: (a) at least three signed, dated, contactable client-letterhead references for municipal prepaid water vending, each substantiating at least 10,000 meters; (b) at least three equivalent electricity-vending references, each covering at least 40,000 meters; or the separate alternative route of at least three references each substantiating both prepaid water and electricity vending for at least 50,000 meters. References must be within the prior ten years. (c) At least three references for municipal account payment receipting of at least 9,000 accounts each, also within ten years. The bidder must provide OEM or authorised reseller/distributor proof for the STS vending system. A face-to-face system presentation follows for those scoring at least 35, with minimum 22/35; any zero in a presentation criterion/sub-criterion disqualifies.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2004-PRESENTATION",
+          "label": "Required face-to-face demonstration: architecture 14 points/minimum 10; core system functions 12 points/minimum 6; integrations 9 points/minimum 6",
+          "description": "The demonstration must cover seven architecture items: APIs/secure file transfer, transaction transfer between systems, speed of reflection on municipal customer accounts, offline operation, duplicate-transaction prevention, independent municipal access to transaction information and transaction history. It must demonstrate vending processing, daily/monthly/quarterly management reports, municipal access to the master-data file and technical reports, dashboard meter/sales summaries, and the policy's 40% deduction from purchases for arrears. It must also demonstrate Munsoft compatibility, banking-platform integration and integration with different third-party payment providers. Every listed component is individually scored; a zero in a criterion or sub-criterion is disqualifying.",
           "gate_type": "scored",
           "applies_to": "proposal",
           "status": "confirmed",
@@ -759,17 +792,36 @@
             "briefing_datetime"
           ],
           "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2004-DEEP-CLAUSES",
+          "source_title": "Mogale City F (R) 04/2027 — detailed scope, security, service levels, references, outlet schedule and presentation criteria (pages 48–65)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/F%20%28R%29%2004%20-%202027/TENDER%20DOCUMENT%20PREPAID%20VENDING%20F%28R%29%2004-2027%20%20V1.pdf?_t=1796283374",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-21T05:40:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "application_steps",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "Page-level review of the issuer's 67-page pack confirms STS/STS6 and TID rollover requirements, >50,000 meter capacity, automatic monthly free allocations of 6 kl water and 50 kWh electricity for approved indigent households, real-time transactions, daily data-management integration, 24/7 system/call-centre availability, queries resolved in 4–8 hours, downtime/interruption not exceeding 4 hours, daily municipal remittance (within 24 working hours and no later than one working day after each day), full remittance liability even after theft/robbery/natural disaster, insurance, 14-calendar-day implementation, 30-minute data replication with banks/retailers/garages, municipal ownership of customer data, encryption at rest/in transit, quarterly backup-restore simulations and annual independent-auditor SOC report. Clause 11.15 states minimum 90 outlets, but listed geographic quantities add to 89; the KPI table states minimum 80. Clause 3.8/3.10 refers to Annexures A and B, while the PDF index lists pages 48–63 as scope, 64–65 as KPI and 66–67 as checklist and does not list separate annexures. These outlet/annexure discrepancies require written issuer clarification. The pack specifies 80/20 commercial scoring after 65-point functionality (minimum 35), followed by 35-point presentation (minimum 22); zero in any scored criterion/sub-criterion disqualifies. It lists the precise reference thresholds and the required system demonstration; all source material is still subject to independent review."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:15:00+02:00",
-      "next_review_at": "2026-12-28",
+      "verified_at": "2026-12-21T05:40:00+02:00",
+      "next_review_at": "2026-12-22",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:15:00+02:00",
+      "updated_at": "2026-12-21T05:40:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep scope/security/service audit on 21 December 2026 added data-encryption, quarterly backup/restore, annual SOC, municipal data ownership, 24/7 support, 4–8 hour query SLA, maximum 4-hour interruption, full-loss remittance and insurance, 30-minute replication, 14-day implementation and detailed reference/presentation criteria. Two issuer clarifications remain mandatory: outlet count (90 vs 80; listed areas sum to 89) and the referenced but unindexed Annexures A and B.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -780,7 +832,14 @@
         "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
         "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
         "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
-        "Check every addendum, price schedule, technical annexure and returnable before submission."
+        "Check every addendum, price schedule, technical annexure and returnable before submission.",
+        "Obtain the issuer's written resolution of the minimum outlet-count discrepancy: clause 11.15 says 90, the listed areas total 89, and the performance KPI table says 80.",
+        "Obtain Annexure A (existing outlet schedule) and Annexure B (municipal data ownership/backup SOP); confirm they are supplied as separate eTender attachments.",
+        "Verify the existing operating environment supports STS/STS6 and the 2024 TID rollover, >50,000 meters, offline token vending, disaster recovery, Munsoft/bank/payment-provider integration, 30-minute replication and daily meter-data-management exchange.",
+        "Evidence quarterly backup/restore simulations, annual independent-auditor SOC report, encryption at rest/in transit and municipal ICT oversight access.",
+        "Confirm the bidder can remit all cash receipts and vending sales within both the 24-working-hour clause and one-working-day-after-day-end KPI, insure cash exposure at every outlet and absorb losses from theft/robbery/natural disasters.",
+        "Prepare required reference letters: 3+ water references at 10,000+ meters each; 3+ electricity references at 40,000+ meters each; or the alternative 3+ combined references at 50,000+ meters for both; plus 3+ municipal account receipting references at 9,000+ accounts each. All must be signed, dated, contactable and within 10 years.",
+        "Prepare and demonstrate all seven architecture points, six system-function points, and three integration points at the face-to-face presentation. A zero score in any criterion/subcriterion is disqualifying."
       ]
     },
     {
