@@ -407,12 +407,12 @@
       "support_modalities": [
         "SUP-PROCUREMENT"
       ],
-      "summary": "Supply, delivery and off-loading of road-marking paints and thinners on an as-and-when-required basis for three years. The pack states that quantities are not guaranteed. Road-marking paint must meet SANS 731-1; suppliers/direct distributors must provide the prescribed manufacturer commitment evidence.",
+      "summary": "Three-year, as-and-when-required supply, delivery and off-loading framework for oil-based white, yellow, red and black road-marking paint (20L each), compatible road-marking thinners (25L), glass beads (20kg), grey quick-dry enamel (20L), 75mm paint brushes, chalk powder (200g), chalk line (30m) and boxes of 12 hard-lumber crayons. Road-marking paint must comply with SANS 731-1 and evidence of compliance must be submitted. There is no guaranteed order quantity. The pack requires a 10/10 supplier-capacity score through a recent manufacturer commitment letter/LOI/agreement/MOU or an equivalent manufacturer self-confirmation. The 30-point functionality assessment requires 25 points overall, with separate minimums of 15/20 for experience and 10/10 for supplier capacity; a zero in any criterion rejects the bid.",
       "amount_min": null,
       "amount_max": null,
       "amount_currency": "ZAR",
       "amount_description": null,
-      "amount_conditions": "No grant or guaranteed purchase volume. This is a three-year as-and-when-required supply contract. The municipality orders through official orders; price all transport and delivery requirements in the tender.",
+      "amount_conditions": "This is not a grant and carries no guaranteed purchase volume. The three-year framework is as-and-when-required; the price schedule shows 11 unit-price lines with quantity 1 for rate comparison, not committed quantities or a forecast. Rates include supply, transport, delivery, loading and off-loading. The offer must remain valid for 120 days after closing. Tendered prices stay firm for the first 12 months; annual adjustments for years 2 and 3 require prior written municipal approval and cannot exceed published Stats SA CPIX. The municipality can benchmark/negotiate rates, decline non-market-related prices and appoint multiple providers; if more than one is appointed, work can be allocated rotationally and/or at the Accounting Officer's discretion. Successful providers not based in Mogale City pay a separate 2% CSR contribution (inclusive of 15% VAT as stated in the notice). A separate 2.5% performance/SLA penalty levy may apply for continued poor performance.",
       "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": "2026-12-11",
@@ -460,15 +460,32 @@
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2003-DELIVERY-TEST",
+          "label": "Obtain written clarification on how the five-working-day delivery deadline in special condition 5.1 is sequenced with condition 5.14, which allows a two-week paint-quality testing period before the whole quantity is delivered. The performance table also describes a five-day deadline without specifying working or calendar days. Confirm whether delivery is staged (samples/initial quantity then balance after testing), whether the KPI means working days, and how the two-week test affects the deadline after each official order. Do not promise a delivery schedule based on assumptions.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
         }
       ],
       "scored_criteria": [
         {
-          "id": "SCORE-OPP-2026-1221-2003-FUNCTIONALITY",
-          "label": "Functionality: 30 points; minimum qualifying score 25 before 80/20 price/specific-goal scoring",
-          "description": "Functionality totals 30 points and requires at least 25; zero on any criterion disqualifies. The pack includes manufacturer-supply evidence and technical product compliance requirements.",
+          "id": "SCORE-OPP-2026-1221-2003-EXPERIENCE",
+          "label": "Company experience: 20 points, minimum 15",
+          "description": "Submit signed and dated appointment letters or purchase orders, each with a corresponding signed, dated and contactable reference letter on the client's official letterhead confirming successful supply and delivery of road-marking paints and thinners, with or without off-loading. One to three complete appointment/PO plus corresponding reference-letter pairs score 15 points; four or more complete pairs score 20. A PO without a corresponding signed, dated and contactable reference letter, or an appointment letter without its corresponding reference, scores no points.",
           "gate_type": "scored",
-          "applies_to": "proposal",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2003-SUPPLIER-CAPACITY",
+          "label": "Supplier capacity: 10 points, minimum 10",
+          "description": "A supplier/direct distributor must submit a manufacturer-issued confirmation letter, letter of intent, supplier agreement or memorandum of agreement on the manufacturer's official letterhead, clearly identifying the bidder and manufacturer, confirming the manufacturer's commitment to supply road-marking paint to the bidder, signed and dated by the manufacturer's authorised representative and issued within the 12 months preceding the 11 February 2027 closing date. Alternatively, a bidder that manufactures the paint must provide its own signed, dated confirmation on its official letterhead identifying itself as the manufacturer and confirming it will supply the paint under this tender. No or non-compliant documentation scores zero. Since the criterion minimum is 10, a zero makes the bidder fail the functionality criterion even if the experience criterion scores well.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
         }
@@ -488,23 +505,39 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Download the current official tender pack and every addendum/corrigendum; verify that the copy used is the latest issuer version."
+          "description": "Verify the tender remains open and V1 remains the operative pack; check the Mogale City index and eTender record for all corrigenda/addenda."
         },
         {
           "step": 2,
-          "description": "Attend the compulsory in-person briefing on 2027-01-22 at 11:00 and retain proof of attendance."
+          "description": "Attend the compulsory in-person briefing on 22 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Krugersdorp, and complete/sign the mandatory attendance register."
         },
         {
           "step": 3,
-          "description": "Complete CSD, bidder/director municipal account, MBD, signatory-authority, pricing and any opportunity-specific returnables."
+          "description": "Confirm capacity to supply all 11 listed product classes and deliver within the prescribed times using a suitable vehicle for the duration of the three-year contract."
         },
         {
           "step": 4,
-          "description": "Complete a bid/no-bid assessment against the functionality, technical, local-content, reference and commercial requirements in the pack."
+          "description": "Prepare road-marking paint SANS 731-1 certificate or acceptable conformity proof; document thinner compatibility; prepare the manufacturer commitment evidence or own-manufacturer confirmation issued within the 12 months before closing."
         },
         {
           "step": 5,
-          "description": "Submit the complete physical bid to the Mogale City Civic Centre SCM Unit bid box before 2027-02-11 at 11:00 SAST; confirm any amendment to this route with the issuer."
+          "description": "Prepare at least one to three qualifying signed/dated purchase orders or appointment letters with a matching signed, dated, contactable client reference letter on official letterhead for successful road paint and thinners delivery (15 points); four or more complete pairs achieve 20."
+        },
+        {
+          "step": 6,
+          "description": "Complete the physical bid, official MBD1/4/6.1/8/9 forms, CSD and municipal account proof for bidder/directors, signed price schedule, signatory authority, complete original pages and signed attendance register. Handwrite as required in black ink; do not use Tipp-Ex."
+        },
+        {
+          "step": 7,
+          "description": "Price all 11 unit lines, with supply, transport, delivery, loading and off-loading included; remember schedule quantities of one are pricing units only, not guaranteed volumes. Model the 2% non-local CSR contribution, 120-day offer validity, first-year fixed rates, CPIX-capped year 2/3 changes only after written approval, and 2.5% SLA penalty risk."
+        },
+        {
+          "step": 8,
+          "description": "Obtain written SCM clarification of the five-working-day delivery clause versus the two-week paint testing period before the full ordered quantity is delivered, and whether the performance table's five-day KPI means calendar or working days."
+        },
+        {
+          "step": 9,
+          "description": "Submit the complete original physical bid into the bid box at Mogale City Civic Centre, SCM Unit reception, by 11 February 2027 at 11:00 SAST, only after checking any current issuer addenda."
         }
       ],
       "submission_method": "physical",
@@ -564,28 +597,57 @@
             "briefing_datetime"
           ],
           "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2003-DEEP-CLAUSES",
+          "source_title": "Mogale City CDS (PS) 03/2027 V1 — product scope, functionality, supplier capacity, delivery/testing, pricing and performance requirements (pp.47–56)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/CDS%20%28PS%29%2003%20-%202026/TENDER%20DOCUMENT%20ROAD%20PAINT%20AND%20THINNERS%20CDS%20-PS%20%2003-2027%20V1.pdf?_t=1796968498",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T06:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "amount_conditions",
+            "official_links"
+          ],
+          "evidence_note": "Page-level review of the official 58-page V1 pack. The returnable list includes MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9; it does not index MBD 6.2 or a designated-product local-content certificate. GCC contains generic definitions of imported/local content only. Scope contains no specified 100% or other product-designated local-content threshold. MBD 6.1 is the preference-points claim form, not the MBD 6.2 local-content declaration. Scope comprises 11 products: oil-based white/yellow/red/black paint (20L each), thinners (25L), glass beads (20kg), quick-dry grey enamel (20L), 75mm brush, chalk powder (200g), chalk line (30m), hard-lumber crayon box 12. Paint must comply with SANS 731-1 with certificate/other acceptable proof; thinners must be compatible and suitable for thinning/cleaning road paint. Three-year as-and-when-required framework with no guaranteed quantities. Functionality 30/min25; zero in any criterion rejects. Company experience 20/min15: 1–3 signed dated PO/appointment plus matching signed dated contactable client-letterhead references for successful road-paint/thinner delivery=15; 4+ complete pairs=20; incomplete pairs score zero. Supplier capacity 10/min10: supplier/direct distributor needs recent manufacturer commitment letter/LOI/agreement/MOU on manufacturer letterhead naming bidder and manufacturer, signed/dated by authorised representative, issued within 12 months before closing; or a manufacturer bidder supplies its own signed/dated confirmation. Missing/nonconforming proof=0. Special conditions: deliver within five working days after official order; maintain suitable delivery vehicle for entire contract; provider bears transport/handling/offloading and delivers to Municipal Stores, Technical Services Yard, Tudor Road, Chamdor, weekdays 07:30–15:30. Paint samples may be requested at no cost to municipality; sample request/submission/acceptance/testing is not award or PO commitment. Non-compliant paint must be collected/replaced within two weeks of notice. Municipality may test paint quality for two weeks before the whole ordered quantity can be delivered. Potential sequence conflict with five-working-day delivery and performance KPI wording of five days requires written clarification. Municipality may benchmark/negotiate rates, reject non-market rates and request a supporting cost breakdown without changing original tendered rates. Multiple providers possible; work allocation by rotation/Accounting Officer discretion. Pricing schedule has 11 lines, quantity one per line as unit-rate comparison; offer validity 120 days; prices include VAT, supply, delivery/transportation and offloading. First 12 months firm; year 2/3 CPIX adjustment only with prior written approval, capped at published CPIX. CSR contribution 2% of contract value inclusive of 15% VAT for non-Mogale City providers. Performance KPIs include delivery within five days, SANS 731-1 proof, quantities per PO, replacement within two weeks, and 100% attendance of designated representatives at contract meetings. Continued poor performance may trigger 2.5% SLA penalty, credit note, non-payment, potential Treasury greylisting report and termination. The current document index lists MBD 6.1 only and does not list MBD 6.2. All findings are preparer-level, not independent review."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T05:15:00+02:00",
-      "next_review_at": "2026-12-28",
+      "verified_at": "2026-12-21T06:00:00+02:00",
+      "next_review_at": "2026-12-22",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T05:15:00+02:00",
+      "updated_at": "2026-12-21T06:00:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Detailed page-level V1 audit completed 21 December 2026. No MBD 6.2 or designated-product local-content threshold appears in the indexed form list/scope; only MBD 6.1 preference form is listed and GCC defines local/imported content generically. The 10/10 supplier-capacity subcriterion and exact reference pairs are material. The five-working-day order delivery requirement and two-week pre-delivery paint-quality test create a sequencing point for written SCM clarification.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
       "briefing_datetime": "2027-01-22T11:00:00+02:00",
       "attendance_prequalification": true,
       "preparation_checklist": [
-        "Verify this tender is still open and the downloaded tender pack is the latest version.",
-        "Attend the compulsory in-person briefing and complete and sign the compulsory attendance register. The pack says bids from bidders who did not attend and complete the register will not be considered.",
-        "Prepare the CSD registration report, current municipal rates/taxes account for the bidder and each director or the specific alternative proof allowed by the pack, original prescribed MBD forms, complete bid pack, pricing schedule and signatory authority.",
-        "Confirm the 2% non-local CSR contribution and the separate contractual 2.5% performance penalty mechanism where applicable.",
-        "Check every addendum, price schedule, technical annexure and returnable before submission."
+        "Attend and sign the mandatory in-person briefing attendance register on 22 January 2027 at 11:00; non-attendance/non-signature disqualifies.",
+        "Obtain signed, dated, contactable reference letters on client letterhead corresponding to every PO/appointment letter for successful supply and delivery of road-marking paints and thinners. 1–3 complete pairs score 15; 4+ score 20.",
+        "Obtain a manufacturer's official-letterhead, signed and dated commitment letter/LOI/supplier agreement/MOU naming bidder and manufacturer, issued within the 12 months before closing; or use the manufacturer self-confirmation route. Supplier capacity has a strict 10/10 minimum.",
+        "Attach SANS 731-1 certificate or other acceptable proof for road-marking paint. Ensure thinners are compatible and suitable for thinning and cleaning road paint.",
+        "Price all 11 listed products: white, yellow, red and black 20L paint; 25L thinner; 20kg glass beads; 20L grey quick-dry enamel; 75mm brush; 200g chalk powder; 30m chalk line; box of 12 hard lumber crayons.",
+        "Confirm suitable delivery vehicle for contract duration and delivery to Municipal Stores, Technical Services Yard, Tudor Road, Chamdor, on weekdays 07:30–15:30. Include transport, delivery, loading and offloading in rates.",
+        "Plan for municipality-requested samples at no cost to the municipality, a potential two-week paint quality test before the whole order is released, and replacement of non-compliant paint within two weeks at bidder cost.",
+        "Model a three-year as-and-when-required contract with no guaranteed volume, 120-day bid validity, 12-month firm prices and CPIX-capped years 2/3 only with prior written approval.",
+        "Do not mistake MBD 6.1 for MBD 6.2: the V1 index lists preference points MBD 6.1, but no MBD 6.2 or designated 100% local-content threshold in the returnable list/scope was identified. The GCC includes only generic local-content definitions.",
+        "Budget separately for 2% CSR on contract value (inclusive of VAT) for non-Mogale City providers and a 2.5% SLA penalty levy for continued poor performance.",
+        "Obtain written SCM clarification on the five-working-day order delivery clause versus two-week pre-full-quantity paint testing and the KPI wording 'five days'.",
+        "Complete the prescribed MBDs, CSD, municipal account evidence for bidder/directors, signed pricing schedule, signatory authority and all pages; original black ink; no Tipp-Ex."
       ]
     },
     {
