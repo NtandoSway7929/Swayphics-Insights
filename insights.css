@@ -62,12 +62,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
 .footer-top{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start;gap:clamp(32px,6vw,82px);padding-bottom:34px}
 .footer-main{max-width:420px}
 .footer-brand{display:inline-block;color:#242630;font-family:var(--insights-reading);font-size:1.62rem;font-weight:600;line-height:1.12;text-decoration:none}
-.footer-brand::after{display:block;width:58px;height:3px;margin-top:11px;border-radius:2px;background:var(--insights-gradient);content:""}
 .footer-brand:hover{color:#242630;text-decoration:none}
 .footer-description{max-width:390px;margin:16px 0 0;color:#555b66;font-size:.86rem;line-height:1.8}
 .footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .footer-link-group{display:grid;min-width:0;align-content:start;justify-items:start;gap:10px}
-.footer-link-group h2{margin:2px 0 5px;padding-left:9px;border-left:2px solid var(--insights-violet);color:#6841bd;font-size:.66rem;font-weight:800;letter-spacing:.13em;line-height:1.4;text-transform:uppercase}
+.footer-link-group h2{margin:2px 0 5px;color:#6841bd;font-size:.66rem;font-weight:800;letter-spacing:.13em;line-height:1.4;text-transform:uppercase}
+.footer-group-note{margin:-2px 0 2px;color:#6841bd;font-size:.74rem;font-weight:700;letter-spacing:.01em;line-height:1.45}
 .footer-link-group a,.footer-link-group button{padding:0;border:0;background:transparent;color:#343944;font-family:var(--insights-ui);font-size:.79rem;font-weight:500;line-height:1.55;text-align:left;text-decoration:none;cursor:pointer}
 .footer-link-group a:hover,.footer-link-group button:hover{color:#6841bd;text-decoration:underline;text-underline-offset:4px}
 .footer-link-group a:focus-visible,.footer-link-group button:focus-visible{outline:2px solid var(--insights-violet);outline-offset:4px;box-shadow:0 0 0 4px rgba(92,225,230,.22)}
