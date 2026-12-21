@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,221 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1007",
+      "slug": "eskom-e4003dxgou-winterveldt-lv-mv-normalisation",
+      "title": "Eskom E4003DXGOU: Winterveldt LV and MV normalisation works",
+      "issuer_name": "Eskom Holdings SOC Ltd",
+      "issuer_aliases": [
+        "Eskom"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Eskom invites eligible contractors to deliver low-voltage and medium-voltage normalisation works in the Winterveldt area within the Gauteng Cluster through multiple contracts on an as-and-when-required basis for three years. This is a procurement opportunity, not grant funding; the as-needed structure does not guarantee a minimum work volume or contract allocation.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": "No estimated contract value or guaranteed minimum work volume is stated in the reviewed Invitation to Tender.",
+      "amount_conditions": null,
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-02-02",
+      "closing_time": "10:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Winterveldt, Pretoria"
+      ],
+      "sectors": [
+        "SEC-ENGINEERING-ENERGY"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1007-A",
+          "label": "The Invitation to Tender states that CIDB requirements apply and estimates that tenderers must hold contractor grading 7EP or higher. The precise application of the grading requirement to a bidder, joint venture or specialist subcontractor must be checked against the full technical and scope attachments.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "GATE-1007-B",
+          "label": "Central Supplier Database (CSD) registration is listed as a mandatory contractual requirement. The Invitation to Tender says contractual requirements are assessed after evaluation and ranking and must be proved before contract award.",
+          "gate_type": "post_award",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "GATE-1007-C",
+          "label": "Submit through Eskom's eTendering portal. The ITT requires electronic uploads in the prescribed folders, PDF documents, the price schedule in both PDF and Excel, no ZIP/condensed files, no hard-copy submission, and a completed submission status before closing.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1007-A",
+          "label": "Functionality: 100 points, minimum threshold 75 points",
+          "description": "The Invitation to Tender states a 75-point functionality threshold. The separate Technical Evaluation Criteria attachment is listed in Eskom's tender pack but has not yet been reviewed; detailed scoring components are therefore not stated in this internal candidate.",
+          "gate_type": "scored",
+          "applies_to": "technical_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        }
+      ],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete official tender pack and review the scope of work, technical evaluation criteria, bill of quantities, SDL&I, SHEQ and contractual attachments before deciding whether to bid."
+        },
+        {
+          "step": 2,
+          "description": "Confirm that the bidder or proposed joint-venture arrangement meets the required CIDB 7EP-or-higher grading and can satisfy the full technical and contractual requirements."
+        },
+        {
+          "step": 3,
+          "description": "Confirm the supplier's CSD profile is current and that the bidder can provide the CSD evidence required before award."
+        },
+        {
+          "step": 4,
+          "description": "Register for or sign in to Eskom's self-service eTendering portal and access the E4003DXGOU submission workspace."
+        },
+        {
+          "step": 5,
+          "description": "A non-compulsory clarification meeting is scheduled on Microsoft Teams for 14 January 2027 at 10:00. Attendance is not stated as a precondition to bidding."
+        },
+        {
+          "step": 6,
+          "description": "Upload the complete tender through Eskom eTendering by 2 February 2027 at 10:00 SAST, using the prescribed folders and file formats; ensure the portal shows the submission as complete. No hard-copy submission is accepted."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Official E4003DXGOU Invitation to Tender (60-page PDF)",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=b864cfc6-5d94-4e7e-b525-7d82800f2fa8.pdf&downloadedFileName=E4003DXGOU+Invitation+to+Tender+%28ITT%29.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Eskom Tender Bulletin: E4003DXGOU",
+          "url": "https://tenderbulletin.eskom.co.za/tender/97256",
+          "source_type": "issuer_tender_bulletin"
+        },
+        {
+          "label": "Eskom eTendering portal",
+          "url": "https://etendering.eskom.co.za/",
+          "source_type": "official_submission_portal"
+        },
+        {
+          "label": "National Treasury eTender listing: tender ID 182506",
+          "url": "https://www.etenders.gov.za/Home/opportunities?filter=1&id=1&search=182506",
+          "source_type": "official_tender_listing"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1007-A",
+          "source_title": "E4003DXGOU Invitation to Tender / Request for Proposal",
+          "source_issuer": "Eskom Holdings SOC Ltd",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=b864cfc6-5d94-4e7e-b525-7d82800f2fa8.pdf&downloadedFileName=E4003DXGOU+Invitation+to+Tender+%28ITT%29.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "application_steps"
+          ],
+          "evidence_note": "Reviewed the official 60-page Eskom ITT. Page 1 states the 2 February 2027 10:00 deadline, electronic Eskom eTendering submission and 14 January 2027 clarification meeting; page 2 bears the Procurement Manager's signature date of 15 December 2026; page 7 requires portal uploads, PDF files, pricing in PDF and Excel, no ZIP files and no hard copy; page 8 states the clarification meeting is non-compulsory; page 9 records a 75-point functionality threshold; page 11 states CSD registration is a mandatory contractual requirement and estimates CIDB contractor grading 7EP or higher. Page 1 separately prints an issue date of 15 December 2025; that inconsistency is retained as an unresolved document-date anomaly rather than silently corrected. The separate scope, technical-evaluation, SDL&I and SHEQ attachments have not yet been fully reviewed."
+        },
+        {
+          "id": "SRC-1007-B",
+          "source_title": "National Treasury eTender Publication Portal listing – tender 182506",
+          "source_issuer": "National Treasury Office of the Chief Procurement Officer",
+          "source_type": "official_tender_listing",
+          "url": "https://www.etenders.gov.za/Home/opportunities?filter=1&id=1&search=182506",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T17:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status"
+          ],
+          "evidence_note": "The official eTender opportunity result identifies the Winterveldt normalisation works, advertised 15 December 2026, as a currently advertised opportunity with a closing window consistent with 2 February 2027. The portal page instructs users to expand the tender entry to access its official documents."
+        },
+        {
+          "id": "SRC-1007-C",
+          "source_title": "Eskom Tender Bulletin – E4003DXGOU / Tender ID 97256",
+          "source_issuer": "Eskom Holdings SOC Ltd",
+          "source_type": "issuer_tender_bulletin",
+          "url": "https://tenderbulletin.eskom.co.za/tender/97256",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "applicant_types",
+            "official_links"
+          ],
+          "evidence_note": "Eskom's own tender bulletin identifies tender ID 97256 and enquiry E4003DXGOU, gives the 2 February 2027 10:00 closing date, describes the three-year Winterveldt LV/MV normalisation scope, labels the target audience as all suppliers and lists the supporting procurement documents. The supporting technical and scope attachments require further review."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:30:00+02:00",
+      "next_review_at": "2027-01-04",
+      "created_at": "2026-12-21T17:30:00+02:00",
+      "updated_at": "2026-12-21T17:30:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate, not approved for public publication. The official ITT's front page prints an issue date of 15 December 2025, while the signature page is dated 15 December 2026 and the National Treasury eTender listing records advertisement on 15 December 2026. Confirm the issuer's current operative copy or any corrigendum before publication. The 60-page ITT has been reviewed for headline dates, submission route, CIDB/CSD gates, functionality threshold and clarification-meeting status, but its separate Scope of Work, Technical Evaluation Criteria, SDL&I, SHEQ and BOQ attachments have not all been independently reviewed. A second reviewer must verify the complete pack, all amendments and the date discrepancy.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Obtain and review the complete official scope of work, Technical Evaluation Criteria, BOQ, SDL&I, SHEQ, NDA and standard contract documents.",
+        "Confirm that the tenderer's CIDB contractor grading is 7EP or higher and review whether the relevant class, joint-venture and subcontracting arrangements satisfy the full pack.",
+        "Review all technical, financial, SHEQ and local-content returnables and the 75/100 functionality threshold before preparing a bid.",
+        "Confirm the CSD profile is active and compliant; the ITT lists CSD as a contractual requirement to be demonstrated before award.",
+        "Register for or sign into the Eskom self-service eTendering portal; use the official supplier guide and acknowledgement form.",
+        "Check for official corrigenda or addenda, including correction of the front-page issue-date anomaly, before relying on this snapshot.",
+        "The Teams clarification meeting is non-compulsory and scheduled for 14 January 2027 at 10:00.",
+        "Upload all required files through the eTendering portal by 2 February 2027 at 10:00 SAST; use PDF format, include the pricing schedule in PDF and Excel, do not upload ZIP/condensed files, and verify the portal submission status is complete."
       ]
     }
   ]
