@@ -445,11 +445,12 @@ Never call a potential match “eligible”, “pre-approved” or “likely to 
 |---|---|---|---|---|
 | NYDA Grant Programme | Grant | Cash plus mentorship, training and business support | Youth applicants/businesses aged 18–35; issuer's turnover and ownership rules apply | Programme route; confirm portal availability, do not invent a closing date |
 | NYDA Voucher Programme | Service voucher | Business-development services through accredited providers | 100% youth-owned operating business, members 18–35, South African operation | Programme route; confirm portal availability |
-| CETA 2026/27 Special DG EOI | Grant / discretionary sector funding, subject to operative terms | Construction-sector skills interventions | Eligible applicant classes in the advert; small businesses must operate in construction | Open only until 17 January 2027, subject to current notice |
 | SEDFA TREP | Blended finance, but terms require reconciliation | Finance plus business-development support | Township/rural micro and small enterprises; current sector and entity rules apply | Do not publish definitive amounts or percentages while the live official page contains conflicting financial structures |
 | Nkomazi NKO 61/2026 | No direct funding; procurement panel | Accredited training delivery under a municipal panel | Accredited training providers with relevant programmes and delivery capability | Tender deadline and non-compulsory briefing must be checked; appointment is as-and-when-required, not guaranteed volume |
 
 These examples demonstrate why the directory needs separate fields. A voucher is not a grant, a procurement panel is not funding, and a blended-finance product cannot be described by its grant component alone.
+
+The TIA Mechanical Expander Technology EOI and CETA 2026/27 Special DG EOI are retained in the internal registry for provenance but marked `PUB-REJECTED` from the active shortlist because their official instructions require applicants to submit by email. Their issuer-reported intake status is preserved separately from the directory's editorial exclusion.
 
 ### 13.13 Editorial quality gate
 
