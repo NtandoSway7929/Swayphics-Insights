@@ -120,3 +120,22 @@ body.insights-site .readiness-assessment #previous-question:disabled{
   box-shadow:none!important;
   cursor:not-allowed;
 }
+
+/* Copy and assessment feedback should be visible alongside the result actions. */
+.readiness-status:not(:empty) {
+  min-height: 0;
+  margin: 14px 0 0;
+  padding: 15px 17px;
+  border: 1px solid #C6D8FA;
+  border-left: 4px solid #0152F4;
+  border-radius: 8px;
+  background: #F2F6FF;
+  color: #002096;
+  font-size: .96rem;
+  font-weight: 650;
+  line-height: 1.65;
+}
+.readiness-status:empty { display: none; }
+@media(max-width:680px) {
+  .readiness-status:not(:empty) { padding: 13px 14px; font-size: .91rem; }
+}
