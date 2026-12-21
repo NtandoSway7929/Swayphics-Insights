@@ -58,11 +58,15 @@ async function check(label, action) {
               const style = getComputedStyle(node);
               const bar = node.querySelector("span");
               const barStyle = getComputedStyle(bar);
+              const topBarStyle = getComputedStyle(node, "::before");
+              const spans = node.querySelectorAll("span");
               return {
                 width: rect.width,
                 height: rect.height,
                 barWidth: Number.parseFloat(barStyle.width),
                 barHeight: Number.parseFloat(barStyle.height),
+                barCount: spans.length + Number(topBarStyle.content !== "none" && topBarStyle.display !== "none"),
+                topBarHeight: Number.parseFloat(topBarStyle.height),
                 barColor: barStyle.backgroundColor,
                 border: style.borderTopWidth
               };
@@ -71,6 +75,8 @@ async function check(label, action) {
             assert.equal(dimensions.height, 44);
             assert.equal(dimensions.barWidth, 18);
             assert.equal(dimensions.barHeight, 2);
+            assert.equal(dimensions.barCount, 3);
+            assert.equal(dimensions.topBarHeight, 2);
             assert.notEqual(dimensions.barColor, "rgba(0, 0, 0, 0)");
             assert.equal(dimensions.border, "1px");
           });
@@ -81,6 +87,14 @@ async function check(label, action) {
             await navigation.waitFor({ state: "visible" });
             assert.equal(await toggle.getAttribute("aria-expanded"), "true");
             assert.equal(await toggle.getAttribute("aria-label"), "Close navigation");
+            const iconState = await toggle.evaluate(node => ({
+              top: getComputedStyle(node, "::before").transform,
+              middleOpacity: getComputedStyle(node.querySelector("span")).opacity,
+              bottom: getComputedStyle(node.querySelectorAll("span")[1]).transform
+            }));
+            assert.notEqual(iconState.top, "none");
+            assert.equal(iconState.middleOpacity, "0");
+            assert.notEqual(iconState.bottom, "none");
             assert.equal(await page.locator(".insights-header").evaluate(node => node.classList.contains("menu-open")), true);
             assert.equal(await navigation.evaluate(node => node.classList.contains("is-open")), false);
             const zIndexes = await page.evaluate(() => ({
@@ -125,7 +139,7 @@ async function check(label, action) {
         stylesheet: document.querySelector('link[href*="/insights.css"]')?.getAttribute("href"),
         navigation: document.querySelector('script[src*="/navigation.js"]')?.getAttribute("src")
       }));
-      assert.match(assets.stylesheet || "", /20261221-footer-redesign-2/);
+      assert.match(assets.stylesheet || "", /20261221-footer-group-polish-1/);
       assert.match(assets.navigation || "", /20261221-mobile-nav-fix-1/);
     });
   } finally {

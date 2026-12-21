@@ -55,29 +55,29 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--insights-violet);ou
 .story-copy h3{max-width:760px;margin:7px 0 6px;font-family:var(--insights-reading);font-size:1.48rem;font-weight:500;line-height:1.2}
 .story-copy>p{max-width:760px}
 .story-copy .story-utility{margin-top:9px}
-/* Full-width footer with a clear editorial hierarchy and a distinct Studio pathway. */
-.insights-footer{width:100%;margin:64px 0 0;background:#07132d;color:#eaf0f8;font-size:.82rem}
-.insights-footer-inner{width:min(1160px,calc(100% - 56px));margin:0 auto;padding:50px 0 23px}
+/* Swayphics Insights footer — built around the publication's violet-to-cyan identity. */
+.insights-footer{position:relative;width:100%;margin:64px 0 0;background:var(--insights-gradient-soft);color:#242630;font-size:.82rem}
+.insights-footer::before{display:block;width:100%;height:4px;background:var(--insights-gradient);content:""}
+.insights-footer-inner{width:min(1160px,calc(100% - 56px));margin:0 auto;padding:46px 0 22px}
 .footer-top{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start;gap:clamp(32px,6vw,82px);padding-bottom:34px}
 .footer-main{max-width:420px}
-.footer-brand{display:inline-block;color:#ffffff;font-family:var(--insights-reading);font-size:1.62rem;font-weight:600;line-height:1.12;text-decoration:none}
-.footer-brand:hover{color:#ffffff;text-decoration:none}
-.footer-description{max-width:390px;margin:16px 0 0;color:#c8d3e5;font-size:.86rem;line-height:1.8}
+.footer-brand{display:inline-block;color:#242630;font-family:var(--insights-reading);font-size:1.62rem;font-weight:600;line-height:1.12;text-decoration:none}
+.footer-brand:hover{color:#242630;text-decoration:none}
+.footer-description{max-width:390px;margin:16px 0 0;color:#555b66;font-size:.86rem;line-height:1.8}
 .footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .footer-link-group{display:grid;min-width:0;align-content:start;justify-items:start;gap:10px}
-.footer-link-group h2{margin:2px 0 5px;color:#77c1fc;font-size:.66rem;font-weight:800;letter-spacing:.13em;line-height:1.4;text-transform:uppercase}
-.footer-link-group a,.footer-link-group button{padding:0;border:0;background:transparent;color:#eaf0f8;font-family:var(--insights-ui);font-size:.79rem;font-weight:500;line-height:1.55;text-align:left;text-decoration:none;cursor:pointer}
-.footer-link-group a:hover,.footer-link-group button:hover{color:#77c1fc;text-decoration:underline;text-underline-offset:4px}
-.footer-link-group a:focus-visible,.footer-link-group button:focus-visible{outline:2px solid #77c1fc;outline-offset:4px;border-radius:2px}
-.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:22px;padding-top:24px}
-.footer-note{margin:0;color:#c8d3e5;font-size:.73rem;line-height:1.6}
+.footer-link-group h2{margin:2px 0 5px;color:#6841bd;font-size:.66rem;font-weight:800;letter-spacing:.13em;line-height:1.4;text-transform:uppercase}
+.footer-group-note{margin:-2px 0 2px;color:#6841bd;font-size:.74rem;font-weight:700;letter-spacing:.01em;line-height:1.45}
+.footer-link-group a,.footer-link-group button{padding:0;border:0;background:transparent;color:#343944;font-family:var(--insights-ui);font-size:.79rem;font-weight:500;line-height:1.55;text-align:left;text-decoration:none;cursor:pointer}
+.footer-link-group a:hover,.footer-link-group button:hover{color:#6841bd;text-decoration:underline;text-underline-offset:4px}
+.footer-link-group a:focus-visible,.footer-link-group button:focus-visible{outline:2px solid var(--insights-violet);outline-offset:4px;box-shadow:0 0 0 4px rgba(92,225,230,.22)}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:22px;padding-top:24px;border-top:1px solid rgba(140,82,255,.2)}
+.footer-note{margin:0;color:#555b66;font-size:.73rem;line-height:1.6}
 .footer-studio-callout{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:14px}
-.footer-studio-callout span{color:#c8d3e5;font-size:.77rem;line-height:1.4}
-.footer-studio-link{display:inline-flex;min-height:42px;align-items:center;justify-content:center;padding:10px 16px;border:1px solid #ffffff;border-radius:4px;background:#ffffff;color:#07132d;font:700 .78rem/1.2 var(--insights-ui);text-decoration:none;transition:background-color .15s ease,border-color .15s ease}
-.footer-studio-link:hover{border-color:#c8e6ff;background:#c8e6ff;color:#07132d}
-.footer-studio-link:focus-visible{outline:2px solid #77c1fc;outline-offset:3px}
-/* Keep footer links legible against the dark footer, including shared brand hover rules. */
-body.insights-site .insights-footer .footer-link-group a:hover,body.insights-site .insights-footer .footer-link-group button:hover{background-image:none!important;background-clip:border-box!important;-webkit-background-clip:border-box!important;color:#77c1fc!important;-webkit-text-fill-color:#77c1fc!important}
+.footer-studio-callout span{color:#555b66;font-size:.77rem;line-height:1.4}
+.footer-studio-link{display:inline-flex;min-height:42px;align-items:center;justify-content:center;padding:10px 16px;border:1px solid transparent;border-radius:4px;background:linear-gradient(#fff,#fff) padding-box,var(--insights-gradient) border-box;color:#242630;font:700 .78rem/1.2 var(--insights-ui);text-decoration:none;transition:background .15s ease,box-shadow .15s ease}
+.footer-studio-link:hover{background:var(--insights-gradient-soft) padding-box,var(--insights-gradient) border-box;color:#242630}
+.footer-studio-link:focus-visible{outline:2px solid var(--insights-violet);outline-offset:3px;box-shadow:0 0 0 4px rgba(92,225,230,.22)}
 .article-shell{width:min(1040px,calc(100% - 56px));margin:0 auto;padding:54px 0 88px}
 .article-back{display:inline-block;margin:0 0 30px;color:#626875;font-size:.8rem;font-weight:600;text-decoration:underline;text-decoration-color:var(--insights-violet);text-underline-offset:4px}
 .article-back:hover{color:#6841bd}
@@ -289,9 +289,8 @@ body.insights-site .insights-footer .footer-link-group a:hover,body.insights-sit
 [data-insights-card][hidden]{display:none!important}
 
 
-/* Homepage hero banner: display the supplied artwork in full, without cropping
-   or adding another overlay. The source image already contains its white duotone
-   and logo-gradient quotation. */
+/* Homepage hero banner: preserve the supplied artwork and add a restrained
+   white fade across all four edges without cropping or distorting the image. */
 .insights-hero-banner{
  position:relative;
  isolation:isolate;
@@ -299,7 +298,7 @@ body.insights-site .insights-footer .footer-link-group a:hover,body.insights-sit
  max-width:none;
  margin:0 0 0 calc(50% - 50vw);
  overflow:hidden;
- background:#f8f9fc;
+ background:#fff;
  line-height:0;
 }
 .insights-hero-banner::before{
@@ -342,6 +341,28 @@ body.insights-site .insights-footer .footer-link-group a:hover,body.insights-sit
  max-width:100%;
  height:auto;
  object-fit:contain;
+ -webkit-mask-image:linear-gradient(
+  90deg,
+  transparent 0%,
+  rgba(0,0,0,.18) 3%,
+  rgba(0,0,0,.72) 7%,
+  #000 11%,
+  #000 89%,
+  rgba(0,0,0,.72) 93%,
+  rgba(0,0,0,.18) 97%,
+  transparent 100%
+ );
+ mask-image:linear-gradient(
+  90deg,
+  transparent 0%,
+  rgba(0,0,0,.18) 3%,
+  rgba(0,0,0,.72) 7%,
+  #000 11%,
+  #000 89%,
+  rgba(0,0,0,.72) 93%,
+  rgba(0,0,0,.18) 97%,
+  transparent 100%
+ );
 }
 
 /* Keep the editorial banner from dominating wide desktop screens. */
@@ -468,6 +489,16 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
   cursor:pointer;
   touch-action:manipulation;
  }
+ .menu-toggle::before{
+  content:"";
+  display:block;
+  width:18px;
+  height:2px;
+  flex:0 0 2px;
+  border-radius:2px;
+  background:#343943;
+  transition:transform .18s ease;
+ }
  .menu-toggle span{
   display:block;
   width:18px;
@@ -477,8 +508,9 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
   background:#343943;
   transition:transform .18s ease;
  }
- .insights-header.menu-open .menu-toggle span:first-child{transform:translateY(3.5px) rotate(45deg)}
- .insights-header.menu-open .menu-toggle span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+ .insights-header.menu-open .menu-toggle::before{transform:translateY(7px) rotate(45deg)}
+ .insights-header.menu-open .menu-toggle span:first-child{opacity:0;transform:none}
+ .insights-header.menu-open .menu-toggle span:last-child{transform:translateY(-7px) rotate(-45deg)}
  .insights-header .primary-navigation{
   position:absolute;
   z-index:41;
@@ -515,7 +547,7 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
  }
 }
 @media(prefers-reduced-motion:reduce){
- .menu-toggle span{transition:none}
+ .menu-toggle::before,.menu-toggle span{transition:none}
 }
 
 /* A restrained, article-specific next step. This keeps the editorial reading
