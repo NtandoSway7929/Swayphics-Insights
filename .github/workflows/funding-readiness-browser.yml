@@ -12,6 +12,9 @@ on:
       - "brand-gradient.css"
       - "analytics.js"
       - "experience.js"
+      - "navigation.js"
+      - "**/*.html"
+      - ".github/tests/mobile-navigation.browser.cjs"
       - ".github/workflows/funding-readiness-browser.yml"
       - ".github/tests/funding-readiness.browser.cjs"
   pull_request:
@@ -23,6 +26,9 @@ on:
       - "brand-gradient.css"
       - "analytics.js"
       - "experience.js"
+      - "navigation.js"
+      - "**/*.html"
+      - ".github/tests/mobile-navigation.browser.cjs"
       - ".github/workflows/funding-readiness-browser.yml"
       - ".github/tests/funding-readiness.browser.cjs"
   workflow_dispatch:
