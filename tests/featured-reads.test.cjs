@@ -35,3 +35,12 @@ test("each featured preview links to its corresponding full article", () => {
     assert.match(card, /<img[^>]+loading="lazy"[^>]*>/);
   }
 });
+
+test("the final row remains centred at desktop and tablet widths", () => {
+  const css = fs.readFileSync(path.join(__dirname, "..", "insights.css"), "utf8");
+  assert.match(css, /\.featured-reads-grid\{display:grid;grid-template-columns:repeat\(6,minmax\(0,1fr\)\)/);
+  assert.match(css, /\.featured-read-card:nth-child\(4\)\{grid-column:2\/span 2\}/);
+  assert.match(css, /\.featured-read-card:nth-child\(5\)\{grid-column:4\/span 2\}/);
+  assert.match(css, /\.featured-read-card:nth-child\(5\)\{grid-column:1\/-1;width:calc\(\(100% - 22px\)\/2\);justify-self:center\}/);
+  assert.match(css, /\.featured-read-card:nth-child\(5\)\{grid-column:1\/-1;width:100%;justify-self:stretch\}/);
+});
