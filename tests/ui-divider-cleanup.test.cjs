@@ -98,7 +98,7 @@ test("interactive controls keep their visible boundaries and keyboard focus indi
   const newsletter = readCss("newsletter.css");
 
   assert.match(findRule(insights, ".article-search input"), /border:1px solid/);
-  assert.match(findRule(insights, ".menu-toggle"), /border:1px solid/);
+  assert.match(insights, /\.menu-toggle\{display:flex;[^}]*border:1px solid/);
   assert.match(findRule(community, ".community-social-button"), /border:1px solid/);
   assert.match(findRule(newsletter, ".newsletter-input-row input"), /border:1px solid/);
   assert.match(insights, /:focus-visible\{outline:2px solid/);
