@@ -134,3 +134,33 @@ The registry is now more accurate, but publication remains blocked. A separate d
 5. the commercial and public-facing caveats.
 
 Only after that review and separate editorial approval may any editor set `verification_level: VER-SECOND-REVIEWED`, `publication_status: PUB-PUBLISHED` and `publicly_publishable: true` together. No record was promoted in this pass.
+
+
+## Issuer clarification channels and tracking — 21 December 2026
+
+The official source documents identify the following enquiry channels. The questions are tracked in [GitHub issue #56](https://github.com/NtandoSway7929/Swayphics-Insights/issues/56). No email has been sent and no issuer response has been received.
+
+### CETA — Special DG EOI
+
+The specific EOI itself identifies:
+- Enquiries: `StakeholderRelations@ceta.co.za`
+- Telephone: `+27 11 265 5901`
+- Application submission (not the general enquiry channel): `ssp@ceta.co.za`
+
+Ask CETA whether the linked Special Projects and Partnerships Evaluation Criteria applies to this specific Special DG EOI, whether 17 January 2027 is a formal extension of the 15 December 2026 criteria deadline, and which applicant classes/templates/mandatory documents control.
+
+Source: https://www.ceta.org.za/files/files/CETA-26-27-SPECIAL-DISCRETIONARY-GRANT-EXPRESSION-OF-INTEREST-1.pdf
+
+### Nkomazi Local Municipality — NKO 61/2026
+
+The official tender pack lists:
+- Department SCM procedural contact: Mr A Rana, `aziz.rana@nkomazi.gov.za`, telephone `013 790 0286`.
+- Technical information contact: Hendry Ngomane, `hendry.ngomane@nkomazi.gov.za`, telephone `013 790 0245`.
+
+The controlling question for SCM is whether MBD1's 12:00 PM on 19 January 2027 or the standard terms' 12:00 AM on the same date is the authoritative closing time, and whether a corrigendum/addendum/briefing note resolves it.
+
+Source: https://www.etenders.gov.za/home/Download/?blobName=c27d7d3f-183e-444a-9f48-8eb21da721ae.pdf&downloadedFileName=SKILLS-PROGRAMME-TRAINING-LEARNERSHIPS-AND-APPRENTICESHIP.pdf (MBD1, page 7; standard terms, page 32).
+
+### Handoff issue
+
+[Issue #56 — Resolve FBO issuer clarifications and complete independent review](https://github.com/NtandoSway7929/Swayphics-Insights/issues/56) contains the exact questions, official contact details, review pack and release controls.
