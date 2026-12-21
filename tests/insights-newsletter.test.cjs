@@ -98,6 +98,13 @@ test("article signups follow the article content and related reading before the 
   assert.match(client, /https:\/\/swayphics\.co\.za\/privacy-policy\//);
 });
 
+test("article signup copy states the weekly email cadence", () => {
+  assert.match(client, /Receive a thoughtful weekly selection of practical business guidance/);
+  assert.match(client, /Free to join\. Sent weekly\./);
+  assert.doesNotMatch(client, /monthly/i);
+  assert.match(home, /Delivered every Monday/);
+});
+
 test("the client supports explicit confirmation, unsubscribe and retry-after feedback", () => {
   assert.match(client, /newsletter_action/);
   assert.match(client, /showConfirmation\(\)/);

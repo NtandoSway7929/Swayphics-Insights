@@ -115,7 +115,7 @@
       '<div class="newsletter-signup-inner">' +
         '<p class="newsletter-eyebrow">THE SWAYPHICS EDIT</p>' +
         '<h2>Keep good ideas in circulation.</h2>' +
-        '<p class="newsletter-intro">Receive a thoughtful monthly selection of practical business guidance, creative insights and digital perspectives from Swayphics.</p>' +
+        '<p class="newsletter-intro">Receive a thoughtful weekly selection of practical business guidance, creative insights and digital perspectives from Swayphics.</p>' +
         '<form class="newsletter-form" data-newsletter-form data-source="article" novalidate>' +
           '<div class="newsletter-fields">' +
             '<label class="newsletter-email-label" for="newsletter-article-email">Email address</label>' +
@@ -130,7 +130,7 @@
           '</div>' +
           '<div class="newsletter-honeypot" aria-hidden="true"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div>' +
           '<p class="newsletter-status" data-newsletter-status role="status" aria-live="polite"></p>' +
-          '<p class="newsletter-note">Free to join. Sent monthly.</p>' +
+          '<p class="newsletter-note">Free to join. Sent weekly.</p>' +
         '</form>' +
       '</div>';
 
