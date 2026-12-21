@@ -12,6 +12,11 @@ on:
       - "brand-gradient.css"
       - "analytics.js"
       - "experience.js"
+      - ".github/tests/mobile-navigation.browser.cjs"
+      - "**/*.html"
+      - "funding-opportunity-detail.js"
+      - "funding-directory.js"
+      - "navigation.js"
       - ".github/workflows/funding-readiness-browser.yml"
       - ".github/tests/funding-readiness.browser.cjs"
   pull_request:
@@ -23,6 +28,11 @@ on:
       - "brand-gradient.css"
       - "analytics.js"
       - "experience.js"
+      - ".github/tests/mobile-navigation.browser.cjs"
+      - "**/*.html"
+      - "funding-opportunity-detail.js"
+      - "funding-directory.js"
+      - "navigation.js"
       - ".github/workflows/funding-readiness-browser.yml"
       - ".github/tests/funding-readiness.browser.cjs"
   workflow_dispatch:
@@ -64,3 +74,6 @@ jobs:
 
       - name: Run full-page browser tests
         run: node .github/tests/funding-readiness.browser.cjs
+
+      - name: Run responsive mobile navigation browser tests
+        run: node .github/tests/mobile-navigation.browser.cjs
