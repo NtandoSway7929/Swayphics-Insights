@@ -98,7 +98,7 @@ test("interactive controls keep their visible boundaries and keyboard focus indi
   const newsletter = readCss("newsletter.css");
 
   assert.match(findRule(insights, ".article-search input"), /border:1px solid/);
-  assert.match(insights, /\.menu-toggle\{display:flex;[^}]*border:1px solid/);
+  assert.match(insights, /\.menu-toggle\s*\{[^}]*display:\s*flex;[^}]*border:\s*1px solid/);
   assert.match(community, /\.community-primary-button,\.community-outline-button\{[^}]*border:1px solid/);
   assert.match(findRule(newsletter, ".newsletter-input-row input"), /border:1px solid/);
   assert.match(insights, /:focus-visible\{outline:2px solid/);
@@ -106,7 +106,7 @@ test("interactive controls keep their visible boundaries and keyboard focus indi
 
 test("all published pages use refreshed stylesheet versions", () => {
   const expected = new Map([
-    ["insights.css", "20261221-intelligent-motion-1"],
+    ["insights.css", "20261221-mobile-nav-fix-1"],
     ["community.css", "20261221-clean-ui-1"],
     ["newsletter.css", "20261221-clean-ui-1"],
     ["brand-gradient.css", "20261221-clean-ui-1"],
