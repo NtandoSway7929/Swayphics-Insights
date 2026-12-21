@@ -12,7 +12,7 @@ const pages = [
   "/funding-business-opportunities/opportunity/",
   "/business-presence-check/"
 ];
-const widths = [375, 768, 900];
+const widths = [320, 375, 768, 900];
 let passed = 0;
 
 async function check(label, action) {
@@ -46,6 +46,51 @@ async function check(label, action) {
           const navigation = document.querySelector(".primary-navigation");
           return document.readyState !== "loading" && toggle && navigation;
         });
+
+        if (path === "/" && width <= 680) {
+          await check("homepage tool callouts have comfortable mobile spacing at " + width + "px", async () => {
+            const layout = await page.locator(".insights-tool-promo").evaluateAll(sections => sections.map(section => {
+              const sectionRect = section.getBoundingClientRect();
+              const style = getComputedStyle(section);
+              const paddingLeft = Number.parseFloat(style.paddingLeft);
+              const paddingRight = Number.parseFloat(style.paddingRight);
+              const textPanel = section.querySelector(":scope > div");
+              const heading = section.querySelector("h2");
+              const paragraph = section.querySelector("p");
+              const link = section.querySelector(":scope > a");
+              const rect = node => {
+                const value = node.getBoundingClientRect();
+                return { left: value.left, right: value.right, top: value.top, bottom: value.bottom, width: value.width };
+              };
+              return {
+                section: rect(section),
+                paddingLeft,
+                paddingRight,
+                panel: rect(textPanel),
+                heading: rect(heading),
+                paragraph: rect(paragraph),
+                link: rect(link)
+              };
+            }));
+            assert.equal(layout.length, 2, "both homepage callouts must be present");
+            for (const card of layout) {
+              const contentLeft = card.section.left + card.paddingLeft;
+              const contentRight = card.section.right - card.paddingRight;
+              const contentWidth = card.section.width - card.paddingLeft - card.paddingRight;
+              assert.ok(card.paddingLeft >= 16, "callout needs at least 16px left padding");
+              assert.ok(card.paddingRight >= 16, "callout needs at least 16px right padding");
+              assert.ok(card.panel.width >= contentWidth - 1, "callout text must use the available inner width");
+              for (const item of [card.heading, card.paragraph, card.link]) {
+                assert.ok(item.width > 0, "callout content must have a measurable width");
+                assert.ok(item.left >= contentLeft - 1, "callout content must clear the left inner edge");
+                assert.ok(item.right <= contentRight + 1, "callout content must clear the right inner edge");
+              }
+              assert.ok(card.link.top - card.paragraph.bottom >= 8, "callout link must have breathing room after the description");
+            }
+            const documentWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+            assert.ok(documentWidth <= width, `Homepage overflows horizontally at ${width}px: ${documentWidth}px.`);
+          });
+        }
 
         const toggle = page.locator(".menu-toggle");
         const navigation = page.locator(".primary-navigation");
@@ -139,7 +184,7 @@ async function check(label, action) {
         stylesheet: document.querySelector('link[href*="/insights.css"]')?.getAttribute("href"),
         navigation: document.querySelector('script[src*="/navigation.js"]')?.getAttribute("src")
       }));
-      assert.match(assets.stylesheet || "", /20261221-footer-group-polish-1/);
+      assert.match(assets.stylesheet || "", /20261221-tool-promo-mobile-spacing-1/);
       assert.match(assets.navigation || "", /20261221-mobile-nav-fix-1/);
     });
   } finally {
