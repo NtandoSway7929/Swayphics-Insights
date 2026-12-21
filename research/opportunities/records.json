@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,378 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1008",
+      "slug": "nyda-grant-programme",
+      "title": "NYDA Grant Programme",
+      "issuer_name": "National Youth Development Agency",
+      "issuer_aliases": [
+        "NYDA"
+      ],
+      "opportunity_type": "TYPE-FUNDING-PROGRAMME",
+      "primary_instrument": "FIN-GRANT",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-CASH",
+        "SUP-MENTORSHIP",
+        "SUP-TECHNICAL",
+        "SUP-MARKET-ACCESS",
+        "SUP-TRAINING"
+      ],
+      "summary": "National Youth Development Agency grant programme for qualifying young South African entrepreneurs, combining grant finance with non-financial business-development support such as mentorship, consultancy, market linkages and business-management training. The official programme page identifies individuals, cooperatives and community-development facilitation projects as recipient classes. The legal form and eligibility treatment of the latter category are not defined on the page.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "The current NYDA thresholds flyer displays bands from R1,000–R10,000, R10,001–R50,000, R50,001–R100,000 and R100,001–R250,000, with different trading-history/document gates. However, the programme page states a cumulative lifetime grant ceiling of R200,000 per individual/business, except qualifying agricultural and technology cooperatives for which it states R250,000. The inconsistency prevents publishing a definitive overall grant maximum.",
+      "amount_conditions": "Official programme page also states annual turnover above R750,000 is excluded, except cooperatives whose annual turnover must not exceed R1,000,000. Further restrictions and cumulative lifetime limits apply; check the current official programme page and threshold flyer before applying.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": null,
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+        "APP-COOPERATIVE"
+      ],
+      "business_stages": [
+        "STG-STARTUP",
+        "STG-EARLY"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [
+        "Youth aged 18–35",
+        "Qualifying youth entrepreneurs and cooperatives"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1008-A",
+          "label": "The applicant must be youth aged 18–35, be a South African citizen or resident, and have skills, experience or potential skill appropriate to the proposed enterprise. NYDA says applications should be made three months before the applicant turns 35.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-B",
+          "label": "The current programme page excludes businesses with annual turnover above R750,000, except cooperatives whose annual turnover must not exceed R1,000,000; debt administration and specified NYDA/DFI funding histories and activities are also restricted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_business",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-C",
+          "label": "The thresholds flyer sets application bands and different supporting-document requirements according to amount and operating history: operational but unregistered/registered businesses at the first threshold, six months for threshold 2, at least 12 months for threshold 3 and at least 36 months for threshold 4. The flyer lists threshold 4 up to R250,000, which conflicts with the programme page's stated general cumulative lifetime cap; the applicable ceiling needs a public official clarification before stating a definitive amount.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_business",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-B"
+        },
+        {
+          "id": "GATE-1008-D",
+          "label": "NYDA requires supporting documents, proof of business-management training, a 10-minute business pitch (in person or telephonically) and a due-diligence assessment. The exact document list depends on the grant threshold and applicant/business circumstances.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [
+        "The official page excludes partial funding, co-funding or funding towards a deposit for a loan from another lending establishment.",
+        "The official page excludes certain activities and applicant/business circumstances, including specified gambling, illegal and pyramid-sales activities, certain alcohol/tobacco primary-income activities, businesses owing NYDA and applicants under debt administration.",
+        "NYDA states it will not fund vehicles, refinance existing loans or settle outstanding SARS liabilities."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Register through the self-service NYDA ERP portal by choosing Register and Youth Enquiry/Registration, then complete and submit the registration form."
+        },
+        {
+          "step": 2,
+          "description": "The ERP automatically emails an activation link so the user can create a password. This is automated account verification; it is not an email application or a request to email NYDA for an application pack."
+        },
+        {
+          "step": 3,
+          "description": "Sign in to the ERP, open Products and Services and select the Grant product/service to apply."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the threshold-specific supporting documents, proof of business-management training, a 10-minute pitch and any due-diligence information required by NYDA."
+        },
+        {
+          "step": 5,
+          "description": "Complete any further process NYDA requires, noting that the ERP FAQ says a branch visit may still be required as part of an application."
+        }
+      ],
+      "submission_method": "online_portal",
+      "official_links": [
+        {
+          "label": "NYDA Grant Programme official page",
+          "url": "https://www.nyda.gov.za/Products-Services/NYDA-Grant-Programme.html",
+          "source_type": "issuer_programme_page"
+        },
+        {
+          "label": "NYDA ERP registration and application FAQ",
+          "url": "https://erp.nyda.gov.za/faq",
+          "source_type": "official_portal_faq"
+        },
+        {
+          "label": "NYDA Grant Programme Thresholds flyer",
+          "url": "https://www.nyda.gov.za/Portals/0/WebSitesCreative_MyContentManager/1092/Grant_thresholds.pdf",
+          "source_type": "official_threshold_document"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1008-A",
+          "source_title": "NYDA Grant Programme",
+          "source_issuer": "National Youth Development Agency",
+          "source_type": "issuer_programme_page",
+          "url": "https://www.nyda.gov.za/Products-Services/NYDA-Grant-Programme.html",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "primary_instrument",
+            "support_modalities",
+            "applicant_types",
+            "target_groups",
+            "mandatory_gates",
+            "exclusions",
+            "application_steps",
+            "intake_status"
+          ],
+          "evidence_note": "Current official NYDA Grant Programme page accessed 21 December 2026. States youth eligibility (18–35; South African citizens/residents; skills/experience/potential), apply three months before turning 35, recipient categories (individuals, cooperatives and community-development facilitation projects), annual-turnover restrictions, exclusions and cumulative grant limits, plus documentation, business-management training, 10-minute pitch and due-diligence requirements. It provides a portal registration link but does not itself confirm that grant applications are currently being accepted."
+        },
+        {
+          "id": "SRC-1008-B",
+          "source_title": "NYDA Grant Programme Thresholds",
+          "source_issuer": "National Youth Development Agency",
+          "source_type": "official_threshold_document",
+          "url": "https://www.nyda.gov.za/Portals/0/WebSitesCreative_MyContentManager/1092/Grant_thresholds.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:35:00+02:00",
+          "supports_fields": [
+            "amount_description",
+            "amount_conditions",
+            "mandatory_gates"
+          ],
+          "evidence_note": "One-page official NYDA thresholds flyer accessed and visually reviewed on 21 December 2026. Displays four thresholds: R1,000–R10,000 for registered and unregistered operational businesses; R10,001–R50,000 for registered businesses operational for at least six months; R50,001–R100,000 for registered businesses operational for at least 12 months; and R100,001–R250,000 for registered businesses operational for at least 36 months. It lists corresponding document requirements, including supplier quotations, bank statements, business plans/projections, lease agreements, financial statements/management accounts, tax clearance, market proof and job-creation requirements. Its R250,000 upper threshold conflicts with the main programme page's general R200,000 cumulative lifetime cap."
+        },
+        {
+          "id": "SRC-1008-C",
+          "source_title": "NYDA ERP Frequently Asked Questions",
+          "source_issuer": "National Youth Development Agency",
+          "source_type": "official_portal_faq",
+          "url": "https://erp.nyda.gov.za/faq",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:35:00+02:00",
+          "supports_fields": [
+            "application_steps",
+            "submission_method",
+            "intake_status"
+          ],
+          "evidence_note": "Official ERP FAQ says registration is completed through the portal, which automatically emails an activation link to create a password; after signing in, applicants select Products and Services and the relevant Grant product. Email and telephone are optional alternative support channels, not required to obtain a pack or submit the online application. The FAQ does not state that new grant applications are being accepted on the access date."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:35:00+02:00",
+      "next_review_at": "2027-01-04",
+      "created_at": "2026-12-21T17:35:00+02:00",
+      "updated_at": "2026-12-21T17:35:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The public-facing NYDA grant page and official one-page thresholds flyer conflict on the highest grant amount: the flyer lists a threshold up to R250,000, while the programme page says cumulative lifetime funding is limited to R200,000 for an individual/business, except qualifying agricultural and technology cooperatives at R250,000. Do not present a definitive upper grant ceiling until NYDA publishes a public clarification or operative guideline resolving this mismatch. The current public pages and ERP FAQ describe an online process but do not confirm current intake availability; status remains INTAKE-UNKNOWN. Application route is self-service, with automated email activation only; optional email help does not gate the application.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm current application availability through the logged-in NYDA ERP portal; do not infer open intake from the programme page alone.",
+        "Check the applicant's age, citizenship/residency, relevant skills/experience, turnover and prior NYDA/DFI funding position against the official current criteria.",
+        "Establish which threshold applies based on business registration and operating history; threshold 4 requires at least 36 months' operation according to the current flyer.",
+        "Prepare supporting records for the correct threshold, including the applicable business plan, quotations, bank records, lease, financial projections/management accounts, tax evidence, market proof and job-creation information.",
+        "Complete the required business-management training, prepare a 10-minute pitch and be ready for NYDA due diligence.",
+        "Do not rely on a definitive R200,000/R250,000 cap until the official public sources reconcile the apparent inconsistency.",
+        "Use portal application and automated activation; do not email NYDA to obtain guidelines, application packs or initiate/submit the application."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1009",
+      "slug": "nyda-voucher-programme",
+      "title": "NYDA Voucher Programme",
+      "issuer_name": "National Youth Development Agency",
+      "issuer_aliases": [
+        "NYDA"
+      ],
+      "opportunity_type": "TYPE-BUSINESS-SUPPORT",
+      "primary_instrument": "FIN-VOUCHER",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-TECHNICAL",
+        "SUP-TRAINING"
+      ],
+      "summary": "National Youth Development Agency programme that provides qualifying young entrepreneurs with vouchers for one-on-one business-development services from NYDA-approved consultancy providers. Services include feasibility studies, business-plan development, digital marketing, e-commerce website development, safety-file compliance and web-based accounting. The voucher pays for an approved service; it is not unrestricted cash paid to the business.",
+      "amount_min": 6600,
+      "amount_max": 19800,
+      "amount_currency": "ZAR",
+      "amount_description": "Voucher values range from R6,600 to R19,800. No contribution fee is required from the young entrepreneur. Each registered entity may receive a maximum of two vouchers per business-development phase.",
+      "amount_conditions": "Voucher is redeemed for a defined approved business-development service from an NYDA-accredited provider; it is not a cash grant for unrestricted business expenditure.",
+      "intake_status": "INTAKE-UNKNOWN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": null,
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [],
+      "business_stages": [
+        "STG-UNSPECIFIED"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [],
+      "sectors": [
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [
+        "Youth aged 18–35",
+        "100% youth-owned businesses"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1009-A",
+          "label": "The applicant must be aged 18–35 and be a South African citizen or permanent resident. All members of the business entity must be aged 18–35 and the business must be 100% youth-owned.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_business",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1009-A"
+        },
+        {
+          "id": "GATE-1009-B",
+          "label": "The business must operate within South Africa. Applicants without an entrepreneurial or business-management background or qualification must be willing to attend Entrepreneurship Development Training.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_business",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1009-A"
+        },
+        {
+          "id": "GATE-1009-C",
+          "label": "After approval, the applicant must select an NYDA-accredited business consultancy service provider from the appropriate service-provider directory and endorse the service on completion.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "post_approval",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1009-A"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Register through the self-service NYDA ERP portal by choosing Register and Youth Enquiry/Registration, then complete and submit the registration form."
+        },
+        {
+          "step": 2,
+          "description": "The ERP automatically emails an activation link so the user can create a password; this is automated account verification, not an email application."
+        },
+        {
+          "step": 3,
+          "description": "Sign in to the ERP, open Products and Services and select the Voucher product/service."
+        },
+        {
+          "step": 4,
+          "description": "After application assessment and approval, select an NYDA-accredited business consultancy provider from the correct service-provider directory."
+        },
+        {
+          "step": 5,
+          "description": "The provider delivers the approved service; the applicant endorses the completed voucher, and the provider submits the final product to NYDA for payment."
+        }
+      ],
+      "submission_method": "online_portal",
+      "official_links": [
+        {
+          "label": "NYDA Voucher Programme official page",
+          "url": "https://www.nyda.gov.za/Products-Services/NYDA-Voucher-Programme.html",
+          "source_type": "issuer_programme_page"
+        },
+        {
+          "label": "NYDA ERP registration and application FAQ",
+          "url": "https://erp.nyda.gov.za/faq",
+          "source_type": "official_portal_faq"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1009-A",
+          "source_title": "NYDA Voucher Programme",
+          "source_issuer": "National Youth Development Agency",
+          "source_type": "issuer_programme_page",
+          "url": "https://www.nyda.gov.za/Products-Services/NYDA-Voucher-Programme.html",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "primary_instrument",
+            "support_modalities",
+            "amount_description",
+            "amount_conditions",
+            "mandatory_gates",
+            "application_steps",
+            "submission_method"
+          ],
+          "evidence_note": "Current official NYDA Voucher Programme page accessed 21 December 2026. States voucher values of R6,600–R19,800, no contribution fee, up to two vouchers per registered entity per business-development phase, approved service categories, youth ownership/age and operating requirements, and the online application sequence. The page does not confirm current intake availability."
+        },
+        {
+          "id": "SRC-1009-B",
+          "source_title": "NYDA ERP Frequently Asked Questions",
+          "source_issuer": "National Youth Development Agency",
+          "source_type": "official_portal_faq",
+          "url": "https://erp.nyda.gov.za/faq",
+          "published_date": null,
+          "accessed_at": "2026-12-21T17:35:00+02:00",
+          "supports_fields": [
+            "application_steps",
+            "submission_method",
+            "intake_status"
+          ],
+          "evidence_note": "Official ERP FAQ says registration and product/service applications are performed through the self-service portal; registration automatically emails an activation link to create a password. Email/telephone support is optional, and the ERP can be used to apply without emailing NYDA for an application pack or to submit. The FAQ does not state that new voucher applications are being accepted on the access date."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:35:00+02:00",
+      "next_review_at": "2027-01-04",
+      "created_at": "2026-12-21T17:35:00+02:00",
+      "updated_at": "2026-12-21T17:35:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. Current programme page identifies a self-service portal application flow and automated email activation; optional email support is not required to obtain the service information or submit an application. No current open/rolling intake statement was found on the official programme page or ERP FAQ, so intake remains INTAKE-UNKNOWN and this record must not be promoted as an open opportunity until the logged-in portal or another official public source confirms availability.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Check current voucher application availability through the logged-in NYDA ERP portal.",
+        "Confirm the applicant and every business member meet the 18–35 age and citizenship/permanent-residence conditions.",
+        "Confirm the business is 100% youth-owned and operating in South Africa.",
+        "Identify the exact approved service needed and confirm an NYDA-accredited business consultancy provider is available in the appropriate directory.",
+        "Use the portal to apply; the activation email is automated account verification and no email to NYDA is required to apply."
       ]
     }
   ]
