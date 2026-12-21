@@ -2,7 +2,7 @@
 
 **Research snapshot:** 14 December 2026  
 **Coverage:** South African national funding and procurement sources, with Gauteng/Johannesburg supplier channels highlighted.  
-**Access filter:** As of 21 December 2026, candidates that require an email to obtain material information, access application documents, initiate an application or submit are excluded from the shortlist. Optional email support is acceptable only when not required.  
+**Access filter:** As of 21 December 2026, candidates that require applicants to send an email to obtain material information, access application documents, initiate an application or submit are excluded from the shortlist. Self-service portal registration or automated email verification is acceptable; optional email support is acceptable only when not required.  
 **Purpose:** Internal editorial and verification register. This is not an endorsement, eligibility assessment, funding promise, tender alert, or legal opinion.
 
 ## Verification rules
