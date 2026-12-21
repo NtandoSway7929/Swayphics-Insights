@@ -188,3 +188,35 @@
   .community-signed-in{grid-template-columns:minmax(0,1fr);gap:14px}
   .community-profile-actions{justify-content:flex-start;gap:22px;padding-left:47px}
 }
+
+/* Clear, inline fallback when reader discussion data cannot be loaded */
+.insights-community.community-is-unavailable .community-auth-panel,
+.insights-community.community-is-unavailable .community-rating-panel,
+.insights-community.community-is-unavailable .community-review-panel,
+.insights-community.community-is-unavailable .community-comments-panel{
+  display:none;
+}
+.community-unavailable{
+  display:grid;
+  gap:10px;
+  margin:24px 0 0;
+  padding:18px 20px;
+  border:1px solid #d9e1f0;
+  border-left:3px solid #0152F4;
+  background:#f7f9ff;
+  color:#252a34;
+}
+.community-unavailable-title{
+  font-size:.94rem;
+  font-weight:700;
+  line-height:1.45;
+}
+.community-unavailable p{
+  margin:0;
+  color:#59616d;
+  font-size:.84rem;
+  line-height:1.65;
+}
+.community-unavailable .community-outline-button{
+  justify-self:start;
+}
