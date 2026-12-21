@@ -82,6 +82,7 @@ async function check(label, action) {
             assert.equal(await toggle.getAttribute("aria-expanded"), "true");
             assert.equal(await toggle.getAttribute("aria-label"), "Close navigation");
             assert.equal(await page.locator(".insights-header").evaluate(node => node.classList.contains("menu-open")), true);
+            assert.equal(await navigation.evaluate(node => node.classList.contains("is-open")), false);
             const zIndexes = await page.evaluate(() => ({
               header: getComputedStyle(document.querySelector(".insights-header")).zIndex,
               navigation: getComputedStyle(document.querySelector(".primary-navigation")).zIndex
