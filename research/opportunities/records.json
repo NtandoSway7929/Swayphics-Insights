@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -339,8 +339,8 @@
       "amount_currency": null,
       "amount_description": null,
       "amount_conditions": null,
-      "intake_status": "INTAKE-UPCOMING",
-      "publication_status": "PUB-SECOND-REVIEW",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": null,
       "closing_date": "2027-01-28",
       "closing_time": "23:55 SAST",
@@ -387,6 +387,14 @@
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-0002"
+        },
+        {
+          "id": "GATE-1003-D",
+          "label": "The OneDrive submission-link access process is not documented as a public self-service route in the reviewed tender pack; whether bidders can obtain access without issuer contact is unconfirmed.",
+          "gate_type": "unclear",
+          "applies_to": "applicant",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-0002"
         }
       ],
       "scored_criteria": [],
@@ -395,18 +403,14 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Register for the compulsory Microsoft Teams briefing before 15 January 2027 at 11:00."
+          "description": "The official tender pack says electronic submissions use a OneDrive link, but the public documents reviewed do not describe a public self-service process for obtaining that link."
         },
         {
           "step": 2,
-          "description": "Submit consolidated clarification questions by 19 January 2027 if required."
-        },
-        {
-          "step": 3,
-          "description": "Request the tender submission link and submit electronically before 28 January 2027 at 23:55 SAST."
+          "description": "Do not assume that the existing procurement_portal classification is correct, and do not email the issuer to request access. Keep this candidate on hold until the issuer publishes an accessible non-email route for all bidders."
         }
       ],
-      "submission_method": "procurement_portal",
+      "submission_method": "other",
       "official_links": [
         {
           "label": "Official DBSA RFP225/2026 full tender pack",
@@ -440,14 +444,14 @@
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
-      "verified_at": "2026-12-14T20:00:00+02:00",
-      "next_review_at": "2027-01-08",
+      "verified_at": "2026-12-21T17:08:00+02:00",
+      "next_review_at": "2027-01-05",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-14T20:00:00+02:00",
+      "updated_at": "2026-12-21T17:08:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Procurement opportunity for an organisation capable of managing professional secondments, not an employment vacancy.",
+      "correction_note": "Correction dated 21 December 2026: the tender pack requires electronic submission through a OneDrive link but does not document a publicly accessible self-service process for obtaining that link. The previous submission_method value of procurement_portal overstated what the public pack establishes and has been changed to other. Issuer intake remains open as advertised, but the opportunity is not on the active shortlist. No email was sent; reconsider only if a public issuer notice describes a non-email access route.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -1037,6 +1041,441 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1007",
+      "slug": "transnet-pipelines-tpl-2026-06-0383-7086-rfp-contaminated-sites-remediation",
+      "title": "Transnet Pipelines TPL/2026/06/0383/7086/RFP: Contaminated-site remediation and rehabilitation contractor list",
+      "issuer_name": "Transnet SOC Ltd",
+      "issuer_aliases": [
+        "Transnet Pipelines"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Establishment of a three-year approved list of contractors for remediation and rehabilitation of environmentally contaminated sites at Transnet Pipelines facilities and its pipeline network in Gauteng, Mpumalanga, North West, Free State and KwaZulu-Natal. Work is required as and when needed; appointment to the approved list does not guarantee task orders or contract volume.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "The RFP does not state a guaranteed contract value or volume. The approved list is intended for call-off work as and when required during a three-year period; prequalification is not a guarantee of subsequent work.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-11-26",
+      "closing_date": "2027-01-12",
+      "closing_time": "14:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng",
+        "Mpumalanga",
+        "North West",
+        "Free State",
+        "KwaZulu-Natal"
+      ],
+      "locations": [
+        "Transnet Pipelines facilities and pipeline network in the listed provinces"
+      ],
+      "sectors": [
+        "SEC-ENVIRONMENT-WATER-WASTE",
+        "SEC-ENGINEERING-ENERGY"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1007-A",
+          "label": "Provide at least two valid Professional Driving Permits in Category D for dangerous-goods transportation and the required proof that the trucks used are registered as dangerous-goods carriers, including the D-category operator-card/licence-disc evidence specified for the super-sucker trucks.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "GATE-1007-B",
+          "label": "Provide proof of registration of the proposed Safety Officer with SACPCMP or SAIOSH, as specified in the tender pack.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "GATE-1007-C",
+          "label": "Achieve at least 70 points out of 100 in the functionality evaluation; a bidder below the minimum is non-responsive and is not evaluated further.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1007-A",
+          "label": "Technical resources, equipment and specialist capacity",
+          "description": "The functionality evaluation examines the required remediation equipment and resources, including heavy plant and tipper/side-tip/skip trucks, together with the proposed personnel and environmental expertise. The tender pack lists requirements including four TLBs, two excavators, two rotovator/rotary-tiller machines and eight tipper/side-tipper/skip trucks. Check the complete equipment schedule and documentary proof requirements before bidding.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "SCORE-1007-B",
+          "label": "Relevant contaminated-soil remediation and rehabilitation experience",
+          "description": "The pack evaluates experience in remediation/rehabilitation of petroleum-hydrocarbon contaminated soil, including evidence of projects involving at least 200 cubic metres, supported by reference letters on client letterhead or completion certificates as specified.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        }
+      ],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete RFP pack free of charge from the National Treasury eTender Publication Portal and review the tender data, returnable schedules, framework agreement and scope of services."
+        },
+        {
+          "step": 2,
+          "description": "Check the organisation's dangerous-goods permits, Safety Officer registration, heavy equipment, truck fleet, environmental expertise and contaminated-soil remediation references against every prequalification and functionality requirement."
+        },
+        {
+          "step": 3,
+          "description": "Open Transnet's official website, select TENDERS, follow the link to its new eTender Portal, then use the Advertised Tenders and Sign In/Register functions to create or access the bidder's own company profile."
+        },
+        {
+          "step": 4,
+          "description": "Use that company profile to log an Intent to Bid and upload the required tender documents against this RFP. The pack says bids must be uploaded through the Transnet e-Tender Submission Portal and emailed bids are not accepted."
+        },
+        {
+          "step": 5,
+          "description": "Submit before 12 January 2027 at 14:00 SAST. Transnet advises bidders to complete uploads at least one day before closing."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Full official Transnet Pipelines RFP pack on National Treasury eTender",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=29058e04-14b7-44e4-8e58-4b4d5d62bc0e.pdf&downloadedFileName=Nov+Final+Merged+PDF.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Transnet official website and eTender Portal entry point",
+          "url": "https://www.transnet.net/",
+          "source_type": "issuer_procurement_portal"
+        },
+        {
+          "label": "National Treasury eTender Publication Portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1007-A",
+          "source_title": "Transnet Pipelines RFP TPL/2026/06/0383/7086/RFP – full tender pack",
+          "source_issuer": "Transnet SOC Ltd",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=29058e04-14b7-44e4-8e58-4b4d5d62bc0e.pdf&downloadedFileName=Nov+Final+Merged+PDF.pdf",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "geography_scope",
+            "mandatory_gates",
+            "scored_criteria",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official 95-page RFP pack confirms issue date 26 November 2026, close 12 January 2027 at 14:00, a three-year approved contractor list covering Gauteng, Mpumalanga, North West, Free State and KwaZulu-Natal, and electronic submission through Transnet's self-service e-Tender Submission Portal. The pack instructs bidders to register their own company profile, log an Intent to Bid and upload documents; emailed bids are not accepted. It sets prequalification requirements for two Category D PrDPs/dangerous-goods truck registration and a registered Safety Officer, plus a 70/100 functionality threshold. Equipment and specialist-experience details are recorded in the scoring criteria. The clarification meeting is labelled non-compulsory, but its front-page table gives 8 December while the narrative text says 8 October and asks for email RSVP by 5 December; this conflict is retained as an editorial caveat, not an application gate."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:08:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T17:08:00+02:00",
+      "updated_at": "2026-12-21T17:08:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The application route itself is a public self-service Transnet e-Tender Submission Portal; bidders register a company profile, log an Intent to Bid and upload documents without emailing the issuer. However, the non-compulsory clarification meeting date conflicts within the tender pack (front matter: 8 December 2026; narrative: 8 October 2026) and the optional RSVP required email by 5 December. Do not treat the meeting RSVP as compulsory or direct applicants to email. Keep unpublished pending independent review of the full pack and any publicly posted addenda. An approved-list appointment is not a guaranteed contract or work volume.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the organisation can meet the Category D dangerous-goods permit and truck-registration prequalification requirements.",
+        "Prepare the Safety Officer's SACPCMP or SAIOSH registration evidence.",
+        "Check the complete tender schedule for the specified TLBs, excavators, rotovators/rotary tillers and tipper/side-tip/skip trucks, including ownership or lease evidence.",
+        "Prepare the environmental specialist CVs and evidence of contaminated-soil remediation/rehabilitation projects, including the minimum project volume and reference or completion evidence required by the pack.",
+        "Confirm functionality evidence can reach the 70-point minimum.",
+        "Register the bidder's own company profile on Transnet's eTender Portal, log an Intent to Bid and upload the response before the deadline.",
+        "Do not assume placement on the approved list guarantees call-off work."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1008",
+      "slug": "gauteng-gde-gt-gde-047-2026-learner-educator-furniture",
+      "title": "Gauteng Department of Education GT/GDE/047/2026: Learner and educator furniture supply and delivery",
+      "issuer_name": "Gauteng Department of Education",
+      "issuer_aliases": [
+        "GDE",
+        "Gauteng Education"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Appointment of service providers to supply and deliver learner and educator furniture to Gauteng Department of Education institutions for a fixed three-year term. Suppliers may select the Gauteng regions for which they are bidding. The tender requires substantial furniture-manufacturing workshop, equipment, transport, staffing, technical-standard and delivery capacity.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "The reviewed tender documents do not state an overall contract value or guaranteed order volume. Pricing must be completed in the official Section 2 schedule.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "GDE Warehouse, 649 Rood Street, Hermanstad, Pretoria, and designated Gauteng schools"
+      ],
+      "sectors": [
+        "SEC-MANUFACTURING",
+        "SEC-EDUCATION-TRAINING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1008-A",
+          "label": "Submit duly completed and signed original Section 1 and Section 2 tender documents, including the pricing schedule, with all pages included. A joint venture, consortium or partnership must include the required signed and dated teaming agreement.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-B",
+          "label": "Provide proof relating to the Furniture Manufacturing Workshop (FMW): title deed or other ownership document, proof of financing, or a lease agreement signed by both parties where the bidder is not the owner.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-C",
+          "label": "Provide ownership or valid lease evidence for at least one item of machinery in each of the four specified manufacturing categories: panel processing; solid wood and structure; finishing and support; and metal working.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-D",
+          "label": "Score at least 70 out of 100 in the functionality evaluation. Shortlisted bidders are also subject to a site visit and must score at least 40 out of 60 in that separate site-visit evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1008-A",
+          "label": "Manufacturing and delivery capacity",
+          "description": "The tender evaluates the manufacturing workshop and machinery, and requires evidence for three trucks each with tare weight of at least 8,000 kg and GVM no more than 16,000 kg. It also specifies at least three drivers with Code C1 or higher licences and valid PrDP Goods Category G permits. Truck ownership, lease or letter-of-intent evidence and roadworthy documentation are specified in the pack.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "SCORE-1008-B",
+          "label": "Human resources and project management",
+          "description": "The tender calls for one Project Manager with an NQF level 5 qualification in Project Management and at least three years' project-management experience; one Administrator with at least NQF level 4; four carpenters with Trade Test Certificates; and four welders with Trade Test Certificates. Erratum 1 corrects the Project Manager criterion allocation to 10 points.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-C"
+        },
+        {
+          "id": "SCORE-1008-C",
+          "label": "Furniture supply and delivery references",
+          "description": "The pack asks for five signed reference letters on client letterhead for completed furniture supply-and-delivery projects in the previous five years. The scoring table assigns 25 points for five qualifying letters and zero points for no reference letter; each accepted letter must include the specified project details, scope, dates and signature.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        }
+      ],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the tender documents from the National Treasury eTender Publication Portal or the Gauteng Provincial Government advertised open tenders portal. The tender pack lists email as an alternative document-request route, but public portal access is available and an email request is not necessary."
+        },
+        {
+          "step": 2,
+          "description": "Review Section 1, Section 2A/pricing schedules, Annexure A, the official Questions and Answers document and Erratum 1 together. Erratum 1 replaces specified furniture descriptions, sets a maximum four-week delivery lead time from purchase order, and corrects the Project Manager points allocation and criteria."
+        },
+        {
+          "step": 3,
+          "description": "Assess whether the bidder can evidence the Furniture Manufacturing Workshop, the four machinery categories, three qualifying trucks, three qualifying drivers, required personnel, SANS compliance and the required furniture-project references."
+        },
+        {
+          "step": 4,
+          "description": "Complete the official Section 1 and Section 2 documents separately, include every page, all signatures and the required pricing and supporting documents."
+        },
+        {
+          "step": 5,
+          "description": "The official Questions and Answers document confirms that submission is physical hardcopy only. The downloaded Section 1 copy reviewed for this record appears to leave the SBD1 tender-box location field blank even though the Q&A refers bidders to that page; verify the complete official submission address from a publicly available issuer document before arranging delivery. Do not email the bid."
+        },
+        {
+          "step": 6,
+          "description": "The official Q&A confirms the closing deadline is 15 January 2027 at 11:00. Late bids are not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official GT/GDE/047/2026 Section 1 tender document",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=3f698fe4-e037-4ad8-b99e-d837c08e84be.pdf&downloadedFileName=GT+GDE+047+2026+-+Section+1.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official Gauteng Department of Education Questions and Answers",
+          "url": "https://www.etenders.gov.za/Home/Download/?blobName=cd05ae45-a238-4a23-86aa-40cef2b4a625.pdf&downloadedFileName=Questions+%26+Answers++GT+GDE+047+2026.pdf",
+          "source_type": "official_clarification"
+        },
+        {
+          "label": "Official GT/GDE/047/2026 Erratum 1",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=a431a123-6a35-4151-a0cb-b3c27cc5ddf0.pdf&downloadedFileName=Erratum+1+GT+GDE+047+2026.pdf",
+          "source_type": "official_corrigendum"
+        },
+        {
+          "label": "Gauteng Provincial Government advertised open tenders portal",
+          "url": "https://e-tenders.gauteng.gov.za/Pages/Advertised-Open-Tenders.aspx",
+          "source_type": "issuer_procurement_portal"
+        },
+        {
+          "label": "National Treasury eTender Publication Portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1008-A",
+          "source_title": "GT/GDE/047/2026 Section 1 – invitation, scope, eligibility, requirements and evaluation",
+          "source_issuer": "Gauteng Department of Education",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=3f698fe4-e037-4ad8-b99e-d837c08e84be.pdf&downloadedFileName=GT+GDE+047+2026+-+Section+1.pdf",
+          "published_date": "2026-10-23",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "geography_scope",
+            "mandatory_gates",
+            "scored_criteria",
+            "application_steps",
+            "submission_method",
+            "briefing_required",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official 75-page Section 1 reviewed. Confirms three-year furniture supply and delivery scope, Gauteng delivery locations, Furniture Manufacturing Workshop ownership/lease/financing evidence, machinery in four manufacturing categories, three qualifying trucks and three drivers, specified project and production personnel, SANS standards, a 70/100 functionality threshold and a later site-visit threshold of 40/60 for shortlisted bidders. The document identifies a 12-month warranty and delivery to the GDE Warehouse at 649 Rood Street, Hermanstad, Pretoria, or designated schools. The extracted first-page SBD1 tender-box location field appears blank in the copy reviewed."
+        },
+        {
+          "id": "SRC-1008-B",
+          "source_title": "GT/GDE/047/2026 official Questions and Answers",
+          "source_issuer": "Gauteng Department of Education",
+          "source_type": "official_clarification",
+          "url": "https://www.etenders.gov.za/Home/Download/?blobName=cd05ae45-a238-4a23-86aa-40cef2b4a625.pdf&downloadedFileName=Questions+%26+Answers++GT+GDE+047+2026.pdf",
+          "published_date": "2026-12-14",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "closing_date",
+            "closing_time",
+            "submission_method",
+            "applicant_types",
+            "application_steps"
+          ],
+          "evidence_note": "Official public Q&A confirms physical hardcopy submission only and closing on 15 January 2027 at 11:00. It says any interested bidders may apply and that non-manufacturers are not automatically excluded; however, non-owners of the Furniture Manufacturing Workshop must comply with the workshop lease/financing evidence requirement. The Q&A directs bidders to the SBD1 address on Section 1 page 1, which should be rechecked against a complete public issuer copy because that field appeared blank in the downloaded document reviewed."
+        },
+        {
+          "id": "SRC-1008-C",
+          "source_title": "GT/GDE/047/2026 Erratum 1",
+          "source_issuer": "Gauteng Department of Education",
+          "source_type": "official_corrigendum",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=a431a123-6a35-4151-a0cb-b3c27cc5ddf0.pdf&downloadedFileName=Erratum+1+GT+GDE+047+2026.pdf",
+          "published_date": "2026-12-14",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "scored_criteria",
+            "application_steps",
+            "summary"
+          ],
+          "evidence_note": "Official Erratum 1 replaces specified learner/educator furniture specifications, changes the delivery lead time to no more than four weeks from receipt of the purchase order, and corrects the Project Manager functionality criterion to a minimum NQF level 5 Project Management qualification and at least three years' project-management experience, with the criterion allocated 10 points. Other tender conditions remain unchanged."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:08:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T17:08:00+02:00",
+      "updated_at": "2026-12-21T17:08:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The public Q&A confirms any interested bidder may submit and non-manufacturers are not automatically disqualified, but a bidder that does not own the Furniture Manufacturing Workshop must meet the lease/financing evidence rule; manufacturing machinery, vehicle, staffing, functionality and later site-visit requirements remain material. This is not a simple reseller opportunity. The Section 1 copy retrieved for review appears to have a blank SBD1 tender-box location field while the Q&A tells bidders to use that address. Do not publish or direct submission until the exact physical address is confirmed from a complete official public notice/document. No issuer email was sent.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the exact physical tender-box address from a complete official issuer document before arranging delivery.",
+        "Check the bidder's Furniture Manufacturing Workshop ownership evidence, signed lease or financing documentation.",
+        "Confirm access to at least one qualifying machine in each of the four manufacturing categories and prepare ownership/lease evidence.",
+        "Confirm three qualifying trucks, vehicle records, roadworthy certificates and three Code C1-or-higher drivers with PrDP Goods Category G.",
+        "Prepare the Project Manager CV and NQF level 5 Project Management qualification plus three years of experience.",
+        "Prepare the Administrator, four carpenters and four welders' required qualifications and trade certificates.",
+        "Prepare five qualifying signed furniture supply-and-delivery reference letters to target all 25 company-experience points.",
+        "Prepare the project methodology, logistics plan, risk-mitigation strategies and SANS-compliant quality controls.",
+        "Apply Erratum 1's corrected furniture specifications and four-week maximum delivery lead time.",
+        "Complete both official tender sections and the pricing schedule, and deliver sealed physical hardcopy by 15 January 2027 at 11:00."
       ]
     }
   ]
