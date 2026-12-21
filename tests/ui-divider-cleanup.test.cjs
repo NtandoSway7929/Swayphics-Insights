@@ -107,9 +107,18 @@ test("interactive controls keep their visible boundaries and keyboard focus indi
   assert.match(insights, /:focus-visible\{outline:2px solid/);
 });
 
+
+test("homepage tool callouts use full-width content and inset padding on mobile", () => {
+  const css = readCss("insights.css");
+  assert.match(css, /\.insights-tool-promo\{[^}]*grid-template-columns:minmax\(0,1fr\);[^}]*padding:22px 18px/);
+  assert.match(css, /\.insights-tool-promo\{[^}]*align-items:start;justify-items:stretch/);
+  assert.match(css, /\.insights-tool-promo>div\{width:100%;min-width:0\}/);
+  assert.match(css, /\.insights-tool-promo a\{[^}]*min-height:44px;[^}]*white-space:normal/);
+});
+
 test("all published pages use refreshed stylesheet versions", () => {
   const expected = new Map([
-    ["insights.css", "20261221-footer-group-polish-1"],
+    ["insights.css", "20261221-tool-promo-mobile-spacing-1"],
     ["community.css", "20261221-clean-ui-1"],
     ["newsletter.css", "20261221-clean-ui-1"],
     ["brand-gradient.css", "20261221-clean-ui-1"],
@@ -122,7 +131,7 @@ test("all published pages use refreshed stylesheet versions", () => {
     for (const match of html.matchAll(/href="\/(insights|community|newsletter|brand-gradient|divisions)\.css\?v=([^"]+)"/g)) {
       const stylesheet = match[1] + ".css";
       const expectedVersion = stylesheet === "insights.css" && relativePath === "index.html"
-        ? "20261221-footer-group-polish-1"
+        ? "20261221-tool-promo-mobile-spacing-1"
         : expected.get(stylesheet);
       assert.equal(match[2], expectedVersion, relativePath + " must load the refreshed " + stylesheet);
     }
