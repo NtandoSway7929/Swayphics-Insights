@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,277 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1016",
+      "slug": "ggda-11-2026-27-integrated-marketing-communications",
+      "title": "GGDA/11/2026-27: Integrated marketing and communications agency",
+      "issuer_name": "Gauteng Growth and Development Agency",
+      "issuer_aliases": [
+        "GGDA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "GGDA seeks an integrated marketing and communications agency for 36 months to provide multimedia campaigns, strategic communications, digital marketing, public relations, media buying and placement, creative/content production, design, media liaison and monitoring in support of the GGDA Group and its subsidiaries. Scope covers global and domestic trade, investment and export promotion, economic infrastructure, SEZs, industrial parks, investment-ready projects and subsidiary communications. Subsidiary-specific assignments are separately scoped and costed, subject to approval.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No fixed budget or contract value is stated in the reviewed tender pack. The price proposal is a separate sealed financial envelope; subsidiary-specific assignments are separately scoped and costed when approved.",
+      "amount_conditions": "The tender offer must remain valid for 120 days from 22 January 2027. Separate pricing is required for the financial proposal and for subsidiary-specific work after individual approval.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-01-22",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria"
+      ],
+      "sectors": [
+        "SEC-CREATIVE-MEDIA-DESIGN",
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1016-A",
+          "label": "Attend the compulsory GGDA briefing on 14 January 2027 at 11:00 and ensure the bidding entity is entered on the compulsory briefing register. For a JV/consortium/partnership, the tender says the arrangement must be indicated or all parties must sign the register. The tender PDF lists the venue as The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria; GGDA's tender detail webpage describes it as an online briefing while displaying the same physical address, so meeting mode requires public clarification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A",
+          "due_at": "2027-01-14T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-1016-B",
+          "label": "Submit a fully completed and signed SBD1 Invitation to Bid and SBD4 Bidder Disclosure. The tender states that failure to attend the compulsory briefing or provide the compulsory signed documents results in disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        },
+        {
+          "id": "GATE-1016-C",
+          "label": "Sign and submit the Integrity Pact for Businesses. A joint venture or consortium must submit a fully signed agreement identifying revenue split and participation percentages; each party must provide its own TCS PIN and CSD report.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        },
+        {
+          "id": "GATE-1016-D",
+          "label": "Provide SARS Tax Compliance Status PIN and National Treasury CSD registration report. Submit a valid SANAS-accredited B-BBEE verification certificate or the applicable EME/QSE sworn affidavit; a JV/consortium requires a consolidated SANAS-accredited B-BBEE certificate.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        },
+        {
+          "id": "GATE-1016-E",
+          "label": "Submit the technical proposal, relevant company profile and campaign portfolio, signed forms, shareholder/member certified identity documents, current company registration/director records and the CV/qualification evidence required for the proposed account manager, content creator/writer, graphic designer and marketing specialists.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal_and_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        },
+        {
+          "id": "GATE-1016-F",
+          "label": "Submit two separate sealed envelopes at the TIH bid box: the technical proposal (one original hardcopy plus matching USB copy) and the financial proposal (one original hardcopy plus matching USB copy). Mark the envelopes with GGDA/11/2026-27/INTEGRATED MARKETING and lodge them by 22 January 2027 at 11:00 at The Innovation Hub Management Company, 1 Mark Shuttleworth Street, Lynnwood, Pretoria. Email, fax, telegram and similar bid submissions are not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1016-A",
+          "label": "Section A technical/functionality evaluation: 70 points; minimum 50",
+          "description": "Company experience in multimedia marketing/communications (10); portfolio of previous multimedia, content and media-buying projects plus recent reference letters (15); methodology/tools/platforms/timelines (15); account manager profile (10); content creator/writer portfolio and qualification (10); graphic designer creative portfolio and qualification (10). The full tender pack also sets further detailed criteria and evidence requirements for the named roles.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        },
+        {
+          "id": "SCORE-1016-B",
+          "label": "Section B face-to-face presentation: 30 points; minimum 20",
+          "description": "Only bidders scoring at least 50/70 in Section A proceed to a 30-minute presentation followed by a 15-minute question-and-answer session. Presentation covers understanding of GGDA's scope, proposed methodology, creative/multimedia capability, media buying and strategic delivery. At least 20/30 is required.",
+          "gate_type": "scored",
+          "applies_to": "technical_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        },
+        {
+          "id": "SCORE-1016-C",
+          "label": "Overall functionality: 100 points; minimum 70",
+          "description": "The bidder must pass both sectional thresholds: at least 50/70 in the written technical evaluation and at least 20/30 in the face-to-face presentation. Only bidders reaching at least 70/100 proceed to price and specific-goals evaluation.",
+          "gate_type": "scored",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1016-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "Bids passing the 70/100 functionality threshold proceed to the 80/20 preference-point system: 80 price points and 20 specific-goal points. Valid B-BBEE evidence is required to claim applicable points.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1016-A"
+        }
+      ],
+      "exclusions": [
+        "Bids from persons in the service of the State, companies with directors who are persons in the service of the State, or close corporations with state-employed members are excluded.",
+        "Bids submitted by email, fax, telegram, telex or similar electronic channel are not accepted.",
+        "Bidders that fail to attend and sign the compulsory briefing register are disqualified.",
+        "Bidders that fail either Section A 50/70 or Section B 20/30, or the overall 70/100 functionality threshold, do not progress to the 80/20 price/specific-goals stage."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete official GGDA/11/2026-27 tender pack from the public GGDA tender page. No email request, portal credential or issuer email is needed to obtain the documentation."
+        },
+        {
+          "step": 2,
+          "description": "Assess whether the organisation can provide integrated multimedia campaigns, strategic marketing, digital advertising, PR and media liaison, media planning/buying/placement, creative and content production, media monitoring and investment/trade/export promotion for 36 months."
+        },
+        {
+          "step": 3,
+          "description": "Attend the compulsory briefing on 14 January 2027 at 11:00 and ensure the bidder entity is recorded on the register. The PDF gives The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria as venue; GGDA's detail page calls it online while retaining the same address. Seek public clarification of the mode and ensure attendance is recorded."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the technical proposal, company profile, evidence of multimedia marketing/communications experience, portfolio and signed reference letters dated within the last three years, detailed methodology, tools/platforms, timelines and quality-assurance plan."
+        },
+        {
+          "step": 5,
+          "description": "Prepare the proposed account manager, content creator/writer, graphic designer and other specialist CVs, valid qualifications and creative/content portfolios in the annexure formats. Section A requires at least 50/70 to qualify for presentation."
+        },
+        {
+          "step": 6,
+          "description": "Complete SBD1, SBD4, Integrity Pact, CSD/TCS records, B-BBEE certificate/affidavit and SBD6.1; add a signed JV/consortium agreement and consolidated B-BBEE evidence if applicable."
+        },
+        {
+          "step": 7,
+          "description": "Prepare two separate sealed envelopes, each with one original hardcopy and one matching USB copy: Envelope 1 technical proposal; Envelope 2 financial/pricing proposal. Keep the detailed price outside the technical envelope."
+        },
+        {
+          "step": 8,
+          "description": "Deposit both envelopes into The Innovation Hub Management Company bid box, The Innovation Centre reception, 1 Mark Shuttleworth Street, Lynnwood, Pretoria, by 22 January 2027 at 11:00 SAST. Email/fax bids are not accepted. Optional written enquiries are restricted to GGDA's nominated email addresses and must be submitted by 19 January 2027; no enquiry email is required to obtain the full tender pack or submit a bid."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official GGDA/11/2026-27 Integrated Marketing tender page",
+          "url": "https://ggda.co.za/tender/appointment-of-service-provider-to-assist-ggda-with-integrated-marketing-and-communications-agency-to-provide-multimedia-campaigns-public-relations-and-media-buying-services-for-a-period-of-thirty-si/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official GGDA/11/2026-27 full tender pack (57-page PDF)",
+          "url": "https://ggda.co.za/wp-content/uploads/2026/12/GGDA-11-2026-27-INTERGRATED-MARKETING.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "GGDA official tenders register",
+          "url": "https://ggda.co.za/tenders/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1016-A",
+          "source_title": "GGDA/11/2026-27 Integrated Marketing – Invitation to Bid and Terms of Reference",
+          "source_issuer": "Gauteng Growth and Development Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://ggda.co.za/wp-content/uploads/2026/12/GGDA-11-2026-27-INTERGRATED-MARKETING.pdf",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T18:15:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full 57-page official GGDA tender pack, visually inspected at cover page and read at scope, administration, briefing and evaluation sections on 21 December 2026. Cover confirms issue 11 December 2026; GGDA/11/2026-27/INTEGRATED MARKETING; closing 22 January 2027 at 11:00; 120-day validity; compulsory briefing 14 January 2027 at 11:00; briefing venue printed as The Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria; two-envelope hardcopy+USB physical bid submission to TIH bid box. The GGDA detail webpage (separate source) calls this an online briefing session but lists the same physical address, creating a briefing-mode inconsistency that must be corrected publicly. The 36-month scope includes integrated marketing/communications, multimedia campaigns, digital marketing, PR, media buying and placement, creative/content production and media monitoring. Mandatory forms include SBD1, SBD4, pricing schedule, Integrity Pact, compulsory briefing register and CSD/TCS/B-BBEE, with JV agreement and consolidated B-BBEE where applicable. Section A is 70 points with 50 minimum; experience, portfolio/references, methodology, account manager, content creator/writer and graphic designer are scored. Section B is face-to-face presentation worth 30 with 20 minimum; overall functionality requires at least 70/100. Successful bids progress to 80/20. Optional written inquiries are to nominated GGDA emails by 19 January 2027, but the complete tender pack is publicly downloadable and no email is required for access or bid submission. Bid email/fax/telegram not accepted."
+        },
+        {
+          "id": "SRC-1016-B",
+          "source_title": "GGDA/11/2026-27 Integrated Marketing official tender detail page",
+          "source_issuer": "Gauteng Growth and Development Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://ggda.co.za/tender/appointment-of-service-provider-to-assist-ggda-with-integrated-marketing-and-communications-agency-to-provide-multimedia-campaigns-public-relations-and-media-buying-services-for-a-period-of-thirty-si/",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T18:15:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "briefing_venue"
+          ],
+          "evidence_note": "Official GGDA tender detail page accessed 21 December 2026. Confirms 11 December 2026 publication and 22 January 2027 11:00 closing time. It labels the 14 January 2027 11:00 session as a compulsory online briefing but displays the physical Innovation Centre, 1 Mark Shuttleworth Street, Lynnwood, Pretoria as the venue. This conflicts with the PDF cover's direct venue field. Retain the compulsory nature and time; public correction is required to settle whether online, in person or hybrid and the attendance mechanism."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T18:15:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T18:15:00+02:00",
+      "updated_at": "2026-12-21T18:15:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full pack and opportunity page are publicly accessible directly; optional questions must be addressed to nominated GGDA emails by 19 January 2027, but email is not required to obtain the documents, access the bid process or submit. Tender submissions must be physical and email/fax bids are rejected. Critical briefing-mode discrepancy: the PDF cover says compulsory briefing and gives a physical Innovation Centre venue (1 Mark Shuttleworth Street) on 14 January 2027 at 11:00. The official GGDA detail page calls it an 'online' briefing but displays the same venue/address; the pack also requires a compulsory signed attendance register. Do not infer a virtual link or physical-only session; obtain an official public correction and exact attendance method before publishing the briefing details. Until then, record remains PUB-VERIFICATION-REQUIRED, despite the official deadline and tender process indicating open intake. No email to GGDA was sent.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-14T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Check for a public official clarification of whether the compulsory 14 January 2027 briefing is in-person, online or hybrid and how attendance will be recorded.",
+        "Confirm the organisation can support GGDA's 36-month multimedia campaign, public relations, digital marketing, media buying and communications scope.",
+        "Prepare a relevant company profile showing years in multimedia marketing/communications, an extensive portfolio and signed contactable reference letters no older than three years.",
+        "Prepare the technical methodology, tools/platforms, timelines, account manager CV and qualifications, content creator/writer portfolio, graphic designer creative portfolio and relevant team CVs.",
+        "Ensure the written technical submission can score at least 50/70 and the face-to-face pitch can score at least 20/30 to reach the overall 70/100 threshold.",
+        "Complete SBD1, SBD4, Integrity Pact, CSD, SARS TCS, B-BBEE evidence and SBD6.1; add JV/consortium and consolidated B-BBEE evidence where relevant.",
+        "Keep technical and financial proposals in separate sealed envelopes, each containing one original hardcopy and one matching USB copy.",
+        "Deliver both sealed envelopes to the TIH bid box at 1 Mark Shuttleworth Street, Lynnwood, Pretoria, by 22 January 2027 at 11:00 SAST.",
+        "If a written tender question is essential, it must use the nominated GGDA enquiry email route by 19 January 2027; under the no-email research constraint, do not email the issuer and rely only on a public correction."
       ]
     }
   ]
