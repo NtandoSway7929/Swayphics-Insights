@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-21",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,311 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1029",
+      "slug": "cbrta-internet-connectivity-voip-email-dr-bc-60-months",
+      "title": "C-BRTA/HO/2026-2027/07: Internet connectivity, VoIP, virtual PABX, email/Mimecast, disaster recovery and business continuity services",
+      "issuer_name": "Cross-Border Road Transport Agency",
+      "issuer_aliases": [
+        "C-BRTA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "C-BRTA invites a specialist managed-services provider for a 60-month contract to modernise and operate internet connectivity, WAN and edge security across its Centurion head office and seven regional offices; deliver authoritative DNS/domain hosting, managed email services, Mimecast security and archiving, and provide VoIP, cloud PABX, SIP trunking and Microsoft Teams voice integration; and host/operate a Tier III disaster-recovery site plus a separate business-continuity alternative recovery workplace. Scope includes design, migration, hardware and subscription provisioning, security, monitoring, 24/7 support, incident management, replication, DR testing, business-continuity workstations, executive boardroom facilities, call management and full managed-service reporting.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated total contract value or fixed minimum expenditure is stated. The 100-page RFB provides a five-year pricing schedule with once-off setup/installation, monthly unit cost, total monthly cost and separate Year 1–5 totals for internet/connectivity, firewall subscriptions, network/domain services, email hosting/security/archiving, disaster-recovery and business-continuity site services, VoIP/cloud PABX/Teams, SIP/PSTN and voice users. The schedule includes 220 voice users; the service context includes 188 existing Teams Direct Routing users.",
+      "amount_conditions": "Contract term is 60 months, from 1 April 2027 through 31 March 2032. Full service readiness/Go-Live is a contractual milestone of 1 April 2027; implementation window is 60 calendar days and the RFB says contract award is therefore anchored no later than 31 January 2027. Late delivery may trigger service credits. Prices are required across five years and include once-off plus monthly/yearly prices. The tender uses an 80/20 preference system.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-11-26",
+      "closing_date": "2027-01-29",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [
+        "C-BRTA Head Office, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, plus seven regional offices across South Africa; DR data centre must be 10–40 km from Centurion head office; separate BC alternative recovery work area"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1029-A",
+          "label": "Submit valid Tier III certification issued by an accredited/recognised certification body, or an official letter confirming current Tier III certification, for the data-centre facility proposed to host C-BRTA's disaster-recovery environment. Non-submission is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_dr_site",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-B",
+          "label": "Complete and sign Annexure A with the physical address and GPS coordinates of the proposed DR data centre and provide a current municipal statement showing that same physical address. The DR site must be in South Africa and 10–40 kilometres from the C-BRTA head office in Centurion. Non-submission is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "dr_site",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-C",
+          "label": "Complete and sign Annexure B with the physical address and GPS coordinates of the proposed business-continuity alternative recovery site and provide a current municipal statement showing that same physical address. Non-submission is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "bc_site",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-D",
+          "label": "Complete and sign Annexure C to confirm acceptance of C-BRTA's required service levels and Annexure D to confirm acceptance of the implementation timelines. Both are YES-marked immediate-disqualification items.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission_and_delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-E",
+          "label": "Submit the complete five-year pricing proposal in Annexure E, including once-off installation/configuration, monthly service costs and Year 1–Year 5 pricing for all in-scope components. Non-submission of the pricing schedule is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-F",
+          "label": "Meet the Phase 3 technical functionality minimum of 70/100 to proceed to the site visit/inspection phase. The evaluation requires CVs/skills and experience tables for resources covering internet/connectivity/network/email and disaster-recovery/business-continuity services, past-performance references from similar locally completed projects over the last 10 years, and a technically complete solution covering all 55 functionality points.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-G",
+          "label": "Make the bidder's premises, proposed Tier III DR data centre and BC alternative recovery site available for C-BRTA's physical Phase 4 site visit. The site-visit evaluation is 100 points and requires at least 60/100 to proceed to price and specific-goal evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_sites",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-H",
+          "label": "For bidders with offices in the Republic of South Africa, physically hand-deliver or courier the signed original tender to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, bid box at reception. Sign the reception delivery register and include a matching soft copy on USB. Main bid conditions clause 3.42 expressly rejects internet/email bids from RSA-office bidders, notwithstanding any conflicting wording in the SBD1 annexure.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1029-A",
+          "label": "Phase 3 technical functionality: 100 points; minimum 70",
+          "description": "Key resource skills and experience 20 points: internet/connectivity/network/email resource 15+ years=10, 9–14=8, 4–8=5, 0–3=0; DR/BC resource 25+ years=10, 16–24=8, 8–15=5, 0–7=0. Past performance 25 points: locally completed similar projects within the last 10 years; internet/connectivity/network/email 7+ projects=15, 5–6=10, 3–4=5, 0–2=0; DR/BC projects 5+=10, 3–4=8, 1–2=5, none=0. Key functionality 55 points: enterprise internet access (6), network architecture (5), failover (3), email hosting/routing (3), email security (3), email archiving/retrieval (3), firewall (5), DR architecture (3), DR methodology (3), DR planning/support (3), BC work-area approach (5), environmental facilities (3), BC network communications (3), VoIP/cloud PABX/Teams solution (4) and architecture (3).",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "SCORE-1029-B",
+          "label": "Phase 4 site-visit/inspection functionality: 100 points; minimum 60",
+          "description": "C-BRTA physically inspects the bidder's premises and proposed DR and BC sites. Categories: DR data-centre facility/resilience (20); physical security/access control (15); DR infrastructure/connectivity readiness (15); BC work-recovery area (20); executive boardroom/management facilities (10); communications and user connectivity (10); supporting facilities and operational readiness (10). Evidence must be physically demonstrated; inadequate evidence receives zero for the affected criterion.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_sites",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1029-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "Only bidders who pass Phase 3 (70/100), Phase 4 site inspection (60/100) and administrative compliance progress to the 80/20 phase. Specific goals: B-BBEE Level 1–4 (10 points), women-owned enterprises (5) and enterprises owned by disabled people (5). Submit B-BBEE evidence/sworn affidavit, CSD and medical report for disability-owned claim.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        }
+      ],
+      "exclusions": [
+        "Failure to submit Tier III certification, Annexure A (DR-site address/GPS/municipal statement), Annexure B (BC recovery site address/GPS/municipal statement), signed Annexure C service-level confirmation or Annexure D implementation-timeline confirmation results in immediate disqualification.",
+        "Phase 3 technical score below 70/100 does not proceed to Phase 4.",
+        "Phase 4 site inspection score below 60/100 does not proceed to price/specific-goals evaluation.",
+        "A bidder with offices in South Africa may not submit by email/internet under main clause 3.42, despite conflicting SBD1 wording.",
+        "The DR data centre must be Tier III or higher and 10–40 km from C-BRTA's Centurion head office; a separate physically available BC recovery site is also mandatory."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full 100-page official C-BRTA/HO/2026-2027/07 RFB from the public C-BRTA tender page or direct PDF. No email request, login or access credential is required to obtain the bid pack."
+        },
+        {
+          "step": 2,
+          "description": "Check whether the bidder can genuinely supply all integrated managed services for 60 months: redundant enterprise internet across the Centurion head office and seven regional offices, WAN/SD-WAN/edge security and firewalls, domain hosting and authoritative DNS, managed email, Mimecast security/archiving/DMARC, Cloud PABX/VoIP/Teams/SIP trunking, number porting, DR hosting/replication/testing and a separate BC recovery workspace."
+        },
+        {
+          "step": 3,
+          "description": "Secure a Tier III-certified DR data centre in South Africa located 10–40 km from C-BRTA's Centurion head office; obtain the current Tier III certificate/status letter."
+        },
+        {
+          "step": 4,
+          "description": "Complete Annexure A with the DR site's physical address and GPS coordinates and attach a current municipal statement showing the same physical address."
+        },
+        {
+          "step": 5,
+          "description": "Secure a separate, operational BC alternative recovery site with workstations/seating for at least 36 people, executive boardroom and communications facilities, secure access, power/network, printing/scanning/copying and suitable staff facilities. Complete Annexure B with address/GPS and attach current municipal statement."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the bidder's premises, DR data centre and BC recovery site for physical inspection. The 100-point inspection covers facility/resilience, physical security, DR infrastructure/connectivity, BC work area, executive boardroom, communications and operational readiness."
+        },
+        {
+          "step": 7,
+          "description": "Assemble internet/connectivity/network/email resources and DR/BC specialists with the scored experience thresholds. Prepare CVs and skills tables: internet/network/email key resource 15+ years for full 10 points; DR/BC key resource 25+ years for full 10 points."
+        },
+        {
+          "step": 8,
+          "description": "Prepare similar completed project references from the last ten years: internet/connectivity/network/email 7+ projects for 15 points; DR/BC 5+ for 10 points. Each reference should identify client, scope, period and contact details."
+        },
+        {
+          "step": 9,
+          "description": "Write a complete technical proposal covering the 55-point key-functionality matrix: internet access, network architecture/failover, email hosting/security/archiving, firewall, DR design/method/support, BC work area/environment/network, and VoIP/Cloud PABX/Teams solution and architecture."
+        },
+        {
+          "step": 10,
+          "description": "Confirm acceptance of all mandatory service levels in Annexure C and implementation deadlines in Annexure D. Full-service go-live is 1 April 2027; contract award is anchored no later than 31 January 2027 and implementation has a 60-day core window; late delivery may trigger service credits."
+        },
+        {
+          "step": 11,
+          "description": "Complete the five-year Annexure E pricing schedule including once-off configuration, monthly and annual prices for internet/connectivity, firewalls, network/DNS, email/Mimecast, DR/BC site, Cloud PABX/Teams and associated costs."
+        },
+        {
+          "step": 12,
+          "description": "Complete SBD1, SBD4, SBD6.1, CSD/tax and B-BBEE documentation. Tax non-compliance may be corrected within seven days before award; omission of SBD6.1 results in zero specific-goal points. The non-compulsory Teams briefing of 7 December 2026 at 10:30 has passed."
+        },
+        {
+          "step": 13,
+          "description": "Physically hand-deliver/courier the signed original tender to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, bid box at reception; sign the reception register and include a matching soft copy on USB. Clause 3.42 rejects email/internet bids for bidders with RSA offices, notwithstanding the conflicting SBD1 email clause."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official C-BRTA/HO/2026-2027/07 tender page – connectivity, VoIP, email, DR and BC services",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-appointment-of-services-provider-to-supply-of-internet-connectivity-voip-virtual-pabx-email-mimecast-disaster-recovery-and-business-continuity-services",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official full C-BRTA internet connectivity/VoIP/DR/BC RFB (100-page PDF)",
+          "url": "https://www.cbrta.co.za/uploads/files/TENDER.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official C-BRTA tender register",
+          "url": "https://www.cbrta.co.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1029-A",
+          "source_title": "C-BRTA/HO/2026-2027/07 – Internet Connectivity, VoIP, Virtual PABX, Email/Mimecast, Disaster Recovery and Business Continuity (100-page RFB)",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://www.cbrta.co.za/uploads/files/TENDER.pdf",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T19:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full 100-page official C-BRTA RFB opened, text-reviewed and visually screenshot-inspected across cover, mandatory requirements, technical matrix, site inspection, service-level and implementation schedule and five-year price schedule on 21 December 2026. Cover identifies C-BRTA/HO/2026-2027/07, publish 26 November 2026, non-compulsory Microsoft Teams briefing 7 December 2026 at 10:30, 120-day validity, close 29 January 2027 at 11:00, hand-delivery/courier of signed hard-copy to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, reception bid box, signature in delivery register, and matching soft copy on USB. Questions by email at tenders@C-BRTA.co.za by 22 January 2027 at 16:00. Main conditions clause 3.42 prohibits email/internet bids from bidders with offices in RSA, even though SBD1 contains a conflicting email option; for a South African bidder, physical delivery is the correct route, and clause 3.5 establishes precedence of RFB conditions. The ToR states a 60-month contract period from 1 April 2027 to 31 March 2032. C-BRTA has head office in Centurion (220 staff) and seven regional offices (10–25 staff each), currently uses SD-WAN and Microsoft Azure/M365 E3; 188 Teams Direct Routing users. Scope includes modernisation of enterprise internet/WAN/SD-WAN and edge security; DNS/domain; Mimecast secure email/DMARC/archiving; firewall/FortiGate, FortiManager/FortiAnalyzer, ZTNA/FortiClient/Entra ID; VoIP/Cloud PABX/Teams/SIP trunk/PSTN and phone-number porting; Tier III DR and separate BC site; Veeam replication, DR testing, BC workstations/boardroom, 24x7 managed service. Mandatory Phase 1 immediate-disqualification: current Tier III certification for DR data centre; Annexure A DR address/GPS/current municipal account; DR location in South Africa 10–40 km from C-BRTA HQ; Annexure B separate BC alternative recovery-site physical address/GPS/current municipal account; signed Annexure C service-level confirmation; signed Annexure D implementation-timeline acceptance. Pricing schedule Annexure E is a YES immediate-disqualification item. Phase 3 technical functionality 100, minimum 70: key resource skills 20 (internet/network/email resources 15+ years=10, 9–14=8, 4–8=5; DR/BC 25+years=10, 16–24=8, 8–15=5); local project track record 25 (internet 7+ projects=15, 5–6=10, 3–4=5; DR/BC 5+=10, 3–4=8, 1–2=5); key functionality 55 (enterprise internet6, network design5, failover3, hosting/email routing3, email security3, archiving3, firewall5, DR architecture3, DR method3, DR support3, BC work area5, environmental facilities3, recovery-network comms3, VoIP/PABX/Teams solution4 and architecture3). Phase 4 physical site visit/inspection 100, minimum 60: DR site facility/resilience20, physical security/access15, DR infrastructure/connectivity readiness15, BC work-recovery area20, executive boardroom10, communications/connectivity10, supporting facilities/operational readiness10. Bidders must make their premises, proposed DR data centre and BC alternative site available for inspection. Phase 5 80/20: B-BBEE Level1–4=10, women-owned=5, disability-owned=5. Service levels include 24x7x365 monitoring, head office availability 99.95%, regional 99.5%, authoritative DNS 99.99%, Mimecast 99.99%, P1 response 15 min/resolution 4h, P2 response 1h/resolution 8h, DR/BC 99.9% availability, at least six DR/BC test days per year and two joint DR tests per year. Implementation timeline: contract award by 31 Jan 2027; HLD/LLD by 12 Feb; service go-live 1 Apr 2027; late delivery service credits. Annexure E gives five-year pricing columns, once-off and monthly costs for DIA, firewall, network/domain/DNS, email/Mimecast/DMARC/archiving, DR/BC, VoIP/PABX/Teams. No fixed total contract value is published."
+        },
+        {
+          "id": "SRC-1029-B",
+          "source_title": "Official C-BRTA tender page – C-BRTA/HO/2026-2027/07",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-appointment-of-services-provider-to-supply-of-internet-connectivity-voip-virtual-pabx-email-mimecast-disaster-recovery-and-business-continuity-services",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T19:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official C-BRTA tender page says tender C-BRTA/HO/2026-2027/07, published 26 November 2026, non-compulsory briefing 7 December 2026 at 10:30, closing 29 January 2027 at 11:00, question deadline 22 January 2027 at 16:00, and directs full bid pack download from C-BRTA. Current official tender register also lists the same opportunity among advertised tenders. Close date/time and meeting particulars agree with the PDF cover."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T19:55:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T19:55:00+02:00",
+      "updated_at": "2026-12-21T19:55:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate, highly infrastructure-intensive and not suitable as a general IT-services lead. It passes the no-email rule because the full 100-page RFB is public and physical/courier submission is mandatory for South African bidders under clause 3.42, although SBD1 contains a conflicting email option. Optional written enquiries may be emailed by 22 January 2027 at 16:00; no email is required for access or submission and no issuer email was sent. Bid closes 29 January 2027 at 11:00; non-compulsory briefing 7 December 2026 at 10:30 has passed. The 60-month term is 1 April 2027 to 31 March 2032. Mandatory pass/fail requirements are unusually high: Tier III DR data centre certificate, DR location within South Africa and 10–40 km from C-BRTA HQ, a separate BC alternative recovery site, GPS and municipal evidence for both locations, and signed acceptance of service levels/timelines. Phase 3 requires 70/100; Phase 4 physical inspection requires 60/100 and the bidder's premises, DR site and BC site must be available for inspection. Implementation requires contract award by 31 January 2027, readiness/go-live 1 April 2027, with service credits for lateness. No fixed contract value is published. Keep PUB-VERIFICATION-REQUIRED pending independent second review of site requirements, all eight regional service schedules, Annexures A–E, five-year pricing rows and actual readiness/resources for 60 months. This opportunity requires a Tier III data centre with a near-Centurion DR location plus a physically accessible separate BC recovery site, not merely cloud hosting.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2026-12-07T10:30:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the provider or consortium can deliver a 60-month enterprise managed-services contract for eight C-BRTA sites (Centurion head office plus seven regional offices) and achieve full go-live by 1 April 2027.",
+        "Secure a Tier III-certified DR data centre in South Africa located 10–40 km from C-BRTA's Centurion head office; obtain the current Tier III certificate/status letter.",
+        "Complete Annexure A with the DR site's physical address and GPS coordinates and attach a current municipal statement showing that address.",
+        "Secure a separate, operational BC alternative recovery site with workstations/seating for at least 36 people, executive boardroom and communications facilities, secure access, power/network, printing/scanning/copying and suitable staff facilities. Complete Annexure B with address/GPS and attach current municipal statement.",
+        "Prepare the bidder's premises, DR data centre and BC recovery site for physical inspection. The 100-point inspection covers facility/resilience, physical security, DR infrastructure/connectivity, BC workspace, executive boardroom, communications and operational readiness; minimum 60/100.",
+        "Assemble internet/connectivity/network/email resources and DR/BC specialists with scored experience thresholds. Prepare CVs and skills tables: internet/network/email key resource 15+ years for full 10 points; DR/BC key resource 25+ years for full 10 points.",
+        "Prepare completed similar-project references from the last ten years: internet/connectivity/network/email 7+ projects for 15 points; DR/BC 5+ for 10 points. Include client, scope, period and contact details.",
+        "Write a complete technical proposal covering internet access, network architecture/failover, email hosting/security/archiving, firewall, DR design/method/support, BC work area/environment/network and VoIP/Cloud PABX/Teams solution and architecture.",
+        "Confirm acceptance of all service levels in Annexure C, including 24x7x365 monitoring, network availability 99.95% head office and 99.5% regional offices, DNS/Mimecast availability 99.99%, P1 response 15 minutes/resolution 4 hours, DR/BC availability 99.9%, at least six test days/year and two joint DR tests/year.",
+        "Confirm acceptance of Annexure D implementation timelines: contract award by 31 January 2027, HLD/LLD by 12 February, full go-live by 1 April 2027; budget adequate project team, circuits, hardware and site readiness to avoid service credits.",
+        "Complete the five-year Annexure E pricing schedule (once-off installation/configuration and monthly/annual cost) for all categories: DIA connectivity, firewalls/security subscriptions, DNS/domain hosting, email/Mimecast/DMARC/archiving, DR/BC site and incident simulation, VoIP/cloud PABX/Teams/SIP/PSTN/voice users.",
+        "Complete SBD1, SBD4, SBD6.1, CSD/tax and B-BBEE evidence. Tax non-compliance may be corrected within seven days before award; omission of SBD6.1 means zero specific-goal points.",
+        "The non-compulsory Teams briefing on 7 December 2026 at 10:30 has passed; attendance is not a disqualification gate.",
+        "Submit the signed original hard-copy tender and matching USB by hand/courier to the C-BRTA reception bid box, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria. Sign the delivery register. Clause 3.42 prohibits email/internet bids for RSA-office bidders, notwithstanding the conflicting SBD1 email clause."
       ]
     }
   ]
