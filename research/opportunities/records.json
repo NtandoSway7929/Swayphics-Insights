@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-22",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,310 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1222-1035",
+      "slug": "mogale-mm-ia-02-2027-internal-audit-forensic-co-source",
+      "title": "MM (IA) 02/2027: Co-sourced internal audit, ICT audit and forensic investigation services",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City Local Municipality",
+        "MCLM"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "Mogale City Local Municipality invites qualified service providers to form an as-and-when-required co-sourced panel for internal audit (including ICT audits) and forensic investigation services over 36 months. Internal audit assignments may include governance, risk management, compliance and internal-control reviews, ICT and specialised audits, value-for-money/performance audits, infrastructure-project reviews, advisory work and audit follow-up. Forensic assignments may include fraud, corruption, misconduct and other forensic investigations, evidence gathering and analysis, investigation reports, presentations to Council or committees, support in disciplinary/civil/criminal proceedings and cooperation with law-enforcement agencies. Bidders may tender for Internal Audit/ICT Audit, Forensic Investigation, or both; each category is assessed separately and the Municipality may appoint more than one provider. Engagements are assigned individually as needs arise, so panel appointment does not guarantee a minimum assignment volume or revenue.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No total contract value or guaranteed spend is stated. The pricing schedules request separate hourly rates, excluding and including VAT, for each listed personnel role in each service category tendered. Rates remain fixed for the first 12 months and may then be adjusted annually according to the year-on-year Consumer Price Index published by Statistics South Africa. The Municipality may negotiate a fair market-related price with recommended bidders.",
+      "amount_conditions": "Contract period is 36 months on an as-and-when-required basis. Assignment awards are made individually during the panel term, and each assignment must be completed within the contract period. A 2% Corporate Social Responsibility contribution inclusive of 15% VAT is deducted from payments to successful providers that are not based within Mogale City's municipal jurisdiction. Travel, subsistence and operational costs are for the provider's account. The provider must furnish its own laptops, computers, scanners, printers and other operational resources.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-02-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City Local Municipality, West Rand District, Gauteng",
+        "Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp, 1740 (bid submission)"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES",
+        "SEC-ICT"
+      ],
+      "target_groups": [
+        "Mogale City Local Municipality departments and internal audit/ethics functions"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1035-A",
+          "label": "Attend the compulsory in-person briefing on 21 January 2027 at 11:00 at the Mayoral Chamber, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp, and complete/sign the attendance register. The tender explicitly states no virtual compulsory briefing will be available. A bid from a supplier that did not attend and sign the register will not be considered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "bidder-attendance",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-B",
+          "label": "Submit the completed and signed official pricing schedule for each service category tendered. The bid checklist marks the signed pricing schedule as an instant-disqualification requirement. Complete all relevant hourly rates in the prescribed official form; pricing corrections must be crossed out in ink and each alteration initialled.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-C",
+          "label": "Submit a signed authority-to-sign document for a company or board resolution authorising the signatory, as applicable. Missing authority-to-sign documentation is an instant-disqualification item under the mandatory checklist.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant-and-submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-D",
+          "label": "Submit the complete original Mogale City tender document without missing pages. The tender requires the official original forms to be completed by hand in black ink; forms must not be retyped, typed, electronically completed, scanned in place of the official original, or signed with erasable ink. Missing pages or use of invalid forms may result in rejection.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-E",
+          "label": "Submit the completed MBD1, MBD4, MBD6.1, MBD8 and MBD9 on the official original forms, together with the CSD registration report or summary. Submit current municipal rates/taxes evidence for the bidder and each director, or the prescribed municipal service account, lease/rental evidence or permitted councillor/tribal-authority/property-owner documentation if rates accounts are not held. Municipal accounts must not be in arrears beyond the stated threshold.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant-and-submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-F",
+          "label": "Do not fall within the exclusion for persons in the service of the State. A bidder with municipal account arrears exceeding three months cannot be awarded the contract under the stated municipal-account conditions.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-G",
+          "label": "For each principal service category selected, submit the company profile, organogram, relevant experience summary, project-team schedule, individual CVs, NQF Level 7 or higher academic qualification evidence and the professional certification/registration proof required for every proposed key role. Each category's proposal must identify its own project leader and required team roles; the same individual must not be assumed to satisfy multiple role requirements unless the tender permits and the full required evidence is supplied.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant-and-project-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-H",
+          "label": "For internal audit/ICT audit, identify a project leader with an NQF Level 8 or higher qualification in the relevant field and the relevant professional credential: CIA or CA for Internal Audit; CISA or CISSP for ICT Audit. Provide the required manager, assistant manager, senior auditor, internal auditor and ICT audit specialist resources with the category-specific academic/professional evidence and experience shown in the technical team schedule.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "internal-audit-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-I",
+          "label": "For forensic investigation, nominate a project leader with a relevant NQF Level 8 or higher Honours/postgraduate qualification in Policing, Police Science, Criminology or Forensics and a recognised professional certification such as CFE or FP(SA), or an equivalent recognised professional-body registration/certification. The forensic team must meet the stated NQF Level 7 or higher requirements and role-specific registration/experience evidence; senior roles must include current recognised forensic-professional registration.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "forensic-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-J",
+          "label": "Deposit the sealed physical original bid in the bid box at the reception desk of the Supply Chain Management Unit, upper level of the West Wing, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp, 1740, by 15 February 2027 at 11:00. Email and telefax bids are explicitly not accepted; electronic signatures and electronic completion of the official forms are also not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1035-A",
+          "label": "Functionality per principal service category: 65 points; minimum qualifying score 25",
+          "description": "Each service category is assessed independently and only qualifying categories proceed to price and preference evaluation. A zero score in an applicable scored criterion or a personnel qualification/experience component disqualifies that category. Internal Audit/ICT Audit (Category 1): project leader qualification and certification (20 maximum, 5 minimum); project leader experience (15 maximum, 5 minimum); company experience (20 maximum, 5 minimum); methodology (10 maximum, 10 minimum because no methodology or a methodology omitting any required aspects scores zero). The Internal Audit/ICT Audit project leader must hold a relevant NQF Level 8+ qualification and CIA or CA for Internal Audit, or CISA/CISSP for ICT audit. Internal audit/ICT company experience is proven through signed, dated, contactable references for similar projects completed in the previous five years; 1–2 projects=5, 3–5=10, 6–10 projects covering both Internal Audit and ICT Audit=20. Project leader experience: under 5 years=0, 5–6=5, 7–9=10, 10+ =15. Forensic Investigation (Category 2): project-leader qualification/professional certification (20); project-leader relevant experience (15); company forensic references in previous five years (20); detailed methodology (10). Forensic leader requires NQF8+ Honours/PG qualification in Policing/Police Science/Criminology/Forensics and CFE, FP(SA) or equivalent professional recognition. Project-leader experience scores under 5 years=0, 5–6=5, 7–9=10, 10+=15. Company experience: 1–2 similar projects=5, 3–5=10, 6–10=15, 11+=20. A detailed methodology covering all forensic scope/deliverables receives 10; non-submission or incomplete coverage=0.",
+          "gate_type": "scored",
+          "applies_to": "bidder-and-selected-category",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1035-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "The tender uses 80 points for price and 20 specific-goal points. The 20 points are: enterprise within Mogale City municipal boundaries (10); enterprise outside Mogale City but within West Rand District Municipality (6); enterprise within Gauteng province but outside the West Rand/Mogale geography (4); youth-owned enterprise (persons under 35) (5); and women-owned enterprise (5). Location points are evidenced through municipal account, lease or rental statement and are structured as alternative geographical bands; youth/women points are checked against CSD ownership information. The bidder should claim the applicable one location band rather than treating the location bands as cumulative.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        }
+      ],
+      "exclusions": [
+        "Failure to attend the compulsory 21 January 2027 in-person briefing and sign its attendance register causes the bid not to be considered.",
+        "Missing signed pricing schedule, authority-to-sign documentation or missing pages causes instant disqualification.",
+        "Bids cannot be delivered by email or fax; completed documents must be physical originals, handwritten in black ink and not retyped, scanned or electronically completed.",
+        "A bidder must score at least 25/65 in each principal service category selected and satisfy every applicable minimum criterion. A zero in an applicable scored criterion/personnel component disqualifies that category.",
+        "A non-Mogale City-based successful provider will have a 2% CSR contribution inclusive of VAT deducted from payments.",
+        "Mogale City may award multiple providers and makes assignments as-and-when-required; the panel does not guarantee a minimum workload."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official MM (IA) 02/2027 tender document publicly from National Treasury eTender or the Mogale City website. No email request, login or emailed application is required."
+        },
+        {
+          "step": 2,
+          "description": "Decide whether to bid for Internal Audit/ICT Audit, Forensic Investigation or both. The tender expressly allows one or both categories, and each category is assessed and priced separately."
+        },
+        {
+          "step": 3,
+          "description": "Attend the compulsory briefing in person on 21 January 2027 at 11:00 at the Mayoral Chamber, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp, 1740. No virtual compulsory briefing is available. Complete and sign the attendance register; a bidder missing the session is not considered."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the full original tender response. Complete MBD1, MBD4, MBD6.1, MBD8, MBD9 and other forms on the original official forms by hand in black ink. Do not retype, scan or electronically complete/sign the original forms, remove pages, use pencil or correction fluid. Include a complete contents/index and the signed pricing schedule for each service category selected."
+        },
+        {
+          "step": 5,
+          "description": "Prepare company CSD registration report, municipal rates/taxes or the permitted alternative account/lease/municipal/tribal/property-owner documentation for the bidder and its directors; ensure accounts are not in arrears beyond the stated threshold. Bidders and directors who are persons in the service of the State are excluded."
+        },
+        {
+          "step": 6,
+          "description": "For Internal Audit/ICT Audit, identify a Partner/Director project leader with NQF Level 8+ in the relevant audit/accounting/ICT field plus CIA/CA for Internal Audit or CISA/CISSP for ICT Audit. Prepare the required manager, assistant manager, senior auditor, internal auditor and ICT audit specialist CVs and NQF/professional evidence. Ensure role-specific years of experience are clear and dated."
+        },
+        {
+          "step": 7,
+          "description": "For Forensic Investigation, identify a Partner/Director project leader with NQF Level 8+ Honours or postgraduate qualification in Policing, Police Science, Criminology or Forensics and CFE, FP(SA) or other recognised professional forensic registration/certification. Prepare the proposed forensic manager/investigator CVs, NQF Level 7+ credentials, current professional registrations and a detailed forensic methodology."
+        },
+        {
+          "step": 8,
+          "description": "Compile signed, dated and contactable client references for relevant internal audit, ICT audit and/or forensic projects carried out in the previous five years. The forensic category awards maximum company experience for 11+ similar projects; Internal Audit/ICT awards maximum points for the stated 6–10 project evidence covering both Internal Audit and ICT Audit."
+        },
+        {
+          "step": 9,
+          "description": "Prepare a detailed category-specific methodology. Internal Audit methodology must cover the Internal Audit and ICT Audit scope and deliverables selected. Forensic methodology must cover investigative planning, execution, evidence and report deliverables, skills transfer and any testimony/law-enforcement support required."
+        },
+        {
+          "step": 10,
+          "description": "Prepare a measurable practical skills-transfer plan for Mogale City staff. The tender asks for needs/skills checks, coached audit participation or mentoring/workshops, reusable tools/templates/guides and a skills-transfer report showing competencies gained and remaining gaps."
+        },
+        {
+          "step": 11,
+          "description": "Complete hourly pricing for each personnel role in the relevant Category 1 and/or Category 2 pricing schedule, both excluding and including VAT. Rates are fixed for 12 months and may be adjusted annually thereafter using the CPI method in the tender. Account for travel, subsistence, operational equipment and the 2% CSR deduction if the provider is not Mogale-based."
+        },
+        {
+          "step": 12,
+          "description": "Claim the applicable 80/20 specific goals with MBD6.1 and current documentary evidence: Mogale City location, West Rand location, broader Gauteng location, youth ownership and/or women ownership. Do not claim geographical bands cumulatively."
+        },
+        {
+          "step": 13,
+          "description": "Seal the complete physical original bid and deliver it to the Supply Chain Management Unit bid box at the reception desk, upper level, West Wing, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp, 1740, no later than 15 February 2027 at 11:00."
+        },
+        {
+          "step": 14,
+          "description": "The tender lists SCMEnquiries@mogalecity.gov.za for optional technical/procedural enquiries. No email is required to obtain documents or submit, and email/fax bids are expressly rejected. Under the no-email research rule, do not email the municipality; rely on public updates only."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Treasury eTender full MM (IA) 02/2027 tender document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=8b312c74-c3b3-49db-b9c3-15ec974fb1e8.pdf&downloadedFileName=TENDER+DOCUMENT+INTERNAL+AUDIT++FORENSIC+SERVICES+.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "National Treasury eTender portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_portal"
+        },
+        {
+          "label": "Mogale City Local Municipality website",
+          "url": "https://www.mogalecity.gov.za/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1035-A",
+          "source_title": "MM (IA) 02/2027 – Co-source Internal Audit and Forensic Services (full 87-page tender document)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=8b312c74-c3b3-49db-b9c3-15ec974fb1e8.pdf&downloadedFileName=TENDER+DOCUMENT+INTERNAL+AUDIT++FORENSIC+SERVICES+.pdf",
+          "published_date": "2026-11-01",
+          "accessed_at": "2026-12-22T19:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification",
+            "amount_description",
+            "amount_conditions"
+          ],
+          "evidence_note": "The full 87-page official Mogale City Local Municipality tender document on National Treasury eTender was opened and read on 22 December 2026; screenshot rendering of the PDF page was available through the web PDF viewer and the document text is cited at cover, invitation, compulsory briefing, mandatory requirements, scoring, category-specific project-team requirements, price schedules and bid checklist. Cover/Invitation (PDF p1/printed p1, and MBD1) confirms MM (IA) 02/2027, 36-month co-sourced Internal Audit and Forensic Services on an as-and-when-required basis, closing 15 February 2027 at 11:00, compulsory in-person briefing on 21 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, corner Commissioner and Market Street, Krugersdorp; no virtual attendance option. The bid is physically deposited in the bid box at the reception desk of the Supply Chain Management Unit, upper level of the West Wing, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp 1740. The documents are publicly downloadable from eTender and Mogale City; optional enquiries are addressed to SCMEnquiries@mogalecity.gov.za, while the RFB explicitly rejects email/fax bid submissions. Bid validity 120 days. Bid documents are official original paper forms that must be handwritten in black ink, not retyped, scanned, typed or completed electronically; handwritten original signatures are required and missing pages or unapproved corrections can invalidate the bid. The compulsory briefing attendance register, signed pricing schedule, signatory authority and complete unaltered pages are instant-disqualification mandatory items. The bid checklist also requires MBD1, MBD4, MBD6.1, MBD8, MBD9, CSD registration, municipal rates/taxes account or prescribed alternative proof for bidder and directors, and valid municipality/local address proof; municipal arrears beyond three months prevent award; no bids from persons in service of the State. One bidder may select Internal Audit Services (including ICT audits), Forensic Investigation, or both; each category is evaluated separately and one or more providers may be appointed. Assignments are awarded individually on an as-and-when-required basis over 36 months; no guaranteed assignment volume/value. Functionality is 65 points with minimum 25 for each category; a zero in any applicable scored criterion or personnel qualification/experience component disqualifies that category. Internal Audit/ICT category scoring: project leader qualification/certification 20 (minimum5; NQF8+ plus CIA or CA for Internal Audit, NQF8+ plus CISA/CISSP for ICT audit); project-leader experience 15 (less than5 years 0; 5–6=5; 7–9=10; 10+=15); company experience 20 (signed/dated/contactable references in last 5 years; 1–2=5;3–5=10;6–10 similar references covering both Internal Audit and ICT audit=20); methodology10 (complete Internal Audit+ICT Audit deliverables=10, incomplete/no methodology=0). Forensic category: project-leader qualification/certification20 (NQF8+ Honours/PG in Policing/Police Science/Criminology/Forensics plus CFE/FP(SA) or other professional certification from recognised body); project-leader experience15 (less5=0,5–6=5,7–9=10,10+=15); company experience20 (references in last5 years, 1–2=5,3–5=10,6–10=15,11+=20); methodology10 (covers all forensic deliverables=10; missing/incomplete=0). Forensic special conditions require applicable key personnel with NQF7+ academic credentials, and professional membership for partner/senior manager/project manager investigator/senior forensic investigator (preferably CFE/FP(SA)); staff supply their own laptops/scanners/printers/operational resources; acknowledge forensic instruction within 24 hours and confirm readiness to commence as required. Internal Audit team roles: Senior Manager/Manager (NQF7+ internal audit/audit/accounting and 8+ relevant years); Assistant Manager (NQF7+ and CIA/CA plus 5+ years); Senior Auditor, Internal Auditor, ICT Audit Specialist (NQF7 and respective CISA/CISSP and 5+ years ICT experience). Company reference evidence must be signed, dated and contactable. Price schedules are separate Category 1/Category 2 hourly rates ex and incl VAT for each role; rates fixed for first 12 months and adjusted annually thereafter by year-on-year Stats SA CPI. 80/20 price and specific goals applies. Specific goal points under 80/20: location within Mogale City 10 OR West Rand District outside Mogale 6 OR elsewhere in Gauteng 4; youth ownership under35=5; women-owned=5. Geographical tiers are alternatives, not cumulative. Non-Mogale-based successful suppliers pay a 2% CSR contribution inclusive of 15% VAT, deducted from payments. Municipality may negotiate fair market-related price after competitive tendering. No overall contract value is disclosed."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-22T19:35:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-22T19:35:00+02:00",
+      "updated_at": "2026-12-22T19:35:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. Full official 87-page tender pack is publicly accessible from National Treasury eTender and Mogale City. It passes the no-email rule: optional enquiries use SCMEnquiries@mogalecity.gov.za, but no email is required to download, access or apply; all bid submissions are physical. Email and fax bids are expressly rejected. No issuer email was sent. The cover and MBD1 show a compulsory in-person briefing on 21 January 2027 at 11:00 at the Mayoral Chamber, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp; there is no virtual attendance. The briefing attendance register is an instant-disqualification gate. Closing date/time are 15 February 2027, 11:00, in the full RFB and the eTender advert. Bid must be physical original forms, handwritten in black ink; no typing, scanning, electronic forms/signature, retyped pages or missing pages. One bidder may select one or both categories and each is assessed separately. The Municipality may appoint multiple providers and uses assignment-by-assignment as-and-when-required requests; no minimum value/volume is guaranteed. The 2% CSR deduction applies to providers not based in Mogale City. There is no separate IRBA firm-registration requirement apparent from the reviewed document; do not invent one. This is a specialist audit and forensic-procurement panel requiring an experienced NQF7/8+ project team, CA/CIA/CISA/CISSP or forensic professional qualifications, references and category-specific methodologies; not a general consulting opportunity. The pricing schedules ask for hourly rates by role, fixed 12 months then annual CPI adjustment. Functionality minimum is 25/65 per category; an applicable zero subcriterion/personnel score disqualifies the selected category. Keep PUB-VERIFICATION-REQUIRED pending independent second review of the role schedules, individual zero-score disqualifiers, original form/handwriting instructions, compulsory briefing register and 2% CSR treatment.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-21T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Choose Internal Audit/ICT Audit, Forensic Investigation or both; the two categories are assessed independently, each with its own team, supporting evidence, methodology and hourly pricing schedule.",
+        "Attend the compulsory in-person briefing on 21 January 2027 at 11:00 at the Mayoral Chamber, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp. There is no virtual option; sign the attendance register.",
+        "Print/use the official original Mogale City bid forms. Complete by hand in black ink. Do not retype, scan, type or electronically complete/sign the official forms; keep every original page. Avoid pencil, correction fluid or uninitialled corrections.",
+        "Complete the signed Schedule of Pricing for every principal service category selected and obtain the proper authority-to-sign resolution/letter. These are instant-disqualification mandatory items.",
+        "Complete MBD1, MBD4, MBD6.1, MBD8, MBD9, CSD report, municipal account/rates/taxes or accepted substitute proof for the bidder and directors. Resolve arrears beyond three months before award.",
+        "For Internal Audit/ICT: identify the Project Leader (Partner/Director) with relevant NQF8+ qualification and CIA or CA for Internal Audit, or CISA/CISSP for ICT Audit; prepare the five-role team schedule, NQF7+ qualifications and required experience for manager, assistant manager, senior auditor, internal auditor and ICT audit specialist.",
+        "For Forensic Investigation: identify the Project Leader with NQF8+ Honours/PG qualification in Policing, Police Science, Criminology or Forensics and CFE, FP(SA) or equivalent recognised professional certification; prepare key team CVs, NQF7+ credentials and current professional registrations for senior forensic personnel.",
+        "Compile signed, dated and contactable reference letters for similar assignments performed within the last five years. Internal Audit/ICT category scores up to 20 for 6–10 qualifying projects covering both IA and ICT; Forensic category scores up to 20 for 11+ similar investigations.",
+        "Prepare detailed methodology covering all category deliverables; incomplete or missing methodology scores zero and disqualifies the selected category. Prepare a practical, measurable skills-transfer plan for municipal internal audit/ethics staff.",
+        "Complete category-specific hourly pricing by role, both excluding and including VAT. Rates are fixed for 12 months and may then be adjusted annually by the Stats SA year-on-year CPI rule.",
+        "Factor in the 2% CSR deduction inclusive of 15% VAT if the provider is not based within Mogale City. Travel, subsistence and operational resources are the provider's own cost; laptops, computers, scanners and printers will not be supplied by the Municipality.",
+        "Claim the 80/20 specific-goal points with the required location proof and CSD: Mogale City 10 points OR West Rand District 6 OR elsewhere in Gauteng 4; youth-owned under35 5; women-owned 5.",
+        "Seal the complete original bid and deliver to the Supply Chain Management Unit bid box at reception, upper level, West Wing, Mogale City Civic Centre, corner Commissioner and Market Streets, Krugersdorp, 1740, by 15 February 2027 at 11:00."
       ]
     }
   ]
