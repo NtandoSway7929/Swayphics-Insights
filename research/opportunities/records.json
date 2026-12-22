@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-22",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,311 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1222-1035",
+      "slug": "ndoh-26-2026-2027-travel-management-services",
+      "title": "NDOH 26/2026-2027: Travel management services for the National Department of Health for three years",
+      "issuer_name": "National Department of Health",
+      "issuer_aliases": [
+        "NDoH",
+        "Department of Health"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "The National Department of Health seeks a travel-management company for a 36-month contract to arrange official domestic, regional and international travel, accommodation, car hire, shuttle/ground transfers, conferences and meeting venues/facilities, after-hours and emergency bookings, parking and travel insurance for NDoH employees, consultants, contractors and other authorised travellers whose official trips NDoH arranges and pays for. The successful TMC must work with NDoH's internal transport/requisition system, receive authorised travel requests, make bookings, provide cost comparisons, enforce travel-policy rates and negotiated government supplier rates, manage changes/cancellations, consolidate supplier invoices, provide savings and unused-ticket reporting, and operate a dedicated 24/7/365 after-hours service. NDoH may phase in an online booking tool during the contract (20% online in Year 1, 40% in Year 2 and 60% in Year 3).",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "The RFB gives FY2023/24 indicative annual volumes of 81,090 transactions and total annual spend of R157,175,721.00 across air travel, accommodation, car rental, shuttles, conferences/events, after-hours, parking and insurance. These are historical estimates for illustration only, may change during the contract and are not guaranteed spend or a contract value. The bidder must price every line in the separate Annexure A pricing workbook. The pricing model is fixed transaction fees per service type/per transaction/per traveller; percentage fees are not allowed, no override commissions are payable, and any commission earned on NDoH volume is refunded to NDoH.",
+      "amount_conditions": "Three-year contract. The evaluation uses the three-year total from Annexure A. Transaction fees must include consultant services, back-office support, systems, reporting and account management. Pricing is in rand, excluding VAT per line, with VAT applied according to each line's stated treatment. The online booking tool has a once-off implementation cost, user onboarding/training cost and monthly licence/maintenance fee. NDoH may award to one or more bidders by size/geography and may negotiate price/terms; no minimum spend or guaranteed booking volume is stated.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-10",
+      "closing_date": "2027-01-19",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [
+        "National Department of Health, Dr AB Xuma Building, 1112 Voortrekker Road, Pretoria, Gauteng; services cover official travel throughout South Africa, SADC and international destinations"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES",
+        "SEC-ICT"
+      ],
+      "target_groups": [
+        "National Department of Health officials, consultants, contractors and authorised travellers"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1035-A",
+          "label": "Submit a valid and certified copy of an IATA licence/certificate. Alternatively, where the bidder uses a third party's IATA licence, submit a copy of the agreement with that third party plus a certified copy of the third party's valid IATA certificate. The RFB states that only a valid and certified IATA certificate will be accepted; failure to satisfy the IATA requirement is non-responsive.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_or-iata-partner",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-B",
+          "label": "Be registered on the National Treasury Central Supplier Database and submit a valid SARS Tax Compliance Status PIN/certificate. In a JV, consortium or subcontracting arrangement, each relevant party must meet applicable CSD and tax-compliance requirements. The recommended bidder may be given seven working days after written notice to correct tax non-compliance; failure results in rejection.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-partners",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-C",
+          "label": "Complete and sign all applicable Standard Bidding Documents (SBDs) and provide a board/member/partner resolution or letter of authority permitting the named person to sign for the entity. Failure to submit required SBD documentation or proof of signing authority may render the bid non-responsive. A sole proprietor/single-owner entity is exempt from the separate resolution requirement where the owner's details match its registration and CSD records.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-D",
+          "label": "Submit at least three signed reference letters from contactable clients of similar size to NDoH that the bidder has served in the past three years, confirming relevant travel-management services. The detailed functionality matrix requires each scored reference to give the company name, contact person, phone number, contract duration, contract value and level of satisfaction.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "GATE-1035-E",
+          "label": "Complete every line of the separate Annexure A Pricing Schedule in rand, excluding VAT per line, for Years 1, 2 and 3. Use the fixed transaction-fee model only; percentage-based fees are not allowed. For items subject to phased online booking, provide separate traditional and online unit prices. The RFB states that the three-year total in the pricing schedule is the evaluated price. The workbook is linked from the official NDoH tenders page but was not readable in this review; exact line-item quantities/pricing instructions remain an independent-review hold.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-C"
+        },
+        {
+          "id": "GATE-1035-F",
+          "label": "Submit a hard-copy functional/technical proposal in legal-size format and a matching PDF copy on USB, plus a separate legal-size hard-copy financial proposal in a sealed envelope. The RFB permits posted, couriered or tender-box delivery to NDoH's Dr AB Xuma Building, 1112 Voortrekker Road, Pretoria. Emailed enquiries are optional and are not an application or submission route.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1035-A",
+          "label": "Functionality: 100 points; minimum threshold 70",
+          "description": "Company experience 20 points: TMC experience with government departments or comparably large organisations across air, accommodation, car rental, shuttles, group bookings/conferences and regional/international travel; company profile, years in operation, examples of group bookings and ASATA membership (advantage). Capacity, systems and online booking tool 25 points: completed staffing table, management hierarchy/back-office process, Pretoria office plus at least two branches in other major provinces, booking system including non-GDS fares and hotel web rates, integration with NDoH systems, online booking tool screenshots/user guide and evidence it is live at a comparable client, and staged user onboarding/training plan and materials. After-hours booking capability 15 points: working 24/7/365 call-centre number, SOP for access/location/escalation/VIP support and completion of after-hours paperwork within 24 hours. Account management and reporting 20 points: named dedicated Account/Business Manager and CV, quality/complaints/escalation process and SLA management, sample monthly National Treasury-format report, savings and unused-ticket reports, sample quarterly and annual reviews. References 20 points: signed contactable TMC client reference letters with company name, contact person/phone, contract duration/value and satisfaction; 5+ compliant letters = rating 5, 4=4, 3=3, 2=2, 1/incomplete=1, none/irrelevant=0. Bidders below 70/100 do not progress to price/preference evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-proposed-delivery-model",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        },
+        {
+          "id": "SCORE-1035-B",
+          "label": "Capacity/staffing table: NDoH envisages 19 positions, but the listed role quantities add up to 20",
+          "description": "The stated staffing table lists 2 Senior Consultants, 2 Intermediate Consultants, 5 Junior Consultants, 1 Operational Travel Manager, 1 Finance Manager/Branch Accountant, 4 Admin Back Office staff, 1 Strategic Account Manager, 1 System Administrator, 2 Groups and Conferencing Consultants and 1 dedicated Senior Manager. These positions sum to 20, while the table's printed total is 19. The bidder must complete the proposed staffing column and explain any additional cost. NDoH may change the number and skill levels. Key personnel (Senior Manager, Strategic Account Manager, Operational Travel Manager, Finance Manager/Branch Accountant and System Administrator) must remain assigned for the contract, and key personnel may not be removed/reassigned during the first six months except for stated causes or prior written approval.",
+          "gate_type": "scored",
+          "applies_to": "proposed-team",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1035-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1035-A",
+          "label": "90/10 price and B-BBEE preference-point evaluation",
+          "description": "After the 70/100 functionality threshold, NDoH applies 90 points for price and 10 B-BBEE points. Contributor points are level 1=10, 2=9, 3=6, 4=5, 5=4, 6=3, 7=2, 8=1 and non-compliant=0. Price is evaluated using the three-year total in Annexure A and the stated 90-point price formula. The pricing schedule and other specific-goal details should be checked in the separate workbook; no separate gender/locality score is inferred from the reviewed 51-page RFB.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1035-A"
+        }
+      ],
+      "exclusions": [
+        "Bids failing the IATA licence/certificate requirement (including the allowed third-party licence agreement alternative) are non-responsive.",
+        "Bidders must achieve at least 70/100 functionality to proceed to price/preference evaluation.",
+        "The bidder must have an office in Pretoria and at least two branches in other major provinces for the maximum capacity score; the matrix reduces the score where office/branch requirements are not met.",
+        "The TMC must demonstrate a live online booking tool at a comparable client and provide a phased online implementation and training plan.",
+        "The TMC must operate a 24/7/365 after-hours contact/call-centre service, including weekends and public holidays.",
+        "Fixed per-transaction fees are required; percentage-based management fees and unrefunded override commissions are not allowed.",
+        "The printed staffing total (19) conflicts with the sum of the listed role numbers (20).",
+        "The estimated FY2023/24 annual travel spend is historical/illustrative only and must not be treated as a guaranteed contract value or minimum spend."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the official 51-page NDOH 26/2026-2027 bid document and separate Annexure A Pricing Schedule from the National Department of Health's public tenders page. The bid document and tender listing are public; no email request or account credential is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm that the travel-management company holds a current IATA licence/certificate. If using a third party's IATA licence, prepare the written agreement with the third party and a certified copy of its valid IATA certificate. ASATA membership is an advantage, not a mandatory pass/fail requirement in the RFB wording reviewed."
+        },
+        {
+          "step": 3,
+          "description": "Confirm the business has the operational footprint required for functionality: a travel-management office in Pretoria and at least two branches in other major provinces. Prepare proof and descriptions of locations, facilities, staffing and booking/back-office systems."
+        },
+        {
+          "step": 4,
+          "description": "Prepare at least three signed, contactable TMC client references from similar-sized clients served in the last three years. Aim for five or more compliant references for the full reference score. Each letter must give the client company name, contact person, phone, contract duration/value and satisfaction level."
+        },
+        {
+          "step": 5,
+          "description": "Complete the NDoH staffing table and cost disclosure. The RFB lists a 19-person total but individual role quantities add to 20: two Senior Consultants, two Intermediate Consultants, five Junior Consultants, an Operational Travel Manager, Finance Manager/Branch Accountant, four back-office staff, Strategic Account Manager, System Administrator, two Groups/Conferencing Consultants and dedicated Senior Manager. This role-count discrepancy is preserved for public corrigendum/independent review; do not assume which number will control."
+        },
+        {
+          "step": 6,
+          "description": "Prepare evidence of booking systems, online booking tool and systems integration: screenshots/user guide for search, booking, approval workflow and reporting, proof of live use at a comparable client, and an onboarding/training plan for phased online rollout (20% Year 1, 40% Year 2, 60% Year 3). Explain how non-GDS fares and hotel web rates are booked and how the platform integrates with NDoH's existing internal transport system."
+        },
+        {
+          "step": 7,
+          "description": "Prepare the 24/7/365 after-hours support model, operating number, SOP, escalation process, VIP support, weekend/public holiday coverage and process to complete after-hours documentation within 24 hours. Include proof of the call centre number; if outsourced, include the service agreement."
+        },
+        {
+          "step": 8,
+          "description": "Prepare a dedicated account-management structure and CV, complaint/quality escalation procedures, SLA management process, sample monthly National Treasury-format report, savings/unused-ticket report and quarterly/annual review examples."
+        },
+        {
+          "step": 9,
+          "description": "Complete all required SBD forms, CSD report, tax-compliance PIN, company authority-to-sign resolution/letter and other bidder disclosures. Every JV, consortium or subcontracting party must meet applicable CSD/tax requirements. A recommended bidder may be given seven working days after written notice to correct tax non-compliance."
+        },
+        {
+          "step": 10,
+          "description": "Complete every line in the separate Annexure A Pricing Schedule for Years 1–3, using fixed transaction fees in rand excluding VAT. Percentage-based fees are prohibited. Include traditional and online unit prices where the online phase-in applies, once-off online-system implementation, onboarding/training, monthly licence/maintenance, and all fee categories. Ensure consultant, back-office, systems, reporting and account management costs are included in transaction fees; ensure any commissions are refunded to NDoH. The workbook was linked on the official NDoH page but its contents were not readable in this review; inspect the live workbook carefully before pricing."
+        },
+        {
+          "step": 11,
+          "description": "Attend no briefing: the RFB expressly states there is no briefing session. Optional written enquiries may be emailed to tenders@health.gov.za by 12 January 2027 at 16:00; no email is required to access the tender or submit a bid, and no issuer email was sent."
+        },
+        {
+          "step": 12,
+          "description": "Submit the functional/technical proposal as a legal-size hard copy plus a USB copy in PDF format, and submit the financial proposal as a separate legal-size hard copy in a sealed envelope. The Department allows posting, courier or tender-box deposit at Dr AB Xuma Building, 1112 Voortrekker Road, Pretoria Townlands 351-JR, Pretoria 0187. Ensure the bid is received by 19 January 2027 at 11:00 SAST."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Department of Health NDOH 26/2026-2027 tender page and public Pricing Schedule link",
+          "url": "https://www.health.gov.za/tenders/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official NDOH 26/2026-2027 full 51-page bid document",
+          "url": "https://www.health.gov.za/wp-content/uploads/2026/12/NDOH-26-2026-27-Advert.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official Annexure A Pricing Schedule workbook (linked by NDoH; not readable in this review)",
+          "url": "https://www.health.gov.za/wp-content/uploads/2026/12/Annexure-A-Pricing-Schedule.xlsx",
+          "source_type": "official_pricing_schedule"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1035-A",
+          "source_title": "NDOH 26/2026-2027 – Travel Management Services for the National Department of Health (51-page RFP/Advert)",
+          "source_issuer": "National Department of Health",
+          "source_type": "official_tender_pack",
+          "url": "https://www.health.gov.za/wp-content/uploads/2026/12/NDOH-26-2026-27-Advert.pdf",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-22T18:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification",
+            "amount_description",
+            "amount_conditions"
+          ],
+          "evidence_note": "Full official 51-page Department of Health NDOH 26/2026-2027 bid document opened and visually screenshot-inspected on 22 December 2026 (cover, scope/estimated volumes, submission formats, IATA mandatory requirement, functionality and contract conditions). Cover and SBD1 state issued 10 December 2026, 120-day validity, closing 19 January 2027 at 11:00, bid response delivered to NDoH, Dr AB Xuma Building, 1112 Voortrekker Road, Pretoria. The tender page and main PDF say no briefing session; optional written enquiries go to tenders@health.gov.za by 12 January 2027 at 16:00. Bid may be posted, couriered or placed in tender box; technical proposal must be legal-size hard copy and a matching PDF USB, financial proposal separate legal-size hard copy in a sealed envelope. No email application or email submission is required. Scope covers official travel only for domestic, regional/SADC and international journeys; air travel, accommodation, car hire, shuttles/bus/coach transfers, group accommodation/transfers, conferences/meetings/venues, parking, insurance, after-hours and emergency bookings, VIP/executive support, ticket changes/refunds, invoice consolidation, policy compliance, supplier management and reporting. Contract period is 36 months. Historical illustrative FY2023/24 volume table totals 81,090 transactions and R157,175,721 annual spend: domestic air 31,877/R50m; regional/international air 454/R8m; domestic car rental 1,740/R2m; domestic shuttles 30,215/R15m; domestic accommodation 14,951/R58m; regional/international accommodation 250/R1.5m; conferences/events 367/R20m; after-hours 950/R110k; parking 105/R80k; insurance 150/R70k; group accommodation 25/R815,721; group transfers 6/R1.6m. These estimates are expressly for illustration only and may change. Mandatory Stage 2: valid certified IATA licence/certificate, or written agreement with third party plus certified copy of third party's valid IATA certificate if relying on third party. ASATA membership is an advantage (not stated as mandatory). Stage 1 CSD and valid tax PIN; every JV/consortium/subcontractor must meet applicable tax/CSD, with recommended bidder allowed seven working days after written notice to correct tax non-compliance. All SBDs signed plus board/member/partner resolution/authority letter. General section 6.1 requires three contactable client references for similar-sized clients served in the past three years. Functionality 100/min70: Company Experience 20, Capacity/Systems/Online Booking Tool 25, After-hours Booking 15, Account Management/Reporting 20, References 20. Criteria require TMC experience in government or similarly complex clients with air, accommodation, car rental, shuttles, group/conferences, regional/international; company profile, group booking examples, ASATA advantage. Capacity requires 19 listed roles (2 senior consultants, 2 intermediate, 5 junior, operational travel manager, finance manager, 4 back-office, strategic account manager, system administrator, 2 groups/conferencing consultants, one dedicated senior manager), off-site facility, Pretoria office and two branches in other major provinces, system capable of non-GDS fares/hotel web rates and integration with NDoH system, online booking tool evidenced and used at comparable client, onboarding/training plan. However the listed positions sum to 20 by addition while table prints total 19. After hours 24/7/365 call centre, weekends/public holidays, emergency changes, SOP and paperwork within 24h. Account management: dedicated manager/CV, complaints/escalations, SLA, sample Treasury report, savings/unused-ticket reports and quarter/annual reviews. Five or more compliant contactable references achieve maximum 5 indicator score; each letter gives company, contact, phone, duration, contract value, satisfaction. 70 function threshold. Price preference is 90/10: price 90, B-BBEE status 10; level points 1=10,2=9,3=6,4=5,5=4,6=3,7=2,8=1, noncompliant=0. Transaction fee is fixed per type/per transaction/per traveller, percentage not allowed, no override commissions; open-book, commissions refunded. Every pricing line in separate Annexure A workbook is in Rand excl VAT for Years 1,2,3; transaction fee includes consultant/back-office/system/reporting/account management; online system has once-off implementation, onboarding/training, monthly licence/maintenance; line items marked online have traditional and online unit rates, online percentage phase-in 20%,40%,60% over Years 1–3. Three-year total used for price evaluation. Annexure A workbook is separately linked on official NDoH page but was not readable in this session; detailed individual line item/prices not reviewed. NDoH may award more than one provider by size/geography and negotiate price/terms. NDoH reserves due diligence, site inspections, cancellation or multi-award. No guaranteed minimum travel spend."
+        },
+        {
+          "id": "SRC-1035-B",
+          "source_title": "Official National Department of Health tenders page – NDOH 26/2026-2027 and Annexure A Pricing Schedule",
+          "source_issuer": "National Department of Health",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.health.gov.za/tenders/",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-22T18:35:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "official_links"
+          ],
+          "evidence_note": "Official NDoH tenders page accessed 22 December 2026. Lists NDOH 26-2026/2027, appointment of travel-management service provider for three years, bulletin date 10 December 2026, closing 19 January 2027 at 11:00, and a separate Pricing Schedule download link. The page states tender documents may be collected free of charge from the Department's reception, 1112 Voortrekker Road, Dr AB Xuma Building, Thaba Tshwane, Pretoria, 07:30–15:30 Monday to Friday; there is no need to email for access. The page lists an optional tender enquiry email contact only."
+        },
+        {
+          "id": "SRC-1035-C",
+          "source_title": "Official NDoH Annexure A Pricing Schedule workbook",
+          "source_issuer": "National Department of Health",
+          "source_type": "official_pricing_schedule",
+          "url": "https://www.health.gov.za/wp-content/uploads/2026/12/Annexure-A-Pricing-Schedule.xlsx",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-22T18:35:00+02:00",
+          "supports_fields": [
+            "amount_description",
+            "amount_conditions",
+            "application_steps"
+          ],
+          "evidence_note": "The official NDoH tender page links to this exact Excel workbook as Annexure A Pricing Schedule. Opening the XLSX through the web reader returned an access error; the workbook contents were not inspected. The 51-page RFP itself states the workbook is mandatory, that every line must be completed in Rand for Years 1–3, fixed transactional fee model, no percentage fees, separate traditional/online rates for phased lines and a three-year total for evaluation. This source remains a material unreviewed file requiring independent inspection before any publication or commercial price interpretation."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-22T18:35:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-22T18:35:00+02:00",
+      "updated_at": "2026-12-22T18:35:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full 51-page PDF and the NDoH official tenders page are public; no email request, login, emailed application or emailed submission is required. The tender page states documents can be collected free at NDoH's Pretoria reception (Monday-Friday 07:30–15:30), and the PDF states bid may be posted, couriered or deposited in the tender box. Technical response: legal-size hard-copy plus USB PDF; financial proposal: separate legal-size hard-copy in a sealed envelope. No briefing session. The email address is only for optional written enquiries by 12 January 2027 at 16:00. No issuer email was sent. Mandatory IATA licence/certificate can be satisfied by third party's licence only with written agreement and certified copy of third party's current certificate. ASATA membership is an advantage, not a pass/fail requirement. This is a specialist travel management contract: Pretoria office plus branches in two other major provinces, 24/7/365 after-hours call centre, proven online booking tool at a comparable client, national/region/global travel operations and 19/20-person staffing footprint. Staffing table prints total 19, while individual numbers sum to 20; this needs official public clarification. The annual spend table is explicitly historical FY2023/24 illustration only (R157.176m and 81,090 transactions), not guaranteed volume/contract value. The separate official Annexure A pricing workbook is linked by NDoH but could not be opened during this review. This is a critical pricing document: contents, exact price rows, rates and tax formula not independently reviewed. No publication or recommendation based on exact commercial price can be made until workbook inspected. Keep PUB-VERIFICATION-REQUIRED until independent second review of Annexure A, staffing total contradiction, IATA licence path, full returnables and travel/transaction pricing model.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Check that the TMC holds a current IATA licence/certificate. If relying on a third party's licence, secure the agreement plus the third party's certified, valid IATA certificate. ASATA membership is an advantage rather than an express mandatory gate.",
+        "Confirm an operating travel-management office in Pretoria and at least two branches in other major provinces for maximum capacity score.",
+        "Assess ability to provide a 24/7/365 after-hours call-centre number for all travellers, emergency bookings/changes, weekend/public holiday coverage, VIP consultants and written SOP; after-hours paperwork must be completed within 24 hours.",
+        "Plan for the staffing table: 2 senior consultants, 2 intermediate consultants, 5 junior consultants, 1 operational Travel Manager, 1 Finance Manager/Branch Accountant, 4 back-office staff, 1 Strategic Account Manager, 1 System Administrator, 2 groups/conferencing consultants and 1 dedicated Senior Manager. The table says total 19 but those entries sum to 20; don't guess which total will control.",
+        "Prepare a live online booking tool with screenshots/user guide for search, booking, approval workflow and reporting, and proof of live use at a comparable client; explain non-GDS fares, hotel web rates and integration with the NDoH internal transport system.",
+        "Prepare an online onboarding/training plan for roll-out of 20% online bookings in Year 1, 40% Year 2 and 60% Year 3, with user training materials.",
+        "Compile at least three contactable references from similarly sized clients served during the past three years; aim for five or more with client name, contact person, phone, contract duration, value and satisfaction evidence.",
+        "Prepare company profile, group bookings/conferences examples and proof of similar government or high-volume organisational travel management.",
+        "Develop account management structure, dedicated Account/Business Manager CV, complaint/escalation and quality process, SLA, a sample National Treasury-format monthly report, savings/unused-ticket report and quarterly/annual review samples.",
+        "Prepare the CSD registration report, valid tax PIN, applicable SBDs and a board/member/partner resolution or letter of authority. Every JV/consortium/subcontracting party must satisfy applicable tax/CSD requirements; the recommended bidder may receive seven working days after written notice to correct tax non-compliance.",
+        "Inspect official Annexure A Pricing Schedule workbook and fill every item in Rand excluding VAT for Years 1–3. Use fixed per-transaction fee per service type/per traveller, not percentage fees; include traditional/online price for phased service lines, implementation/onboarding costs, monthly licence/maintenance fees. Include all consultants, back-office, system, reporting and account management in transaction fees; ensure commissions are refunded to NDoH.",
+        "Understand historical demand only: FY2023/24 estimate of 81,090 annual transactions and R157,175,721 spend, illustrative only and may change. It is not guaranteed revenue or a contract minimum.",
+        "No briefing session is held. Optional enquiries close 12 January 2027 at 16:00; do not email the issuer under the no-email research rule.",
+        "Submit the functional/technical proposal as legal-size hard copy plus PDF USB, and the separate legal-size financial proposal in a sealed envelope, by post/courier or physical tender box to NDoH, Dr AB Xuma Building, 1112 Voortrekker Road, Pretoria Townlands 351-JR, Pretoria 0187, by 19 January 2027 at 11:00 SAST."
       ]
     }
   ]
