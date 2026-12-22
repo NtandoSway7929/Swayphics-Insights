@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-22",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,380 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1222-1032",
+      "slug": "dffe-b022-plantations-nurseries-security-six-provinces",
+      "title": "DFFE-B022 (26-27): Physical security services for DFFE plantations and nurseries in six provinces",
+      "issuer_name": "Department of Forestry, Fisheries and the Environment",
+      "issuer_aliases": [
+        "DFFE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "DFFE invites security service providers to render 24-hour physical guarding, access/egress control, patrol and incident-response services at plantations and nurseries in Eastern Cape, Limpopo, Western Cape, KwaZulu-Natal, North West and Free State for 36 months. Officers work day/night shifts seven days per week, including weekends and public holidays. Sites require Grade C officers; the services include armed guarding, two officers per patrol-vehicle deployment, scheduled 4x4 patrols where specified, occurrence-register reporting, security-policy enforcement, emergency readiness and rotational escort of foresters to and from the bank. Bidders may select one or more provinces, but must demonstrate capacity in each selected province, submit separate prices for each and appoint a different project leader for each province. This is a large, labour- and firearms-intensive security contract, not a small office-guarding assignment.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No overall budget or guaranteed contract value is disclosed. DFFE requires province-specific price schedules for the 36-month term, with monthly and annual pricing for guards and 4x4 patrol vehicles, VAT and a three-year grand total. The full six-province resource plan states 312 personnel, 156 firearm licences and 24 4x4 patrol vehicles; bidders selecting fewer provinces price only their selected provinces. Prices must include all employment costs under the NBCPSS Main Collective Agreement, uniforms, equipment, patrol vehicles, firearms, communications, training, first-aid/emergency equipment and other service-delivery costs.",
+      "amount_conditions": "Contract term is 36 months, commencing on the later of the date both parties sign the SLA and the date DFFE issues the official purchase order. Bid validity is 120 days. DFFE reserves the right to negotiate price with a recommended service provider. Travel costs/time between a project manager's home and office/DFFE office are not payable by DFFE.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-02-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Eastern Cape",
+        "Limpopo",
+        "Western Cape",
+        "KwaZulu-Natal",
+        "North West",
+        "Free State"
+      ],
+      "locations": [
+        "Eastern Cape: Etwa and Ntywenka Plantations and offices; Amanzamnyama and Ntsubane Plantations; Katberg and Great Kei sites",
+        "Limpopo: Voorspoed North and South Plantations; Moddervlei State Plantation/office; Phiphidi Indigenous Forest Area",
+        "Western Cape: Grabouw office and plantations",
+        "KwaZulu-Natal: Harry Gwala District plantations including Nkonisa, Rondedraai and Summerfield",
+        "North West: Mahikeng Danville Nursery and Bloemhof Nursery",
+        "Free State: Qwaqwa Nursery",
+        "Submission: The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1032-A",
+          "label": "Submit valid proof of PSIRA registration for the security-service provider company.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-B",
+          "label": "Submit a valid PSIRA registration certificate for every company owner/director, with each individual holding at least Grade B registration.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_ownership",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-C",
+          "label": "Submit a valid bank letter bearing the bank's date stamp and signature confirming a minimum bank rating of Grade B.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-D",
+          "label": "Submit a current COIDA/Workman's Compensation Letter of Good Standing.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-E",
+          "label": "Submit proof of registration and valid letters of good standing for both the National Bargaining Council for the Private Security Sector (NBCPSS) and Affinity Health. A bidder using alternative health insurance must provide a valid exception letter from the Bargaining Council.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-F",
+          "label": "Submit valid Private Security Services Provident Fund (PSSPF) registration or proof of exemption if not registered/not required to register.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-G",
+          "label": "Provide pricing aligned with the latest applicable NBCPSS Main Collective Agreement and all statutory/employment costs.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-H",
+          "label": "Provide proof of an operational office in every province selected for the bid. The evidence must be municipal property rates/taxes in the company/director's name not older than three months, a valid lease agreement, or a stamped letter from the relevant Tribal/Traditional Authority.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_selected_provinces",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-I",
+          "label": "Submit a valid public-liability insurance certificate with minimum cover of R10 million.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-J",
+          "label": "Submit valid Central Firearms Register (CFR) documentation issued by SAPS showing firearm licences equal to or greater than the total number of firearms required for the selected province(s). Fewer licences than the provincial schedule requires, or duplicated firearm serial numbers, causes disqualification. Across all six provinces the schedule totals 156 firearms; the bidder must evidence only the aggregate requirement for the province(s) it selects.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_selected_provinces",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-K",
+          "label": "For a bid covering more than one province, submit one master bid document and prove adequate resources/capacity for every selected province, separate pricing schedules for each selected province and a different project leader for each selected province.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_selected_provinces",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-L",
+          "label": "Prepare one bound master original bid document and a matching electronic USB copy. Include SBD1, SBD3.3 aligned to Annexure A, SBD4, SBD6.1, CSD report or SARS tax PIN, valid B-BBEE certificate or sworn affidavit, authority-to-sign letter, completed Consent and Indemnity Form (Annexure C), and a signed JV/consortium/partnership agreement and joint-entity credentials where applicable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        },
+        {
+          "id": "GATE-1032-M",
+          "label": "Physically deposit the bound sealed bid in the DFFE bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane by 15 February 2027 at 11:00 SAST. The official SBD1 specifies this bid-box route; the email address is used for optional written questions only, not to obtain documents or submit the bid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1032-A",
+          "label": "Functionality: 100 points; minimum threshold 60",
+          "description": "The four category weights stated in the functionality tables are: detailed project plan/methodology/management 20; provincial project-leader PSIRA qualification 25; project-leader relevant guarding experience 25; company security-guarding track record 30. The project plan must cover work breakdown, measurable objectives, milestones/deliverables, timeframes, resource allocation and risk management. The PSIRA qualification indicator gives Grade A=5, Grade B=4, below Grade B/no evidence=0; each selected province must have a different project leader. Experience indicators run from 5 points for five or more years down to zero for under one year. Company track record requires completed security-guarding projects lasting 36 months or more, each supported by a signed positive client reference: five qualifying projects/five references=5, four=4, three=3, two=2, one=1, none=0. The detailed category weights total 100, but indicator scores are printed on a 0–5 scale without an explicit multiplier or normalisation formula in the reviewed text; preserve this scoring-scale ambiguity pending official public clarification.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_proposed_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1032-A",
+          "label": "80/20 or 90/10 price and specific-goals system, determined separately by the lowest acceptable tender value for each province",
+          "description": "The RFB says the applicable system depends on the rand value of the lowest acceptable tender per province. If the value is up to R50 million, 80 points are for price and 20 for specific goals; above R50 million, 90 points are for price and 10 for specific goals. For the relevant threshold, the full specific-goal allocation is awarded where ownership is more than 50% by Black people, women or people with disabilities; ownership at 50% or below gets zero. The bidder must submit signed SBD6.1, a valid B-BBEE verification certificate/CIPC certificate or properly commissioned sworn affidavit, and CSD evidence. Do not assume one system applies to every province before the value of the lowest acceptable tender is known.",
+          "gate_type": "preference",
+          "applies_to": "bid_by_province",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1032-A"
+        }
+      ],
+      "exclusions": [
+        "Failure to meet any of the mandatory PSIRA company/owner-director, bank rating, COIDA, NBCPSS/Affinity Health, PSSPF, NBCPSS wage-rate, provincial office, R10m public-liability or firearm-licence requirements results in disqualification.",
+        "Firearm licences below the required count for the selected province(s) or duplicated firearm serial numbers result in disqualification.",
+        "A bidder selecting multiple provinces must use different project leaders for each province; reuse of one leader in more than one province violates the requirement.",
+        "A bidder that scores below 60/100 in functionality does not proceed to price and preference evaluation.",
+        "Bidders must submit one master bid and identical USB copy; each province selected must have its own pricing schedule.",
+        "The panel is for 36 months and DFFE may negotiate price with a recommended bidder."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official DFFE-B022 (26-27) tender PDF free from DFFE's public tenders register. No email request, login or access credential is needed to obtain the pack."
+        },
+        {
+          "step": 2,
+          "description": "Select the province or provinces to bid for: Eastern Cape, Limpopo, Western Cape, KwaZulu-Natal, North West and/or Free State. One master bid is used for multiple provinces, but each selected province requires its own pricing schedule, an operational local office and a different project leader."
+        },
+        {
+          "step": 3,
+          "description": "Check capacity for the province-specific resource requirements. Across all provinces the schedule states 312 personnel, 156 firearms and 24 4x4 patrol vehicles: Eastern Cape 132 personnel/66 firearms/11 vehicles; KwaZulu-Natal 96/48/8; Western Cape 12/6/1; Limpopo 48/24/4; North West 16/8/0; Free State 8/4/0. The bidder only needs to meet the resource counts for provinces it selects."
+        },
+        {
+          "step": 4,
+          "description": "Prepare PSIRA company registration and PSIRA Grade B or higher certificates for every owner/director. Secure a valid bank letter showing a minimum Grade B bank rating."
+        },
+        {
+          "step": 5,
+          "description": "Prepare COIDA good standing, NBCPSS and Affinity Health registration/good standing (or the stated Bargaining Council exception for alternative health insurance), PSSPF registration or exemption, wage schedules aligned with the latest NBCPSS Main Collective Agreement and R10 million public-liability insurance."
+        },
+        {
+          "step": 6,
+          "description": "Prepare SAPS-issued Central Firearms Register evidence for the full firearm count required in the province(s) selected. The firearm serial numbers must not be duplicated in the submission."
+        },
+        {
+          "step": 7,
+          "description": "Prove an operational office within each selected province using a municipal rates/taxes document not older than three months in the company/director's name, valid lease, or stamped Tribal/Traditional Authority letter."
+        },
+        {
+          "step": 8,
+          "description": "Prepare a different project leader for each selected province and attach valid PSIRA physical-security-guarding qualification evidence and a detailed CV for each. Grade A is the highest qualification indicator (5); Grade B receives 4. The score schedule gives increasing points for relevant guarding experience up to five years or more."
+        },
+        {
+          "step": 9,
+          "description": "Compile positive signed company references for completed security-guarding contracts of at least 36 months each. Five qualifying projects and five references reach the maximum indicator score for the track-record criterion."
+        },
+        {
+          "step": 10,
+          "description": "Prepare the methodology/project plan with all six headings: structured work breakdown, measurable objectives, milestones/deliverables, detailed timeframes, resource allocation and risk management. Include responsibilities, transition and resource deployment for every selected province."
+        },
+        {
+          "step": 11,
+          "description": "Complete SBD1, SBD3.3, SBD4 and SBD6.1, CSD/SARS tax PIN, B-BBEE certificate or properly commissioned sworn affidavit, letter of authority to sign, Consent and Indemnity Form (Annexure C), and signed JV/consortium/partnership documents and joint credentials if applicable."
+        },
+        {
+          "step": 12,
+          "description": "Complete the SBD3.3/Annexure A price schedules for each selected province. Price all officer shifts and patrol vehicles across Years 1, 2 and 3, VAT inclusive, and include uniform, tools, radios, firearms, first aid/emergency equipment, training and every statutory/collective employment cost. DFFE's prices must align with the latest NBCPSS Main Collective Agreement; travel between home and office is not reimbursed."
+        },
+        {
+          "step": 13,
+          "description": "The optional Microsoft Teams information session is scheduled for 18 January 2027 from 11:00 to 12:30. Non-attendance is not a prequalification or disqualification condition. To attend, provide supplier details in the Teams chat for the attendance register."
+        },
+        {
+          "step": 14,
+          "description": "If a bidder chooses to ask clarifying questions, the RFB says written questions must be emailed to Tenders@dffe.gov.za at least seven calendar days before bid close. No issuer email is required to download, apply or submit. Under the no-email research rule, do not contact the issuer; rely on public addenda only."
+        },
+        {
+          "step": 15,
+          "description": "Deliver the one bound master original and its identical USB copy in the DFFE physical bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, before 15 February 2027 at 11:00 SAST."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official DFFE-B022 (26-27) full physical security tender pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb022.26.27physicalsecurityservices.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DFFE official tenders register – DFFE-B022 (2026/2027)",
+          "url": "https://www.dffe.gov.za/tenders",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "National Treasury eTender notice – DFFE-B022 (26-27)",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a2f73f6b-08fb-4e89-8d58-8bb0443062ee.pdf&downloadedFileName=DFFE-B022+%2826-27%29+ADVERT..pdf",
+          "source_type": "official_advertisement"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1032-A",
+          "source_title": "DFFE-B022 (26-27) – Physical Security Services for DFFE Plantations and Nurseries in Six Provinces (full tender pack)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb022.26.27physicalsecurityservices.pdf",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-22T18:10:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official DFFE-B022 (26-27) PDF text was opened and read on 22 December 2026. The official screenshot endpoint was attempted for the cover and Terms of Reference page but returned an internal inaccessible-PDF error; visual screenshot verification could not be completed, and this limitation must be reviewed independently. The PDF cover and SBD1 state bid DFFE-B022 (26-27), close 15 February 2027 at 11:00, non-compulsory Microsoft Teams briefing on 18 January 2027 from 11:00 to 12:30, bid validity 120 days, and physical bid-box submission to DFFE, The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane. The official DFFE register lists DFFE-B022 as an open 2026/2027 tender with closing date displayed as 02/15/2027 11:00; that list consistently uses MM/DD/YYYY, so 02/15/2027 = 15 February 2027 and matches PDF. Email is only a written clarification channel at least seven calendar days before closing; the RFB itself requires one master original plus matching USB in the bid response. Purpose: 36-month physical security service at plantations/nurseries in Eastern Cape, Limpopo, Western Cape, KwaZulu-Natal, North West and Free State. One master bid can cover multiple provinces, but bidder must demonstrate capacity and resources for each, submit separate pricing schedules for every selected province, and nominate a different project leader for each selected province. Operating hours include seven days a week, including weekends/public holidays, two 12-hour shifts 06:00–18:00 and 18:00–06:00; service includes armed Grade C guarding, access control, scheduled vehicle patrol, occurrence-register reporting, forester escort to/from bank on rotation and security-policy compliance. Full provincial resource table (DFFE ToR Table 2) requires: Eastern Cape 66 firearms, 11 4x4s, 132 personnel; KwaZulu-Natal 48 firearms, 8 vehicles, 96 personnel; Western Cape 6 firearms, 1 vehicle, 12 personnel; Limpopo 24 firearms, 4 vehicles, 48 personnel; North West 8 firearms, 0 vehicles, 16 personnel; Free State 4 firearms, 0 vehicles, 8 personnel. Totals = 156 firearms, 24 patrol vehicles, 312 personnel across all six provinces. The mandatory Phase 2 requires: PSIRA company registration certificate; individual PSIRA certificate for each company owner/director at least Grade B; bank letter with bank-date stamp/signature confirming rating Grade B or higher; COIDA good standing; NBCPSS and Affinity Health registration and good-standing (or valid Bargaining Council exception for alternative health insurance); PSSPF registration or exemption; pricing at latest NBCPSS Main Collective Agreement rates; evidence of operational office in every selected province (municipal rates/tax <=3 months, lease or stamped traditional authority letter); R10m public-liability cover; SAPS Central Firearms Register proof matching the cumulative firearms required in selected province(s), with undercount or duplicate serial numbers causing disqualification. Functionality threshold 60/100. Weighted categories printed as project plan/methodology 20, project leader qualification 25, project leader experience 25, company track record 30. Methodology must address work breakdown, measurable objectives, milestones/deliverables, timeframes, resource allocation and risk management. Project leader must hold PSIRA physical-security-guarding qualification; Grade A indicator=5, Grade B=4, below Grade B/no document=0; a different leader is required for each selected province. Experience points are 0–5, based on under 1 year up to 5+ years. Company track-record points are 0–5 for 0 to 5 qualifying completed projects, each at least 36 months and backed by positive signed references. The printed table shows criterion weights totalling 100 but the individual indicators are on a 0–5 scale without a visible normalisation/multiplication formula in the extracted text; preserve this ambiguity. Preference system is either 80/20 up to R50m or 90/10 above R50m, determined by the rand value of the lowest acceptable tender per province. Specific-goal points are fully allocated where ownership is greater than 50% by Black people, women or people with disabilities; <=50% scores zero. The bidder must submit SBD6.1, B-BBEE certificate/CIPC certificate or correctly commissioned sworn affidavit, and CSD. Submission requirements: contents page, bound original, USB copy identical, pricing in SBD3.3/Annexure A, CVs/roles assigned, project plan, SBD1/3.3/4/6.1, CSD/tax pin, authority to sign, Annexure C consent/indemnity, JV agreement/joint credentials if applicable. Prices must be VAT-inclusive and include statutory/employment costs, uniforms, tools, communications equipment, 4x4s, firearms and training. DFFE may negotiate price with a recommended provider; term 36 months from later of SLA signature or official purchase order. No fixed contract value is disclosed."
+        },
+        {
+          "id": "SRC-1032-B",
+          "source_title": "DFFE official tenders register – DFFE-B022 (2026/2027)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.dffe.gov.za/tenders",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-22T18:10:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "DFFE official Tenders register accessed 22 December 2026; DFFE-B022 (2026/2027) appears among current 2026 tenders with closing date/time rendered 02/15/2027 - 11:00 (MM/DD/YYYY), description matching the plantations and nurseries physical-security service over six provinces, non-compulsory Teams briefing 18 January 2027 11:00–12:30, and published date 15 December 2026. The official PDF cover/SBD1 independently confirms 15 February 2027 11:00."
+        },
+        {
+          "id": "SRC-1032-C",
+          "source_title": "National Treasury eTender official DFFE-B022 advertisement",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "official_advertisement",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a2f73f6b-08fb-4e89-8d58-8bb0443062ee.pdf&downloadedFileName=DFFE-B022+%2826-27%29+ADVERT..pdf",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-22T18:10:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method"
+          ],
+          "evidence_note": "The National Treasury eTender advert search result confirms DFFE-B022 (26-27), close 15 February 2027 at 11:00, physical bid-box submission at The Environment House, 473 Steve Biko Road, Arcadia, Pretoria and non-compulsory Teams briefing 18 January 2027 11:00–12:30. The full DFFE-hosted PDF is used for detailed terms."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-22T18:10:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-22T18:10:00+02:00",
+      "updated_at": "2026-12-22T18:10:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. DFFE-B022 is a distinct tender from DFFE-B020 and DFFE-B021: B022 covers security at plantations and nurseries in Eastern Cape, Limpopo, Western Cape, KwaZulu-Natal, North West and Free State, while B021 covers DFFE offices in Eastern Cape, Western Cape, North West and Limpopo and B020 covers Gauteng/North West offices. The full PDF and DFFE tenders register are public; no email request or login is required. The submission route is one bound master original plus identical USB, deposited at the DFFE bid box at The Environment House, 473 Steve Biko Road, Arcadia, Pretoria. Email is only an optional written clarification route at least seven days before close; no email is required to obtain or submit. No issuer email was sent. Bid remains open in DFFE's current register; close 15 February 2027 at 11:00, 120-day validity, non-compulsory Teams briefing 18 January 2027 11:00–12:30. Six provinces can be selected individually or together; one master bid for multiple provinces, separate price schedules and separate project leader per province, and proof of operational office in every chosen province. Mandatory requirements are exceptionally demanding: PSIRA company and Grade B directors, bank rating Grade B, COIDA, NBCPSS/Affinity Health (or exception), PSSPF, NBCPSS wage compliance, R10m public liability, operational office per selected province and exact SAPS CFR firearm licences matching the province firearm counts. Full six-province requirement is 312 personnel, 156 firearms and 24 4x4 patrol vehicles. The PDF screenshot endpoint failed when attempting first page and ToR page; the full PDF text was readable and cross-checked with DFFE list and eTender advert. This limitation remains for independent review. Scoring has a further drafting ambiguity: the weight column assigns 20/25/25/30 points to four criteria, but the indicator rows use values on a 0–5 scale and the extracted document does not show an explicit normalisation formula. Price preference is either 80/20 or 90/10 depending on value of lowest acceptable bid per province (up to/above R50m). Do not assume a fixed preference system for all selected provinces. Keep PUB-VERIFICATION-REQUIRED until independent second reviewer checks the firearm count/serial schedule, province staffing and pricing pages, exact function-score normalisation and any addenda; no public feed update.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2027-01-18T11:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Choose only the province(s) the provider can genuinely service: Eastern Cape, Limpopo, Western Cape, KwaZulu-Natal, North West and/or Free State. Multiple provinces use one master bid but require separate price schedules and a different project leader per province.",
+        "Confirm capacity for the selected province's personnel, firearm licences and patrol vehicles. Across all six provinces the tender schedule totals 312 personnel, 156 firearms and 24 4x4 patrol vehicles; the provincial counts are Eastern Cape 132/66/11, KwaZulu-Natal 96/48/8, Western Cape 12/6/1, Limpopo 48/24/4, North West 16/8/0, Free State 8/4/0 (personnel/firearms/vehicles).",
+        "Obtain a valid PSIRA company registration and a Grade B-or-higher individual PSIRA certificate for every company owner/director.",
+        "Obtain a stamped/signed bank letter confirming a bank rating of at least Grade B.",
+        "Prepare COIDA Letter of Good Standing, NBCPSS and Affinity Health registration/good standing or valid Bargaining Council exemption letter for alternative health insurance, PSSPF registration/exemption and R10 million public-liability cover.",
+        "Prepare a current municipal rates/taxes document not older than three months, valid lease or stamped Tribal/Traditional Authority letter proving an operational office in each province selected.",
+        "Prepare SAPS Central Firearms Register evidence matching the exact firearm total required for selected provinces; do not duplicate firearm serial numbers. Any shortfall or duplicate serial invalidates the bid.",
+        "Develop a province-specific resource and service plan for 24-hour Grade C guarding, access control, day/night 12-hour shifts, 4x4 patrols where specified, occurrence-register reports, rotational escort of foresters to/from the bank, first aid, evacuation/fire safety and OHS training.",
+        "Nominate a different project leader for every selected province. Attach a valid PSIRA physical-security-guarding qualification and a detailed CV of relevant guarding experience for each.",
+        "Compile five positive signed references for successfully completed security-guarding projects lasting at least 36 months each for maximum company track-record indicator points.",
+        "Prepare the methodology/project plan against all six headings: structured work breakdown, measurable objectives, milestones/deliverables, timeframes, resources and risk management.",
+        "Complete SBD1, SBD3.3/Annexure A, SBD4, SBD6.1, CSD/SARS tax evidence, B-BBEE certificate or properly commissioned affidavit, authority-to-sign letter, Consent and Indemnity Form (Annexure C), and any joint-venture/consortium agreement and joint credentials.",
+        "Prepare separate VAT-inclusive pricing schedules for each province. Include NBCPSS statutory wages, allowances, uniforms, handcuffs, batons, radios, occurrence books/registers, cell phones, torches, first-aid/emergency items, firearms and patrol vehicles. Home-to-office travel is not reimbursed.",
+        "The non-compulsory Teams briefing is 18 January 2027, 11:00–12:30. If attending virtually, supply vendor details in Teams chat for the attendance register.",
+        "Optional clarification enquiries can be emailed in writing to Tenders@dffe.gov.za at least seven calendar days before closing. No email is needed for the public pack or submission; under the no-email research rule, do not contact the issuer and monitor only public addenda.",
+        "Submit one bound master original and identical USB to the DFFE bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, before 15 February 2027 at 11:00 SAST."
       ]
     }
   ]
