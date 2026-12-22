@@ -1052,8 +1052,7 @@
       "secondary_instruments": [],
       "support_modalities": [
         "SUP-PROCUREMENT",
-        "SUP-TRAINING",
-        "SUP-ENTREPRENEURSHIP"
+        "SUP-TRAINING"
       ],
       "summary": "DFFE seeks accredited training providers to implement the New Venture Creation (SMME) Occupational Skills Programme for participants in the Empower Youth Incubator Projects in Mpumalanga, North West and Limpopo. The programme is New Venture NQF Level 2, code SP-210401, 32 credits. Each provincial project specifies 300 EPWP-exit participants, 12 training venues/classes of 25 learners and a minimum 20-day programme. Delivery includes an approved training implementation plan, venue sourcing, learner registration with Services SETA/QCTO, learning materials, facilitation of knowledge/practical/workplace modules as applicable, assessment and moderation, monthly reporting, daily attendance and wage registers, statements of results, competency certificates for learners declared competent, a completion report and participant database. DFFE evaluates and appoints a provider separately for each provincial project application reference.",
       "amount_min": null,
@@ -1278,7 +1277,7 @@
       "verified_at": "2026-12-22T18:15:00+02:00",
       "next_review_at": "2027-01-05",
       "created_at": "2026-12-22T18:15:00+02:00",
-      "updated_at": "2026-12-22T18:15:00+02:00",
+      "updated_at": "2026-12-22T18:18:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
