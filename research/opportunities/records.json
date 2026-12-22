@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-22",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,325 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1222-1034",
+      "slug": "citypower-bid-2681gs-integrated-security-system",
+      "title": "BID 2681GS: Supply, installation and commissioning of integrated security-system network switches, recorders and video wall",
+      "issuer_name": "City Power Johannesburg SOC Ltd",
+      "issuer_aliases": [
+        "City Power Johannesburg",
+        "City Power",
+        "City Power Johannesburg (Pty) Ltd"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "City Power Johannesburg seeks an experienced systems integrator to supply, install, configure, integrate, test and commission an integrated security-system solution comprising network switches, video recorders/network video recording and storage, video-wall displays/controllers and associated infrastructure, software, licences, training and project services. The main bid document contains the BOQ and refers to a separate technical specification CP_TSSPEC_432. That specification describes integration with City Power's existing CCTV environment, video-management and LenelS2 OnGuard access-control system, central and remote video-storage infrastructure, operator video-wall capabilities, core/distribution/access switching, optical transceivers, racks, UPS, installation, commissioning and knowledge transfer. The technical specification is a separate 39-page City Power-branded document; the version reviewed was obtained from a third-party tender-document mirror rather than a directly verified City Power/eTender-hosted file, so source provenance is held for independent review.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or confirmed total BOQ value is stated in the documents reviewed. The bid requires completion of the supplied price/BOQ schedules, including hardware, software/licensing, installation, configuration, integration, testing, commissioning, project management, documentation, training and any required support/warranty. Some BOQ optical-transceiver quantity cells appear blank, so the overall price cannot be confidently calculated from the visible schedule without an official clarification or completed BOQ/addendum. The tender includes MBD5, the municipal declaration for procurement expected above R10 million, but this alone is not used to infer a final contract value.",
+      "amount_conditions": "The contract requires an integrated and commissioned solution rather than supply-only goods. Technical specification CP_TSSPEC_432 describes design, installation/configuration, testing, integration with existing CCTV/video management and access-control infrastructure, training, as-built documentation and ongoing OEM support. The reviewed specification indicates minimum three-year hardware warranty and next-business-day replacement/service-support commitments, but the main bid's full service-level/maintenance contract wording and the unresolved integration details require independent review.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-09",
+      "closing_date": "2027-02-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-INSTITUTION",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "City Power Tender Advice Centre, 40 Heronmere Road, Reuven, Johannesburg, Gauteng 2016",
+        "City Power main control room, Reuven, Johannesburg and applicable security distribution centres/substations as specified in the separate technical specification"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1034-A",
+          "label": "Submit a complete, signed and correctly priced BOQ/price schedule using the City Power-issued tender forms. The tender identifies incomplete or unsigned BOQ/pricing schedules as grounds for rejection/non-responsiveness. Certain transceiver quantity cells in the reviewed BOQ appear blank; do not silently invent quantities or amend the City's schedule.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-B",
+          "label": "Provide valid manufacturer/OEM authorisation, accreditation, partner or value-added-reseller letters in the bidding entity's name for all three relevant solution categories: video-wall/display system, network switches and video recorders/CCTV video-storage solution. The functionality matrix awards no OEM-letter points if fewer than all three required categories are evidenced; the letters must be verifiable by City Power.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-proposed-solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-C",
+          "label": "Provide CVs and copies of current relevant OEM certifications for the Server Administrator and Network Engineer resources required by the functionality matrix. Certification copies are required to be recent (not older than three months in the tender's wording), and qualifications/foreign-national documentation are to be verifiable. The technical resource scoring is based on the combination of network and server-administration certification levels shown in the matrix.",
+          "gate_type": "scored",
+          "applies_to": "project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-D",
+          "label": "Provide the applicable SHERQ/quality, environmental and occupational-health-and-safety evidence: ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018 certificates, or the detailed signed SHERQ plan option specified in the functionality criteria. The tender scores the ISO certificates/SHERQ plan; do not treat ISO certification as an unconditional pass/fail if the alternative plan is accepted by the matrix.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-project-delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-E",
+          "label": "Submit completed mandatory municipal and statutory returnables: a municipal rates/taxes statement for the bidder or relevant director not older than three months (or a valid signed lease agreement), tax-compliance status/SARS PIN, Central Supplier Database report, three years of financial statements, and the full prescribed City Power MBD forms including MBD1, MBD3.1 or MBD3.2, MBD4, MBD5, MBD6.1, MBD6.2, MBD7.1, MBD8 and MBD9, plus the required offer/acceptance and SHERQ documents. The bid rules also require the bid to be properly signed and all evaluation-related sections fully completed.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-F",
+          "label": "Provide valid contactable client reference letters for completed comparable projects involving design/configuration/implementation of NVR/video recording, video-wall and network-switching infrastructure. The full tender requires references to be on the client's letterhead, identify the actual scope and period, provide contact details and confirm the bidder's role; subcontractor experience must be substantiated by the end client.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-G",
+          "label": "Submit the original signed bid and required copy/USB soft copy in the physical City Power Tender Advice Centre tender box at 40 Heronmere Road, Reuven, Johannesburg, before 15 February 2027 at 11:00 SAST. The official advert expressly says no emailed or faxed documents will be accepted. There is no pre-bid/briefing session.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-B"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1034-A",
+          "label": "Functionality: 100 points; minimum threshold 80",
+          "description": "The full bid's evaluation matrix lists five weighted headings: complete technical schedules/specifications 25 points; resource capacity/certifications for Server Administrator and Network Engineer 25 points; SHERQ/ISO or alternative SHERQ plan 5 points; OEM authorisation letters for the three solution categories 25 points; and relevant company experience/reference letters 20 points. Only bidders achieving at least 80/100 proceed to price and specific-goal evaluation. The individual indicator scores are shown on a raw 0–10 scale, while the headings carry the 25/25/5/25/20 weights; the reviewed matrix does not clearly state the normalisation/calculation method for all rows. Preserve that scoring-method ambiguity rather than calculate a bidder's expected score from raw scores.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-proposed-solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "SCORE-1034-B",
+          "label": "Price and specific goals: 80/20 after the 80/100 functionality threshold",
+          "description": "The main tender document applies 80 points for price and 20 points for specific goals. Its detailed specific-goals matrix awards 5 points for at least 51% Black ownership, 5 points for at least 30% Black women ownership, and 10 points for a supplier located within the City of Johannesburg geographical area. Local-supplier proof is a recent municipal statement or signed lease (not older than three months) and certified IDs for owners. B-BBEE certificate/sworn affidavit and ownership IDs are required for the relevant points. The brief advert's condensed special-condition wording appears to state a different Black-ownership threshold (30%); use the detailed bid matrix as the controlling scored table but retain the advert/document discrepancy for independent review.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1034-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1034-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "Only bidders reaching 80/100 functionality proceed. The detailed tender's 20 points comprise 5 for 51% Black ownership, 5 for at least 30% Black women ownership and 10 for a supplier situated within the City of Johannesburg. The official short advert's wording about the Black ownership threshold differs (it references 30%); the full bid's detailed specific-goal matrix is recorded here, but the discrepancy is a publication hold. The generic MBD6.2 local-content declaration is included; no specific minimum local-content threshold is completed in the table reviewed.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-1034-A"
+        }
+      ],
+      "exclusions": [
+        "A bidder scoring below 80/100 functionality is excluded before price/specific-goal evaluation.",
+        "The technical functionality matrix requires OEM letters for all three categories; fewer than all three receives zero points for the OEM criterion.",
+        "Incomplete or unsigned BOQ/pricing schedules, non-compliance with required forms, or submission in the wrong tender box/after deadline can render the bid invalid or non-responsive.",
+        "The RFB requires an integrated solution, not merely a supply-only hardware delivery; configuration, connection to the existing infrastructure, commissioning, testing, training and documentation form part of the scope.",
+        "The separate technical specification contains an unresolved bracketed note that the scope, protocol and data-exchange requirements for integration with the existing LenelS2 OnGuard access-control system are not yet defined.",
+        "Video-storage retention requirements are inconsistent in the separate specification (90 days in one section, 120 days in other requirements/table).",
+        "The detailed specific-goal matrix in the main bid and the short advertisement state different minimum Black-ownership thresholds.",
+        "Certain optical-transceiver quantity cells in the BOQ appear blank, creating a pricing/quantity uncertainty."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the official 81-page City Power BID 2681GS bid document and official advert from the National Treasury eTender portal. No email request or login is required to access the published documents."
+        },
+        {
+          "step": 2,
+          "description": "Obtain and review the separate CP_TSSPEC_432 technical specification referenced in the main bid. The eTender listing identifies it as a third attachment, but a directly verifiable official City Power/eTender-hosted URL was not obtained in this review; the 39-page City Power-branded version inspected was obtained from a third-party tender-document mirror. Verify the latest attachment directly against the issuer's own published package before any final bid decision."
+        },
+        {
+          "step": 3,
+          "description": "Confirm the bidder can supply, design, install, configure, integrate, test and commission an integrated video-wall, CCTV/NVR/video-storage and switching solution at City Power's main control room, security distribution centres and relevant substations."
+        },
+        {
+          "step": 4,
+          "description": "Confirm access to the required OEMs/authorised distribution channels and obtain three valid letters in the bidding entity's name: one for the video-wall solution, one for the network-switch solution and one for the NVR/video-recorder/CCTV storage solution. All three are necessary to score the OEM criterion."
+        },
+        {
+          "step": 5,
+          "description": "Nominate the Server Administrator and Network Engineer and prepare detailed CVs plus current OEM certification copies. The functionality schedule differentiates professional and expert-level certifications for network and server-administration roles; copies must satisfy the tender's recency requirement."
+        },
+        {
+          "step": 6,
+          "description": "Prepare either the ISO certification evidence (ISO 9001:2015, ISO 14001:2015, ISO 45001:2018) or the detailed signed SHERQ plan described in the matrix. Ensure the proposed delivery model covers quality, environmental risk, health and safety."
+        },
+        {
+          "step": 7,
+          "description": "Compile at least five relevant completed-project client references where possible for full points: comparable NVR/video recording, video-wall and network-switching design/configuration/implementation. References must be contactable, on end-client letterhead, identify the bidder's actual role and project scope/period, and confirm successful delivery; a subcontractor role needs direct client confirmation."
+        },
+        {
+          "step": 8,
+          "description": "Complete all mandatory supplier records: current CSD report, SARS tax PIN, three years of financial statements, municipal rates/taxes statement dated within three months or valid lease, B-BBEE certificate/qualifying sworn affidavit, authority-to-sign evidence, SHERQ and every prescribed MBD form (MBD1, MBD3.1/3.2, MBD4, MBD5, MBD6.1, MBD6.2, MBD7.1, MBD8 and MBD9)."
+        },
+        {
+          "step": 9,
+          "description": "Complete every field and quantity in the City Power BOQ and pricing schedules, including hardware, licences, optic transceivers, racks, UPS, project management, engineering/design, installation/configuration, integration, testing/commissioning, training, documentation and warranty/support. Do not invent quantities for the blank transceiver cells; check for a public corrigendum or corrected BOQ."
+        },
+        {
+          "step": 10,
+          "description": "Review the technical-specification issues before pricing: OnGuard access-control integration has a bracketed undefined-scope/protocol note; storage retention is described as 90 days in one place and 120 days elsewhere; and the City Power advert's black-ownership condition differs from the full bid's 51% threshold. The generic MBD6.2 local-content table does not specify a minimum threshold in the copy reviewed."
+        },
+        {
+          "step": 11,
+          "description": "Prepare for the 80/100 functionality gate and subsequent 80/20 price/specific-goals evaluation. The detailed goal matrix includes 51% Black ownership (5 points), 30% Black women ownership (5) and a City of Johannesburg local supplier (10), but the condensed advert references a different threshold; do not claim points without the evidence specified in the full bid."
+        },
+        {
+          "step": 12,
+          "description": "There is no pre-bid/briefing session. Deliver the sealed bid and required USB/copy to the City Power Tender Advice Centre bid box, 40 Heronmere Road, Reuven, Johannesburg, before 15 February 2027 at 11:00 SAST. The official advert explicitly prohibits email or fax submissions. The named email is for enquiries only; no email is required to access or submit."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official National Treasury eTender BID 2681GS advertisement",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a2a950fb-395d-4ebb-994c-7e81f28aa1f0.pdf&downloadedFileName=Bid+Advert+Template+%28002%29.pdf",
+          "source_type": "issuer_opportunity_advertisement"
+        },
+        {
+          "label": "Official National Treasury eTender BID 2681GS 81-page bid document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=7d4bcb66-9381-4540-913b-8c7fe0f89465.pdf&downloadedFileName=Bid+Document+2681GS+%28002%29.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official National Treasury eTender portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "issuer_procurement_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1034-A",
+          "source_title": "City Power BID 2681GS – Supply, installation and commissioning of integrated security-system network switches, recorders and video wall (81-page bid document)",
+          "source_issuer": "City Power Johannesburg SOC Ltd",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=7d4bcb66-9381-4540-913b-8c7fe0f89465.pdf&downloadedFileName=Bid+Document+2681GS+%28002%29.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-22T18:25:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification",
+            "amount_description",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official 81-page National Treasury eTender bid document opened and visually inspected on 22 December 2026. Cover and MBD1 show City Power BID 2681GS, closing 15 February 2027 at 11:00, bid to the City Power Tender Advice Centre, 40 Heronmere Road, Reuven, Johannesburg, with the issuer's contact and address. Main bid lines 60–78 specify municipal statement/lease, SHERQ, MBD1, MBD3.1/3.2, MBD4, MBD5 for procurement >R10m, MBD6.1, MBD6.2, MBD7.1, MBD8, MBD9, B-BBEE certificate or sworn affidavit, SARS tax PIN/CSD, 3 years financial statements and an additional soft copy on memory stick. It requires correct signed forms and fully completed BOQ; a BOQ not completed in full is non-responsive. No email/fax is confirmed by official advert. Technical requirements and item-level BOQ are referenced to a separate technical specification CP_TSSPEC_432; the main PDF itself contains only a pointer to the separate spec. The main bid's evaluation matrix: fully compliant technical schedules 25, resources/certifications 25, SHERQ/ISO 5, OEM letters 25, relevant experience 20; minimum 80/100 to progress to price/goals. Team resources: Server Administrator and Network Engineer with specified professional/expert OEM certification levels; certificate copies described as not older than three months. Three OEM authorisations/partner/VAR letters in bidder name for video-wall, network switch and video-recorder/CCTV solution; the OEM criterion gives zero if fewer than three. SHERQ category: ISO 9001:2015, ISO 14001:2015, ISO 45001:2018 evidence or a detailed signed plan covering quality, environmental/risk and health/safety. Company experience is supported by client reference letters for completed NVR, video-wall and network-switching design/config/implementation. Matrix headings are weighted 25/25/5/25/20 while row-level scores are expressed as raw 0–10 scores; no transparent normalisation formula appears in the reviewed text. Preference stage is 80/20. Detailed tender page on specific goals gives 5 points for 51% Black ownership, 5 points for 30% Black women ownership and 10 points for City of Johannesburg geographic location. However the advert's condensed special-condition text states 30% Black ownership; this conflicts with full bid's detailed table. MBD6.2 local-content form appears generic, and the local content minimum table in the bid copy has no specific threshold entered. BOQ lines include a range of 55-inch 24/7 video-wall displays, 4K 32-inch and 27-inch displays, frames, controller/workstations, 32-channel KVM, 10kVA online UPS and control workstations; network core switch 48x1/10/25Gbps ports and 2x100Gbps uplinks; 24-port high-power PoE multi-gig switches, high-bandwidth access/distribution switches, fibre optic transceivers (10km/40km), racks; enterprise NVR servers, ≥36TB video-storage drive capacity, RAID5+, VMS/recording and storage-management software licences; PM, detailed design, installation/configuration, integration/testing/commissioning, operator/admin training and documentation. Some BOQ transceiver quantity cells are blank in the copy. MBD5 indicates a procurement above R10m declaration but no estimated value is stated. One or at most one bidder award noted in evaluation section. No briefing session is listed. The official short advert states no pre-bid session and no email/fax submissions."
+        },
+        {
+          "id": "SRC-1034-B",
+          "source_title": "Official City Power BID 2681GS advertisement",
+          "source_issuer": "City Power Johannesburg SOC Ltd",
+          "source_type": "issuer_opportunity_advertisement",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=a2a950fb-395d-4ebb-994c-7e81f28aa1f0.pdf&downloadedFileName=Bid+Advert+Template+%28002%29.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-22T18:25:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official City Power advert hosted on National Treasury eTender, accessed and inspected 22 December 2026. It states BID 2681GS, published 9 December 2026, no pre-bid/briefing session, closes 15 February 2027 at 11:00, documents available on eTender and City Power websites, physical tender box at 40 Heronmere Road, Reuven, Booysens/Johannesburg and explicit 'no e-mailed or faxed documents will be accepted'. It provides Refilwe Mathole and phone/email only as contact person; no email application/access route is indicated. The advert's short special-condition line says 30% Black ownership for 5 points, conflicting with the full bid's detailed 51% Black ownership specific-goal table."
+        },
+        {
+          "id": "SRC-1034-C",
+          "source_title": "CP_TSSPEC_432 – Specification for ISS Network Switches, Video Wall and Video Footage Storage (39-page copy matching City Power document header)",
+          "source_issuer": "City Power Johannesburg SOC Ltd (document identifies City Power and Joburg on its face)",
+          "source_type": "tender_pack_copy_mirror",
+          "url": "https://softkings.rfqguy.co.za/tenders/documents/34667/view#page=15",
+          "published_date": "2026-08-01",
+          "accessed_at": "2026-12-22T18:25:00+02:00",
+          "supports_fields": [
+            "summary",
+            "mandatory_gates",
+            "scored_criteria",
+            "amount_conditions",
+            "application_steps"
+          ],
+          "evidence_note": "39-page CP_TSSPEC_432, Revision 0, August 2026, with City Power and City of Johannesburg branding, was obtained from a third-party tender-document mirror and reviewed/screenshot-inspected. The main official 81-page RFB expressly refers bidders to CP_TSSPEC_432 but a directly verified City Power/eTender-hosted URL for the separate technical specification was not obtained. This source is supplementary and provenance-limited; independent reviewer must verify the exact attachment from the official package before any public publication. Technical document defines an integrated security network-switch, NVR/video-recording/storage, video-wall and control-room environment across City Power facilities; interfaces with existing CCTV/video management and LenelS2 OnGuard access-control; supports up to 1,200 cameras with 50% future growth, central storage with a 6.2PB usable capacity, local/remote NVR storage, multi-site networking, operator wall displays, network-switch core and edge infrastructure, power, licensing, implementation, commissioning, documentation and training. The specification includes an explicit bracketed editorial note within the OnGuard integration description saying that the scope, protocol and data-exchange requirements for this integration are not yet defined and referring to a gap analysis below; the gap analysis could not be located in the reviewed document. Retention period is contradictory: one provision uses 90 days for central storage; the table elsewhere specifies a 120-day central cluster/retention and at least 60 days for local remote NVRs. Storage sizing table describes 120 days central, 60 days local/remote; technical objectives point to more than 120 days. Core switching includes 48 or more SFP+ 10GbE ports, eight or more QSFP28 40/100GbE, non-blocking 4Tbps throughput and 2Bpps forwarding, L2/L3 functions and redundant hot-swap power/fans; copper access switching includes 48x1GbE and 4x10GbE uplinks. Security provisions include RBAC/MFA, audit trails/logging, secure remote access, Syslog and SNMPv3, firmware integrity and network security. Warranty: minimum 3-year hardware, local support, next-business-day replacement and 24/7 escalation. Training for operators/technical staff and as-built documentation are required."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-22T18:25:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-22T18:25:00+02:00",
+      "updated_at": "2026-12-22T18:25:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The official eTender advert and 81-page main bid pack are public, and BID 2681GS remained listed as current on the eTender portal when rechecked 22 December 2026. The official advert says there is no briefing, that documents are on eTender/City Power websites, that all submissions must be in the physical tender box at 40 Heronmere Road, Reuven, and no e-mailed or faxed documents will be accepted. No email is required to access or submit; the named email is for enquiries only. No issuer email was sent. The main RFB explicitly refers to separate technical specification CP_TSSPEC_432. The eTender listing/third-party listing says there are three attachments, but a directly verifiable issuer-hosted URL for the third specification PDF was not obtained. A City Power-branded 39-page copy (CP_TSSPEC_432, Rev 0, August 2026) was obtained from a third-party mirror. Keep this source provenance distinction visible; don't claim that mirror is an official host. Technical and publication hold issues: (1) the third-party copy has an explicit bracketed note that scope/protocol/data-exchange for LenelS2 OnGuard integration are not defined; (2) central video retention requirements conflict at 90 versus 120 days, with local NVR 60 days and elsewhere >120; (3) the evaluation heading weights 25/25/5/25/20 but component row scores 0–10 without clear calculation/normalisation; (4) some BOQ transceiver quantity cells are blank; (5) full bid specific goals require 51% Black ownership for 5 points while official advert says 30%, and 30% Black women ownership is the other 5-point criterion; local City of Johannesburg supplier scores 10; (6) MBD6.2 local content form is present but no threshold is populated. 80/100 minimum functionality and 80/20 price/goals. The contract appears above R10m declaration because MBD5 is included, but no actual value is specified; don't infer fixed price/value. Keep PUB-VERIFICATION-REQUIRED until independent second reviewer confirms official copy of CP_TSSPEC_432, actual OnGuard integration spec, retention period, blank quantities, full scoring calculation, and specific-goal threshold corrigendum. This is an ICT/security integrator tender and is not a general small-business opportunity.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Download the official City Power BID 2681GS main bid document and advert from National Treasury eTender. No email request, account credential or email application is required.",
+        "Obtain the exact CP_TSSPEC_432 specification directly from the official City Power/eTender package. A City Power-branded 39-page mirror copy was reviewed but the direct official attachment URL was not independently obtained; verify the actual official attachment and any later version/addendum.",
+        "Confirm the organisation can supply, design, install, configure, integrate, test and commission the video-wall, NVR/video-footage storage and network-switch system at City Power's control room and applicable security distribution centres/substations.",
+        "Obtain three current OEM authorisation/partner/VAR letters in the bidding entity's name: video wall, network switches and NVR/video-recorder/CCTV-storage solution. The OEM functionality criterion gives zero where fewer than three category letters are supplied.",
+        "Nominate the Server Administrator and Network Engineer with matching current OEM certifications and CVs. Confirm qualification certificates meet the three-month recency wording and the exact professional/expert network/server combinations.",
+        "Compile ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018 evidence or a signed detailed SHERQ plan covering quality, environmental risk and health/safety.",
+        "Prepare contactable end-client reference letters for comparable completed NVR, video-wall and network-switching project design/configuration/implementation; provide actual bidder role, period, scope, client contact and end-client confirmation.",
+        "Complete the municipal statement not older than three months or valid lease, tax/CSD documentation, three years of financial statements, B-BBEE/sworn affidavit, authorised-signatory documentation and all MBD forms MBD1, MBD3.1/3.2, MBD4, MBD5, MBD6.1, MBD6.2, MBD7.1, MBD8, MBD9, offer/acceptance and SHERQ returnables.",
+        "Complete every BOQ line and resolve the blank optical-transceiver quantities only through a public corrigendum/official corrected BOQ; never invent quantities. Include all required licences, equipment, 10kVA online UPS, racks, switches/transceivers, NVR/server/storage, video-wall components, project management, engineering design, installation, integration, testing, commissioning, training and documentation.",
+        "Clarify by publicly issued addendum the undefined LenelS2 OnGuard scope/protocol/data-exchange requirements and the 90-day versus 120-day central-retention conflict. The video spec also requires local/remote storage; ensure price and design assumptions are consistent with the final issuer version.",
+        "Check the evaluation arithmetic: the weighted criteria are 25/25/5/25/20, while raw component indicators are shown on a 0–10 scale; the formula is not transparent in the reviewed bid. Functionality minimum is 80/100.",
+        "Review the specific-goals discrepancy: detailed main bid requires 51% Black ownership (5 points) and 30% Black women ownership (5), while the advert states a 30% Black-ownership threshold. Local COJ supplier receives 10 points. MBD6.2 includes a generic local-content form but no minimum threshold was populated in the table reviewed.",
+        "There is no briefing session. Physically deliver the sealed bid and required copies/USB to City Power Tender Advice Centre, 40 Heronmere Road, Reuven, Johannesburg, before 15 February 2027 at 11:00 SAST. The official advert says no email or fax documents will be accepted."
       ]
     }
   ]
