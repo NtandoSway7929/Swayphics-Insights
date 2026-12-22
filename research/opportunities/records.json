@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-22",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,344 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1222-1037",
+      "slug": "dpwi-jhb26-17-protea-magistrate-court-cleaning",
+      "title": "JHB26/17: Rendering of cleaning services at Protea Magistrate Court for 36 months",
+      "issuer_name": "Department of Public Works and Infrastructure",
+      "issuer_aliases": [
+        "DPWI",
+        "Department of Public Works",
+        "DPW"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "The Department of Public Works and Infrastructure invites bids to provide cleaning services at the Department of Justice Protea Magistrate Court for 36 months. The service requires 19 full-time cleaners and one supervisor, weekday cleaning (Monday to Friday excluding public holidays), court cleaning before 09:00, daily cell cleaning, routine cleaning of floors, passages, entrances, lifts, ablutions, courtrooms, offices, furniture, glass, courtyards and external surfaces, and scheduled weekly, monthly, quarterly and deep-cleaning tasks. The contractor must supply all cleaning materials, chemicals, consumables, equipment, uniforms and supervision, keep equipment in working condition, provide relief when a permanent cleaner is sick or on leave, and comply with the Department of Labour cleaning-sector wage determination, COIDA, EPWP reporting and security screening requirements. This is a 36-month labour-intensive cleaning contract, not a once-off cleaning job.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or guaranteed minimum spend is published. The bidder completes a three-year price schedule with monthly and annual costs for 19 cleaners and one supervisor, UIF, leave pay, annual bonuses, uniforms for 20 employees, COIDA, cleaning materials, equipment, deep-cleaning carpets, overheads, profit and VAT. Year 1, Year 2 and Year 3 subtotals, VAT and cumulative totals are captured separately. Prices must be firm for the entire 36-month contract.",
+      "amount_conditions": "Contract period is 36 months from date of acceptance by DPWI. The successful service provider must provide contract security of 2.5% of contract value excluding VAT using one of the stated forms: 2.5% cash deposit, variable guarantee, 2.5% retention, or 1.25% cash deposit plus 1.25% retention. Monthly invoices for the service rendered must reach DPWI on the first day of each month; payment is within 30 days after original invoice and supporting documents. No payment is made for days when cleaning is not rendered; a relief worker must cover sick/leave absences and DPWI may pro-rate payment for non-performance.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-02-09",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-COOPERATIVE",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Protea Magistrate Court, Protea Glen / Soweto, Johannesburg, Gauteng",
+        "Tender submission: Mineralia Building, Ground Floor Tender Box, 78 De Korte Street, Braamfontein, Johannesburg"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [
+        "Department of Justice Protea Magistrate Court"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1037-A",
+          "label": "Submit a signed written commitment on company letterhead confirming that the bidder will provide 19 cleaners and one supervisor as required by the specification. Provide original certified South African ID copies for the supervisor and all 19 cleaners; certified copies must not be older than six months. The supervisor must submit a CV showing at least three years' experience in cleaning services.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-proposed-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-B",
+          "label": "Submit a valid COIDA Letter of Good Standing from the Department of Labour if the bidder has employees or has employed workers. A bidder with no employees/no prior employment must submit the valid COIDA Letter for Tendering Purpose.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-C",
+          "label": "Complete the full three-year BOQ/price schedule for Year 1, Year 2 and Year 3. The price schedule must include staffing costs, statutory employment costs, uniforms, COIDA, materials, equipment, deep cleaning, overheads, profit and VAT. Incomplete year schedules or unsigned pricing may render the tender non-responsive.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-D",
+          "label": "Provide documentary evidence that the bidder owns or has valid lease access to the specified cleaning equipment: three 40-litre industrial vacuum cleaners, two 10-litre industrial vacuum cleaners, twenty 20-litre single mop wringers with buckets, six window-cleaning kits and twenty 450mm standard-speed rotary floorcare machines. The equipment criterion requires an ownership letter or lease agreement indicating the quantity of each item.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-equipment",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-E",
+          "label": "Submit an original bank-rating letter bearing the bank's stamp, or a certified copy not older than six months at bid closing. The bank-rating letter is scored from Grade A to E; failure to provide it scores zero for the criterion.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-F",
+          "label": "Provide past appointment letters, date-stamped purchase orders with corresponding proof of project completion, or valid client reference letters for completed industrial/commercial cleaning services projects. Each evidence item must identify the project description, tender/quotation/contract number, contactable phone/email, satisfactory completion status and contract value.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-G",
+          "label": "Comply with the cleaning-sector wage determination/collective wage instrument and sign the undertaking to use South African National Standard (SANS)-approved cleaning materials. Sign the EPWP reporting declaration and security-screening declaration.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-service-delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-H",
+          "label": "Complete the security-clearance application form and provide supporting documents when requested by DPWI for the project. The form is supplied by the Employer for projects requiring security clearance; the tender does not mark it as a requirement to submit before bid closing.",
+          "gate_type": "post_award",
+          "applies_to": "applicant_and-proposed-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-I",
+          "label": "Submit a completed public-liability insurance certificate. DPWI allows proof of public-liability cover to be produced within 30 days after acceptance of the offer; the bidder must nevertheless be able to obtain the cover and include it in post-award mobilisation.",
+          "gate_type": "post_award",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        },
+        {
+          "id": "GATE-1037-J",
+          "label": "Submit the signed and complete bid physically by tender box or post. The Tender Advice states that electronic, telegraphic, telephonic, telex, fax and late tenders will not be accepted. Bid box is at Mineralia Building, Ground Floor, 78 De Korte Street, Braamfontein, Johannesburg. Posted tenders must arrive before the 11:00 closing time.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-B"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1037-A",
+          "label": "Functionality: 100 points; minimum threshold 50",
+          "description": "Human resources 35 points: provide signed commitment to 19 cleaners and one supervisor, certified RSA IDs for the full team not older than six months, and supervisor CV showing at least three years' cleaning experience; full five indicator points are allocated where one supervisor and 19 cleaners are evidenced, zero if missing. Experience/completed cleaning projects 35 points: official appointment letter or date-stamped PO plus completion proof/reference with project description, contract number, contact details, satisfactory completion and value; value bands are R4,500,001+ =5 points, R3,500,001–R4,500,000=4, R2,500,001–R3,500,000=3, R1,500,001–R2,500,000=2, R1,000,000–R1,500,000=1, no evidence=0. Equipment 25 points: proof of ownership/lease for 3×40L industrial vacuum cleaners, 2×10L industrial vacuum cleaners, 20×20L mop wringers/buckets, 6 window-cleaning kits and 20×450mm rotary floorcare machines earns the full five indicator points; no evidence=0. Banking rating 5 points: Grade A=5, B=4, C=3, D=2, E=1, no evidence=0. The weighting factors multiply the raw indicator scores to obtain the overall functionality score. Minimum qualifying score is 50/100. Bidders that do not reach 50% functionality are disqualified.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-delivery-model",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1037-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "The PA-04 specific-goal form selects the 80/20 system. For procurement values above R1 million and up to R50 million, the 20 points comprise 10 for an EME/QSE or other entity at least 51% Black-owned, 2 for a supplier located in the relevant local municipality/district/metro/province, 4 for an entity at least 51% Black women-owned, 2 for at least 51% Black-owned by people with disabilities and 2 for at least 51% Black youth-owned. If procurement value exceeds R50 million, a 90/10 table applies, with the specific-goal points adjusted to 4/2/2/2 as set out in the form. The PA-04 selection marks the 80/20 system for this tender. Required proof includes SANAS-accredited B-BBEE certificate or valid sworn affidavit and municipal account/lease/PTO evidence for locality.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1037-A"
+        }
+      ],
+      "exclusions": [
+        "Bidders that fail to submit evidence of the required 19 cleaners and one supervisor, certified IDs and supervisor CV may fail the human-resources functionality criterion.",
+        "Bidders scoring below 50/100 functionality do not progress to price/preference evaluation.",
+        "The required cleaning equipment may be evidenced by ownership or lease, but quantities must match the five equipment classes listed.",
+        "A bidder must comply with the cleaning-sector wage determination, COIDA and use of SANS-approved cleaning materials.",
+        "The site inspection on 18 December 2026 was non-compulsory; non-attendance must not be treated as a disqualification.",
+        "The contract requires firm prices over 36 months and is subject to pro-rata payment reduction when services are not rendered in accordance with the specification.",
+        "A 2.5% contract security must be provided using one of the permitted cash deposit/guarantee/retention combinations."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official JHB26/17 tender document and PA-04 advert free from the Department of Public Works and Infrastructure website or National Treasury eTender. No email request, login or application email is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the business can deploy 19 cleaners and one supervisor to Protea Magistrate Court for 36 months, Monday to Friday excluding public holidays, with courtrooms cleaned before 09:00, cells daily, and all daily/weekly/monthly/quarterly/deep-cleaning obligations delivered."
+        },
+        {
+          "step": 3,
+          "description": "Prepare the signed company-letterhead commitment to provide 19 cleaners and one supervisor. Obtain certified South African IDs (not older than six months) for all 20 personnel and a supervisor CV showing at least three years' cleaning-service experience."
+        },
+        {
+          "step": 4,
+          "description": "Compile completed industrial/commercial cleaning project proof: appointment letters or date-stamped purchase orders plus completion evidence/reference letters showing project, tender/contract number, contactable client, satisfactory completion and contract value. A qualifying project above R4.5m earns the full experience indicator."
+        },
+        {
+          "step": 5,
+          "description": "Obtain ownership letters or lease agreements for the full specified equipment quantity: 3 industrial 40L vacuums, 2 industrial 10L vacuums, 20 single mop-wringer buckets (20L), 6 window-cleaning kits and 20 standard 450mm rotary floorcare machines."
+        },
+        {
+          "step": 6,
+          "description": "Obtain an original or certified bank rating letter not older than six months. Grade A receives five indicator points; B=4, C=3, D=2, E=1."
+        },
+        {
+          "step": 7,
+          "description": "Prepare the staffing/wage/COIDA model for 20 personnel over three years, complying with the cleaning-sector wage determination, UIF, annual/sick/family-responsibility leave pay, annual bonus, uniforms, COIDA, required relief-worker cover and staff identity permits."
+        },
+        {
+          "step": 8,
+          "description": "Prepare the equipment/material plan. The contractor supplies and maintains all equipment; consumables include white single-ply 500-sheet toilet rolls, SAB-approved soap, disinfectant/neutral detergent, air freshener, folded or roll paper towels, hand detergent, dishwash liquid, deodoriser blocks, gel detergent, carpet and floorcare chemicals, plastic bags, sanitary waste bins and cleaning tools. Use SANS-approved products and provide safety signs and work-at-height safety belts where applicable."
+        },
+        {
+          "step": 9,
+          "description": "Complete the three-year DPWI pricing schedule. Include monthly salaries for 19 cleaners and one supervisor, UIF, leave pay, annual bonuses, uniforms for 20 staff, COIDA, materials, equipment, once-off Year 1 carpet deep-cleaning, bi-annual deep cleaning in Years 2 and 3, overhead/profit, VAT and grand totals. Prices are firm for the full 36 months."
+        },
+        {
+          "step": 10,
+          "description": "Complete PA-04, PA-32, PA-09/returnables, PA-11 bidder disclosure, PA-15.1/PA-15.2/PA-15.3 resolutions where applicable, PA-16 preference claim, PA-40 designated group declaration, COIDA documentation, CSD/tax and signed DPW-07 Form of Offer and Acceptance. The returnable list should be cross-checked against the current official tender version; don't omit any forms."
+        },
+        {
+          "step": 11,
+          "description": "The non-compulsory site inspection was scheduled for 18 December 2026 at 11:30 at Mineralia Building, 78 De Korte Street, Braamfontein, Room 417, 4th Floor. It has passed, but attendance was expressly non-compulsory and not a prequalification gate."
+        },
+        {
+          "step": 12,
+          "description": "Arrange a permissible 2.5% contract security (cash deposit, variable guarantee, retention or 1.25% deposit plus 1.25% retention) for the post-award contract. Ensure public-liability insurance can be provided within 30 days of offer acceptance and security-clearance documentation can be supplied if DPWI requests it."
+        },
+        {
+          "step": 13,
+          "description": "Submit the signed physical bid at the Mineralia Building Tender Box, Ground Floor, 78 De Korte Street, Braamfontein, Johannesburg, before 9 February 2027 at 11:00 SAST. Alternatively, post to the Department of Public Works and Infrastructure at the address indicated in the bid document, but the posted tender must be received before closing. Electronic/telephone/telex/fax and late submissions are not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official DPWI JHB26/17 full tender document (71-page PDF)",
+          "url": "https://www.publicworks.gov.za/PDFs/procurement/Tender_Doc_JHB26-17.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official DPWI JHB26/17 advertisement (PA-04)",
+          "url": "https://www.publicworks.gov.za/PDFs/procurement/Advert/2026/JHB26-17.pdf",
+          "source_type": "issuer_opportunity_advertisement"
+        },
+        {
+          "label": "DPWI official active tenders register",
+          "url": "https://www.publicworks.gov.za/tenders.html",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1037-A",
+          "source_title": "Tender Document JHB26/17 – Cleaning Services for Protea Magistrate Court for 36 months (71-page DPWI PDF)",
+          "source_issuer": "Department of Public Works and Infrastructure",
+          "source_type": "official_tender_pack",
+          "url": "https://www.publicworks.gov.za/PDFs/procurement/Tender_Doc_JHB26-17.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-22T18:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification",
+            "amount_description",
+            "amount_conditions"
+          ],
+          "evidence_note": "Full official 71-page DPWI JHB26/17 tender PDF opened and visually screenshot-inspected on 22 December 2026, including PA-32 invitation, PA-04 functionality/preference evaluation, full 14-page Protea Magistrate Court cleaning specification, three-year price schedules and DPW-07 offer/acceptance and security options. PA-32 and PA-04 confirm bid JHB26/17, Department of Justice Protea Magistrate Court cleaning for 36 months, closing 9 February 2027 at 11:00, 84-day bid validity, physical tender box at 78 De Korte Street, Mineralia Building, Ground Floor, Braamfontein, with post allowed only if received before close. No electronic/telephonic/telex/fax or late tenders accepted. Free eTender download; physical collection from Mineralia costs R300 cash. Non-compulsory pre-bid site inspection was 18 December 2026 at 11:30 in Room 417, 4th Floor, Mineralia Building. Enquiry contacts are provided by email only as optional channels; no email required for access or submission. PA-04 confirms functionality is applicable. Human Resources weight 35: signed commitment to provide 19 cleaners plus 1 supervisor, certified South African ID copies for all 20 (not older than six months), supervisor CV with at least 3 years cleaning experience; full 5 raw points for correct staffing evidence. Experience and proof of completed cleaning projects weight 35: past appointment letter/date-stamped purchase order plus completion evidence/client reference on letterhead with project description, tender/contract number, contactable phone/email, satisfactory completion and value. Completed project value >R4,500,001=5; R3,500,001–4,500,000=4; R2,500,001–3,500,000=3; R1,500,001–2,500,000=2; R1m–1.5m=1; no proof=0. Equipment weight 25: ownership or lease evidence showing 3×40L industrial vacuums, 2×10L industrial vacuums, 20×20L single mop-wringers with buckets, 6 window-cleaning kits and 20×450mm standard-speed rotary floorcare machines for full 5 raw points. Bank rating weight 5: original or certified letter with bank stamp, not older than 6 months at closing; Grade A=5, B=4, C=3, D=2, E=1. Total functionality 100, minimum 50/100. PA-04 selects 80/20 preference points. For value above R1m/up to R50m specific goals (20 points): EME/QSE/other entity at least 51% Black owned=10; located in relevant local municipality/district/metro/province=2; at least 51% Black women-owned=4; at least 51% Black people with disabilities=2; at least 51% Black youth-owned=2. The alternative 90/10 table applies above R50m. Responsiveness items include properly received by close, non-erasable ink/correction fluid prohibition, cleaning-sector wage determination compliance, COIDA valid letter of tendering purpose for no-employee/never-employed bidders or current good-standing letter for employer, full BOQ Years 1–3. Admin forms: PA-15.1/15.2/15.3 director/JV authority resolutions, PA-11 bidder disclosure, PA-40 designated group, CSD, COIDA, security-screening declaration, undertaking to use SANS-approved cleaning materials, EPWP reporting and public liability within 30 days after acceptance. Security-clearance application/support docs will be supplied upon request by DPWI for projects requiring clearance; it is not stated as a closing-date returnable. Site inspection is explicitly non-compulsory. Detailed spec: services Monday–Friday except public holidays; courtrooms cleaned before 09:00; cells daily. Daily scope floors, steps, escalators, passages, entrances/lifts, tea kitchens, toilets, desks/furniture, glass, window sills, hand rails, external surfaces, courtyards, carpet vacuum, bins. Weekly doors/blinds/partitions, walls/ceilings, brass, safes/store rooms, furniture polish, telephones/heaters/fans, marble/stone/cement floors, parking areas/garages, carpets. Monthly wood/block/vinyl floors, walls/lamp shades, wooden wall panels and lights; quarterly partitions/windows, fabric furniture, parking areas, windows and floor stripping/sealing; specialist deep clean of floors/cells/ablutions at six-month intervals. Contractor provides equipment/materials and maintains them; supplies white single ply 500-sheet toilet rolls, SAB-approved hand soap, disinfectants/air fresheners/neutral detergent, paper hand towels, hand/dish detergent, deodoriser blocks, gel detergent, floor sealers/polish, carpet chemicals, toilet bowl cleaner, bins, plastic waste bags, equipment, mop trolleys, vacuums, safety warning signs and safety belts for external window cleaning. Security: personnel must wear photo ID, staff numbers controlled, no access to records, DPWI may remove a person deemed security/health/safety risk. Contractor takes out its own insurance against claims/loss/damage. Equipment must comply with OHS and noise limits. Contract amount blank; 30 days after original invoice/supporting docs; no payment for days service not rendered, relief worker required for absence, payment pro-rated for non-performance. Tender price firm for 36 months. DPW-07 shows service provider security 2.5% of contract sum excl VAT through one of: 2.5% cash deposit, variable guarantee, 2.5% retention, or 1.25% cash deposit +1.25% retention; the guarantee must be issued by a registered insurance company or bank. Year 1 price schedule includes 19 cleaner salaries, UIF, leave pay, annual bonus, one supervisor salary/benefits/bonus, 20 uniforms, COIDA, material, equipment, once-off deep carpet clean, overhead, profit, subtotal, VAT 15% and total. Year 2 and Year 3 repeat staffing costs plus bi-annual carpet deep clean, materials/equipment and all overhead/profit/VAT. Year 3 schedule exists, so not a two-year pricing gap. The printed execution plan states 19 full-time cleaners, 1 supervisor, 20 workers total, firm price for contract duration."
+        },
+        {
+          "id": "SRC-1037-B",
+          "source_title": "DPWI JHB26/17 official PA-04 advertisement",
+          "source_issuer": "Department of Public Works and Infrastructure",
+          "source_type": "issuer_opportunity_advertisement",
+          "url": "https://www.publicworks.gov.za/PDFs/procurement/Advert/2026/JHB26-17.pdf",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-22T18:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links",
+            "preferences"
+          ],
+          "evidence_note": "Official 2-page DPWI JHB26/17 PA-04 advert screenshot-inspected on 22 December 2026. It confirms the Department of Justice Protea Magistrate Court cleaning service for 36 months, bid number JHB26/17, advertising date 11 December 2026, close 9 February 2027 at 11:00, 84-day bid validity, functionality required, non-compulsory site visit 18 December 2026 at 11:30 at Mineralia Building Room 417 Braamfontein, and physical submission to Mineralia Building, Ground Floor Tender Box, 78 De Korte Street, Braamfontein, Johannesburg. Tender documents are free to download from National Treasury eTender and can be physically collected for R300 cash at Mineralia Building. The advert uses 80/20 specific goals and says e-mailed or faxed submissions are not accepted; email contacts are for enquiries only."
+        },
+        {
+          "id": "SRC-1037-C",
+          "source_title": "DPWI official active tenders register",
+          "source_issuer": "Department of Public Works and Infrastructure",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.publicworks.gov.za/tenders.html",
+          "published_date": null,
+          "accessed_at": "2026-12-22T18:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "intake_status"
+          ],
+          "evidence_note": "Official DPWI active tenders list accessed 22 December 2026. JHB26/17 is listed among active tenders as advertised in December 2026, with close date 09 February 2027 at 11:00 and description cleaning services for 36 months at the Department of Justice Protea Magistrate Court. This independently supports current advertised/open intake."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-22T18:55:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-22T18:55:00+02:00",
+      "updated_at": "2026-12-22T18:55:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official DPWI 71-page tender pack and official PA-04 advert are publicly accessible, with free eTender downloads. Physical/courier/post/tender-box submission is required: Mineralia Building, Ground Floor Tender Box, 78 De Korte Street, Braamfontein, Johannesburg. Electronic, email, telegraphic, telephonic, fax and late submissions are not accepted. No issuer email was sent; email listed in the advert is an optional enquiry channel only. Bid closes 9 February 2027 at 11:00 and holds for 84 days. The 18 December 2026 11:30 site inspection was non-compulsory; not attending does not disqualify. Contract scope is 36 months at Protea Magistrate Court: 19 cleaners plus a supervisor, 20-person operation, weekday cleaning except public holidays, courts before 09:00, cells daily and complete scheduled cleaning cycles. Functionality 50/100 minimum, 80/20 price/specific-goals. Mandatory employment/returnables include 19 cleaners and one supervisor named/committed, certified ID documents for all 20 not older than six months, supervisor CV with 3+ years cleaning experience, COIDA letter (tendering letter if no employees, good-standing if employer), comply with cleaning-sector wage order, full signed 3-year BOQ and SANS-approved product undertaking; equipment/experience/bank rating are scored, not unconditional pass/fail. Public-liability insurance may be supplied within 30 days after acceptance; security clearance applications are supplied upon request if required. A security screening declaration is a bid requirement, but specific screening forms for personnel are post-request. Equipment score asks 3×40L vacuums, 2×10L vacuums, 20 mop wringers/buckets, 6 window-cleaning kits, 20×450mm rotary floor machines via ownership or lease. The site inspection is expressly non-compulsory. Contract prices are firm over 36 months; year1/year2/year3 pricing schedules are present, not missing; 2.5% contract security must be offered via one of the permissible deposit/guarantee/retention options excluding VAT. No contract total/value is specified. Keep PUB-VERIFICATION-REQUIRED pending independent second review of the labour cost model, 20-person deployment, full year schedules, 2.5% security cost, COIDA and security-clearance documentation and any addenda. Do not present historic tender site visit as compulsory or the R300 physical copy collection fee as an access requirement; free official eTender download exists.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2026-12-18T11:30:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the company can provide 19 cleaners and one supervisor at Protea Magistrate Court for 36 months, working Monday–Friday excluding public holidays, with courtrooms cleaned before 09:00, cells daily and the full daily/weekly/monthly/quarterly/six-monthly cleaning schedule.",
+        "Prepare a signed company commitment letter to deploy 19 cleaners and one supervisor, certified SA ID documents no older than six months for all 20, and a supervisor CV proving at least three years of cleaning experience.",
+        "Compile completed cleaning-contract evidence: appointment letters/date-stamped POs with proof of completion or signed client reference on official letterhead. The evidence must state project description, contract number, contact details, satisfaction and contract value. A project above R4.5m scores the maximum experience indicator.",
+        "Prepare proof of equipment ownership/lease: 3×40L industrial vacuum cleaners; 2×10L industrial vacuum cleaners; 20×20L single mop wringers with buckets; 6 window cleaning kits; 20×450mm standard-speed rotary floorcare machines.",
+        "Obtain a bank rating letter no older than six months at close. Rating A=5 points, B=4, C=3, D=2, E=1.",
+        "Prepare COIDA evidence: valid Letter of Good Standing for an existing employer or Letter for Tendering Purpose if the bidder has no employees/has never employed workers.",
+        "Develop a three-year monthly staffing/cost model including cleaning-sector wage order, UIF, leave pay, annual bonus, uniforms for 20 workers, COIDA, supplies, machinery, carpet deep-cleaning, overhead, profit and 15% VAT.",
+        "Obtain supplier availability for toilet paper, approved soap, disinfectants/neutral detergents, paper hand towels, hand/dish detergents, deodoriser blocks, gel detergents, floor sealer/polish, carpet chemicals, refuse bags, sanitary bins, warning signs, safety belts and all other listed cleaning materials.",
+        "Prepare for post-award 2.5% contract security (2.5% cash deposit, variable guarantee, 2.5% retention or split 1.25%+1.25%) and public liability insurance within 30 days after acceptance. Security clearance applications/supporting papers may be required if DPWI requests them.",
+        "Complete DPWI PA-04, PA-32, PA-09 returnable-document checklist, PA-11, PA-15.1/15.2/15.3 as applicable, PA-16, PA-40, CSD, COIDA, security-screening declaration, SANS-approved-cleaning-materials undertaking, EPWP reporting declaration and DPW-07 Offer and Acceptance. Cross-check the live tender bundle for all returnables.",
+        "The non-compulsory site inspection took place on 18 December 2026 at 11:30 at Mineralia Building, Room 417, 4th floor. It has passed but attendance is not a prequalification requirement.",
+        "Submit a sealed hard-copy bid in the Mineralia Building Ground Floor tender box, 78 De Korte Street, Braamfontein, Johannesburg by 9 February 2027 at 11:00. Postal bids must be received before close. Email, fax, telex, telephone and electronic bids are not accepted."
       ]
     }
   ]
