@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-22",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,333 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1222-1036",
+      "slug": "dffe-b019-seedlings-supply-four-provinces",
+      "title": "DFFE-B019 (26-27): Supply and delivery of seedlings to plantations in KwaZulu-Natal, Eastern Cape, Limpopo and Mpumalanga",
+      "issuer_name": "Department of Forestry, Fisheries and the Environment",
+      "issuer_aliases": [
+        "DFFE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "DFFE invites nursery/seedling suppliers to supply and deliver tree seedlings for three planting seasons across four provinces under a 36-month contract. The species and delivery destinations are Pinus elliottii for KwaZulu-Natal (Kwagubeshe Plantation), Eastern Cape (Mount Coke, Ntywenka and Ntsubane Plantations), and Mpumalanga (Salique Plantation), and Eucalyptus grandis for Limpopo (Luvhola/Moddervlei Plantation). The consolidated three-year schedule covers 5,400 hectares and 7,088,180 seedlings including the 10% blanking allowance. Seedlings must be provided in growing-media trays, not open-rooted, meet the DFFE plant-quality requirements and be delivered during planting-season windows arranged with DFFE. The successful provider remains responsible for the seedlings until delivery and must replace rejected poor-quality, defective or diseased stock within the agreed period.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or guaranteed minimum spend is stated. The RFB's consolidated three-year requirement is 7,088,180 seedlings, including 10% blanking allowance: KwaZulu-Natal 2,627,515; Eastern Cape 2,933,040; Limpopo 763,840; Mpumalanga 763,785. The quantity tables give annual deliveries for 2026/27, 2027/28 and 2028/29. Each provincial Annexure A price schedule requires the bidder's unit cost per 128-cavity tray, excluding VAT, plus annual and three-year totals. The number of seedlings appears in the quantity column while price is per 128-cavity tray; the bidder must complete the supplied schedule and ensure it reconciles with SBD 3.1. SBD 3.1 prevails if its price differs from Annexure A.",
+      "amount_conditions": "The contract lasts 36 months after signing of the SLA by both parties and issuance of the official purchase order. Planting-season delivery periods are arranged with DFFE and ordinarily fall between October and March. A comprehensive offer must include all costs, disbursements and applicable taxes; travel time/cost between the provider and DFFE office is not reimbursed. VAT is itemised in each provincial price schedule. DFFE may negotiate price with a recommended provider. It may decline to award or may limit one provider's appointment to one province.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-02-10",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-COOPERATIVE",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "KwaZulu-Natal",
+        "Eastern Cape",
+        "Limpopo",
+        "Mpumalanga"
+      ],
+      "locations": [
+        "KwaZulu-Natal: Kwagubeshe Plantation",
+        "Eastern Cape: Kei District (Mount Coke Plantation), Matiwane District (Ntywenka Plantation), East Griqualand District (Ntsubane Plantation)",
+        "Limpopo: Luvhola/Moddervlei Plantation",
+        "Mpumalanga: Salique Plantation",
+        "Submission: DFFE, The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane"
+      ],
+      "sectors": [
+        "SEC-AGRICULTURE",
+        "SEC-ENVIRONMENT-WATER-WASTE"
+      ],
+      "target_groups": [
+        "DFFE plantations and forestry regeneration programme"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1036-A",
+          "label": "Submit a valid registration certificate/licence to propagate material for cultivation, sale and transportation, or a formal notice of exemption from the Department of Agriculture under the South African Plant Improvement Act 11 of 2018. The RFB marks this as the sole Phase 2 mandatory requirement; failure to provide it results in disqualification before functionality evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        },
+        {
+          "id": "GATE-1036-B",
+          "label": "Attend the compulsory Microsoft Teams briefing on 25 January 2027 from 10:00 to 12:00. The tender cover and Terms of Reference both mark the briefing as compulsory. Use the Teams link published in the official DFFE tender notice; no email request or separate email application is needed to access it. Preserve evidence of attendance for the bidder's submission file.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-briefing-attendance",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-B"
+        },
+        {
+          "id": "GATE-1036-C",
+          "label": "Submit one bound master bid document and an identical electronic copy on USB, with a table of contents and completed SBD 3.1 and Annexure A pricing schedule for every province selected. The USB must match the master bid. If SBD 3.1 and Annexure A differ in price, SBD 3.1 takes precedence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        },
+        {
+          "id": "GATE-1036-D",
+          "label": "Complete the administrative pre-compliance returnables: signed SBD 1, valid B-BBEE verification certificate or properly commissioned sworn affidavit, CSD registration report/number and/or SARS Tax PIN, completed SBD 3.1, signed SBD 4, signed SBD 6.1, authority-to-sign letter, and signed JV/consortium agreement where applicable. Include DFFE's Annexure D Consent and Indemnity Form. For a JV/consortium, complete the joint-entity preference documentation in the form specified.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        },
+        {
+          "id": "GATE-1036-E",
+          "label": "If bidding for more than one province, submit province-specific project plans/methodologies, separate project team leaders, company experience/seedling quantities allocated per province and a complete Annexure A price schedule for each selected province. Do not assign the same project team leader to more than one province. The combined quantities allocated in the provincial participation table may not exceed the total seedlings evidenced by client reference letters.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-selected-provinces",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        },
+        {
+          "id": "GATE-1036-F",
+          "label": "Submit signed positive client reference letter(s) on client letterhead for previously completed seedling supply and delivery project(s) lasting at least 12 months. Each letter must state project name/description, duration, annual (12-month) quantity of seedlings supplied/delivered, satisfactory completion and contactable client details. The evidence must substantiate the quantity allocated to each province for which the bidder is applying.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        },
+        {
+          "id": "GATE-1036-G",
+          "label": "Submit the CV of the proposed project team leader in DFFE's Annexure C template, showing handling, transportation and delivery of seedlings. The same individual may not be allocated to more than one role or province; if assigned to multiple roles, all points allocated to those roles are forfeited. A non-DFFE CV or duplicated CV does not override the prescribed template.",
+          "gate_type": "scored",
+          "applies_to": "proposed-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        },
+        {
+          "id": "GATE-1036-H",
+          "label": "Deliver healthy, correctly specified seedlings in the required 128-cavity plastic or polystyrene trays with growing media. The seedlings must not be open-rooted; trays must meet cavity volume, depth and diameter requirements; growing media/root plugs must be compact and roots intact. DFFE officials must be allowed to inspect stock before taking delivery. Diseased/defective stock will be rejected and must be replaced within the agreed timeframe; the special conditions require replacement within 10 working days, failing which DFFE will not pay for the rejected delivery.",
+          "gate_type": "post_award",
+          "applies_to": "service-delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        },
+        {
+          "id": "GATE-1036-I",
+          "label": "Submit the bound physical bid and matching USB into the DFFE bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, before 10 February 2027 at 11:00 SAST. Enquiries may be emailed optionally, but email is not required to obtain the public tender pack, attend the Teams briefing or submit the bid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1036-A",
+          "label": "Functionality: 100 points; minimum threshold 60, evaluated separately for each province",
+          "description": "Three category weights apply per province: project plan/methodology/management 20 points; company experience, track record and capacity in successful seedling supply/delivery projects of at least 12 months 40 points; project team leader experience in handling, transporting and delivering seedlings 40 points. The weighted score uses (rating obtained ÷ maximum possible rating) × indicator weight. Project plan is rated 0, 3, 4 or 5 based on covering fewer than four, four, five or all six headings: structured work breakdown, defined objectives, milestones/deliverables, timeframes, resource allocation and risk management. Company experience reference letters must be for completed 12-month projects and state annual quantities. Province-specific annual quantity score thresholds: KwaZulu-Natal: 916,575+ (5); 794,365–under 916,575 (4); 650,000–under 794,365 (3); below 650,000 (0). Eastern Cape: 977,680+ (5); 900,000–under 977,680 (4); 700,000–under 900,000 (3); below 700,000 (0). Limpopo: 286,440+ (5); 280,000–under 286,440 (4); 190,960–under 280,000 (3); below 190,960 (0). Mpumalanga: 424,325+ (5); 350,000–under 424,325 (4); 169,730–under 350,000 (3); below 169,730 (0). Project leader experience: four years or more (5); three to under four (4); two to under three (3); under two/no experience (0). The same project leader cannot be allocated to multiple provinces. A minimum 60/100 is required in each provincial evaluation to proceed to price/preference evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-proposed-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1036-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "The RFB states that an 80/20 preference point system applies. Price contributes 80 points. Specific goals contribute 20 points: more than 50% ownership by Black people, women or people with disabilities receives 20 points; 50% or less receives zero. Submit signed SBD 6.1, qualifying B-BBEE certificate/CIPC certificate or commissioned affidavit and CSD evidence. The RFB says the province/seedling project may be awarded to the bidder with the highest price plus preference points after all phases are met, but DFFE may decline an award and may avoid appointing the same provider in more than one province.",
+          "gate_type": "preference",
+          "applies_to": "bid-by-province",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1036-A"
+        }
+      ],
+      "exclusions": [
+        "Failure to submit a valid propagation registration/licence or Department of Agriculture exemption notice is an immediate disqualification.",
+        "The briefing is expressly compulsory: failure to attend the 25 January 2027 Teams briefing creates a material prequalification risk; bidders should attend and retain attendance proof.",
+        "Bidders below 60/100 functionality in a provincial evaluation do not proceed to price/preference evaluation for that province.",
+        "Reference letters must relate to previously completed seedling supply/delivery projects of at least 12 months, state annual seedling quantities and confirm satisfactory completion.",
+        "The quantity allocated in the bidder's provincial participation table may not exceed the quantity evidenced in its reference letters; multi-province reference quantity must cover the aggregate provincial allocation.",
+        "The same project team leader cannot be used in more than one province.",
+        "DFFE may choose not to appoint the same service provider in more than one province, even when the provider applies for multiple provinces.",
+        "Poor-quality, diseased or defective seedlings are rejected; replacement is required within 10 working days and DFFE will not pay for non-replaced rejected stock."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official DFFE-B019 (26-27) PDF and read all four province-specific evaluation methods and Annexure A price schedules. The document is publicly available from the National Treasury eTender portal and DFFE tenders register; no email request or account is required."
+        },
+        {
+          "step": 2,
+          "description": "Attend the compulsory Microsoft Teams briefing on 25 January 2027 from 10:00 to 12:00. Use the meeting link in the official DFFE tender page/PDF: https://teams.microsoft.com/meet/3274644529130557?p=YZ9wDHQBz3P41yXKEN. Retain proof of attendance."
+        },
+        {
+          "step": 3,
+          "description": "Obtain a valid Department of Agriculture registration certificate/licence to propagate plant material for cultivation, sale and transportation, or a formal Department of Agriculture exemption notice under the South African Plant Improvement Act 11 of 2018. This is a Phase 2 mandatory gate."
+        },
+        {
+          "step": 4,
+          "description": "Select the province(s) that the nursery and delivery operation can supply: KwaZulu-Natal, Eastern Cape, Limpopo and/or Mpumalanga. Complete the provincial participation table and allocate previous annual seedling volumes evidenced by reference letters. A bidder may submit one bid covering multiple provinces, but must provide separate methodology/project plan, experience and Annexure A pricing schedule for each; use a different project leader per selected province."
+        },
+        {
+          "step": 5,
+          "description": "Confirm actual nursery production capacity for the selected species and quantities. Total consolidated three-year plan is 7,088,180 seedlings including 10% blanking allowance over 5,400 hectares: KwaZulu-Natal 2,627,515 Pinus elliottii; Eastern Cape 2,933,040 Pinus elliottii; Limpopo 763,840 Eucalyptus grandis; Mpumalanga 763,785 Pinus elliottii. Annual quantities change by planting year; match the exact Annexure A schedule for each province."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the six-heading province-specific project plan: structured work breakdown, measurable objectives, milestones/deliverables, timeframes, resource allocation and risk management. Cover production/propagation, tray handling, quality inspection, stock transport, delivery windows, rejected stock and replacements."
+        },
+        {
+          "step": 7,
+          "description": "Compile signed positive client reference letters on official client letterheads for completed seedling supply/delivery contracts of at least 12 months. Each must show project description, contract duration, annual seedling quantities, satisfactory completion and contactable client details. Ensure the reference quantities support the total provincial volumes you allocate in the tender."
+        },
+        {
+          "step": 8,
+          "description": "Nominate a different project leader per province, each with a DFFE Annexure C CV and documented experience in handling, transportation and delivery of seedlings. Four or more years earns the maximum project-leader experience indicator; an individual assigned to multiple roles loses all related points."
+        },
+        {
+          "step": 9,
+          "description": "Prepare nursery quality controls against DFFE Plant Quality Guidelines: 128-cavity non-returnable plastic/polystyrene trays; cavity volume 52–90ml; tray depth 85–100mm; top cavity diameter 30–44mm; bottom 12–25mm; preferred root-training ridges; growing media, stable compact root plugs and intact roots; eucalypt age 84–140 days and pine cutting age 211–300 days; plant height 20–30cm; root collar over 2mm; no root spiralling or disease; green/deep-green leaves, mycorrhizae present for pines, more than three leaf pairs and healthy apical tip."
+        },
+        {
+          "step": 10,
+          "description": "Complete SBD 1, SBD 3.1 and every Annexure A provincial pricing schedule, SBD 4, SBD 6.1, B-BBEE certificate or properly commissioned affidavit, CSD/SARS Tax PIN, authority-to-sign letter, signed JV/consortium agreement where applicable and DFFE Annexure D Consent and Indemnity Form. If Annexure A and SBD 3.1 prices differ, the SBD 3.1 price prevails."
+        },
+        {
+          "step": 11,
+          "description": "Price each selected province by Year 1 (2026/27), Year 2 (2027/28) and Year 3 (2028/29). The pricing schedule labels unit prices per 128-cavity tray, excluding VAT, and includes province/year totals and VAT. Include all costs/taxes and delivery to each plantation; do not add home-to-DFFE-office travel charges as reimbursable costs. Confirm the number of trays/pricing calculation against the supplied BOQ before submission."
+        },
+        {
+          "step": 12,
+          "description": "Plan to deliver during planting-season windows arranged with DFFE (normally October to March). Keep seedlings in safe custody until delivered to the designated plantations; allow DFFE to inspect stock before acceptance. Reject/replacement risk must be costed: poor, defective or diseased seedlings must be replaced within 10 working days or DFFE will not pay."
+        },
+        {
+          "step": 13,
+          "description": "Complete the sealed physical submission as one bound master original plus an identical USB, with a contents page and all selected provincial schedules. DFFE's official tender register and SBD1 identify the bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane."
+        },
+        {
+          "step": 14,
+          "description": "Deposit the bound master and matching USB in the DFFE bid box no later than 10 February 2027 at 11:00 SAST. Optional written questions may be emailed at least seven calendar days before close, but email is not required to obtain the pack, attend the Teams briefing or submit the bid; no issuer email was sent."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official DFFE-B019 (26-27) full tender pack on National Treasury eTender",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=47aafd9c-cdfe-44ec-9ab3-93aa9643415b.pdf&downloadedFileName=DFFE-B019+%2826-27%29+ADVERT.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DFFE official tenders register – DFFE-B019 (2026/2027)",
+          "url": "https://www.dffe.gov.za/tenders",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "Official DFFE-B019 compulsory Microsoft Teams briefing",
+          "url": "https://teams.microsoft.com/meet/3274644529130557?p=YZ9wDHQBz3P41yXKEN",
+          "source_type": "issuer_briefing"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1036-A",
+          "source_title": "DFFE-B019 (26-27) – Supply and delivery of seedlings in KwaZulu-Natal, Eastern Cape, Limpopo and Mpumalanga (official eTender bid document)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=47aafd9c-cdfe-44ec-9ab3-93aa9643415b.pdf&downloadedFileName=DFFE-B019+%2826-27%29+ADVERT.pdf",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-22T18:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "business_stages",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification",
+            "amount_description",
+            "amount_conditions"
+          ],
+          "evidence_note": "The full official DFFE-B019 (26-27) PDF hosted on National Treasury eTender was opened, text-reviewed and visually screenshot-inspected on 22 December 2026. Screenshot review included the cover (PDF page 0) confirming tender number, 36-month term, 10 February 2027 at 11:00 close, compulsory Teams briefing 25 January 2027 10:00–12:00 and the meeting URL; a further screenshot showed the evaluation section. Full bid text was read through the DFFE plant-quality table, consolidated seedling requirements, yearly tables, mandatory propagation-registration requirement, four province-specific functionality methods, preference system, submission instructions, special conditions, price schedules and payment terms. The bid is a 36-month contract for seedling supply and delivery in KZN, Eastern Cape, Limpopo and Mpumalanga. Planting season is October–March. Consolidated three-year requirement over 5,400ha: KZN 2,627,515 Pinus elliottii; Eastern Cape 2,933,040 Pinus elliottii; Limpopo 763,840 Eucalyptus grandis; Mpumalanga 763,785 Pinus elliottii; total 7,088,180 including 10% blanking. Annual schedules are 2026/27, 2027/28, 2028/29. Mandatory Phase 2: valid Department of Agriculture registration certificate/licence to propagate material for cultivation/sale/transportation or official exemption under Plant Improvement Act 11 of 2018; failure to comply disqualifies. Phase 1 returnables include bound master bid, identical USB, signed SBD1, B-BBEE certificate/commissioned sworn affidavit, CSD/tax PIN, SBD3.1 aligned Annexure A, SBD4, SBD6.1, signed JV agreement if relevant, authority-to-sign letter and Consent/Indemnity Form Annexure D. Bidder may select one or more provinces and must submit one bid document; however, project plan/methodology, company experience, project team leader and provincial Annexure A price schedule must be completed for each province. Project leaders cannot be duplicated across provinces; experience/reference quantities allocated to selected provinces must not exceed total quantities in the evidence. DFFE reserves the right not to appoint the same provider in more than one province. The compulsory Teams briefing is 25 January 2027 10am–12pm. Clarifications are optional written email to Tenders@dffe.gov.za at least seven calendar days before bid close. Functionality 60/100 threshold separately per province; weights: project plan 20 (six headings: work breakdown, objectives, milestones/deliverables, timeframes, resource allocation, risk management), seedling supply company track record 40 (previous completed project(s) ≥12 months with positive signed client references on official letterhead stating annual quantities, completion, duration, client contacts; province-specific seedling-quantity thresholds for maximum/other scores), project leader seedling handling/transport/delivery experience 40 (4+ years rating 5, 3 to <4 rating 4, 2 to <3 rating 3, under 2/none 0). Scoring formula (rating/max rating)×weight. Specific seedling-reference thresholds: KZN 916,575+ =5, 794,365–<916,575=4, 650,000–<794,365=3, below650,000=0; Eastern Cape 977,680+=5, 900,000–<977,680=4, 700,000–<900,000=3, below700,000=0; Limpopo 286,440+=5, 280,000–<286,440=4, 190,960–<280,000=3, below190,960=0; Mpumalanga 424,325+=5, 350,000–<424,325=4, 169,730–<350,000=3, below169,730=0. Reference letters must evidence annual seedling volumes for ≥12-month completed projects. If applying for multiple provinces, total previous seedling quantity assigned among provinces cannot exceed evidence total and unique project leaders are required. DFFE may avoid a same-provider appointment in more than one province. Price/preference 80/20; 20 points where >50% ownership by Black people, women or people with disabilities; ≤50% gets zero. Pricing schedules require price per 128-cavity tray excluding VAT for each year/province with province totals and VAT; SBD3.1 prevails on conflicts. Tray requirements: non-returnable plastic/polystyrene, 128 cavities; volume 52–90ml; depth85–100mm; top diameter30–44mm; bottom12–25mm; internal root ridges preferred. Seedlings: eucalypt 84–140 days; pine cuttings 211–300 days; plant height20–30cm; root collar>2mm; consolidated root plug with white roots; no root spiralling/disease; green/deep green leaves; mycorrhizae for pines; >3 leaf pairs; healthy apical tip. Trays must contain growing medium, not open-rooted stock; roots stable/intact. DFFE can inspect before acceptance; rejected/diseased/defective seedlings are not collected and must be replaced within agreed timing; special conditions specify replacement in 10 working days or no payment. Supplier has safe custody until delivery. Full offer includes all costs/disbursements and applicable taxes, no reimbursement of home-to-DFFE-office travel. DFFE may negotiate price and may not award to lowest bidder or any bidder. Payment: invoice with supporting evidence/report; 7 calendar days to approve, then payment within remaining 23 days (total 30 calendar days). No contract amount/budget ceiling is disclosed."
+        },
+        {
+          "id": "SRC-1036-B",
+          "source_title": "DFFE official tenders register – DFFE-B019 (2026/2027)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.dffe.gov.za/tenders",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-22T18:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method"
+          ],
+          "evidence_note": "Official DFFE tenders register accessed 22 December 2026. It lists DFFE-B019 (2026/2027) as a current 2026 tender, published 3 December 2026, description of supply and delivery of seedlings in KwaZulu-Natal, Eastern Cape, Limpopo and Mpumalanga over 36 months, closing date/time 02/10/2027 11:00 (DFFE register uses MM/DD/YYYY, so 10 February 2027), compulsory Teams briefing 25 January 2027 at 10:00–12:00 and direct meeting link. This independently confirms the current issuer-listed intake and key deadline/briefing requirements."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-22T18:45:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-22T18:45:00+02:00",
+      "updated_at": "2026-12-22T18:45:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official DFFE-B019 (26-27) PDF is publicly downloadable from National Treasury eTender, and the DFFE official register independently lists it as an open 2026/2027 tender. There is no email request or credential requirement to obtain the bid. The RFB/SBD1 requires a bound physical master original and matching USB in the DFFE Arcadia bid box; the email channel is for optional written clarification only. No issuer email was sent. Important participation requirement: the Microsoft Teams briefing on 25 January 2027 from 10:00 to 12:00 is explicitly marked compulsory by both the tender cover and ToR; this is a genuine eligibility/prequalification step, not an email requirement. Closing 10 February 2027 at 11:00, 120-day validity. Plant Improvement Act-related Phase 2 gate requires a valid Department of Agriculture registration certificate/licence to propagate material for cultivation/sale/transport or official exemption notice. Bid has separate provincial evaluation methods; bidder may tick one or more provinces with one bid document but must provide separate methodology, company experience, project team leader and pricing schedule for every province, and cannot reuse the same leader across provinces. Annual reference quantities must support total quantity allocated to provinces. DFFE reserves the right not to appoint the same provider in more than one province. Three-year total seedling requirement is 7,088,180 including blanking, but no budget/value is stated. The 80/20 system applies; 60/100 functionality minimum per province; references must be for previously completed ≥12 month projects and show annual supply quantities. Pricing schedule unit line says price per 128-cavity tray ex VAT while quantity is tabulated in number of seedlings; bidder should confirm how to calculate unit tray counts from seedling volumes, without inventing any quantities. It also states if Annexure A and SBD3.1 differ, SBD3.1 prevails. Major delivery/performance risks: 128-cavity tray and exact seedling quality standards, inspection before acceptance, rejected poor quality stock replaced in 10 working days or non-payment, secure custody until delivery, and planting-season deliveries October–March. DFFE may not appoint one provider in more than one province. Keep PUB-VERIFICATION-REQUIRED until independent review of nursery propagation licence applicability, all four annual pricing schedules, per-tray quantity conversion, briefing attendance protocol and province-specific references/quantities.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-25T10:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Attend the compulsory Microsoft Teams briefing on 25 January 2027, 10:00–12:00. Use the official meeting link in the tender; retain evidence of attendance.",
+        "Obtain a valid Department of Agriculture registration certificate/licence to propagate plant material for cultivation, sale and transportation, or official exemption notice under Plant Improvement Act 11 of 2018. This is the only Phase 2 mandatory gate identified in the RFB.",
+        "Select the province(s) the nursery can actually supply: KwaZulu-Natal, Eastern Cape, Limpopo and/or Mpumalanga. Each selected province needs its own proposed methodology, company-experience evidence, project team leader and Annexure A price schedule. Do not assign the same team leader to multiple provinces.",
+        "Prepare a provincial capacity plan and verify actual seedling production/transport volumes. Total consolidated three-year plan is 7,088,180 including 10% blanking allowance across 5,400 hectares; province totals: KZN 2,627,515; Eastern Cape 2,933,040; Limpopo 763,840; Mpumalanga 763,785.",
+        "Compile signed positive client references for previously completed seedling supply/delivery projects that lasted at least 12 months. Include project name/scope, duration, actual annual quantity delivered, satisfactory-completion statement and contactable client details. Allocate no more prior deliveries to the selected provinces than reference evidence substantiates.",
+        "Nominate one distinct team leader per selected province with a detailed DFFE Annexure C CV showing handling, transportation and delivery of seedlings. Four or more years' similar experience earns maximum project-leader points.",
+        "Prepare a project plan for every province containing six headings: work breakdown, measurable objectives, milestones/deliverables, timeframes, resource allocation and risk management. Functionality weights are 20 plan, 40 company track record and 40 team-leader experience, with 60/100 minimum per province.",
+        "Verify provincial experience references against each scoring threshold: KZN 916,575 seedlings; Eastern Cape 977,680; Limpopo 286,440; Mpumalanga 424,325 for the full company-experience indicator score.",
+        "Prepare nursery quality checks for 128-cavity non-returnable plastic/polystyrene trays (52–90ml cavity, 85–100mm depth, 30–44mm top diameter, 12–25mm bottom diameter), strong container-grown seedlings, compact media, intact roots, plant age and height, root-collar diameter, disease/root-spiralling checks, healthy apical tip and pine mycorrhizae.",
+        "Price every row in the separate Annexure A schedule per province and planting year. The RFB labels price per 128-cavity tray excluding VAT, while quantity columns list seedling numbers. Reconcile tray counts, annual amounts and VAT against the schedule and SBD3.1; SBD3.1 wins if there is a discrepancy.",
+        "Include all delivery costs, secure transport/storage until plantation delivery, replacements, inspections, packaging and taxes. Travel between the service provider and DFFE office is not reimbursed. Delivery windows are arranged for the planting season (October–March).",
+        "Allow for inspection before acceptance and stock-rejection risk: defective/diseased/poor-quality seedlings will not be collected; replace poor-quality stock within 10 working days or DFFE will not pay for the affected delivery.",
+        "Complete SBD1, SBD3.1, SBD4, SBD6.1, CSD/SARS tax PIN, B-BBEE certificate/commissioned affidavit, authority-to-sign letter, signed JV agreement where applicable and Annexure D Consent and Indemnity Form. Prepare one bound master bid and identical USB copy.",
+        "Understand the 80/20 price/specific-goal stage: 20 points where ownership exceeds 50% by Black people, women or persons with disabilities; 50% or below receives zero. Submit signed SBD6.1, qualifying certificate/affidavit and CSD.",
+        "DFFE may choose not to appoint the same provider in more than one province, may negotiate price and is not bound to appoint any bidder or lowest price.",
+        "Submit the bound master and matching USB to the DFFE bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, by 10 February 2027 at 11:00 SAST. Optional written questions may be emailed at least seven days before close; no email is needed to obtain documents or submit."
       ]
     }
   ]
