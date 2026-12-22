@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-22",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1037,6 +1037,393 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1222-1034",
+      "slug": "gpt-gt-gpt-042-2026-disposable-hygiene-paper-products",
+      "title": "GT/GPT/042/2026: Supply and delivery of disposable paper products to Gauteng provincial departments and entities",
+      "issuer_name": "Gauteng Provincial Treasury",
+      "issuer_aliases": [
+        "GPT",
+        "Gauteng Provincial Government"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Gauteng Provincial Treasury invites suppliers to provide disposable paper, hygiene, medical-disposable and related products to Gauteng provincial departments and entities over a 36-month arrangement. The catalogue includes 17 product groups, such as disposable baby/adult diapers and incontinence products, sanitary products, disposable gowns and overshoes, theatre caps, drawsheets/linen savers, non-woven wipes, emergency spill kits, toilet paper, paper cups, facial tissues, serviettes and paper towels. Bidders select a primary corridor and cluster and may nominate a secondary corridor/cluster as a fallback. A bidder must quote all items in the selected product category; the award is cluster-based and delivery is made to the relevant ordering entities. This is a multi-entity supply arrangement with source-of-supply inspections, product-quality controls and urgent delivery requirements.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No aggregate contract value or guaranteed quantities are stated in the published pricing schedule. Appendix 1 provides product descriptions and units of measure with a unit/pack price inclusive of VAT, but does not state guaranteed demand quantities. The arrangement runs for 36 months. A bidder is evaluated for its selected category, primary corridor and cluster; the secondary corridor/cluster is considered only under the fallback rule if no responsive qualifying bidder is available in the primary selection.",
+      "amount_conditions": "The contract uses non-firm pricing with price adjustments under the formula in Section 2A; the first 85% of the price is input-driven and the remaining 15% is fixed, subject to the detailed formula and supporting evidence. Deliveries must follow order schedules issued by participating Gauteng entities, including weekends/public holidays where required. Urgent delivery may be required within 24 hours. The bidder must maintain the declared source of supply; a source change requires a written request, 30 days' notice and Gauteng Provincial Treasury approval. No minimum order quantity or revenue is guaranteed.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-11-10",
+      "closing_date": "2027-01-08",
+      "closing_time": null,
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Gauteng Provincial Government departments and entities across the selected Gauteng corridor/cluster",
+        "Bidder's declared manufacturer, reseller, wholesaler or other source-of-supply premises, subject to site inspection",
+        "Online bid submission through the National Treasury e-Tender e-Submission portal"
+      ],
+      "sectors": [
+        "SEC-HEALTH",
+        "SEC-MANUFACTURING"
+      ],
+      "target_groups": [
+        "Gauteng provincial departments and public entities"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1034-A",
+          "label": "Submit signed SBD1 and SBD4, the required POPIA consent and Gauteng Provincial Government Integrity Pact, together with all mandatory bid forms and declarations. Responses must be submitted online through the National Treasury e-Tender e-Submission portal using the correct CSD number. Fax is not accepted.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-B",
+          "label": "Select the required primary corridor and one cluster within that corridor, and identify the secondary corridor/cluster option if used. The tender and official Q&A require a bidder to quote all items in the selected product category; quoting only selected individual items within a category is non-responsive. The tender contains a drafting phrase referring to the 'primary category' when describing corridor/cluster selection, while other clauses and the official Q&A describe one corridor and one cluster.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "bid_and_product_category",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-C"
+        },
+        {
+          "id": "GATE-1034-C",
+          "label": "Submit a signed source-of-supply commitment letter. Where the bidder is not the original manufacturer, the letter must come from the original manufacturer/reseller/wholesaler and confirm the bidder is authorised to supply or resell the specified products, with the relevant roles and responsibilities. Where the bidder is the manufacturer, submit a signed company-letterhead declaration confirming the products are available and manufactured/supplied/distributed from its own facilities.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-source-of-supply",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-D",
+          "label": "Submit a valid quality/environmental/occupational-health-and-safety management-system certificate for the declared manufacturer/source of supply: ISO 9001:2015 or ISO 9001:2026, ISO 14001:2015 or ISO 14001:2026, or SANS/ISO 45001:2021/2018, in accordance with the certification alternatives and scope stated in the bid pack. The certificate must be valid and relevant to the product source being offered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "source-of-supply",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-E",
+          "label": "For the medical-device product categories where the tender requires it, submit a valid SAHPRA Medical Device Establishment Licence covering the relevant manufacturer, distributor or wholesaler function. The stated product scope includes relevant adult disposable diapers/pull-ups, underpads or linen savers, incontinence pads, disposable medical gowns, theatre/surgical caps and medical overshoes. This licence is product/function-specific and should not be treated as universally required for every paper-only line.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-regulated-products",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-F",
+          "label": "If bidding as a joint venture, consortium or partnership, submit the signed JV/consortium agreement and ensure the JV is registered on the Central Supplier Database before submission. The CSD registration/name and number must correspond to the bidding JV entity.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-jv",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-C"
+        },
+        {
+          "id": "GATE-1034-G",
+          "label": "Submit the required CSD registration, CIPC/company information, tax-compliance evidence, the latest two years of financial statements as applicable to the entity, B-BBEE certificate or qualifying affidavit, signed SBD6.1 and the other Stage 1A/Stage 2 returnables. A tax-status issue may be remedied within the stated seven-calendar-day period before award; this does not remove the requirement to register on CSD and provide the required information.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-H",
+          "label": "Provide evidence for the required delivery vehicle: proof of ownership through a registration certificate in the bidder/director's name, or a valid lease/letter of intent signed by lessor and lessee, with the supporting ownership evidence required by the bid. The vehicle must be suitable for protected product transportation and the source-of-supply/delivery arrangements.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-delivery-capacity",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-I",
+          "label": "Maintain traceability records linking purchase orders to product, quantity and date, and delivery notes/invoices to batch, order, product and quantity. Submit the documented traceability policy/process and make it available for source-of-supply site assessment.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-source-of-supply",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-J",
+          "label": "Make every declared product source/manufacturer available for Gauteng Provincial Treasury's site visit. Where more than one source of supply is declared, all sources may be visited and each must independently meet the required site-visit minimum; one source failing the threshold may disqualify the bidder. The site inspection verifies the product source, warehouse, stock, quality documentation, product availability and compliance evidence.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "source-of-supply",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "GATE-1034-K",
+          "label": "Submit one electronic bid response through National Treasury's e-Submission portal, using the correct CSD number and separating the package into the required Section 1 and Section 2 uploads clearly marked with the tender number and section. Electronic signatures are accepted; the official Q&A confirms that the tender is submitted online. Email is not the application or submission route.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-C"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1034-A",
+          "label": "Stage 1B desktop evaluation: 60 points; minimum threshold 40",
+          "description": "Human resources 20 points: the proposed project/office manager, office administrator, driver and assistant driver must each meet the qualification/licence and experience requirements in the bid's staffing schedule. Transport vehicle capacity 15 points: own or leased suitable covered/insulated vehicle, supported by registration or lease/letter-of-intent evidence. Traceability policy 10 points: documented purchase-order and delivery-note/invoice traceability. Company experience 15 points: signed testimonial/reference letters plus contract/award/PO for similar disposable-product supply/delivery projects completed within the previous 10 years; one qualifying contract=5, two=10, three or more=15. Bidders need at least 40/60 to proceed to the source-of-supply site visit.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and-resources",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "SCORE-1034-B",
+          "label": "Stage 1C source-of-supply site visit: 82 points; minimum threshold 60",
+          "description": "The site visit verifies human resources/training (4), COIDA and OHS compliance (2), documented procurement/supplier selection/incoming-material inspection (6), housekeeping and pest-control/MSDS programme (5), cleaning SOP and daily/weekly checklist (4), warehouse cleanliness/ventilation/dust and moisture control/palletisation/stock separation (10), stock control including batch/lot traceability/FIFO/shelf-life controls (10), availability of all product groups at the source (17), certificates of analysis for each product (17) and packaging/label conformity (7). Product samples need not be attached at initial submission; the official Q&A says the BEC may request to see products during the source site visit. Where more than one source is declared, each must meet the site-visit minimum.",
+          "gate_type": "scored",
+          "applies_to": "source-of-supply",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        },
+        {
+          "id": "SCORE-1034-C",
+          "label": "Stage 2 price and specific-goals evaluation: 80/20 or 90/10",
+          "description": "The applicable price/preference system is determined by the value of the lowest acceptable tender in the relevant corridor. Price receives 80 or 90 points and specific goals receive 20 or 10 points. Specific goals are: enterprise located in a township within Gauteng (10/4); South African-owned enterprise (5/3); youth-owned enterprise (2/1); and enterprise owned by people with disabilities (3/2), with the first number applying under 80/20 and the second under 90/10. Required proof must match the claimed goal and the completed SBD6.1.",
+          "gate_type": "scored",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1034-A",
+          "label": "80/20 or 90/10 preference-point system, determined by the lowest acceptable tender in the corridor",
+          "description": "The tender gives either 80 price points and 20 specific-goal points or 90 price points and 10 specific-goal points, depending on the lowest acceptable tender in the corridor. The specific-goal allocations are township-based Gauteng enterprise (10/4), South African-owned (5/3), youth-owned (2/1) and disability-owned (3/2). Submit a signed SBD6.1 with valid evidence of the claimed ownership/location criteria. The signed 27 November 2026 erratum converts score weightings from points to percentages for e-Submission configuration but says the underlying evaluation methodology, criteria, thresholds and preference points do not change.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1034-B"
+        }
+      ],
+      "exclusions": [
+        "A bidder that fails the Stage 1A mandatory administrative requirements, lacks the source-of-supply commitment/certifications, fails to quote all items in the selected category or fails the required CSD/JV registration requirements is not considered further.",
+        "A bidder scoring below 40/60 in Stage 1B is excluded before the source-of-supply site visit.",
+        "A bidder/source scoring below 60/82 in the source-of-supply site visit is excluded; where multiple sources are declared, all must meet the minimum.",
+        "The bidder must choose one primary corridor and cluster and quote all the items in the selected product category; individual line-item selection within a category is not allowed.",
+        "Change of source of supply requires a written request, 30 days' notice and Gauteng Provincial Treasury approval.",
+        "Fax submissions are not accepted; use National Treasury e-Submission, not email."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download Section 1D, Section 2A, the signed 27 November 2026 erratum and the official questions-and-answers document from National Treasury eTender. All are public documents; no email request or access credential is required."
+        },
+        {
+          "step": 2,
+          "description": "Choose the product category and all product lines within that category. The official Q&A confirms bidders must bid for all items in a chosen category, not cherry-pick individual items. Review the 17 product groups and the exact item/pack specifications and pricing units in Section 2A."
+        },
+        {
+          "step": 3,
+          "description": "Select one primary Gauteng corridor and one cluster within it. Identify the secondary corridor/cluster fallback option if used. Only the primary selection is evaluated first; the secondary option is considered if the primary does not have a responsive/qualifying bidder available."
+        },
+        {
+          "step": 4,
+          "description": "Confirm the bidder is an eligible manufacturer, authorised reseller, distributor or wholesaler for the selected products. Obtain the required manufacturer/source-of-supply commitment letter, or the signed self-declaration if the bidder is the original manufacturer."
+        },
+        {
+          "step": 5,
+          "description": "Obtain a valid ISO 9001, ISO 14001 or ISO/SANS 45001 certificate from the declared manufacturer/source of supply in the permitted version and scope. For the regulated medical-device lines, confirm the applicable SAHPRA Medical Device Establishment Licence is held by the relevant manufacturer/distributor/wholesaler."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the named project/office manager, office administrator, driver and assistant-driver resources with required qualifications, experience, valid driving licences and PrDPs as set out in the staffing schedule. Provide the covered/insulated delivery vehicle evidence through ownership or a compliant signed lease."
+        },
+        {
+          "step": 7,
+          "description": "Compile signed client reference/testimonial letters and supporting contracts/award letters/purchase orders for similar disposable-product supply/delivery work in the previous 10 years. Three qualifying contracts earn the full 15 experience points in Stage 1B."
+        },
+        {
+          "step": 8,
+          "description": "Prepare a traceability policy tying each purchase order to product, quantity and date and each delivery note/invoice to batch, order, product and quantity. Make source warehouses, product stock, cleaning procedures, pest control, certificates of analysis, packaging and labelling available for source inspection."
+        },
+        {
+          "step": 9,
+          "description": "Complete the source-of-supply site inspection readiness file. All declared sources must pass the 60/82 threshold. Keep all selected products available at the source; the official Q&A says samples are not required at initial bid submission, but the BEC may inspect or request to see products during the site visit."
+        },
+        {
+          "step": 10,
+          "description": "Complete Section 1 returnables including SBD1, SBD4, POPIA consent, Gauteng Integrity Pact, CSD registration, two years of financial statements as applicable, B-BBEE certificate/affidavit, SBD6.1, relevant SAHPRA licence, ISO certificate, source commitment letter and signed JV agreement if applicable. A JV must already be registered as a JV on CSD."
+        },
+        {
+          "step": 11,
+          "description": "Complete Section 2A pricing schedule for all product items in the chosen category; use the inclusive-of-VAT unit/pack price required in Appendix 1 and ensure Section 2 pricing agrees with the required pricing forms. The tender's price adjustment formula and its fixed/variable components must be built into the commercial approach."
+        },
+        {
+          "step": 12,
+          "description": "Submit electronically through National Treasury's e-Tender e-Submission portal using the correct CSD number. Upload Section 1 and Section 2 separately and clearly mark each upload with GT/GPT/042/2026 and the section identifier. The official Q&A confirms electronic signatures are accepted. Do not send the bid by email or fax."
+        },
+        {
+          "step": 13,
+          "description": "The original SBD1's briefing date/time/compulsory fields are blank. Secondary tender listings identify a Teams information session on 27 November 2026 at 10:00 and describe it as non-compulsory, while the official Q&A dated 27 November refers to questions raised at a briefing. The meeting is past; no issuer email was sent. Keep public source notes for this discrepancy."
+        }
+      ],
+      "submission_method": "online_portal",
+      "official_links": [
+        {
+          "label": "National Treasury eTender – GT/GPT/042/2026 Section 1D full bid document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=64db4720-f2fa-453f-a05d-38ac9eca89ec.pdf&downloadedFileName=GT+GPT+042+2026+-+Section+1D.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "National Treasury eTender – GT/GPT/042/2026 Section 2A pricing schedule and Appendix 1",
+          "url": "https://www.etenders.gov.za/Home/Download/?blobName=953a6561-4c88-498f-9562-83c7c1c89b9d.pdf&downloadedFileName=GT+GPT+042+2026+-+Section+2A.pdf",
+          "source_type": "official_pricing_schedule"
+        },
+        {
+          "label": "Official signed erratum extending GT/GPT/042/2026 closing date to 8 January 2027",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=70748063-ae79-44f2-9bfc-e3c119f3315b.pdf&downloadedFileName=Addendum+to+the+Extension+of+the+closing+date+-+Disposable+GT+GPT+042+2026.pdf",
+          "source_type": "official_corrigendum"
+        },
+        {
+          "label": "Official Gauteng Provincial Treasury questions and answers for GT/GPT/042/2026",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=6eea100c-a5df-454b-9351-d75732582b0a.pdf&downloadedFileName=QUSTIONS+AND+ANSWERS+Dispsosable+paper+TENDER-+amended+%281%29.pdf",
+          "source_type": "official_clarification"
+        },
+        {
+          "label": "National Treasury e-Tender Portal / e-Submission",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1034-A",
+          "source_title": "GT/GPT/042/2026 – Section 1D: Supply and Delivery of Disposable Paper Products to Gauteng Departments and Entities (36 months)",
+          "source_issuer": "Gauteng Provincial Treasury",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=64db4720-f2fa-453f-a05d-38ac9eca89ec.pdf&downloadedFileName=GT+GPT+042+2026+-+Section+1D.pdf",
+          "published_date": "2026-11-10",
+          "accessed_at": "2026-12-22T19:12:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "The full official 105-page Section 1D PDF was opened and read on 22 December 2026, and relevant pages were screenshot-inspected, including SBD1, corridor/cluster selection, product category rules, desktop functionality and source-of-supply site-visit score sheets. The document issue date is printed as 10/11/2026. SBD1 page 1 says tenders must be submitted online via National Treasury e-Tender e-Submission using the correct CSD number; fax is not accepted; Section 1 and Section 2 are to be uploaded separately and marked with the tender and section number. Section 1B and 1C stages are in the pack; 17 product groups include disposable diapers, pants/pull-ups, incontinence pads, reusable/disposable drawsheets/linen savers, medical gowns, overshoes, sanitary towels, toilet paper, paper cups, tissues, serviettes, paper towels, theatre/surgical caps, non-woven wipes and emergency spill kits. A bidder selects one primary corridor and one cluster and may provide a secondary fallback selection. The official Q&A dated 27 November 2026 says bidder must quote all items in a selected product category; selective item-by-item offers are not accepted. Category/product types may include medical-device lines; valid SAHPRA Medical Device Establishment Licence is required for the applicable manufacturer/distributor/wholesaler. Mandatory Stage 1A: signed SBD1, SBD4, POPIA consent, Integrity Pact, all items in chosen category, primary corridor and cluster selection, source-of-supply commitment letter or manufacturer self-declaration, a valid ISO 9001/14001/45001 certificate at one of the versions stated, SAHPRA device establishment licence for the specified medical lines, signed JV agreement if applicable and prior CSD registration for JV. Two most recent years' financial statements are required as applicable. Stage 1B desktop evaluation 60 pts, min40: HR 20, vehicle 15, traceability 10, company experience 15. Experience uses signed reference/testimonials and matching contract/award/PO for similar disposable-product supply/delivery in prior ten years: one=5, two=10, three or more=15. HR requires project/office manager, administrator and driver/assistant driver with qualifications/experience and valid licences/PrDP. Vehicle score requires ownership/lease of covered/insulated vehicle. Traceability policy covers PO and invoice/delivery note, batch/order/product/quantity. Stage1C source of supply inspection total 82 pts, min60: HR/training4, COIDA/OHS2, purchasing process6, housekeeping and pest control/MSDS5, cleaning SOP4, warehouse cleanliness/ventilation/moisture protection/palletisation/stock separation10, stock control/batch/shelf-life/FIFO10, product availability17, Certificate of Analysis for each product17, packaging/label compliance7. If several sources are listed, all must be visited and each must meet minimum. No product samples must be attached at bid time; official Q&A says BEC may request/view during site visit. Stage2 price/preference 80/20 or90/10 depending on lowest acceptable tender in corridor; specific goals (80/20 vs90/10): Gauteng township located enterprise 10/4; South African-owned enterprise 5/3; youth-owned 2/1; disability-owned 3/2. Signed 27 November erratum extends closing from original 11 December to 8 January 2027 and says conversion from points to percentages for portal configuration does not substantively change the criteria, thresholds or preference points. The pack and erratum give revised date but signed extension document does not restate time; original SBD1 date/time fields in the template are blank. Third-party tender track record lists 11:00 on 8 January 2027, but the time has no directly repeated signed official addendum confirmation, so the record leaves closing_time null. No guaranteed demand quantities or overall contract value are provided in the listed Appendix1 items."
+        },
+        {
+          "id": "SRC-1034-B",
+          "source_title": "Signed Erratum: Extension of closing date for GT/GPT/042/2026 to 8 January 2027",
+          "source_issuer": "Gauteng Provincial Treasury",
+          "source_type": "official_corrigendum",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=70748063-ae79-44f2-9bfc-e3c119f3315b.pdf&downloadedFileName=Addendum+to+the+Extension+of+the+closing+date+-+Disposable+GT+GPT+042+2026.pdf",
+          "published_date": "2026-11-27",
+          "accessed_at": "2026-12-22T19:12:00+02:00",
+          "supports_fields": [
+            "closing_date",
+            "intake_status",
+            "scored_criteria",
+            "preferences"
+          ],
+          "evidence_note": "Official signed Gauteng Provincial Treasury erratum dated 27 November 2026 and addressed to prospective bidders for GT/GPT/042/2026. It explicitly extends tender closing date to 08 January 2027 and changes weightings from points to percentages for electronic portal configuration. It says the methodology, evaluation criteria, thresholds and preference points remain unchanged. The document does not restate the closing time; the registry therefore records date only and keeps time unresolved rather than assuming a secondary-source time."
+        },
+        {
+          "id": "SRC-1034-C",
+          "source_title": "Official Gauteng Provincial Treasury Questions and Answers – GT/GPT/042/2026",
+          "source_issuer": "Gauteng Provincial Treasury",
+          "source_type": "official_clarification",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=6eea100c-a5df-454b-9351-d75732582b0a.pdf&downloadedFileName=QUSTIONS+AND+ANSWERS+Dispsosable+paper+TENDER-+amended+%281%29.pdf",
+          "published_date": "2026-11-27",
+          "accessed_at": "2026-12-22T19:12:00+02:00",
+          "supports_fields": [
+            "submission_method",
+            "mandatory_gates",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Official Q&A document dated 27 November 2026. Confirms the tender is submitted online, and electronic signatures are allowed. The supplier uses the National Treasury e-Tender system. It says a bidder chooses one corridor and one cluster, and must bid for all items within a selected product category. Joint ventures must be registered as JVs on CSD before bid submission, with the CSD name and number matching. It states no product samples must be submitted with the bid, but the BEC may request to see items during a site visit to the manufacturer/source of supply as per the bidder's source letter. The Q&A text references queries raised in a briefing session on 27 November 2026; it is used as confirmation a session had taken place, not as sole proof of exact time or compulsory attendance."
+        },
+        {
+          "id": "SRC-1034-D",
+          "source_title": "GT/GPT/042/2026 – Section 2A pricing schedule and product Appendix 1",
+          "source_issuer": "Gauteng Provincial Treasury",
+          "source_type": "official_pricing_schedule",
+          "url": "https://www.etenders.gov.za/Home/Download/?blobName=953a6561-4c88-498f-9562-83c7c1c89b9d.pdf&downloadedFileName=GT+GPT+042+2026+-+Section+2A.pdf",
+          "published_date": "2026-11-10",
+          "accessed_at": "2026-12-22T19:12:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_description",
+            "amount_conditions",
+            "mandatory_gates",
+            "application_steps"
+          ],
+          "evidence_note": "Official Section 2A includes Appendix 1 product/line descriptions and UOMs with an inclusive-of-VAT unit/pack price column. It does not state order quantities. The price adjustment mechanism is non-firm; first 85% of input-driven costs are subject to the prescribed formula, while 15% is fixed. The specific supplier's price is determined by the itemised pack and applicable cost adjustments; no guaranteed aggregate spend can be calculated from the document."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-22T19:12:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-22T19:12:00+02:00",
+      "updated_at": "2026-12-22T19:12:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. It passes the no-email access/submission rule: the full Section 1D and Section 2A tender documents and official Q&A/erratum are public on National Treasury eTender; the official bid route is online e-Submission, not email. No email request, login-gated pack or issuer-email submission is required. No issuer email was sent. Official signed erratum dated 27 November 2026 extends closing to 8 January 2027 but does not repeat the closing time. Original SBD1 is a template with date/time fields blank; current third-party tender listings state 11:00, but the time has not been directly confirmed in the official extension. This record leaves closing_time null rather than stating 11:00 as official. The SBD1's briefing/session fields are also blank. Third-party listings say a Teams briefing occurred 27 November 2026 at 10:00 and was non-compulsory; the official Q&A dated 27 November contains queries raised at a briefing but does not itself confirm time or compulsory status. Record the meeting as having occurred but not mandatory; independent second review should verify if a formal attendance/register/addendum exists publicly. Mandatory product source quality and licensing: source/manufacturer ISO and relevant SAHPRA Medical Device Establishment Licence for the stated medical-device products. A bidder must quote all items within the selected product category, select one primary corridor/cluster and one secondary fallback selection, and submit Section 1 and Section 2 separately. The source of supply is physically inspected; all declared sources must independently meet the Stage1C threshold. A 60/100 site threshold is required after the 40/60 desktop minimum, and 80/20 or90/10 then applies based on lowest acceptable bid in the corridor. The 27 November erratum says changes convert points to percentages for portal settings and do not change underlying criteria/thresholds/preference points. A source-line phrase referring to 'primary category' is ambiguous beside the corridor/cluster selection requirements, but the official Q&A confirms one corridor and one cluster. No aggregate demand quantity, contract value or guaranteed revenue is disclosed. Keep PUB-VERIFICATION-REQUIRED pending independent second review of the closing time, briefing metadata, corridor/category selection, product category, source certifications/SAHPRA, all source sites and final score weights. No public feed or live-site changes.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2026-11-27T10:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Download the official Section 1D, Section 2A, 27 November erratum and Q&A files from National Treasury eTender; no email request is required.",
+        "Choose the product category to be offered and ensure every item within that category is quoted. Do not submit an offer for only selected individual lines within a category.",
+        "Select one primary Gauteng corridor and one cluster within the corridor; nominate a secondary corridor/cluster fallback if using that option.",
+        "Confirm the bidder is the manufacturer or an authorised supplier/reseller/distributor/wholesaler for the chosen products. Obtain the signed source-of-supply commitment letter or manufacturer's own-supply declaration.",
+        "Obtain a valid ISO 9001, ISO 14001 or ISO/SANS 45001 certificate covering the declared product source, within the permitted edition and scope.",
+        "For regulated medical-device products in the bid, verify the applicable SAHPRA Medical Device Establishment Licence covers the appropriate manufacturer/distributor/wholesaler function.",
+        "Prepare company registration, current CSD, tax compliance, two years' financial statements as applicable, B-BBEE certificate/affidavit, SBD1, SBD4, SBD6.1, POPIA consent, Integrity Pact and any JV agreement. A JV must be registered as a JV on CSD before submitting.",
+        "Prepare the named project/office manager, office administrator, driver and assistant driver, including qualifications, relevant experience, driver's licences and PrDPs required by the staffing table.",
+        "Prepare ownership/lease evidence for a covered or insulated vehicle and a traceability procedure connecting purchase order, product, batch, quantity and date to delivery note/invoice.",
+        "Compile similar disposable-products supply/delivery contracts and signed client testimonials from the previous 10 years; three qualifying contracts earn the full company-experience score in Stage 1B.",
+        "Make every declared source of supply ready for inspection. Verify all 17 product groups are available as offered, warehousing/stock-control/pest-control/cleaning systems are documented and a current Certificate of Analysis exists for each product. If multiple sources are listed, each must meet the site-visit threshold.",
+        "Price the complete selected-category schedule in Section 2A, with an inclusive-of-VAT unit/pack price for every product line. Incorporate the non-firm 85% input-driven/15% fixed price adjustment model into the commercial plan.",
+        "Submit Section 1 and Section 2 as separate uploads through National Treasury e-Tender e-Submission, using the correct CSD number and labelling both with GT/GPT/042/2026 and their section numbers. Electronic signatures are accepted; do not email or fax the bid.",
+        "Official SBD1 has blank briefing date/time/compulsory fields. Secondary listings identify a 27 November 2026, 10:00 Teams session as non-compulsory; this has passed. Check only public addenda for any official attendance correction.",
+        "Monitor the National Treasury eTender record for a public amendment confirming the closing time. The signed erratum confirms 8 January 2027 but does not restate a time; third-party trackers currently state 11:00."
       ]
     }
   ]
