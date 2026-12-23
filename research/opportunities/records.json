@@ -939,17 +939,34 @@
             "submission_method"
           ],
           "evidence_note": "The official December 2026 Provincial SCM Bid Bulletin Volume 366 was rechecked on 23 December. Page 11 lists PWRT/2046/26/MP under BID INVITATIONS and confirms the five-year Carolina office accommodation requirement, R150 fee, compulsory briefing on 12 January 2027 at 10:00 at the Carolina Cost Centre, and closing on 25 January 2027 at 12h00. The bulletin's general bid-submission instructions specify sealed physical envelopes to the listed regional supply-chain offices. No withdrawal/cancellation notice for this reference appears in the bulletin's withdrawn/cancelled section."
+        },
+        {
+          "id": "SRC-1005-C",
+          "source_title": "Mpumalanga Provincial SCM Bid Bulletin Volume 366 — 24 December live invitation and withdrawal recheck",
+          "source_issuer": "Mpumalanga Provincial Treasury",
+          "source_type": "official_procurement_bulletin",
+          "url": "https://treasury.mpg.gov.za/assets/files/DECEMBER-BULLETIN366Finaldraft.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-24T01:15:59+02:00",
+          "supports_fields": [
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_datetime",
+            "publication_status"
+          ],
+          "evidence_note": "Rechecked 24 December 2026. Bulletin Volume 366 lists PWRT/2046/26/MP as an active invitation on page 11, with a compulsory briefing on 12 January 2027 at 10:00 at the Carolina Cost Centre, a R150 non-refundable document fee, and closing on 25 January 2027 at 12h00. The bid number does not appear in the bulletin's Withdrawals/Cancellations section on page 10. The official tender pack SBD1 independently states 25 January 2027 at 12H00. This is a current official-source recheck, not an independent second-human review."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
-      "verified_at": "2026-12-14T20:00:00+02:00",
+      "verified_at": "2026-12-24T01:15:59+02:00",
       "next_review_at": "2026-12-30",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-23T00:45:00+02:00",
+      "updated_at": "2026-12-24T01:15:59+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "The 9 December 2026 Mpumalanga Provincial Treasury Bid Bulletin Volume 366 lists PWRT/2046/26/MP under current bid invitations. It confirms the R150 document fee, compulsory briefing at Carolina Cost Centre on 12 January 2027 at 10:00, and closing on 25 January 2027 at 12:00. The full pack's physical submission route is retained. This is a landlord/property-owner opportunity for a defined 282 m² Carolina office facility, with 67.68 m² common area and substantial property, maintenance and post-award obligations. Not an ordinary facilities-services tender.",
+      "correction_note": "The 9 December 2026 Mpumalanga Provincial Treasury Bid Bulletin Volume 366 lists PWRT/2046/26/MP under current bid invitations. It confirms the R150 document fee, compulsory briefing at Carolina Cost Centre on 12 January 2027 at 10:00, and closing on 25 January 2027 at 12:00. The full pack's physical submission route is retained. This is a landlord/property-owner opportunity for a defined 282 m² Carolina office facility, with 67.68 m² common area and substantial property, maintenance and post-award obligations. Not an ordinary facilities-services tender. Official live-status recheck 24 December 2026: Mpumalanga Provincial SCM Bid Bulletin Volume 366 still lists PWRT/2046/26/MP under bid invitations and not in its withdrawals/cancellations section. It confirms the 12 January 2027 10:00 compulsory Carolina briefing, R150 document fee, and 25 January 2027 12h00 close. The tender remains PUB-SECOND-REVIEW; this recheck does not satisfy the independent second-human-review gate.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -1157,17 +1174,33 @@
             "correction_note"
           ],
           "evidence_note": "The official eTender PDF was rechecked on 23 December 2026. Part B clause 30 on PDF page 9 states that successful companies/service providers not based in Mogale City are charged a 2% Corporate Social Responsibility contribution inclusive of 15% VAT. The separate MCLM CSR declaration on PDF page 12 says non-Mogale-based providers contribute 2% of contract value and accept deduction from payments. This is a post-award cost condition, not a stated bid amount."
+        },
+        {
+          "id": "SRC-1006-C",
+          "source_title": "Mogale City Tenders 2026 archive — CORP (CC) 03/2027 live listing recheck",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/http%3A/mogalecity.gov.za/tenders/tenders-2026/",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-24T01:15:59+02:00",
+          "supports_fields": [
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "publication_status"
+          ],
+          "evidence_note": "Rechecked 24 December 2026. Mogale City's official Tenders 2026 archive continues to list CORP (CC) 03/2027, dated 3 December 2026, with closing date 9 February 2027 at 11:00. The official tender pack confirms the compulsory in-person briefing on 20 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Krugersdorp, with no compulsory virtual session. This is a current official-source recheck, not an independent second-human review."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
-      "verified_at": "2026-12-15T22:00:00+02:00",
+      "verified_at": "2026-12-24T01:15:59+02:00",
       "next_review_at": "2027-01-12",
       "created_at": "2026-12-15T22:00:00+02:00",
-      "updated_at": "2026-12-23T00:45:00+02:00",
+      "updated_at": "2026-12-24T01:15:59+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Full official tender pack reviewed. This is a demanding municipal website redevelopment contract, not a small website-design job. Mandatory in-person briefing, minimum two recent contactable website-project references, handwritten original bid forms, municipal account compliance and physical bid submission apply. No contract value is disclosed; hosting is excluded. Successful providers not based in Mogale City must bear a 2% CSR contribution inclusive of 15% VAT on contract value, deducted from payments. Keep unpublished until independent second review.",
+      "correction_note": "Full official tender pack reviewed. This is a demanding municipal website redevelopment contract, not a small website-design job. Mandatory in-person briefing, minimum two recent contactable website-project references, handwritten original bid forms, municipal account compliance and physical bid submission apply. No contract value is disclosed; hosting is excluded. Successful providers not based in Mogale City must bear a 2% CSR contribution inclusive of 15% VAT on contract value, deducted from payments. Keep unpublished until independent second review. Official live-status recheck 24 December 2026: Mogale City's official tender archive continues to list CORP (CC) 03/2027 with a 9 February 2027 11:00 closing. The official tender pack states a compulsory in-person briefing on 20 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Krugersdorp; no compulsory virtual briefing is available. The record remains PUB-SECOND-REVIEW pending a genuine independent second-human review.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
