@@ -621,6 +621,11 @@
           "label": "Mogale City current tender index",
           "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
           "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "National Treasury eTender exact-reference IDS (R&T) 04/2027 tender document (54 pages)",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=817dd67c-140f-40a4-b989-db64ea044e4d.pdf&downloadedFileName=TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS.pdf",
+          "source_type": "etender_portal_tender_document"
         }
       ],
       "evidence_items": [
@@ -772,6 +777,23 @@
             "evidence_items"
           ],
           "evidence_note": "The individual Mogale City issuer notice and its linked V1 tender pack were opened on 23 December 2026. The issuer notice still lists the opportunity as open, closing 12 February 2027 at 11:00; the pack confirms compulsory in-person briefing on 25 January 2027 at 11:00 and closing 12 February 2027 at 11:00. The 54-page issuer-hosted pack was found, but a directly indexed eTender portal PDF/attachment list for this exact reference was not located in the current search. This is a discovery limitation, not proof that the portal listing or addenda do not exist. Keep exact-reference eTender attachment verification outstanding."
+        },
+        {
+          "id": "OPP-2026-1221-2002-ETENDER-PACK-RECHECK-20261223",
+          "source_title": "National Treasury eTender-hosted IDS (R&T) 04/2027 tender document",
+          "source_issuer": "National Treasury eTender portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=817dd67c-140f-40a4-b989-db64ea044e4d.pdf&downloadedFileName=TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS.pdf",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-23T01:35:00+02:00",
+          "supports_fields": [
+            "official_links",
+            "scope",
+            "delivery_time",
+            "minimum_order_quantity",
+            "replacement_time"
+          ],
+          "evidence_note": "Exact-reference eTender PDF fetched and reviewed. Scope states SS60 anionic stablemix emulsion drums complying with SANS 4001:BT3; quality certificate is required for each order. Special conditions require delivery within 7 working days of receipt of works/official order; minimum order quantity is 20 drums with transport/delivery/off-loading included. Performance criteria require replacement of inferior product within 7 working days from notification. This retrieval confirms the portal-hosted document text but does not establish completeness of the live attachment list or absence of addenda."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
@@ -782,7 +804,7 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Detailed page-level V1 audit on 21 December 2026 separates the 6/6 supplier/manufacturer criterion from the 6/2 company-experience criterion; a single valid experience reference earns the minimum 2 points, and a PO/delivery note alone does not count. Both criteria must score above zero, with total functionality >=8/12. Added exact 20-drum order minimum, seven-working-day delivery/replacement KPIs, 100% quarterly contract-meeting attendance, product certificate per order, rate benchmarking/negotiation, 120-day bid validity and no MBD 6.2/designated local-content threshold identified.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Detailed page-level V1 audit on 21 December 2026 separates the 6/6 supplier/manufacturer criterion from the 6/2 company-experience criterion; a single valid experience reference earns the minimum 2 points, and a PO/delivery note alone does not count. Both criteria must score above zero, with total functionality >=8/12. Added exact 20-drum order minimum, seven-working-day delivery/replacement KPIs, 100% quarterly contract-meeting attendance, product certificate per order, rate benchmarking/negotiation, 120-day bid validity and no MBD 6.2/designated local-content threshold identified. 23 December 2026 exact-reference eTender V1 recheck: direct 54-page National Treasury eTender PDF retrieved and reviewed; added exact portal link. It confirms 20-drum minimum order, 7-working-day delivery from official order, per-order SANS 4001:BT3 quality certificate, and 7-working-day replacement KPI. This is pack retrieval/recheck only, not live attachment-list inspection, independent second review or editorial approval.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
