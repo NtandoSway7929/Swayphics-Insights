@@ -476,17 +476,32 @@
             "closing_time"
           ],
           "evidence_note": "The official 87-page pack was rechecked on 23 December 2026. Page 2 says bidders must request a submission link, then upload electronically; emailed bid responses are not accepted. The pack does not state on the page how the link is requested, and the live DBSA procurement index exposes the Tender Volume but no public tender-submission URL. The pack separately names the Tender Manager and requires clarification questions by email, but the directory must not assume that email is an acceptable access route. Keep the listing internal-only until a public self-service route is independently verifiable."
+        },
+        {
+          "id": "SRC-1003-D",
+          "source_title": "DBSA eProcurement Supplier Portal — RFP rollout status recheck",
+          "source_issuer": "Development Bank of Southern Africa",
+          "source_type": "official_supplier_portal_guidance",
+          "url": "https://www.dbsa.org/eprocurement-supplier-portal",
+          "published_date": null,
+          "accessed_at": "2026-12-24",
+          "supports_fields": [
+            "submission_method",
+            "application_steps",
+            "correction_note"
+          ],
+          "evidence_note": "The DBSA supplier portal guidance was checked on 24 December 2026. It says suppliers must register on the DBSA SCM Portal to respond to procurement opportunities and submit proposals directly through that portal in line with a phased rollout. The page identifies Phase 1 as RFQs below R1 million effective 1 November 2025, while Phase 2 for RFIs and RFPs above R1 million is stated as 'To Be Communicated'. It does not identify RFP225/2026 as migrated to the SCM Portal or provide an RFP225-specific self-service submission route. Read together with the tender pack's instruction to request a submission link, this leaves public, no-email access unverified. Do not infer that the portal route is available for this RFP."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
       "verified_at": "2026-12-14T20:00:00+02:00",
-      "next_review_at": "2026-12-24",
+      "next_review_at": "2026-12-31",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-23T00:45:00+02:00",
+      "updated_at": "2026-12-24",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "The current official DBSA procurement index lists RFP225/2026 under OPEN RFPs, with the 28 January 2027 23:55 closing date and 15 January 2027 compulsory briefing. The tender pack requires bidders to request a submission link and then upload electronically; it does not publish the submission URL or specify a public self-service route for obtaining it. The submission_method is therefore classified as other, not procurement_portal, until an independently accessible submission route is publicly documented. Do not email DBSA to unlock access under the directory's public-access/no-email rule. Keep internal-only; no emailed bid responses are accepted.",
+      "correction_note": "The current official DBSA procurement index lists RFP225/2026 under OPEN RFPs, with the 28 January 2027 23:55 closing date and 15 January 2027 compulsory briefing. The tender pack requires bidders to request a submission link and then upload electronically; it does not publish the submission URL or specify a public self-service route for obtaining it. The submission_method is therefore classified as other, not procurement_portal, until an independently accessible submission route is publicly documented. Do not email DBSA to unlock access under the directory's public-access/no-email rule. Keep internal-only; no emailed bid responses are accepted. On 24 December 2026, the DBSA eProcurement Supplier Portal guidance was also checked. It describes Phase 1 as RFQs below R1 million and says Phase 2 for RFIs and RFPs above R1 million is 'To Be Communicated'. It does not identify RFP225/2026 as migrated or provide an RFP-specific public self-service submission route. This reinforces, but does not conclusively prove, the unresolved access-route issue. Keep submission_method as other, do not email the issuer, and keep the record internal-only until an official public no-email route is documented.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
