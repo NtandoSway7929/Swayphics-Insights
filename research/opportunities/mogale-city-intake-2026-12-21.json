@@ -367,13 +367,33 @@
             "official_links"
           ],
           "evidence_note": "Exact tender-reference searches of the indexed eTender portal were conducted on 21 December 2026. A directly indexed eTender PDF URL for this exact tender was not located in the available search results. This is a discovery limitation, not evidence that the tender is absent from eTender or that no addendum exists. The issuer-hosted notice and full PDF remain the primary sources. Before submission/publication, open the portal directly, search the exact tender number, and capture the live record plus all attachments/addenda."
+        },
+        {
+          "id": "OPP-2026-1221-2001-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/mm-ia-02-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-15 and compulsory in-person briefing at 2027-01-21T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:30:00+02:00",
-      "next_review_at": "2026-12-22",
+      "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T07:20:00+02:00",
+      "updated_at": "2026-12-23T00:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -670,13 +690,33 @@
             "official_links"
           ],
           "evidence_note": "Exact tender-reference searches of the indexed eTender portal were conducted on 21 December 2026. A directly indexed eTender PDF URL for this exact tender was not located in the available search results. This is a discovery limitation, not evidence that the tender is absent from eTender or that no addendum exists. The issuer-hosted notice and full PDF remain the primary sources. Before submission/publication, open the portal directly, search the exact tender number, and capture the live record plus all attachments/addenda."
+        },
+        {
+          "id": "OPP-2026-1221-2002-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/ids-rt-04-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-12 and compulsory in-person briefing at 2027-01-25T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:15:00+02:00",
-      "next_review_at": "2026-12-22",
+      "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T07:20:00+02:00",
+      "updated_at": "2026-12-23T00:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -985,13 +1025,33 @@
             "official_links"
           ],
           "evidence_note": "A directly indexed PDF copy on the National Treasury eTender portal was found and opened. The eTender PDF identifies this exact reference and carries the same advertised closing date 2027-02-11 and briefing date 2027-01-22. It is a discoverable portal copy of the tender pack, not proof that no later addendum exists. Recheck the eTender reference and attachment list before submission."
+        },
+        {
+          "id": "OPP-2026-1221-2003-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/cds-ps-03-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-11 and compulsory in-person briefing at 2027-01-22T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:00:00+02:00",
-      "next_review_at": "2026-12-22",
+      "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T07:20:00+02:00",
+      "updated_at": "2026-12-23T00:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -1350,13 +1410,33 @@
             "official_links"
           ],
           "evidence_note": "A directly indexed PDF copy on the National Treasury eTender portal was found and opened. The eTender PDF identifies this exact reference and carries the same advertised closing date 2027-02-08 and briefing date 2027-01-18. It is a discoverable portal copy of the tender pack, not proof that no later addendum exists. Recheck the eTender reference and attachment list before submission."
+        },
+        {
+          "id": "OPP-2026-1221-2004-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/f-r-04-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-08 and compulsory in-person briefing at 2027-01-18T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:40:00+02:00",
-      "next_review_at": "2026-12-22",
+      "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T07:20:00+02:00",
+      "updated_at": "2026-12-23T00:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -1637,13 +1717,33 @@
             "official_links"
           ],
           "evidence_note": "Exact tender-reference searches of the indexed eTender portal were conducted on 21 December 2026. A directly indexed eTender PDF URL for this exact tender was not located in the available search results. This is a discovery limitation, not evidence that the tender is absent from eTender or that no addendum exists. The issuer-hosted notice and full PDF remain the primary sources. Before submission/publication, open the portal directly, search the exact tender number, and capture the live record plus all attachments/addenda."
+        },
+        {
+          "id": "OPP-2026-1221-2005-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/iem-iwm-02-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-10 and compulsory in-person briefing at 2027-01-19T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T05:50:00+02:00",
-      "next_review_at": "2026-12-22",
+      "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-21T07:20:00+02:00",
+      "updated_at": "2026-12-23T00:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
