@@ -387,13 +387,33 @@
             "evidence_items"
           ],
           "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-15 and compulsory in-person briefing at 2027-01-21T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2001-ETENDER-RECHECK-20261223",
+          "source_title": "National Treasury eTender portal — MM (IA) 02/2027 official tender PDF",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=8b312c74-c3b3-49db-b9c3-15ec974fb1e8.pdf&downloadedFileName=TENDER+DOCUMENT+INTERNAL+AUDIT++FORENSIC+SERVICES+.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies MM (IA) 02/2027, 15 February 2027 closing at 11:00, compulsory in-person briefing on 21 January 2027 at 11:00, and an 87-page tender pack. The pack includes the 2% CSR declaration. The PDF's tender conditions describe how to attach an addendum if one is issued; no separate addendum was identified in the current indexed search results. This does not prove that no separate portal attachment/addendum exists; the live exact-reference eTender attachment list must still be checked before publication/submission."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:30:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-23T00:30:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -710,13 +730,33 @@
             "evidence_items"
           ],
           "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-12 and compulsory in-person briefing at 2027-01-25T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2002-ISSUER-PACK-RECHECK-20261223",
+          "source_title": "Mogale City official issuer-hosted tender pack — IDS (R&T) 04/2027 V1",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IDS%20(R%26T)%2004%20-%202027/TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS%20%20V1.pdf?_t=1796969266",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The individual Mogale City issuer notice and its linked V1 tender pack were opened on 23 December 2026. The issuer notice still lists the opportunity as open, closing 12 February 2027 at 11:00; the pack confirms compulsory in-person briefing on 25 January 2027 at 11:00 and closing 12 February 2027 at 11:00. The 54-page issuer-hosted pack was found, but a directly indexed eTender portal PDF/attachment list for this exact reference was not located in the current search. This is a discovery limitation, not proof that the portal listing or addenda do not exist. Keep exact-reference eTender attachment verification outstanding."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:15:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-23T00:30:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -1045,13 +1085,33 @@
             "evidence_items"
           ],
           "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-11 and compulsory in-person briefing at 2027-01-22T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2003-ETENDER-RECHECK-20261223",
+          "source_title": "National Treasury eTender portal — CDS (PS) 03/2027 V1 official tender PDF",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=db22d3b2-8555-46c7-a5a7-e31d511acf03.pdf&downloadedFileName=TENDER+DOCUMENT+ROAD+PAINT+AND+THINNERS+CDS+-PS++03-2027+V1.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies CDS (PS) 03/2027 V1, 11 February 2027 closing at 11:00, compulsory in-person briefing on 22 January 2027 at 11:00, and the 58-page tender pack. The pack includes a 2% CSR declaration. No separate addendum was identified in the current indexed search results; this does not prove that no separate portal attachment/addendum exists. Recheck the live exact-reference eTender attachment list before publication/submission."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:00:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-23T00:30:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -1430,13 +1490,33 @@
             "evidence_items"
           ],
           "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-08 and compulsory in-person briefing at 2027-01-18T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2004-ETENDER-RECHECK-20261223",
+          "source_title": "National Treasury eTender portal — F (R) 04/2027 official tender PDF",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=b3460b82-3b0d-4b53-9e78-c84cc3efeda7.pdf&downloadedFileName=TENDER+DOCUMENT+PREPAID+VENDING+F%28R%29+04-2027.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies F (R) 04/2027, 8 February 2027 closing at 11:00, compulsory in-person briefing on 18 January 2027 at 11:00, and the 67-page tender pack. The pack includes the 2% CSR declaration. No separate addendum was identified in the current indexed search results; this does not prove that no separate portal attachment/addendum exists. Recheck the live exact-reference eTender attachment list before publication/submission."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:40:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-23T00:30:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
@@ -1737,13 +1817,33 @@
             "evidence_items"
           ],
           "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-10 and compulsory in-person briefing at 2027-01-19T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2005-ISSUER-PACK-RECHECK-20261223",
+          "source_title": "Mogale City official issuer-hosted tender pack — IEM (IWM) 02/2027 V2",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IEM%20(IWM)%2002%20-%202027/TENDER%20DOCUMENT%20IEM%20(IWM)%20%2002-2027%20240L%20REFUSE%20WHEELY%20BINS%20V2.pdf?_t=1796282897",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The individual Mogale City issuer notice and its linked V2 tender pack were opened on 23 December 2026. The issuer notice still lists the opportunity as open, closing 10 February 2027 at 11:00; the linked 80-page V2 pack confirms the current issuer-hosted version. A directly indexed eTender portal PDF/attachment list for this exact reference was not located in the current search. This is a discovery limitation, not proof that the portal listing or addenda do not exist. Keep exact-reference eTender attachment verification outstanding."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T05:50:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-23T00:30:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
