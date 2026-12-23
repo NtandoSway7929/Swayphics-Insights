@@ -616,3 +616,36 @@ html.insights-motion-ready .insights-reveal.is-visible{opacity:1;transform:trans
  .footer-description{margin-top:12px}
 }
 @media(max-width:420px){.footer-links{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+
+/* Editorial section introductions stay vertically stacked at every viewport. */
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.section-heading h2 {
+  margin: 0;
+}
+
+.section-heading p {
+  width: min(100%, 680px);
+  max-width: 680px;
+  margin: 10px 0 0;
+}
+
+@media (max-width: 680px) {
+  .section-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .section-heading p {
+    margin-top: 7px;
+  }
+}
