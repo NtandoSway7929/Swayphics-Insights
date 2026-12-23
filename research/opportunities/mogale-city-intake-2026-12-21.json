@@ -1,0 +1,1957 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-21",
+  "purpose": "Separate internal intake register for five Mogale City tenders. These records are preliminary source-checked candidates only, not approved listings. They must not be copied into the public feed until all verification, independent review and editorial gates pass.",
+  "records": [
+    {
+      "id": "OPP-2026-1221-2001",
+      "slug": "mogale-city-mm-ia-02-2027-internal-audit-forensic-services",
+      "title": "Mogale City MM (IA) 02/2027: Co-sourced internal audit and forensic services",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "A three-year, as-and-when-required professional-services procurement for one or both of two separately evaluated categories: (1) Internal Audit Services, including ICT Audit; and (2) Forensic Investigation Services. The municipality may appoint multiple providers and allocate work by expertise, capacity, availability, performance and value for money; assignments are not guaranteed. Each category entered must independently meet its 25/65 functionality threshold and all category-specific minimum criteria.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No grant amount is offered. This is a 36-month professional-services framework with no guaranteed assignment volume or value. Bidders may price Category 1 (Internal Audit including ICT Audit), Category 2 (Forensic Investigation), or both; the tender provides separate hourly-rate schedules for the roles in each category, excluding and including VAT. The provider supplies its own staff, ICT equipment, software, tools and operating resources. Rates are firm for the first 12 months; subsequent annual adjustments are subject to prior written municipal approval and the tender's Stats SA CPI adjustment mechanism. Successful providers not based within Mogale City are subject to a separate 2% CSR contribution, deducted from payments. Continued poor performance may result in a separate 2.5% SLA penalty levy, credit note, non-payment, potential National Treasury greylisting report or termination.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-02-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [],
+      "business_stages": [
+        "STG-UNSPECIFIED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City / Krugersdorp"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES",
+        "SEC-ICT"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-OPP-2026-1221-2001-BRIEF",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-21 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK",
+          "due_at": "2027-01-21T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-CSD",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-DOCS",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-CATEGORY-SELECTION",
+          "label": "Clearly identify whether the bid is for Category 1 (Internal Audit Services including ICT Audit), Category 2 (Forensic Investigation Services), or both. The categories have different team structures, project-leader qualifications, company-experience evidence, methodology requirements and hourly-rate schedules; complete all relevant sections for each category entered. The municipality evaluates the categories separately.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-INTERNAL-TEAM",
+          "label": "For Category 1, propose one named person and a complete CV for each role: Senior Manager/Manager; Assistant Manager; Senior Auditor; Internal Auditor; and ICT Audit Specialist. Attach SAQA-recognised qualification and current professional-certification evidence. Maintain the approved key team for the contract; replacements require prior written municipal approval and must meet or exceed the original qualification, certification and experience.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-FORENSIC-TEAM",
+          "label": "For Category 2, propose one named person and a complete CV for each role: Forensic Senior Manager/Manager; Forensic Assistant Manager; Senior Forensic Investigator; and Forensic Investigator. Attach SAQA-recognised qualification evidence and current relevant forensic professional-certification/registration evidence. Foreign qualifications require SAQA verification. Maintain approved key personnel; replacements require prior written municipal approval and must meet or exceed the original requirements.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-RESOURCES",
+          "label": "Provide and fund all resources needed to deliver the selected category/categories, including personnel, computers/laptops, software, scanners, printers, tools and other operating resources. The municipality does not provide these resources. Include separate category-specific skills-transfer and handover arrangements.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2001-FORENSIC-RESPONSE",
+          "label": "For Category 2, acknowledge each written forensic instruction within 24 hours and confirm acceptance/readiness to commence within 48 hours. The municipality may withdraw the instruction and allocate it to another appointed provider if these response obligations are not met.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-OPP-2026-1221-2001-IA-LEADER-QUAL",
+          "label": "Category 1 Internal Audit/ICT Audit — project leader qualifications/certifications: 20 points; minimum 5",
+          "description": "The project leader must be a Partner/Director. Internal Audit leadership requires a relevant NQF Level 8 qualification in Internal Audit/Audit/Accounting plus CIA or CA. ICT Audit leadership requires a relevant Internal Audit/Audit/Accounting/ICT academic qualification plus CISA or CISSP. Missing the relevant academic qualification or professional certificate scores zero. NQF8 plus one relevant certification scores 5; plus two scores 10; plus three scores 15; more than three scores 20. Attach qualification and current professional-certification evidence.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-IA-LEADER-EXP",
+          "label": "Category 1 Internal Audit/ICT Audit — project leader relevant experience: 15 points; minimum 5",
+          "description": "The proposed Partner/Director's relevant experience is scored: less than five years = zero; five to six years = 5; seven to nine years = 10; ten or more years = 15. CV must detail relevant assignments, role and dates.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-IA-FIRM-EXP",
+          "label": "Category 1 Internal Audit/ICT Audit — bidder company experience: 20 points; minimum 5",
+          "description": "Signed, dated, contactable client references for similar projects completed by the bidding entity during the last five years. No similar project = zero; one to two projects in at least one of Internal Audit or ICT Audit = 5; three to five projects in at least one = 10; six to ten projects with experience in both Internal Audit and ICT Audit = 20. The published table does not show a separate band above ten; do not invent one.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-IA-METHODOLOGY",
+          "label": "Category 1 Internal Audit/ICT Audit — methodology: 10 points; minimum 10",
+          "description": "A detailed, tailored methodology must cover both Internal Audit and ICT Audit scopes and all deliverables, including execution approach, quality assurance, reporting, skills transfer and handover. The criterion requires the full 10 points; no/partial/non-tailored methodology scores zero and fails the minimum.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-LEADER-QUAL",
+          "label": "Category 2 Forensic Investigation — project leader qualifications/certifications: 20 points; minimum 5",
+          "description": "The project leader must be a Partner/Director with the prescribed relevant NQF Level 8 or higher qualification in Policing/Police Science/Criminology/Forensics and a relevant professional forensic certification such as CFE, FP(SA), or another recognised forensic-body certification (the pack gives ICFP/ACFE examples). No relevant qualification/certification = zero; NQF8 and one relevant certification = 10; NQF8 and two or more relevant certifications = 20. Attach qualification and current professional-certification evidence.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-LEADER-EXP",
+          "label": "Category 2 Forensic Investigation — project leader relevant experience: 15 points; minimum 5",
+          "description": "The proposed Partner/Director's relevant forensic investigation experience is scored: less than five years = zero; five to six years = 5; seven to nine years = 10; ten or more years = 15. CV must describe relevant forensic assignments, role and dates.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-FIRM-EXP",
+          "label": "Category 2 Forensic Investigation — bidder company experience: 20 points; minimum 5",
+          "description": "Signed, dated and contactable client references for similar forensic investigation projects completed by the bidding entity during the last five years. No similar projects = zero; one to two = 5; three to five = 10; six to ten = 15; eleven or more = 20.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2001-FOR-METHODOLOGY",
+          "label": "Category 2 Forensic Investigation — methodology: 10 points; minimum 10",
+          "description": "A detailed, tailored forensic methodology must cover every stated investigation scope and deliverable, including allegation assessment, investigation planning, evidence gathering and chain-of-custody, analysis, reporting, management responses, skills transfer and handover. The criterion requires all 10 points; no/partial/non-tailored methodology scores zero and fails the minimum.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-80-20",
+          "label": "80/20 price and specific-goals preference system",
+          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack. The 80/20 price/specific-goals stage is reached only after the bidder has passed the 25/65 functionality minimum and every applicable criterion minimum in the category entered.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2001-PACK"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the current official tender pack and all addenda/corrigenda. Decide whether the bidder is entering Category 1 (Internal Audit including ICT Audit), Category 2 (Forensic Investigation), or both; categories are scored separately."
+        },
+        {
+          "step": 2,
+          "description": "Attend the compulsory in-person briefing on 21 January 2027 at 11:00 at the Mayoral Chamber, Mogale City Civic Centre, and complete/sign the attendance register."
+        },
+        {
+          "step": 3,
+          "description": "For each category entered, identify the Partner/Director project leader, prove the exact qualification/certification and relevant experience score, assemble the bidder's prior-five-year signed/dated/contactable references, and complete the category-specific detailed methodology."
+        },
+        {
+          "step": 4,
+          "description": "For Category 1, provide one CV each for Senior Manager/Manager, Assistant Manager, Senior Auditor, Internal Auditor and ICT Audit Specialist, with prescribed NQF/professional-certification and minimum experience evidence."
+        },
+        {
+          "step": 5,
+          "description": "For Category 2, provide one CV each for Forensic Senior Manager/Manager, Forensic Assistant Manager, Senior Forensic Investigator and Forensic Investigator, with prescribed NQF/professional-certification and minimum experience evidence."
+        },
+        {
+          "step": 6,
+          "description": "Prepare separate category hourly-rate schedules for every designated role, showing rates excluding and including VAT. Include full resource costs; municipality does not supply computers, laptops, software, scanners, printers or other operating resources."
+        },
+        {
+          "step": 7,
+          "description": "If entering Forensic Investigation, evidence capacity to acknowledge written instructions within 24 hours and confirm acceptance/readiness to commence within 48 hours. Prepare evidence-handling, chain-of-custody, reporting, progress-update, skills-transfer and quarterly-meeting arrangements."
+        },
+        {
+          "step": 8,
+          "description": "Complete CSD, bidder/director municipal account evidence, required MBDs, original tender pack, signed price schedules, signatory authority and mandatory briefing register. Use prescribed handwritten black-ink execution; no Tipp-Ex."
+        },
+        {
+          "step": 9,
+          "description": "Model the first 12 months' firm hourly rates, permitted annual CPI adjustments after 12 months with approval, 2% CSR for non-Mogale provider, and separate 2.5% SLA penalty/remedy exposure. Do not assume assignments or volumes are guaranteed."
+        },
+        {
+          "step": 10,
+          "description": "Submit the complete original physical bid to the Mogale City Civic Centre SCM Unit bid box by 15 February 2027 at 11:00 SAST, after checking current addenda and category-specific returnables."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Mogale City official opportunity notice",
+          "url": "https://mogalecity.gov.za/mm-ia-02-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "National Treasury eTender exact-reference MM (IA) 02/2027 tender document (87 pages)",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=8b312c74-c3b3-49db-b9c3-15ec974fb1e8.pdf&downloadedFileName=TENDER+DOCUMENT+INTERNAL+AUDIT++FORENSIC+SERVICES+.pdf",
+          "source_type": "etender_portal_tender_document"
+        },
+        {
+          "label": "Mogale City tender-document link as exposed on the issuer notice (mismatched filename: MM (IA) 01/2027)",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/MM%20(IA)%2001%20-%202027%20Readvert/TENDER%20DOCUMENT%20INTERNAL%20AUDIT%20%20FORENSIC%20SERVICES%20V1.pdf?_t=1796976937",
+          "source_type": "issuer_notice_attachment_mismatch"
+        },
+        {
+          "label": "Mogale City current tender index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-MOG-INDEX",
+          "source_title": "Mogale City Local Municipality current tenders index",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T05:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required"
+          ],
+          "evidence_note": "Checked on 21 December 2026. The current issuer index lists this reference as an active tender with the closing date shown in the notice. The errata entries visible on the index at that time relate to other tender references; this does not establish that no addendum exists elsewhere."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2001-PACK",
+          "source_title": "Tender document: internal audit and forensic services (87-page official pack)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/MM%20%28IA%29%2001%20-%202027%20Readvert/TENDER%20DOCUMENT%20INTERNAL%20AUDIT%20%20FORENSIC%20SERVICES%20V1.pdf?_t=1796976937",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears. Cover-page/version recheck on 21 December 2026: issuer-hosted V1 (November 2026), 87 pages; confirmed against the issuer's live tender notice."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2001-DEEP-CLAUSES",
+          "source_title": "Mogale City MM (IA) 02/2027 — category selection, personnel, separate functionality scoring, KPIs, rates and performance terms (pp.55–84)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/MM%20%28IA%29%2001%20-%202027%20Readvert/TENDER%20DOCUMENT%20INTERNAL%20AUDIT%20%20FORENSIC%20SERVICES%20V1.pdf?_t=1796976937",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T06:30:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "evidence_items"
+          ],
+          "evidence_note": "Page-level review of the current issuer-linked 87-page V1 pack, pp.55–84. Bidder may tender for Category 1 Internal Audit Services (including ICT Audit), Category 2 Forensic Investigation, or both. Category performance is evaluated separately: each entered category requires at least 25/65 overall and each applicable criterion minimum; failure in one category does not automatically disqualify an independently qualifying second category. Category 1 scoring: project leader Partner/Director qualifications/certifications 20/min5; relevant experience 15/min5; company experience 20/min5; tailored internal audit + ICT audit methodology 10/min10. Category 2: forensic project leader qualifications/certifications 20/min5; experience 15/min5; company forensic experience 20/min5; detailed forensic methodology 10/min10. Category 1 company references must evidence similar Internal Audit/ICT work for bidder in prior five years; 1–2 projects in at least one category=5; 3–5 in at least one=10; 6–10 in both IA and ICT=20; the published table has no separate >10 band. Category 2 references: 1–2=5, 3–5=10, 6–10=15, 11+=20, in prior five years. Internal team: one CV each — Senior Manager/Manager (NQF7+, min8 years; NQF8 and CIA/CA preferred); Assistant Manager (NQF7+ and CIA/CA, min5 years); Senior Auditor (NQF7+, min2 years); Internal Auditor (NQF6 or NQF7+ with CIA/CA, min2 years); ICT Audit Specialist (NQF7+ in Audit/Accounting/ICT plus CISA/CISSP, min5 years). Forensic team: one CV each — Forensic Senior Manager/Manager (NQF7+ and recognised forensic certificate, min8 years; NQF8 preferred); Forensic Assistant Manager (NQF7+ and credential, min5 years); Senior Forensic Investigator (NQF7+ and credential, min2 years); Forensic Investigator (NQF7+ and credential, min2 years). Forensic leader certification such as CFE/FP(SA) or other recognised forensic-body credential is required per table; CVs and SAQA/certification evidence are required. Foreign qualifications require SAQA. Key team must remain available; replacement requires prior written approval and equal/higher qualifications, certification and experience. Category1 hourly price schedule: Partner/Director, Senior Manager/Manager, Assistant Manager, Senior Auditor, Internal Auditor, ICT Audit Specialist. Category2 hourly price schedule: Partner/Director, Senior Manager/Manager, Assistant Manager, Senior Forensic Investigator, Forensic Investigator. Rates are separately requested excluding and including VAT. No guaranteed work; municipality may appoint multiple providers and allocate by category, expertise, capacity, availability, performance and value-for-money; no guaranteed rotation. Written forensic instruction acknowledged within 24 hours and readiness/acceptance confirmed within 48 hours or municipality can withdraw and reallocate. KPIs include audit scoping/planning/procedures, evidence and chain-of-custody, draft reports within 3 working days after fieldwork, final reports within 3 working days after management responses, two-week progress updates on audit assignments, 100% quarterly meeting attendance, skills transfer and confidentiality/conflict-of-interest compliance. The tender specifies 2% CSR for successful non-Mogale City providers, deducted from all payments under T2.2.4. Separate 2.5% SLA penalty/credit note/non-payment/greylisting/termination under section 13.2. Annual rate adjustment after first 12 months is based on Consumer Price Index (CPI) as specified, only with required approval. Page-level findings are preparer-level, not independent."
+        },
+        {
+          "id": "SRC-MOG-INDEX-20261221",
+          "source_title": "Mogale City Local Municipality current tender index — official listing rechecked 21 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "official_links"
+          ],
+          "evidence_note": "The official Mogale City Tenders page, checked 21 December 2026, lists Mogale City MM (IA) 02/2027: Co-sourced internal audit and forensic services as a current tender with closing date 2027-02-15 at 11:00. The same visible page has separate erratum posts for other tender references, but no erratum post matching this record's reference appears on that page at the time of check. This page-level result does not prove that no corrigendum/addendum exists on the eTender portal or in a separate attachment; a fresh direct eTender and issuer check remains required before bid submission or publication."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2001-ISSUER-REFRESH-20261221",
+          "source_title": "Mogale City issuer notice and current tender archive recheck — V1",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/mm-ia-02-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The Mogale City official Tenders 2026 archive and individual issuer notice page were re-opened on 21 December 2026. The issuer page still advertises the tender as open with closing time 11:00 on 2027-02-15; compulsory briefing is 2027-01-21 at 11:00. The page's linked official tender pack is V1, issue month November 2026, 87 PDF pages, matching the document reviewed for this record. The current archive page displays errata notices for other bid references, but no matching erratum post for this exact reference is shown on the archive at this check. Absence from the visible archive does not establish absence of a separately published eTender addendum/corrigendum; verify direct tender reference and attachments immediately before any bid/submission or publication decision."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2001-ETENDER-LOOKUP-STATUS",
+          "source_title": "National Treasury eTender portal exact-reference search outcome — direct PDF URL not located",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "secondary_source_discovery_note",
+          "url": "https://www.etenders.gov.za/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "evidence_items",
+            "official_links"
+          ],
+          "evidence_note": "Exact tender-reference searches of the indexed eTender portal were conducted on 21 December 2026. A directly indexed eTender PDF URL for this exact tender was not located in the available search results. This is a discovery limitation, not evidence that the tender is absent from eTender or that no addendum exists. The issuer-hosted notice and full PDF remain the primary sources. Before submission/publication, open the portal directly, search the exact tender number, and capture the live record plus all attachments/addenda."
+        },
+        {
+          "id": "OPP-2026-1221-2001-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/mm-ia-02-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-15 and compulsory in-person briefing at 2027-01-21T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2001-ETENDER-RECHECK-20261223",
+          "source_title": "National Treasury eTender portal — MM (IA) 02/2027 official tender PDF",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=8b312c74-c3b3-49db-b9c3-15ec974fb1e8.pdf&downloadedFileName=TENDER+DOCUMENT+INTERNAL+AUDIT++FORENSIC+SERVICES+.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies MM (IA) 02/2027, 15 February 2027 closing at 11:00, compulsory in-person briefing on 21 January 2027 at 11:00, and an 87-page tender pack. The pack includes the 2% CSR declaration. The PDF's tender conditions describe how to attach an addendum if one is issued; no separate addendum was identified in the current indexed search results. This does not prove that no separate portal attachment/addendum exists; the live exact-reference eTender attachment list must still be checked before publication/submission."
+        },
+        {
+          "id": "OPP-2026-1221-2001-ISSUER-ATTACHMENT-MISMATCH-20261223",
+          "source_title": "Mogale City MM (IA) 02/2027 notice — linked tender document filename mismatch",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/mm-ia-02-2027/",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-23T01:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current official notice page identifies MM (IA) 02/2027 and states closing 15 February 2027 at 11:00. However, the tender-document hyperlink exposed on that exact notice resolves to a PDF stored in a directory/file named MM (IA) 01 - 2027 Readvert and titled as the MM (IA) 01/2027 tender document. This conflicts with the exact-reference 87-page MM (IA) 02/2027 PDF separately located on National Treasury eTenders. The issuer notice page's attachment mismatch is material. The eTender exact-reference PDF can be used as evidence of the portal-hosted MM (IA) 02/2027 pack, but the issuer-hosted attachment must not be represented as that pack or silently substituted. Keep internal-only until the issuer attachment discrepancy and live eTender attachment list are independently resolved. This check is source retrieval only, not a fresh full-pack review, independent review or editorial approval."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T06:30:00+02:00",
+      "next_review_at": "2026-12-24",
+      "created_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep page-level source audit on 21 December 2026 separated Category 1 Internal Audit (including ICT Audit) from Category 2 Forensic Investigation. Each entered category requires independent 25/65 and per-criterion minimums; failure in one does not automatically disqualify the other category. Added two separate four-part scoring matrices, precise team positions/qualifications/experience, CV/SAQA, team retention/replacement, independent resources, forensic response SLAs, skills-transfer/reporting, distinct hourly-price schedules, 2% CSR and 2.5% SLA remedies. No guaranteed allocation or rotation. Additional source-integrity issue recorded 23 December 2026: the current MM (IA) 02/2027 issuer notice page links to a PDF named MM (IA) 01/2027 (Readvert), while an exact-reference MM (IA) 02/2027 PDF is separately available on eTenders. The mismatch is unresolved; the exact-reference eTender PDF is retained separately and the issuer-hosted mismatched attachment is not treated as the 02/2027 pack. Keep internal-only pending public-source reconciliation, live attachment-list inspection, independent review and editorial approval.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-21T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Choose Category 1 Internal Audit (including ICT Audit), Category 2 Forensic Investigation, or both; the municipality evaluates each selected category separately.",
+        "Attend and sign the mandatory briefing register on 21 January 2027 at 11:00. Non-attendance/non-signature disqualifies the bid.",
+        "Category 1 project leader: Partner/Director with NQF8+ relevant IA/Audit/Accounting and CIA/CA; ICT Audit route requires related academic qualification plus CISA/CISSP. Leader experience scoring: <5 years=0; 5–6=5; 7–9=10; 10+=15. Leader qualification scoring: NQF8 +1 relevant certification=5; +2=10; +3=15; >3=20.",
+        "Category 1 team: one CV each for Senior Manager/Manager (NQF7+, min8 years; NQF8+ CIA/CA preferred), Assistant Manager (NQF7+ plus CIA/CA, min5 years), Senior Auditor (NQF7+, min2 years), Internal Auditor (NQF6 or NQF7+ plus CIA/CA, min2 years), and ICT Audit Specialist (NQF7+ in Audit/Accounting/ICT plus CISA/CISSP, min5 years). Attach SAQA and professional-certification evidence.",
+        "Category 1 company references: similar work completed by bidding entity in prior five years. 1–2 projects in at least one area=5; 3–5=10; 6–10 projects with both IA and ICT Audit=20. No similar work=0. Published table does not show an above-10 band.",
+        "Category 1 methodology: detailed, tailored separate IA and ICT Audit approach covering all scope/deliverables and skills transfer; 10/10 is the minimum, so partial/no methodology fails.",
+        "Category 2 project leader: Partner/Director, NQF8+ relevant Policing/Police Science/Criminology/Forensics qualification and CFE/FP(SA) or another recognised forensic-body credential. Experience scoring: <5=0; 5–6=5; 7–9=10; 10+=15; leader qualification scoring as detailed in tender.",
+        "Category 2 team: one CV each for Forensic Senior Manager/Manager (NQF7+ and recognised forensic credential, min8 years; NQF8 preferred), Forensic Assistant Manager (NQF7+ and credential, min5 years), Senior Forensic Investigator (NQF7+ and credential, min2 years), and Forensic Investigator (NQF7+ and credential, min2 years). Attach SAQA/current certification evidence.",
+        "Category 2 company references: similar forensic investigations by bidder in prior five years: 1–2=5; 3–5=10; 6–10=15; 11+=20. No similar work=0. References must be signed, dated and contactable.",
+        "Category 2 methodology: detailed forensic investigative method covering all stated scope/deliverables; 10/10 minimum, so partial/no method fails.",
+        "Each selected category requires at least 25/65 and every applicable criterion minimum. A failed category does not necessarily disqualify a separately qualifying second category; do not treat 25/65 as replacing per-criterion minima.",
+        "Prepare separate hourly rates excluding and including VAT for each category's stated positions. Do not combine or omit role rate lines.",
+        "Provide all delivery resources, software and equipment yourself; municipality provides no laptops, computers, scanners, printers or other operational resources.",
+        "If entering forensic category, meet instruction acknowledgement within 24 hours and readiness/acceptance within 48 hours; maintain evidence chain-of-custody and reporting obligations.",
+        "Provide category-specific skills-transfer plan, working papers/templates, practical training, handover and measurable transfer evaluation/report.",
+        "Prepare draft reports within 3 working days after fieldwork and final reports within 3 working days after management responses; internal-audit progress reports every two weeks during assignments; attend 100% quarterly contract meetings.",
+        "Model 2% non-local CSR (deducted from all payments) separately from 2.5% SLA penalty and potential credit note/non-payment/greylisting/termination. Rates firm 12 months, thereafter CPI adjustment subject to written approval.",
+        "Complete mandatory/essential MBD, CSD, bidder/director municipal account, signed pricing and signatory-authority documents; complete originals by hand in black ink, no Tipp-Ex, no missing pages."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-2002",
+      "slug": "mogale-city-ids-rt-04-2027-ss60-bitumen-emulsion-drums",
+      "title": "Mogale City IDS (R&T) 04/2027: 200-litre SS60 anionic stablemix emulsion drums",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Three-year, as-and-when-required supply, delivery and off-loading of 200-litre anionic stablemix SS60 bitumen emulsion drums, compliant with SANS 4001:BT3. SS60 denotes 60% binder content; a quality certificate is required with every order. Minimum call-off quantity is 20 drums. Functionality is 12 points with an 8-point overall minimum, but supplier/manufacturer evidence must score 6/6 and company experience at least 2/6; a zero in either criterion rejects the bid.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No grant. Three-year as-and-when-required call-off framework. The price schedule asks a unit rate per 200-litre drum and shows quantity one for rate comparison; minimum order is 20 drums per order. The pack states no total contract volume. Unit rates include transport, delivery, loading, off-loading and stacking at the designated Chamdor Municipal Yard storage facility. Offer valid 120 days from closing. Year 2 and 3 rates may adjust annually by published CPIX only with prior written municipal approval and may not exceed the applicable CPIX. Municipality may benchmark/standardise and negotiate rates, and allocate work among multiple appointed providers by rotation and/or Accounting Officer discretion. Non-Mogale City successful providers pay a separate 2% CSR contribution; continued poor performance may trigger a 2.5% SLA penalty levy and other remedies.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-02-12",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [],
+      "business_stages": [
+        "STG-UNSPECIFIED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City / Krugersdorp"
+      ],
+      "sectors": [
+        "SEC-CONSTRUCTION",
+        "SEC-MANUFACTURING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-OPP-2026-1221-2002-BRIEF",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-25 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK",
+          "due_at": "2027-01-25T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2002-CSD",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2002-DOCS",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-OPP-2026-1221-2002-SUPPLIER",
+          "label": "Supplier/manufacturer relationship: 6 points, minimum 6",
+          "description": "Bidder must identify whether it is supplier or manufacturer. Supplier route: signed confirmation letter and/or Letter of Intent on the manufacturer's letterhead, confirming the bidder has a relationship with the manufacturer that will supply SANS 4001:BT3-compliant anionic Stable-Mix Bitumen Emulsion (SS60). It must be signed and dated and no older than twelve months calculated from the tender closing date. Manufacturer route: signed confirmation on the manufacturer's letterhead confirming the bidder is the manufacturer and will supply product compliant with SANS 4001:BT3 (SS60), signed/dated and no older than twelve months at closing. This criterion is 6 points with minimum 6. If the letter is unsigned, undated, older than 12 months or not on manufacturer letterhead, bidder scores zero and fails the criterion minimum.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2002-EXPERIENCE",
+          "label": "Company experience: 6 points, minimum 2",
+          "description": "Submit signed, dated and contactable reference letters on the clients' letterhead from previous or existing clients confirming successful supply and delivery of bitumen emulsion drums, with or without off-loading. One reference letter scores 2 points; two or more reference letters score 6 points. The pack expressly says copies of purchase orders, delivery notes, completion certificates or appointment letters will not be considered for this scoring criterion. This criterion has a 2-point minimum; no qualifying reference letter scores zero and rejects the bid.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-80-20",
+          "label": "80/20 price and specific-goals preference system",
+          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2002-PACK"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Verify the official tender page and eTender record still show closing on 12 February 2027 at 11:00 and confirm V1 remains the latest operative tender pack; check every addendum/corrigendum."
+        },
+        {
+          "step": 2,
+          "description": "Attend the compulsory in-person briefing on 25 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Krugersdorp, and complete/sign the mandatory attendance register."
+        },
+        {
+          "step": 3,
+          "description": "Identify the bidder as supplier/direct distributor or manufacturer and obtain the appropriate manufacturer-letterhead relationship letter/LOI or manufacturer self-confirmation, signed/dated and issued within the 12 months before closing. This is a strict 6/6 criterion minimum."
+        },
+        {
+          "step": 4,
+          "description": "Obtain at least one signed, dated, contactable reference letter on a prior/existing client's letterhead confirming successful supply and delivery of bitumen emulsion drums. One reference earns the 2-point minimum; two or more earn 6. Do not substitute purchase orders, delivery notes, completion certificates or appointment letters for the required reference letter."
+        },
+        {
+          "step": 5,
+          "description": "Confirm the source of 200L SS60 (60% binder) drums compliant with SANS 4001:BT3, ability to provide a quality certificate with every order, and ability to supply a minimum call-off of 20 drums and deliver within seven working days."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the unit-price-per-drum schedule with transport, loading, off-loading and stacking at Chamdor Municipal Yard included; model 120-day offer validity, 12-month fixed pricing and year 2/3 CPIX changes only with prior written approval. Quantity one in the schedule is not a volume commitment."
+        },
+        {
+          "step": 7,
+          "description": "Complete CSD, bidder/director municipal account proof, prescribed MBD1/4/6.1/8/9 forms, signed price schedule, signatory authority, complete original pages and briefing register; use black ink and no Tipp-Ex."
+        },
+        {
+          "step": 8,
+          "description": "Plan to provide a quality certificate with each order, meet seven-working-day delivery and replacement KPIs, maintain full attendance at quarterly contract-management meetings, and model the 2% CSR contribution and separate 2.5% SLA penalty exposure."
+        },
+        {
+          "step": 9,
+          "description": "Submit the complete original physical bid to the Mogale City Civic Centre bid box by 12 February 2027 at 11:00 SAST, after the current pack and any amendments are checked."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Mogale City official opportunity notice",
+          "url": "https://mogalecity.gov.za/ids-rt-04-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official full tender document",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IDS%20%28R%26T%29%2004%20-%202027/TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS%20%20V1.pdf?_t=1796969266",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mogale City current tender index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "National Treasury eTender exact-reference IDS (R&T) 04/2027 tender document (54 pages)",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=817dd67c-140f-40a4-b989-db64ea044e4d.pdf&downloadedFileName=TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS.pdf",
+          "source_type": "etender_portal_tender_document"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-MOG-INDEX",
+          "source_title": "Mogale City Local Municipality current tenders index",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T05:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required"
+          ],
+          "evidence_note": "Checked on 21 December 2026. The current issuer index lists this reference as an active tender with the closing date shown in the notice. The errata entries visible on the index at that time relate to other tender references; this does not establish that no addendum exists elsewhere."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2002-PACK",
+          "source_title": "Tender document: bitumen emulsion drums (54-page official pack)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IDS%20%28R%26T%29%2004%20-%202027/TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS%20%20V1.pdf?_t=1796969266",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears. Cover-page/version recheck on 21 December 2026: issuer-hosted V1 (November 2026), 54 pages; confirmed against the issuer's live tender notice."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2002-DEEP-CLAUSES",
+          "source_title": "Mogale City IDS (R&T) 04/2027 V1 — product specification, special conditions, functionality, price and performance requirements (pp.47–52)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IDS%20%28R%26T%29%2004%20-%202027/TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS%20%20V1.pdf?_t=1796969266",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T06:15:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "official_links"
+          ],
+          "evidence_note": "Page-level review of the official 54-page V1 pack. Product: 200-litre anionic Stablemix SS60 bitumen emulsion drums compliant with SANS 4001:BT3; SS60 denotes 60% binder content. Quality certificate confirming compliance is required with every order. Delivery within seven working days of receipt of a works/official order number. Substandard product must be replaced at supplier cost; special condition 3.3 says written notice will be issued and failure to remedy allows termination, while the performance KPI specifies replacement within seven working days after notification. Minimum order quantity is 20 drums. Unit rate includes transportation/delivery, loading/off-loading and stacking at the designated storage facility within Chamdor Municipal Yard, with provider staff/equipment. Municipality may benchmark/standardise and negotiate rates; non-market highest scorer may not be awarded and next-highest may be considered; cost breakdown requests cannot amend original tendered rates; more than one provider may be appointed and work allocated by rotation/Accounting Officer discretion. Functionality totals 12 points; minimum overall 8; a zero in either criterion rejects regardless of aggregate. Supplier/manufacturer criterion 1.1 is 6 points/minimum 6: supplier's signed/dated manufacturer-letterhead confirmation or LOI establishing the manufacturer relationship to supply SANS 4001-BT3 SS60, not older than 12 months at closing; or manufacturer-bidder signed/dated self-confirmation on its letterhead. Company-experience criterion 1.2 is 6 points/minimum 2: one signed, dated, contactable client-letterhead reference confirming successful delivery of bitumen emulsion drums scores 2; two or more score 6. Purchase orders, delivery notes, completion certificates and appointment letters alone are expressly not considered for this scoring. Price schedule is a unit rate per 200-litre drum, quantity one for pricing, valid 120 days. Minimum order is 20 drums per call-off. Year 2/3 escalation may follow CPIX only with prior written approval and may not exceed published CPIX. Performance KPIs include delivery within seven working days, SANS certificate, quantity matching order, 100% provider attendance at quarterly contract management meetings (attendance registers/signed minutes), and replacement of inferior product within seven working days. Continued poor performance may trigger 2.5% SLA penalty, credit note, non-payment, Treasury report for potential greylisting and termination. CSR is 2% for non-Mogale City providers. Index lists MBD 6.1 preference points, not MBD 6.2; no product-specific local-content threshold was identified in the scope. The GCC contains generic definitions only. Findings are preparer-level, not independent."
+        },
+        {
+          "id": "SRC-MOG-INDEX-20261221",
+          "source_title": "Mogale City Local Municipality current tender index — official listing rechecked 21 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "official_links"
+          ],
+          "evidence_note": "The official Mogale City Tenders page, checked 21 December 2026, lists Mogale City IDS (R&T) 04/2027: 200-litre SS60 anionic stablemix emulsion drums as a current tender with closing date 2027-02-12 at 11:00. The same visible page has separate erratum posts for other tender references, but no erratum post matching this record's reference appears on that page at the time of check. This page-level result does not prove that no corrigendum/addendum exists on the eTender portal or in a separate attachment; a fresh direct eTender and issuer check remains required before bid submission or publication."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2002-ISSUER-REFRESH-20261221",
+          "source_title": "Mogale City issuer notice and current tender archive recheck — V1",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/ids-rt-04-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The Mogale City official Tenders 2026 archive and individual issuer notice page were re-opened on 21 December 2026. The issuer page still advertises the tender as open with closing time 11:00 on 2027-02-12; compulsory briefing is 2027-01-25 at 11:00. The page's linked official tender pack is V1, issue month November 2026, 54 PDF pages, matching the document reviewed for this record. The current archive page displays errata notices for other bid references, but no matching erratum post for this exact reference is shown on the archive at this check. Absence from the visible archive does not establish absence of a separately published eTender addendum/corrigendum; verify direct tender reference and attachments immediately before any bid/submission or publication decision."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2002-ETENDER-LOOKUP-STATUS",
+          "source_title": "National Treasury eTender portal exact-reference search outcome — direct PDF URL not located",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "secondary_source_discovery_note",
+          "url": "https://www.etenders.gov.za/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "evidence_items",
+            "official_links"
+          ],
+          "evidence_note": "Exact tender-reference searches of the indexed eTender portal were conducted on 21 December 2026. A directly indexed eTender PDF URL for this exact tender was not located in the available search results. This is a discovery limitation, not evidence that the tender is absent from eTender or that no addendum exists. The issuer-hosted notice and full PDF remain the primary sources. Before submission/publication, open the portal directly, search the exact tender number, and capture the live record plus all attachments/addenda."
+        },
+        {
+          "id": "OPP-2026-1221-2002-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/ids-rt-04-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-12 and compulsory in-person briefing at 2027-01-25T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2002-ISSUER-PACK-RECHECK-20261223",
+          "source_title": "Mogale City official issuer-hosted tender pack — IDS (R&T) 04/2027 V1",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IDS%20(R%26T)%2004%20-%202027/TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS%20%20V1.pdf?_t=1796969266",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The individual Mogale City issuer notice and its linked V1 tender pack were opened on 23 December 2026. The issuer notice still lists the opportunity as open, closing 12 February 2027 at 11:00; the pack confirms compulsory in-person briefing on 25 January 2027 at 11:00 and closing 12 February 2027 at 11:00. The 54-page issuer-hosted pack was found, but a directly indexed eTender portal PDF/attachment list for this exact reference was not located in the current search. This is a discovery limitation, not proof that the portal listing or addenda do not exist. Keep exact-reference eTender attachment verification outstanding."
+        },
+        {
+          "id": "OPP-2026-1221-2002-ETENDER-PACK-RECHECK-20261223",
+          "source_title": "National Treasury eTender-hosted IDS (R&T) 04/2027 tender document",
+          "source_issuer": "National Treasury eTender portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=817dd67c-140f-40a4-b989-db64ea044e4d.pdf&downloadedFileName=TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS.pdf",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-23T01:35:00+02:00",
+          "supports_fields": [
+            "official_links",
+            "scope",
+            "delivery_time",
+            "minimum_order_quantity",
+            "replacement_time"
+          ],
+          "evidence_note": "Exact-reference eTender PDF fetched and reviewed. Scope states SS60 anionic stablemix emulsion drums complying with SANS 4001:BT3; quality certificate is required for each order. Special conditions require delivery within 7 working days of receipt of works/official order; minimum order quantity is 20 drums with transport/delivery/off-loading included. Performance criteria require replacement of inferior product within 7 working days from notification. This retrieval confirms the portal-hosted document text but does not establish completeness of the live attachment list or absence of addenda."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T06:15:00+02:00",
+      "next_review_at": "2026-12-24",
+      "created_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Detailed page-level V1 audit on 21 December 2026 separates the 6/6 supplier/manufacturer criterion from the 6/2 company-experience criterion; a single valid experience reference earns the minimum 2 points, and a PO/delivery note alone does not count. Both criteria must score above zero, with total functionality >=8/12. Added exact 20-drum order minimum, seven-working-day delivery/replacement KPIs, 100% quarterly contract-meeting attendance, product certificate per order, rate benchmarking/negotiation, 120-day bid validity and no MBD 6.2/designated local-content threshold identified. 23 December 2026 exact-reference eTender V1 recheck: direct 54-page National Treasury eTender PDF retrieved and reviewed; added exact portal link. It confirms 20-drum minimum order, 7-working-day delivery from official order, per-order SANS 4001:BT3 quality certificate, and 7-working-day replacement KPI. This is pack retrieval/recheck only, not live attachment-list inspection, independent second review or editorial approval.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-25T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Attend and sign the compulsory in-person briefing register on 25 January 2027 at 11:00; non-attendance/non-signature means the bid will not be considered.",
+        "Supplier/direct distributor: obtain signed and dated manufacturer-letterhead confirmation/LOI proving the relationship and the manufacturer's commitment to supply SANS 4001:BT3 SS60 emulsion. Manufacturer-bidder: provide equivalent signed/dated own confirmation. Letter must be no older than 12 months at closing. This is 6 points with a 6-point minimum.",
+        "Obtain at least one signed, dated, contactable client-letterhead reference confirming successful delivery of bitumen emulsion drums (2 points); two or more earn 6. Do not rely on POs, delivery notes, completion certificates or appointment letters alone for this criterion.",
+        "Price the 200-litre SS60 (60% binder) drum on a per-drum basis, minimum order quantity 20 drums per order. Include transport, delivery, loading/off-loading and stacking at the designated Chamdor Municipal Yard facility.",
+        "Prepare a SANS 4001:BT3 quality certificate for every order and ensure defective/substandard drums can be replaced at own cost within the KPI's seven working days after notification.",
+        "Ensure an operating/logistics plan for seven working days from works/official order number, and 100% attendance of provider representatives at quarterly contract-management meetings.",
+        "Offer validity is 120 days from closing. Year 2/3 price escalation only on prior written municipal approval and not above published CPIX; municipality can benchmark, negotiate and standardise within accepted bidder rates.",
+        "Do not claim a total quantity or revenue forecast: this is a three-year as-and-when-required supply contract with a 20-drum minimum call-off and no total volume disclosed.",
+        "The indexed forms list MBD 6.1 preference points, not MBD 6.2 local-content declaration; no product-specific local-content threshold identified in scope. Do not infer a 100% local-content rule.",
+        "Model the 2% non-local CSR contribution separately from the 2.5% SLA penalty/credit note/non-payment/greylisting/termination mechanism.",
+        "Complete all original MBDs, CSD, bidder/director municipal-account evidence, signed price schedule, signatory authority and all pages; black ink, no Tipp-Ex."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-2003",
+      "slug": "mogale-city-cds-ps-03-2027-road-marking-paints-thinners",
+      "title": "Mogale City CDS (PS) 03/2027: Road-marking paints and thinners",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Three-year, as-and-when-required supply, delivery and off-loading framework for oil-based white, yellow, red and black road-marking paint (20L each), compatible road-marking thinners (25L), glass beads (20kg), grey quick-dry enamel (20L), 75mm paint brushes, chalk powder (200g), chalk line (30m) and boxes of 12 hard-lumber crayons. Road-marking paint must comply with SANS 731-1 and evidence of compliance must be submitted. There is no guaranteed order quantity. The pack requires a 10/10 supplier-capacity score through a recent manufacturer commitment letter/LOI/agreement/MOU or an equivalent manufacturer self-confirmation. The 30-point functionality assessment requires 25 points overall, with separate minimums of 15/20 for experience and 10/10 for supplier capacity; a zero in any criterion rejects the bid.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "This is not a grant and carries no guaranteed purchase volume. The three-year framework is as-and-when-required; the price schedule shows 11 unit-price lines with quantity 1 for rate comparison, not committed quantities or a forecast. Rates include supply, transport, delivery, loading and off-loading. The offer must remain valid for 120 days after closing. Tendered prices stay firm for the first 12 months; annual adjustments for years 2 and 3 require prior written municipal approval and cannot exceed published Stats SA CPIX. The municipality can benchmark/negotiate rates, decline non-market-related prices and appoint multiple providers; if more than one is appointed, work can be allocated rotationally and/or at the Accounting Officer's discretion. Successful providers not based in Mogale City pay a separate 2% CSR contribution (inclusive of 15% VAT as stated in the notice). A separate 2.5% performance/SLA penalty levy may apply for continued poor performance.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-11",
+      "closing_date": "2027-02-11",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [],
+      "business_stages": [
+        "STG-UNSPECIFIED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City / Krugersdorp"
+      ],
+      "sectors": [
+        "SEC-CONSTRUCTION",
+        "SEC-MANUFACTURING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-OPP-2026-1221-2003-BRIEF",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-22 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK",
+          "due_at": "2027-01-22T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2003-CSD",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2003-DOCS",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2003-DELIVERY-TEST",
+          "label": "Obtain written clarification on how the five-working-day delivery deadline in special condition 5.1 is sequenced with condition 5.14, which allows a two-week paint-quality testing period before the whole quantity is delivered. The performance table also describes a five-day deadline without specifying working or calendar days. Confirm whether delivery is staged (samples/initial quantity then balance after testing), whether the KPI means working days, and how the two-week test affects the deadline after each official order. Do not promise a delivery schedule based on assumptions.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-OPP-2026-1221-2003-EXPERIENCE",
+          "label": "Company experience: 20 points, minimum 15",
+          "description": "Submit signed and dated appointment letters or purchase orders, each with a corresponding signed, dated and contactable reference letter on the client's official letterhead confirming successful supply and delivery of road-marking paints and thinners, with or without off-loading. One to three complete appointment/PO plus corresponding reference-letter pairs score 15 points; four or more complete pairs score 20. A PO without a corresponding signed, dated and contactable reference letter, or an appointment letter without its corresponding reference, scores no points.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2003-SUPPLIER-CAPACITY",
+          "label": "Supplier capacity: 10 points, minimum 10",
+          "description": "A supplier/direct distributor must submit a manufacturer-issued confirmation letter, letter of intent, supplier agreement or memorandum of agreement on the manufacturer's official letterhead, clearly identifying the bidder and manufacturer, confirming the manufacturer's commitment to supply road-marking paint to the bidder, signed and dated by the manufacturer's authorised representative and issued within the 12 months preceding the 11 February 2027 closing date. Alternatively, a bidder that manufactures the paint must provide its own signed, dated confirmation on its official letterhead identifying itself as the manufacturer and confirming it will supply the paint under this tender. No or non-compliant documentation scores zero. Since the criterion minimum is 10, a zero makes the bidder fail the functionality criterion even if the experience criterion scores well.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-80-20",
+          "label": "80/20 price and specific-goals preference system",
+          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2003-PACK"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Verify the tender remains open and V1 remains the operative pack; check the Mogale City index and eTender record for all corrigenda/addenda."
+        },
+        {
+          "step": 2,
+          "description": "Attend the compulsory in-person briefing on 22 January 2027 at 11:00 at the Mayoral Chamber, Civic Centre, Krugersdorp, and complete/sign the mandatory attendance register."
+        },
+        {
+          "step": 3,
+          "description": "Confirm capacity to supply all 11 listed product classes and deliver within the prescribed times using a suitable vehicle for the duration of the three-year contract."
+        },
+        {
+          "step": 4,
+          "description": "Prepare road-marking paint SANS 731-1 certificate or acceptable conformity proof; document thinner compatibility; prepare the manufacturer commitment evidence or own-manufacturer confirmation issued within the 12 months before closing."
+        },
+        {
+          "step": 5,
+          "description": "Prepare at least one to three qualifying signed/dated purchase orders or appointment letters with a matching signed, dated, contactable client reference letter on official letterhead for successful road paint and thinners delivery (15 points); four or more complete pairs achieve 20."
+        },
+        {
+          "step": 6,
+          "description": "Complete the physical bid, official MBD1/4/6.1/8/9 forms, CSD and municipal account proof for bidder/directors, signed price schedule, signatory authority, complete original pages and signed attendance register. Handwrite as required in black ink; do not use Tipp-Ex."
+        },
+        {
+          "step": 7,
+          "description": "Price all 11 unit lines, with supply, transport, delivery, loading and off-loading included; remember schedule quantities of one are pricing units only, not guaranteed volumes. Model the 2% non-local CSR contribution, 120-day offer validity, first-year fixed rates, CPIX-capped year 2/3 changes only after written approval, and 2.5% SLA penalty risk."
+        },
+        {
+          "step": 8,
+          "description": "Obtain written SCM clarification of the five-working-day delivery clause versus the two-week paint testing period before the full ordered quantity is delivered, and whether the performance table's five-day KPI means calendar or working days."
+        },
+        {
+          "step": 9,
+          "description": "Submit the complete original physical bid into the bid box at Mogale City Civic Centre, SCM Unit reception, by 11 February 2027 at 11:00 SAST, only after checking any current issuer addenda."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Mogale City official opportunity notice",
+          "url": "https://mogalecity.gov.za/cds-ps-03-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official full tender document",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/CDS%20%28PS%29%2003%20-%202026/TENDER%20DOCUMENT%20ROAD%20PAINT%20AND%20THINNERS%20CDS%20-PS%20%2003-2027%20V1.pdf?_t=1796968498",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mogale City current tender index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "National Treasury eTender portal PDF copy",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=db22d3b2-8555-46c7-a5a7-e31d511acf03.pdf&downloadedFileName=TENDER+DOCUMENT+ROAD+PAINT+AND+THINNERS+CDS+-PS++03-2027+V1.pdf",
+          "source_type": "etender_portal_tender_document"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-MOG-INDEX",
+          "source_title": "Mogale City Local Municipality current tenders index",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T05:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required"
+          ],
+          "evidence_note": "Checked on 21 December 2026. The current issuer index lists this reference as an active tender with the closing date shown in the notice. The errata entries visible on the index at that time relate to other tender references; this does not establish that no addendum exists elsewhere."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2003-PACK",
+          "source_title": "Tender document: road paint and thinners (58-page official pack)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/CDS%20%28PS%29%2003%20-%202026/TENDER%20DOCUMENT%20ROAD%20PAINT%20AND%20THINNERS%20CDS%20-PS%20%2003-2027%20V1.pdf?_t=1796968498",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears. Cover-page/version recheck on 21 December 2026: issuer-hosted V1 (November 2026), 58 pages; confirmed against the issuer's live tender notice."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2003-DEEP-CLAUSES",
+          "source_title": "Mogale City CDS (PS) 03/2027 V1 — product scope, functionality, supplier capacity, delivery/testing, pricing and performance requirements (pp.47–56)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/CDS%20%28PS%29%2003%20-%202026/TENDER%20DOCUMENT%20ROAD%20PAINT%20AND%20THINNERS%20CDS%20-PS%20%2003-2027%20V1.pdf?_t=1796968498",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-21T06:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "amount_conditions",
+            "official_links"
+          ],
+          "evidence_note": "Page-level review of the official 58-page V1 pack. The returnable list includes MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9; it does not index MBD 6.2 or a designated-product local-content certificate. GCC contains generic definitions of imported/local content only. Scope contains no specified 100% or other product-designated local-content threshold. MBD 6.1 is the preference-points claim form, not the MBD 6.2 local-content declaration. Scope comprises 11 products: oil-based white/yellow/red/black paint (20L each), thinners (25L), glass beads (20kg), quick-dry grey enamel (20L), 75mm brush, chalk powder (200g), chalk line (30m), hard-lumber crayon box 12. Paint must comply with SANS 731-1 with certificate/other acceptable proof; thinners must be compatible and suitable for thinning/cleaning road paint. Three-year as-and-when-required framework with no guaranteed quantities. Functionality 30/min25; zero in any criterion rejects. Company experience 20/min15: 1–3 signed dated PO/appointment plus matching signed dated contactable client-letterhead references for successful road-paint/thinner delivery=15; 4+ complete pairs=20; incomplete pairs score zero. Supplier capacity 10/min10: supplier/direct distributor needs recent manufacturer commitment letter/LOI/agreement/MOU on manufacturer letterhead naming bidder and manufacturer, signed/dated by authorised representative, issued within 12 months before closing; or a manufacturer bidder supplies its own signed/dated confirmation. Missing/nonconforming proof=0. Special conditions: deliver within five working days after official order; maintain suitable delivery vehicle for entire contract; provider bears transport/handling/offloading and delivers to Municipal Stores, Technical Services Yard, Tudor Road, Chamdor, weekdays 07:30–15:30. Paint samples may be requested at no cost to municipality; sample request/submission/acceptance/testing is not award or PO commitment. Non-compliant paint must be collected/replaced within two weeks of notice. Municipality may test paint quality for two weeks before the whole ordered quantity can be delivered. Potential sequence conflict with five-working-day delivery and performance KPI wording of five days requires written clarification. Municipality may benchmark/negotiate rates, reject non-market rates and request a supporting cost breakdown without changing original tendered rates. Multiple providers possible; work allocation by rotation/Accounting Officer discretion. Pricing schedule has 11 lines, quantity one per line as unit-rate comparison; offer validity 120 days; prices include VAT, supply, delivery/transportation and offloading. First 12 months firm; year 2/3 CPIX adjustment only with prior written approval, capped at published CPIX. CSR contribution 2% of contract value inclusive of 15% VAT for non-Mogale City providers. Performance KPIs include delivery within five days, SANS 731-1 proof, quantities per PO, replacement within two weeks, and 100% attendance of designated representatives at contract meetings. Continued poor performance may trigger 2.5% SLA penalty, credit note, non-payment, potential Treasury greylisting report and termination. The current document index lists MBD 6.1 only and does not list MBD 6.2. All findings are preparer-level, not independent review."
+        },
+        {
+          "id": "SRC-MOG-INDEX-20261221",
+          "source_title": "Mogale City Local Municipality current tender index — official listing rechecked 21 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "official_links"
+          ],
+          "evidence_note": "The official Mogale City Tenders page, checked 21 December 2026, lists Mogale City CDS (PS) 03/2027: Road-marking paints and thinners as a current tender with closing date 2027-02-11 at 11:00. The same visible page has separate erratum posts for other tender references, but no erratum post matching this record's reference appears on that page at the time of check. This page-level result does not prove that no corrigendum/addendum exists on the eTender portal or in a separate attachment; a fresh direct eTender and issuer check remains required before bid submission or publication."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2003-ISSUER-REFRESH-20261221",
+          "source_title": "Mogale City issuer notice and current tender archive recheck — V1",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/cds-ps-03-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The Mogale City official Tenders 2026 archive and individual issuer notice page were re-opened on 21 December 2026. The issuer page still advertises the tender as open with closing time 11:00 on 2027-02-11; compulsory briefing is 2027-01-22 at 11:00. The page's linked official tender pack is V1, issue month November 2026, 58 PDF pages, matching the document reviewed for this record. The current archive page displays errata notices for other bid references, but no matching erratum post for this exact reference is shown on the archive at this check. Absence from the visible archive does not establish absence of a separately published eTender addendum/corrigendum; verify direct tender reference and attachments immediately before any bid/submission or publication decision."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2003-ETENDER-PDF",
+          "source_title": "National Treasury eTender portal PDF copy — Mogale City CDS (PS) 03/2027: Road-marking paints and thinners",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=db22d3b2-8555-46c7-a5a7-e31d511acf03.pdf&downloadedFileName=TENDER+DOCUMENT+ROAD+PAINT+AND+THINNERS+CDS+-PS++03-2027+V1.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_datetime",
+            "official_links"
+          ],
+          "evidence_note": "A directly indexed PDF copy on the National Treasury eTender portal was found and opened. The eTender PDF identifies this exact reference and carries the same advertised closing date 2027-02-11 and briefing date 2027-01-22. It is a discoverable portal copy of the tender pack, not proof that no later addendum exists. Recheck the eTender reference and attachment list before submission."
+        },
+        {
+          "id": "OPP-2026-1221-2003-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/cds-ps-03-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-11 and compulsory in-person briefing at 2027-01-22T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2003-ETENDER-RECHECK-20261223",
+          "source_title": "National Treasury eTender portal — CDS (PS) 03/2027 V1 official tender PDF",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=db22d3b2-8555-46c7-a5a7-e31d511acf03.pdf&downloadedFileName=TENDER+DOCUMENT+ROAD+PAINT+AND+THINNERS+CDS+-PS++03-2027+V1.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies CDS (PS) 03/2027 V1, 11 February 2027 closing at 11:00, compulsory in-person briefing on 22 January 2027 at 11:00, and the 58-page tender pack. The pack includes a 2% CSR declaration. No separate addendum was identified in the current indexed search results; this does not prove that no separate portal attachment/addendum exists. Recheck the live exact-reference eTender attachment list before publication/submission."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T06:00:00+02:00",
+      "next_review_at": "2026-12-24",
+      "created_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-23T01:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Detailed page-level V1 audit completed 21 December 2026. No MBD 6.2 or designated-product local-content threshold appears in the indexed form list/scope; only MBD 6.1 preference form is listed and GCC defines local/imported content generically. The 10/10 supplier-capacity subcriterion and exact reference pairs are material. The five-working-day order delivery requirement and two-week pre-delivery paint-quality test create a sequencing point for written SCM clarification.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-22T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Attend and sign the mandatory in-person briefing attendance register on 22 January 2027 at 11:00; non-attendance/non-signature disqualifies.",
+        "Obtain signed, dated, contactable reference letters on client letterhead corresponding to every PO/appointment letter for successful supply and delivery of road-marking paints and thinners. 1–3 complete pairs score 15; 4+ score 20.",
+        "Obtain a manufacturer's official-letterhead, signed and dated commitment letter/LOI/supplier agreement/MOU naming bidder and manufacturer, issued within the 12 months before closing; or use the manufacturer self-confirmation route. Supplier capacity has a strict 10/10 minimum.",
+        "Attach SANS 731-1 certificate or other acceptable proof for road-marking paint. Ensure thinners are compatible and suitable for thinning and cleaning road paint.",
+        "Price all 11 listed products: white, yellow, red and black 20L paint; 25L thinner; 20kg glass beads; 20L grey quick-dry enamel; 75mm brush; 200g chalk powder; 30m chalk line; box of 12 hard lumber crayons.",
+        "Confirm suitable delivery vehicle for contract duration and delivery to Municipal Stores, Technical Services Yard, Tudor Road, Chamdor, on weekdays 07:30–15:30. Include transport, delivery, loading and offloading in rates.",
+        "Plan for municipality-requested samples at no cost to the municipality, a potential two-week paint quality test before the whole order is released, and replacement of non-compliant paint within two weeks at bidder cost.",
+        "Model a three-year as-and-when-required contract with no guaranteed volume, 120-day bid validity, 12-month firm prices and CPIX-capped years 2/3 only with prior written approval.",
+        "Do not mistake MBD 6.1 for MBD 6.2: the V1 index lists preference points MBD 6.1, but no MBD 6.2 or designated 100% local-content threshold in the returnable list/scope was identified. The GCC includes only generic local-content definitions.",
+        "Budget separately for 2% CSR on contract value (inclusive of VAT) for non-Mogale City providers and a 2.5% SLA penalty levy for continued poor performance.",
+        "Obtain written SCM clarification on the five-working-day order delivery clause versus two-week pre-full-quantity paint testing and the KPI wording 'five days'.",
+        "Complete the prescribed MBDs, CSD, municipal account evidence for bidder/directors, signed pricing schedule, signatory authority and all pages; original black ink; no Tipp-Ex."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-2004",
+      "slug": "mogale-city-f-r-04-2027-municipal-payments-prepaid-vending",
+      "title": "Mogale City F (R) 04/2027: Municipal account payment outlets and prepaid vending system",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Three-year appointment for municipal account payment-receipting outlets and prepaid water/electricity vending, including vending-system supply, installation, maintenance and support. The provider must demonstrate an existing operating system, STS/STS6 and 2024 TID-rollover compatibility, capacity for more than 50,000 meters, Munsoft/bank/payment-provider integration, 24/7 outlets and support, secure handling of municipality-owned consumer data, quarterly backup/restore tests, annual independent-auditor SOC reporting and encryption at rest/in transit. The tender's outlet-count requirements remain contradictory (90 in the main clause, 89 area allocations and Annexure A rows, 80 in the KPI table); written issuer clarification is required.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No grant. Commercial remuneration is through the tender's per-transaction fee and percentage-commission model. The pricing schedule uses indicative reference assumptions of about 9,000 municipal-account statements/month, R12m external vending sales/month and R1m internal vending sales/month; these are not guaranteed transaction volumes. The provider must transfer all municipal account-payment receipts and vending proceeds to the municipality's primary bank account within 24 working hours and daily no later than one working day after each day. The provider carries cash-loss risk, must insure all outlets, and remains responsible for full remittance even after theft, robbery or natural disaster. Rates are fixed for the first 12 months and subsequently adjust by CPI as prescribed. Payment is 30 days from invoice only after proof of prepaid sales and full municipal transfer; no set-off against municipal payments is allowed. Annexure B's municipal data-ownership/backup SOP imposes data ownership, security, backup, exit-handover and POPIA obligations. A separate 2% CSR contribution and 2.5% performance/SLA penalty mechanism also apply under their respective contractual triggers.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-02-08",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [],
+      "business_stages": [
+        "STG-UNSPECIFIED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City / Krugersdorp"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-OPP-2026-1221-2004-BRIEF",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-18 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK",
+          "due_at": "2027-01-18T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-CSD",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-DOCS",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-SECURITY",
+          "label": "Demonstrate the mandatory system-security and assurance controls and comply with official Annexure B (Mogale City Data Ownership and Service Provider Obligation SOP, 29 October 2024): encrypt data at rest and in transit; maintain integrity, confidentiality and availability; provide backups as prescribed in the SLA and SOP; where data is externally hosted, submit monthly database/data-dump backups and submit the quarterly backup set in unencrypted form as required by the SOP; demonstrate quarterly backup/restore tests; provide a valid annual independent-auditor SOC report; give municipal ICT administrators appropriate oversight access; and maintain an auditable exit/transition process. At contract exit, provide a complete SQL or non-proprietary data dump, decryption keys, credentials and documentation, signed data-integrity confirmation, full SQL backup within 10 business days where required, securely destroy all municipal data and issue a destruction certificate. Notify the municipality of a POPIA-related breach within 72 hours. Mogale City owns the customer information supplied to the provider.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-OUTLET-COUNT",
+          "label": "The tender contains an unresolved conflict in its outlet requirements: clause 2.2.1.6 / section 11.15 specifies a minimum of 90 outlets and lists geographic quantities that total 89; the performance-monitoring table on pages 64–65 states a minimum of 80 outlets. Clause 3.8 additionally requires at least 90% of the existing outlets listed in Annexure A to continue within 14 calendar days after appointment acceptance. Obtain an official written clarification identifying the controlling total, geographic schedule and the existing outlet list before using this as an actionable opportunity or preparing a compliant bid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-ANNEXURES",
+          "label": "Reconcile and validate the 89-row Annexure A outlet schedule against the tender's other outlet requirements before committing to the proposed network. Clause 11.15 states a minimum of 90 outlets, while its listed area allocations total 89; the performance-monitoring table states a minimum of 80; Annexure A itself contains 89 rows. Some outlet location fields appear to refer to places beyond Mogale City and some outlet names may not uniquely identify distinct physical branches. Obtain written SCM confirmation of the authoritative outlet total, an approved corrected geographic list, whether every Annexure A row is an existing active outlet in the Mogale City service area, how duplicate/chain outlet rows are counted, and the controlling number for the 90% continuity obligation in clause 3.8. The separate Annexure A and Annexure B files have now been located on the official eTender portal; the unresolved issue is the consistency and applicability of the outlet schedule, not the absence of annexure files.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-ANNEX-A"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2004-ANNEX-B",
+          "label": "Implement Annexure B (Mogale City Data Ownership and Service Provider Obligation SOP, 29 October 2024) as a contractual control. The SOP requires municipal ownership of data; integrity, confidentiality and availability; backups at SLA frequency; where external hosting is used, monthly database/data dumps and quarterly submission of the full backup set; complete, tested and secure backups; exit handover of SQL/non-proprietary dumps, decryption keys, credentials and documentation; signed data-integrity confirmation; full SQL backup within 10 business days where required; secure destruction of municipal data and a destruction certificate; POPIA compliance and breach notification to the municipality within 72 hours; and annual ICT compliance review/exit audit. Show how the operating model meets these obligations.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-ANNEX-B"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-OPP-2026-1221-2004-FUNCTIONALITY",
+          "label": "Two-stage technical evaluation: functionality 65 points/minimum 35, then presentation 35 points/minimum 22; 80/20 price/specific-goal scoring follows",
+          "description": "The initial functionality stage is 65 points with a minimum 35; any zero in a criterion/sub-criterion or falling below a criterion minimum disqualifies. Experience requirements: (a) at least three signed, dated, contactable client-letterhead references for municipal prepaid water vending, each substantiating at least 10,000 meters; (b) at least three equivalent electricity-vending references, each covering at least 40,000 meters; or the separate alternative route of at least three references each substantiating both prepaid water and electricity vending for at least 50,000 meters. References must be within the prior ten years. (c) At least three references for municipal account payment receipting of at least 9,000 accounts each, also within ten years. The bidder must provide OEM or authorised reseller/distributor proof for the STS vending system. A face-to-face system presentation follows for those scoring at least 35, with minimum 22/35; any zero in a presentation criterion/sub-criterion disqualifies.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        },
+        {
+          "id": "SCORE-OPP-2026-1221-2004-PRESENTATION",
+          "label": "Required face-to-face demonstration: architecture 14 points/minimum 10; core system functions 12 points/minimum 6; integrations 9 points/minimum 6",
+          "description": "The demonstration must cover seven architecture items: APIs/secure file transfer, transaction transfer between systems, speed of reflection on municipal customer accounts, offline operation, duplicate-transaction prevention, independent municipal access to transaction information and transaction history. It must demonstrate vending processing, daily/monthly/quarterly management reports, municipal access to the master-data file and technical reports, dashboard meter/sales summaries, and the policy's 40% deduction from purchases for arrears. It must also demonstrate Munsoft compatibility, banking-platform integration and integration with different third-party payment providers. Every listed component is individually scored; a zero in a criterion or sub-criterion is disqualifying.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-80-20",
+          "label": "80/20 price and specific-goals preference system",
+          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2004-PACK"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the current tender pack and its separate official eTender attachments: Annexure A (existing outlet schedule) and Annexure B (data ownership/backup SOP). Confirm no later addenda or replacement attachments."
+        },
+        {
+          "step": 2,
+          "description": "Obtain written clarification of the outlet-count conflict: clause 11.15 says 90, area allocations total 89, Annexure A lists 89 rows with some apparent out-of-area and potentially non-unique entries, and the KPI table says 80. Confirm the valid unique outlet list and the controlling 90% continuity baseline."
+        },
+        {
+          "step": 3,
+          "description": "Confirm the bidder has existing municipal water/electricity vending and third-party payment receipt capability, STS/STS6 and 2024 TID rollover, >50,000 meter capacity, 24/7 support, Munsoft and bank/payment-provider integrations, disaster recovery and the required SOC/security controls."
+        },
+        {
+          "step": 4,
+          "description": "Implement Annexure B's POPIA/data-ownership, backup submission, quarterly backup set, exit handover, secure destruction/certificate and 72-hour breach notification SOP controls. Obtain ICT/legal/security sign-off for the operating model."
+        },
+        {
+          "step": 5,
+          "description": "Prepare qualifying references: three water-vending references at 10,000+ meters each and three electricity-vending references at 40,000+ meters each, or the alternative three combined references at 50,000+ meters for both, plus three municipal-account receipting references at 9,000+ accounts each. All references signed, dated, contactable and within the prior ten years."
+        },
+        {
+          "step": 6,
+          "description": "Prepare a fully operating system demonstration for the face-to-face presentation: APIs/secure file transfer, transaction flow, payment reflection, offline and duplicate prevention, independent municipal access, reporting/master data/dashboard, 40% arrears deduction, Munsoft, bank and third-party payment integration."
+        },
+        {
+          "step": 7,
+          "description": "Model per-transaction/commission pricing, 2% non-local CSR, 2.5% performance/SLA penalty, cash insurance, full remittance liability, 24-working-hour/one-working-day settlement wording, 30-day invoice payment dependency and 12-month rate lock."
+        },
+        {
+          "step": 8,
+          "description": "Attend and sign compulsory in-person briefing register on 18 January 2027 at 11:00; complete all original MBD forms, CSD, municipal-account evidence, pricing and signatory returnables; submit physical bid by 8 February 2027 at 11:00 SAST only after the outlet schedule and current documents are clarified."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Mogale City official opportunity notice",
+          "url": "https://mogalecity.gov.za/f-r-04-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official full tender document",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/F%20%28R%29%2004%20-%202027/TENDER%20DOCUMENT%20PREPAID%20VENDING%20F%28R%29%2004-2027%20%20V1.pdf?_t=1796283374",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mogale City current tender index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "National Treasury eTender portal PDF copy",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=b3460b82-3b0d-4b53-9e78-c84cc3efeda7.pdf&downloadedFileName=TENDER+DOCUMENT+PREPAID+VENDING+F%28R%29+04-2027.pdf",
+          "source_type": "etender_portal_tender_document"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-MOG-INDEX",
+          "source_title": "Mogale City Local Municipality current tenders index",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T05:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required"
+          ],
+          "evidence_note": "Checked on 21 December 2026. The current issuer index lists this reference as an active tender with the closing date shown in the notice. The errata entries visible on the index at that time relate to other tender references; this does not establish that no addendum exists elsewhere."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2004-PACK",
+          "source_title": "Tender document: prepaid vending (67-page official pack)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/F%20%28R%29%2004%20-%202027/TENDER%20DOCUMENT%20PREPAID%20VENDING%20F%28R%29%2004-2027%20%20V1.pdf?_t=1796283374",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears. Cover-page/version recheck on 21 December 2026: issuer-hosted V1 (October 2026), 67 pages; confirmed against the issuer's live tender notice."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2004-DEEP-CLAUSES",
+          "source_title": "Mogale City F (R) 04/2027 — detailed scope, security, service levels, references, outlet schedule and presentation criteria (pages 48–65)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/F%20%28R%29%2004%20-%202027/TENDER%20DOCUMENT%20PREPAID%20VENDING%20F%28R%29%2004-2027%20%20V1.pdf?_t=1796283374",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-21T05:40:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "application_steps",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "Page-level review of the issuer's 67-page pack and its two separate official eTender attachments. Pack confirms STS/STS6 and TID rollover, >50,000 meter capacity, 6kl/50kWh indigent allocations, real-time sales, daily data-management exchange, 24/7 system/call-centre, 4–8h query response, max 4h downtime, daily remittance, full remittance liability after theft/robbery/natural disaster, insurance, 14-day implementation, 30-minute third-party data replication, municipal ownership, encryption, quarterly backup-restore tests and annual independent-auditor SOC. Clause 11.15 states 90 outlets; geographic quantities total 89; performance-monitoring table says 80. Separate official Annexure A was located and contains 89 rows; its location fields include apparent places outside Mogale City and potentially non-unique branches, requiring issuer validation. Separate official Annexure B dated 29 October 2024 was located and contains the data-ownership/backup SOP. Thus annexures are not missing, but the outlet-count and Annexure A locality/uniqueness conflict remains. The pack specifies functionality 65/min35 then presentation 35/min22, with zero subcriterion disqualifying; experience thresholds and live system demo are detailed separately. Annexure B/SOP and exact links are stored as evidence items."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2004-ANNEX-A",
+          "source_title": "Mogale City F (R) 04/2027 — Annexure A: List of Stores/Outlets available in the Mogale City Local Municipality area",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=1e6b3767-7369-486a-baa9-f4db5fe1d1dd.pdf&downloadedFileName=ANNEXURE+A.pdf.pdf",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-21T06:40:00+02:00",
+          "supports_fields": [
+            "mandatory_gates",
+            "summary",
+            "application_steps",
+            "evidence_items"
+          ],
+          "evidence_note": "Separate official eTender attachment located on 21 December 2026. The schedule contains 89 outlet rows: rows 3–59 (57 rows) and 63–94 (32 rows). It is the Annexure A schedule referenced in clauses 3.8/3.10. Some outlet locality fields appear to reference areas beyond Mogale City (examples include Boksburg, Germiston, Pretoria and Kempton Park under a Rietfontein heading), and some entries may not uniquely represent separate active physical branches. The list must be reconciled with clause 11.15's 90-outlet minimum and 89 totalled area allocations, the separate KPI minimum of 80 and 90% continuity requirement. Do not assume that all 89 rows are unique, active and geographically eligible without issuer confirmation."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2004-ANNEX-B",
+          "source_title": "Mogale City F (R) 04/2027 — Annexure B: Data Ownership and Service Provider Obligation SOP",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=f1473fd1-d8ab-4632-94c7-a737db22b921.pdf&downloadedFileName=ANNEXURE+B+MCLM+Backups+SOP.pdf.pdf",
+          "published_date": "2024-10-29",
+          "accessed_at": "2026-12-21T06:40:00+02:00",
+          "supports_fields": [
+            "mandatory_gates",
+            "summary",
+            "amount_conditions",
+            "evidence_items"
+          ],
+          "evidence_note": "Separate official eTender attachment located on 21 December 2026. Mogale City SOP dated 29 October 2024. Municipal data remains municipal property; third-party providers must maintain integrity, confidentiality and availability. Backups must be provided as required by SLA; encrypted backups as agreed; where data is externally hosted, monthly database/data dump backups are to be submitted, with quarterly submission of backup sets as specified. Backups must be complete, tested and secure. On exit, provider must provide full SQL or non-proprietary data dump, decryption keys, credentials and documentation; a signed data-integrity confirmation; full SQL backup within 10 business days as specified; destroy all municipal data securely and issue a certificate. SOP requires POPIA compliance, breach notification to municipality within 72 hours, annual ICT compliance review and exit audit."
+        },
+        {
+          "id": "SRC-MOG-INDEX-20261221",
+          "source_title": "Mogale City Local Municipality current tender index — official listing rechecked 21 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "official_links"
+          ],
+          "evidence_note": "The official Mogale City Tenders page, checked 21 December 2026, lists Mogale City F (R) 04/2027: Municipal account payment outlets and prepaid vending system as a current tender with closing date 2027-02-08 at 11:00. The same visible page has separate erratum posts for other tender references, but no erratum post matching this record's reference appears on that page at the time of check. This page-level result does not prove that no corrigendum/addendum exists on the eTender portal or in a separate attachment; a fresh direct eTender and issuer check remains required before bid submission or publication."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2004-ISSUER-REFRESH-20261221",
+          "source_title": "Mogale City issuer notice and current tender archive recheck — V1",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/f-r-04-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The Mogale City official Tenders 2026 archive and individual issuer notice page were re-opened on 21 December 2026. The issuer page still advertises the tender as open with closing time 11:00 on 2027-02-08; compulsory briefing is 2027-01-18 at 11:00. The page's linked official tender pack is V1, issue month October 2026, 67 PDF pages, matching the document reviewed for this record. The current archive page displays errata notices for other bid references, but no matching erratum post for this exact reference is shown on the archive at this check. Absence from the visible archive does not establish absence of a separately published eTender addendum/corrigendum; verify direct tender reference and attachments immediately before any bid/submission or publication decision."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2004-ETENDER-PDF",
+          "source_title": "National Treasury eTender portal PDF copy — Mogale City F (R) 04/2027: Municipal account payment outlets and prepaid vending system",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=b3460b82-3b0d-4b53-9e78-c84cc3efeda7.pdf&downloadedFileName=TENDER+DOCUMENT+PREPAID+VENDING+F%28R%29+04-2027.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_datetime",
+            "official_links"
+          ],
+          "evidence_note": "A directly indexed PDF copy on the National Treasury eTender portal was found and opened. The eTender PDF identifies this exact reference and carries the same advertised closing date 2027-02-08 and briefing date 2027-01-18. It is a discoverable portal copy of the tender pack, not proof that no later addendum exists. Recheck the eTender reference and attachment list before submission."
+        },
+        {
+          "id": "OPP-2026-1221-2004-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/f-r-04-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-08 and compulsory in-person briefing at 2027-01-18T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2004-ETENDER-RECHECK-20261223",
+          "source_title": "National Treasury eTender portal — F (R) 04/2027 official tender PDF",
+          "source_issuer": "National Treasury eTender Portal / Mogale City Local Municipality",
+          "source_type": "etender_portal_tender_document",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=b3460b82-3b0d-4b53-9e78-c84cc3efeda7.pdf&downloadedFileName=TENDER+DOCUMENT+PREPAID+VENDING+F%28R%29+04-2027.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies F (R) 04/2027, 8 February 2027 closing at 11:00, compulsory in-person briefing on 18 January 2027 at 11:00, and the 67-page tender pack. The pack includes the 2% CSR declaration. No separate addendum was identified in the current indexed search results; this does not prove that no separate portal attachment/addendum exists. Recheck the live exact-reference eTender attachment list before publication/submission."
+        },
+        {
+          "id": "OPP-2026-1221-2004-ETENDER-PACK-20261223",
+          "source_title": "National Treasury eTender-hosted tender document — IDS (R&T) 04/2027",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=817dd67c-140f-40a4-b989-db64ea044e4d.pdf&downloadedFileName=TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T02:33:09+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The exact-reference National Treasury eTender download URL was located and the PDF content fetched on 23 December 2026. The document identifies tender IDS (R&T) 04/2027, 54 pages, with the 12 February 2027 11:00 closing time and 25 January 2027 11:00 compulsory briefing. This confirms the eTender-hosted pack itself. It does not establish the complete live portal attachment list or whether separate addenda/corrigenda are attached; those remain unverified."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T06:40:00+02:00",
+      "next_review_at": "2026-12-24",
+      "created_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-23T02:33:09+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep scope/security/service audit on 21 December 2026 added data-encryption, quarterly backup/restore, annual SOC, municipal data ownership, 24/7 support, 4–8 hour query SLA, maximum 4-hour interruption, full-loss remittance and insurance, 30-minute replication, 14-day implementation and detailed reference/presentation criteria. Two issuer clarifications remain mandatory: outlet count (90 vs 80; listed areas sum to 89) and the referenced but unindexed Annexures A and B. Advertised intake remains listed as open on the issuer index, but the record is not actionable for publication or bid-preparation sign-off until issuer clarifies the outlet-count conflict and supplies Annexures A/B. Do not present this as an unqualified open opportunity. Correction on 21 December 2026: Annexures A and B were obtained as separate official eTender attachments; an earlier preparer note incorrectly implied they were absent. The outstanding blocker is the outlet schedule: Annexure A has 89 rows and apparent outside-area/non-unique entries, while the main clause says 90, geographic allocations sum to 89 and KPI table says 80. Annexure B SOP now included as an official evidence item and security gate. 23 December 2026 eTender recheck: exact-reference eTender-hosted PDF located and content fetched. The existence and content of the eTender-hosted pack are now confirmed; the complete live portal attachment list and separate addendum/corrigendum status remain unverified. This is source retrieval only, not a new full-pack review, independent review or editorial approval. 23 December 2026 source-link integrity correction: removed an IDS (R&T) 04/2027 eTender URL that had been accidentally attached to this F (R) record. The F record retains only its exact-reference F (R) 04/2027 eTender PDF. Targeted review confirms GCC clause 13.2 concerns incidental-service pricing, not payment settlement; GCC clause 16.3 states payment no later than 30 days after invoice/claim, while clause 16.1 leaves the method and conditions to be specified. This does not resolve the record's outstanding settlement/contractual interpretation gate; no unsupported payment promise is inferred.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-18T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Verify current issuer status, base pack and separate Annexure A/B files on eTender; check all later addenda/corrigenda.",
+        "Attend and sign compulsory in-person briefing register on 18 January 2027 at 11:00; non-attendance/non-signature disqualifies.",
+        "Do not bid/pricing-sign off until SCM clarifies the outlet network count: clause 11.15 says 90, geographic distribution totals 89, Annexure A contains 89 rows (including apparent out-of-area/non-unique entries), KPI table says 80, and clause 3.8 requires 90% of the Annexure A baseline within 14 days.",
+        "Validate Annexure A row by row: confirm each outlet exists, is active, geographically within the authorized service area, unique and included in the approved 90% continuity baseline.",
+        "Implement Annexure B SOP: municipal data ownership, integrity/confidentiality/availability, backups per SLA, monthly external-hosted DB/data dumps, quarterly backup set, secure tested copies, full exit handover, decryption keys/credentials/docs, signed integrity confirmation, secure deletion/destruction certificate, POPIA and 72-hour breach notice.",
+        "Confirm STS/STS6 and 2024 TID rollover, >50,000 meters, offline vending, disaster recovery, Munsoft/bank/payment integrations, 30-minute replication, daily MDM exchange and 24/7 support.",
+        "Evidence quarterly restore simulations, annual independent-auditor SOC report, encryption at rest/in transit and municipal ICT administrator oversight.",
+        "Confirm 24 working hours vs one working day after each day remittance and ability to remit full proceeds despite theft/robbery/natural disaster; insure all cash outlets.",
+        "Prepare references: 3 water at 10,000+ meters each; 3 electricity at 40,000+ each; or 3 combined at 50,000+ both; plus 3 payment receipting at 9,000 accounts each, signed/dated/contactable and within 10 years.",
+        "Prepare and demonstrate all 7 architecture, 6 system and 3 integration presentation components; any zero in criterion/subcriterion disqualifies.",
+        "Model transaction/commission prices, no guaranteed monthly volumes, 2% non-local CSR and separate 2.5% SLA penalty; include 30-day invoice proof dependency, no set-off and first-year price lock."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-2005",
+      "slug": "mogale-city-iem-iwm-02-2027-240l-wheelie-bins",
+      "title": "Mogale City IEM (IWM) 02/2027: 240-litre refuse wheelie bins",
+      "issuer_name": "Mogale City Local Municipality",
+      "issuer_aliases": [
+        "Mogale City"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Three-year supply of 240-litre refuse wheelie bins in eight colours on an as-and-when-required basis, with no guaranteed volume. The V2 pack requires SANS 1494:2023 Edition 2.1 conformity and a 100% local-production/content threshold for plastic wheelie bins under MBD 6.2. Bidders must provide verifiable local-content declarations, manufacturer/SABS evidence and accept bidder-funded sample testing and possible whole-batch rejection.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "No grant and no guaranteed minimum order volume. The three-year arrangement is as-and-when-required. The schedule prices each bin colour, separate lids, a replacement axle and replacement wheels in units of one for rate comparison; those schedule quantities are not a forecast or minimum purchase commitment. Prices must include supply, delivery and off-loading. Rates are firm for the first 12 months; year-two/year-three adjustments require prior written municipal approval and may not exceed the published CPIX rate. The municipality may appoint multiple providers and allocate work by rotation and/or the Accounting Officer's discretion. A 2% CSR contribution applies to successful non-Mogale City providers, separate from the 2.5% performance/SLA penalty that may be applied for continued poor performance.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-03",
+      "closing_date": "2027-02-10",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [],
+      "business_stages": [
+        "STG-UNSPECIFIED"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "Mogale City / Krugersdorp"
+      ],
+      "sectors": [
+        "SEC-MANUFACTURING",
+        "SEC-ENVIRONMENT-WATER-WASTE"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-OPP-2026-1221-2005-BRIEF",
+          "label": "Attend the compulsory in-person briefing at the Mayoral Chamber, Mogale City Civic Centre, Krugersdorp, on 2027-01-19 at 11:00 and complete and sign the compulsory briefing attendance register. The tender's mandatory-documents section states that bids will not be considered from bidders who did not attend and complete the register. No virtual briefing is available.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK",
+          "due_at": "2027-01-19T11:00:00+02:00"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2005-CSD",
+          "label": "Submit a CSD registration report or summary report. The bidding entity and its directors must also provide a Municipal Rates and Taxes account not older than three months/90 days and not in arrears at closing. Where no rates account applies, use only the tender's specified alternative evidence: municipal service-charge statement, business lease/rental statement, ward-councillor/municipal confirmation or tribal-authority letter for informal/rural or tribal land, property-owner affidavit where operating from another person's premises, conveyancing-attorney letter for property being acquired, trustees' affidavit for a trust account, or spouse affidavit where the account is in the other spouse's name. The pack states no contract will be awarded where the bidder or its directors are more than three months in arrears.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2005-DOCS",
+          "label": "Complete the original, prescribed Mogale City forms (MBD 1, MBD 4, MBD 6.1, MBD 6.2 (local production/content), MBD 8 and MBD 9); provide the signed pricing schedule, signatory authority form or board resolution, and a signed JV agreement if applicable. The tender requires the complete original bid pack with no pages removed; forms must not be retyped, scanned or completed electronically and must be handwritten in black ink (pencil/erasable pen is invalid). Cross out pricing corrections in ink and initial each alteration. Any use of Tipp-Ex/correction fluid leads to immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2005-LOCAL-CONTENT",
+          "label": "Meet the 100% stipulated local-production/content threshold for the designated product 'Plastic Wheelie bins' under MBD 6.2, calculated using SATS 1286:2011: LC = [1 − x/y] × 100, where x is imported content in Rand and y is the bid price excluding VAT. MBD 6.2 must be completed and signed by the bidder's CFO or another legally responsible person formally nominated in writing by the CEO/senior member; this declaration cannot be delegated to an outside auditor/representative. Submit the signed MBD 6.2 certificate and Annex C summary schedule with the bid. Retain Annexures D and E (imported/local content supporting schedules) for at least five years for verification; if appointed, continuously update C, D and E using actual values through the contract. Any imported component/content must be fully disclosed and treated only as permitted by the SATS 1286:2011 exemption and calculation rules; do not assume unapproved imports are exempt. The municipality may verify local content, and incorrect/unverifiable declarations may trigger the stated procurement remedies. Do not subcontract in a way that reduces contract local content below 100%.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        },
+        {
+          "id": "GATE-OPP-2026-1221-2005-COMPONENTS",
+          "label": "Obtain written SCM clarification on how the 100% 'Plastic Wheelie bins' local-content threshold in MBD 6.2 applies to the separately priced lines in the pricing schedule: replacement plastic lids, solid rubber replacement wheels and the steel axle. The pack lists these as separate items but the MBD threshold names only plastic wheelie bins. Confirm whether local-content declarations are required per each separate product line or only the designated bin product, and how the exempted-imported-content fields in Annex C/D are to be applied to any non-plastic components. Do not infer the scope or assume imported spare components are exempt.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-OPP-2026-1221-2005-FUNCTIONALITY",
+          "label": "Functionality: 30 points; minimum qualifying score 20; each criterion must score above zero before 80/20 price/specific-goal scoring",
+          "description": "Functionality totals 30 and requires at least 20. The pack states that a zero-rated criterion results in rejection even if the overall 20-point threshold is achieved. Prior experience: one to three signed purchase orders for 240-litre wheelie bins, each supported by a corresponding supplier-letterhead delivery note matching quantity, score 5; four or more supported orders score 10; no matching PO/delivery-note evidence scores zero. Manufacturer relationship: a reseller/distributor supplies a signed valid manufacturer agreement or signed letter of intent for 5 points; if the bidder is the manufacturer, it supplies its signed confirmation on company letterhead for 10; no such document scores zero. SABS accreditation/compliance evidence for SANS 1494:2023 Edition 2.1 scores 10.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-80-20",
+          "label": "80/20 price and specific-goals preference system",
+          "description": "The tender uses 80 points for price and 20 for specific goals. Mogale City location receives 10 points, elsewhere in West Rand 6, elsewhere in Gauteng 4, and outside Gauteng 0; youth-owned enterprise 5 and women-owned enterprise 5, subject to the evidence and definitions in the tender pack. The 80/20 preference stage is reached only after a bidder meets functionality minimum 20/30 and avoids zero-rated criteria.",
+          "gate_type": "preference",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-OPP-2026-1221-2005-PACK"
+        }
+      ],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the current official tender pack and every addendum/corrigendum; verify that the copy used is the latest issuer version."
+        },
+        {
+          "step": 2,
+          "description": "Attend the compulsory in-person briefing on 2027-01-19 at 11:00 and retain proof of attendance."
+        },
+        {
+          "step": 3,
+          "description": "Complete CSD, bidder/director municipal account, MBD, signatory-authority, pricing and any opportunity-specific returnables."
+        },
+        {
+          "step": 4,
+          "description": "Complete a bid/no-bid assessment against the functionality, technical, local-content, reference and commercial requirements in the pack."
+        },
+        {
+          "step": 5,
+          "description": "Submit the complete physical bid to the Mogale City Civic Centre SCM Unit bid box before 2027-02-10 at 11:00 SAST; confirm any amendment to this route with the issuer."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Mogale City official opportunity notice",
+          "url": "https://mogalecity.gov.za/iem-iwm-02-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official full tender document",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IEM%20%28IWM%29%2002%20-%202027/TENDER%20DOCUMENT%20IEM%20%28IWM%29%20%2002-2027%20240L%20REFUSE%20WHEELY%20BINS%20V2.pdf?_t=1796282897",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Mogale City current tender index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "National Treasury eTender-hosted tender document V2 — IEM (IWM) 02/2027",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=0435aae0-a22a-4ae3-abe1-ace1f471359e.pdf&downloadedFileName=TENDER+DOCUMENT+IEM+%28IWM%29++02-2027+240L+REFUSE+WHEELY+BINS+V2.pdf",
+          "source_type": "official_tender_pack"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-MOG-INDEX",
+          "source_title": "Mogale City Local Municipality current tenders index",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T05:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required"
+          ],
+          "evidence_note": "Checked on 21 December 2026. The current issuer index lists this reference as an active tender with the closing date shown in the notice. The errata entries visible on the index at that time relate to other tender references; this does not establish that no addendum exists elsewhere."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2005-PACK",
+          "source_title": "Tender document V2: 240-litre refuse wheelie bins (80-page official pack)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IEM%20%28IWM%29%2002%20-%202027/TENDER%20DOCUMENT%20IEM%20%28IWM%29%20%2002-2027%20240L%20REFUSE%20WHEELY%20BINS%20V2.pdf?_t=1796282897",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "submission_method",
+            "briefing_required",
+            "briefing_datetime"
+          ],
+          "evidence_note": "The official tender pack was retrieved and reviewed for its invitation, scope, evaluation structure and key compliance conditions. The candidate remains internal-only: remaining detailed clause/annexure checks, latest addendum confirmation, independent review and editorial approval are outstanding. The official pack checklist calls for CSD registration evidence; municipal rates/taxes or service-charge evidence for the bidder and directors, with only the pack's stated alternatives where applicable; a complete original tender pack and prescribed MBD forms; signed pricing schedule; signatory authority/resolution; and JV agreement/member documentation where applicable. The checklist states that correction fluid/Tipp-Ex causes disqualification. The pack's mandatory-documents section explicitly requires attendance at the compulsory briefing and completion/signature of the attendance register, a completed and signed pricing schedule, signatory authority/board resolution and no missing pages; failure to adhere means the bid is not further evaluated. Its essential-documents checklist requires the specified official MBD forms, original handwritten black-ink completion, CSD report, dated municipal account/approved alternatives and supporting authority/JV evidence. Tipp-Ex/correction fluid leads to immediate disqualification. The 3-month account statement must not be in arrears at closing; the pack separately states no contract award if bidder/directors are more than 3 months in arrears. Cover-page/version recheck on 21 December 2026: issuer-hosted V2 (October 2026), 80 pages; confirmed against the issuer's live tender notice."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2005-DEEP-CLAUSES",
+          "source_title": "Mogale City IEM (IWM) 02/2027 V2 — local content, product specification, sampling, evaluation, pricing and performance clauses (pp.22–30 and 67–78)",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IEM%20%28IWM%29%2002%20-%202027/TENDER%20DOCUMENT%20IEM%20%28IWM%29%20%2002-2027%20240L%20REFUSE%20WHEELY%20BINS%20V2.pdf?_t=1796282897",
+          "published_date": "2026-12-03",
+          "accessed_at": "2026-12-21T05:50:00+02:00",
+          "supports_fields": [
+            "summary",
+            "amount_conditions",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "application_steps",
+            "evidence_items"
+          ],
+          "evidence_note": "Page-level reinspection of the V2 pack confirms MBD 6.2 threshold table specifies 100% for 'Plastic Wheelie bins'; MBD 6.2 formula under SATS 1286:2011 is LC=[1−x/y]×100 with x=imported content and y=bid price excluding VAT. Missing the declaration certificate and Annex C summary may result in disqualification; CFO or legally responsible person formally nominated in writing must sign and cannot delegate to external auditor/representative. Annex C submitted with bid; Annexures D/E supporting imported/local content schedules are retained for five years for verification, and successful bidder updates C/D/E actuals during contract. Subcontracting cannot reduce the overall content below threshold. MBD allows separately identifying exempted imported content; do not assume any product/component exemption without satisfying that process and tender/issuer requirements. Product specification: HDPE, impact-resistant, UV-stabilised, SANS 1494:2023 Edition 2.1; 4mm body wall ±0.5mm; date of manufacture and 6-digit serial moulded on both sides; white 'MOGALE CITY' engraving 70mm×50mm; minimum four reinforced webs plus honeycomb on lifting lip compatible with municipal compactor; width 580mm, height 1070mm, 240L; replaceable hinged same-material lids, two solid rubber wheels approx.200mm and solid galvanised tempered-steel axle; colours black/red/blue/green/yellow/white/grey/orange. No guaranteed quantities. Schedule prices eight colour variants, separate lids, axle and replacement wheel at unit quantity one; unit schedule is not volume commitment. Supply/delivery/offloading included. Delivery four weeks from official order; individual noncompliant/damaged bins replaced at supplier cost within two weeks. Up to four bins per colour per ordered batch may be SABS tested at bidder cost regardless of results; failed sample can cause entire batch to be rejected, collected and replaced in same quantity within four weeks. Functionality 30, min20, with zero rating in any criterion resulting in rejection. Experience scoring: 1–3 matching purchase order/delivery note pairs=5; 4+ =10. Manufacturer agreement/LOI=5 or manufacturer signed confirmation=10. SABS compliance evidence=10. Rates firm first 12 months; later CPIX adjustments require written approval. Municipality may appoint multiple providers and allocate work by rotation/Accounting Officer discretion. 2% nonlocal CSR and separate 2.5% performance penalty are in the pack. Continued poor performance can also lead to credit note, Treasury reporting for potential greylisting or termination."
+        },
+        {
+          "id": "SRC-MOG-INDEX-20261221",
+          "source_title": "Mogale City Local Municipality current tender index — official listing rechecked 21 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_procurement_index",
+          "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "official_links"
+          ],
+          "evidence_note": "The official Mogale City Tenders page, checked 21 December 2026, lists Mogale City IEM (IWM) 02/2027: 240-litre refuse wheelie bins as a current tender with closing date 2027-02-10 at 11:00. The same visible page has separate erratum posts for other tender references, but no erratum post matching this record's reference appears on that page at the time of check. This page-level result does not prove that no corrigendum/addendum exists on the eTender portal or in a separate attachment; a fresh direct eTender and issuer check remains required before bid submission or publication."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2005-ISSUER-REFRESH-20261221",
+          "source_title": "Mogale City issuer notice and current tender archive recheck — V2",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/iem-iwm-02-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The Mogale City official Tenders 2026 archive and individual issuer notice page were re-opened on 21 December 2026. The issuer page still advertises the tender as open with closing time 11:00 on 2027-02-10; compulsory briefing is 2027-01-19 at 11:00. The page's linked official tender pack is V2, issue month October 2026, 80 PDF pages, matching the document reviewed for this record. The current archive page displays errata notices for other bid references, but no matching erratum post for this exact reference is shown on the archive at this check. Absence from the visible archive does not establish absence of a separately published eTender addendum/corrigendum; verify direct tender reference and attachments immediately before any bid/submission or publication decision."
+        },
+        {
+          "id": "SRC-OPP-2026-1221-2005-ETENDER-LOOKUP-STATUS",
+          "source_title": "National Treasury eTender portal exact-reference search outcome — direct PDF URL not located",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "secondary_source_discovery_note",
+          "url": "https://www.etenders.gov.za/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T07:20:00+02:00",
+          "supports_fields": [
+            "evidence_items",
+            "official_links"
+          ],
+          "evidence_note": "Exact tender-reference searches of the indexed eTender portal were conducted on 21 December 2026. A directly indexed eTender PDF URL for this exact tender was not located in the available search results. This is a discovery limitation, not evidence that the tender is absent from eTender or that no addendum exists. The issuer-hosted notice and full PDF remain the primary sources. Before submission/publication, open the portal directly, search the exact tender number, and capture the live record plus all attachments/addenda."
+        },
+        {
+          "id": "OPP-2026-1221-2005-ISSUER-INDEX-RECHECK-20261223",
+          "source_title": "Mogale City official tender archive and individual issuer notice recheck — 23 December 2026",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/iem-iwm-02-2027/",
+          "published_date": null,
+          "accessed_at": "2026-12-23T00:30:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current Mogale City Tenders 2026 archive and this individual issuer notice were rechecked on 23 December 2026. The issuer continues to list this opportunity as open, with closing at 11:00 on 2027-02-10 and compulsory in-person briefing at 2027-01-19T11:00:00+02:00. No matching erratum for this exact reference is visible in the current archive. This is not proof that no separate eTender portal addendum/corrigendum exists. The exact-reference eTender attachment list must still be checked before publication or bid submission. This is an index/notice refresh only; it does not replace the full-pack review, independent review or editorial approval."
+        },
+        {
+          "id": "OPP-2026-1221-2005-ISSUER-PACK-RECHECK-20261223",
+          "source_title": "Mogale City official issuer-hosted tender pack — IEM (IWM) 02/2027 V2",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/IEM%20(IWM)%2002%20-%202027/TENDER%20DOCUMENT%20IEM%20(IWM)%20%2002-2027%20240L%20REFUSE%20WHEELY%20BINS%20V2.pdf?_t=1796282897",
+          "published_date": null,
+          "accessed_at": "2026-12-23T01:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "intake_status",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The individual Mogale City issuer notice and its linked V2 tender pack were opened on 23 December 2026. The issuer notice still lists the opportunity as open, closing 10 February 2027 at 11:00; the linked 80-page V2 pack confirms the current issuer-hosted version. A directly indexed eTender portal PDF/attachment list for this exact reference was not located in the current search. This is a discovery limitation, not proof that the portal listing or addenda do not exist. Keep exact-reference eTender attachment verification outstanding."
+        },
+        {
+          "id": "OPP-2026-1221-2005-ETENDER-PACK-20261223",
+          "source_title": "National Treasury eTender-hosted tender document V2 — IEM (IWM) 02/2027",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=0435aae0-a22a-4ae3-abe1-ace1f471359e.pdf&downloadedFileName=TENDER+DOCUMENT+IEM+%28IWM%29++02-2027+240L+REFUSE+WHEELY+BINS+V2.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T02:33:09+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The exact-reference National Treasury eTender download URL was located and the PDF content fetched on 23 December 2026. The document identifies tender IEM (IWM) 02/2027, V2, 80 pages, with the 10 February 2027 11:00 closing time and 19 January 2027 11:00 compulsory briefing. This confirms the eTender-hosted V2 pack itself. It does not establish the complete live portal attachment list or whether separate addenda/corrigenda are attached; those remain unverified."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T05:50:00+02:00",
+      "next_review_at": "2026-12-24",
+      "created_at": "2026-12-21T05:00:00+02:00",
+      "updated_at": "2026-12-23T02:33:09+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep V2 source audit on 21 December 2026 refined MBD 6.2 signature, calculation, declaration C/D/E, 5-year retention and subcontract controls; identified a further clarification point on whether the local-content threshold applies to separately priced spare lids, replacement wheels and axles. Added exact technical marking/dimension/weight? (weight not specified), sample testing/batch rejection, rate validity/adjustment, volume and multi-provider allocation, functionality scoring and 2.5% SLA penalty consequences. 23 December 2026 eTender recheck: exact-reference eTender-hosted PDF located and content fetched. The existence and content of the eTender-hosted pack are now confirmed; the complete live portal attachment list and separate addendum/corrigendum status remain unverified. This is source retrieval only, not a new full-pack review, independent review or editorial approval. 23 December 2026 targeted eTender V2 recheck: MBD 6.2 expressly sets a 100% local-production/content threshold for the designated product 'Plastic Wheelie bins' and describes calculation against the bid price excluding VAT. The same pack contains generic GCC spare-parts provisions, but the retrieved evidence does not establish whether separately priced spare lids, wheels or axles are treated as part of the designated product for threshold calculation. The precise application to those components therefore remains an unresolved clarification; do not state that all components independently require 100% local content or that the issue is resolved.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-19T11:00:00+02:00",
+      "attendance_prequalification": true,
+      "preparation_checklist": [
+        "Verify this tender is still open and the downloaded V2 tender pack is the latest version; check for every later addendum/corrigendum.",
+        "Attend the compulsory in-person briefing on 19 January 2027 at 11:00 and complete/sign the attendance register; a bidder who did not attend and sign the register will not be considered.",
+        "Prepare a SANS 1494:2023 Edition 2.1 compliant 240L HDPE bin design with exact dimensions, markings, wall tolerance, lid, wheels, axle and compactor compatibility; obtain the SABS certificate/mark evidence.",
+        "Complete MBD 6.2 and Annex C with a substantiated 100% local-content calculation for plastic wheelie bins; have it signed by the CFO or formally nominated legally responsible person, not an outside auditor/representative. Maintain Annex D/E supporting records for five years and update C/D/E actuals during contract if appointed.",
+        "Identify the manufacturer and country of manufacture; prepare signed manufacturer agreement/LOI (for reseller/distributor) or manufacturer confirmation letter; gather signed POs and matching delivery notes for 240L bins.",
+        "Obtain written SCM clarification on whether the 100% local-content requirement separately covers the price schedule lines for replacement lids, wheels and axles, and on what basis any imported non-plastic parts are to be declared.",
+        "Model testing expenses (up to four bins per colour, paid by bidder regardless of result), whole-batch collection/replacement within four weeks if selected samples fail, individual defect replacement within two weeks, and four-week normal delivery.",
+        "Price all 18 unit schedule rows (eight bin colours, eight separate lid colours, replacement axle and wheel) including supply, delivery and offloading; do not treat quantities of one per row as a forecast or guaranteed order volume.",
+        "Model the 2% non-Mogale City CSR contribution separately from the 2.5% performance/SLA penalty, and account for first-12-month rate lock and later CPIX adjustment only with prior written approval.",
+        "Complete CSD, current municipal account/tax evidence and prescribed original MBD documents; signed pricing schedule, signatory authority and complete page set; no correction fluid."
+      ]
+    }
+  ]
+}
