@@ -131,7 +131,7 @@ test("all published pages use refreshed stylesheet versions", () => {
     for (const match of html.matchAll(/href="\/(insights|community|newsletter|brand-gradient|divisions)\.css\?v=([^"]+)"/g)) {
       const stylesheet = match[1] + ".css";
       const expectedVersion = stylesheet === "insights.css" && relativePath === "index.html"
-        ? "20261221-tool-promo-mobile-spacing-1"
+        ? "20261223-stacked-intros-1"
         : expected.get(stylesheet);
       assert.equal(match[2], expectedVersion, relativePath + " must load the refreshed " + stylesheet);
     }
