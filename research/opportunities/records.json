@@ -6118,6 +6118,1013 @@
         "Use the physical/courier route if not submitting by email: original signed bid and matching USB to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, reception bid box; sign the delivery register.",
         "Before assuming qualification, resolve from publicly issued addendum the bank/NPS licence conflict, 70 versus 80 functionality threshold, blank preference point allocations and the 37,500 versus 46,500 transaction-volume mismatch. No email is required to obtain the public pack or submit physically, and no issuer email has been sent."
       ]
+    },
+    {
+      "id": "OPP-2026-1221-1029",
+      "slug": "transnet-pipelines-tpl-2026-06-0383-7086-rfp-contaminated-sites-remediation",
+      "title": "Transnet Pipelines TPL/2026/06/0383/7086/RFP: Contaminated-site remediation and rehabilitation contractor list",
+      "issuer_name": "Transnet SOC Ltd",
+      "issuer_aliases": [
+        "Transnet Pipelines"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Establishment of a three-year approved list of contractors for remediation and rehabilitation of environmentally contaminated sites at Transnet Pipelines facilities and its pipeline network in Gauteng, Mpumalanga, North West, Free State and KwaZulu-Natal. Work is required as and when needed; appointment to the approved list does not guarantee task orders or contract volume.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "The RFP does not state a guaranteed contract value or volume. The approved list is intended for call-off work as and when required during a three-year period; prequalification is not a guarantee of subsequent work.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-11-26",
+      "closing_date": "2027-01-12",
+      "closing_time": "14:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Gauteng",
+        "Mpumalanga",
+        "North West",
+        "Free State",
+        "KwaZulu-Natal"
+      ],
+      "locations": [
+        "Transnet Pipelines facilities and pipeline network in the listed provinces"
+      ],
+      "sectors": [
+        "SEC-ENVIRONMENT-WATER-WASTE",
+        "SEC-ENGINEERING-ENERGY"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1007-A",
+          "label": "Provide at least two valid Professional Driving Permits in Category D for dangerous-goods transportation and the required proof that the trucks used are registered as dangerous-goods carriers, including the D-category operator-card/licence-disc evidence specified for the super-sucker trucks.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "GATE-1007-B",
+          "label": "Provide proof of registration of the proposed Safety Officer with SACPCMP or SAIOSH, as specified in the tender pack.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "GATE-1007-C",
+          "label": "Achieve at least 70 points out of 100 in the functionality evaluation; a bidder below the minimum is non-responsive and is not evaluated further.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1007-A",
+          "label": "Technical resources, equipment and specialist capacity",
+          "description": "The functionality evaluation examines the required remediation equipment and resources, including heavy plant and tipper/side-tip/skip trucks, together with the proposed personnel and environmental expertise. The tender pack lists requirements including four TLBs, two excavators, two rotovator/rotary-tiller machines and eight tipper/side-tipper/skip trucks. Check the complete equipment schedule and documentary proof requirements before bidding.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        },
+        {
+          "id": "SCORE-1007-B",
+          "label": "Relevant contaminated-soil remediation and rehabilitation experience",
+          "description": "The pack evaluates experience in remediation/rehabilitation of petroleum-hydrocarbon contaminated soil, including evidence of projects involving at least 200 cubic metres, supported by reference letters on client letterhead or completion certificates as specified.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1007-A"
+        }
+      ],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete RFP pack free of charge from the National Treasury eTender Publication Portal and review the tender data, returnable schedules, framework agreement and scope of services."
+        },
+        {
+          "step": 2,
+          "description": "Check the organisation's dangerous-goods permits, Safety Officer registration, heavy equipment, truck fleet, environmental expertise and contaminated-soil remediation references against every prequalification and functionality requirement."
+        },
+        {
+          "step": 3,
+          "description": "Open Transnet's official website, select TENDERS, follow the link to its new eTender Portal, then use the Advertised Tenders and Sign In/Register functions to create or access the bidder's own company profile."
+        },
+        {
+          "step": 4,
+          "description": "Use that company profile to log an Intent to Bid and upload the required tender documents against this RFP. The pack says bids must be uploaded through the Transnet e-Tender Submission Portal and emailed bids are not accepted."
+        },
+        {
+          "step": 5,
+          "description": "Submit before 12 January 2027 at 14:00 SAST. Transnet advises bidders to complete uploads at least one day before closing."
+        }
+      ],
+      "submission_method": "procurement_portal",
+      "official_links": [
+        {
+          "label": "Full official Transnet Pipelines RFP pack on National Treasury eTender",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=29058e04-14b7-44e4-8e58-4b4d5d62bc0e.pdf&downloadedFileName=Nov+Final+Merged+PDF.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Transnet official website and eTender Portal entry point",
+          "url": "https://www.transnet.net/",
+          "source_type": "issuer_procurement_portal"
+        },
+        {
+          "label": "National Treasury eTender Publication Portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1007-A",
+          "source_title": "Transnet Pipelines RFP TPL/2026/06/0383/7086/RFP – full tender pack",
+          "source_issuer": "Transnet SOC Ltd",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=29058e04-14b7-44e4-8e58-4b4d5d62bc0e.pdf&downloadedFileName=Nov+Final+Merged+PDF.pdf",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "summary",
+            "geography_scope",
+            "mandatory_gates",
+            "scored_criteria",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official 95-page RFP pack confirms issue date 26 November 2026, close 12 January 2027 at 14:00, a three-year approved contractor list covering Gauteng, Mpumalanga, North West, Free State and KwaZulu-Natal, and electronic submission through Transnet's self-service e-Tender Submission Portal. The pack instructs bidders to register their own company profile, log an Intent to Bid and upload documents; emailed bids are not accepted. It sets prequalification requirements for two Category D PrDPs/dangerous-goods truck registration and a registered Safety Officer, plus a 70/100 functionality threshold. Equipment and specialist-experience details are recorded in the scoring criteria. The clarification meeting is labelled non-compulsory, but its front-page table gives 8 December while the narrative text says 8 October and asks for email RSVP by 5 December; this conflict is retained as an editorial caveat, not an application gate."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:08:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T17:08:00+02:00",
+      "updated_at": "2026-12-21T17:08:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The application route itself is a public self-service Transnet e-Tender Submission Portal; bidders register a company profile, log an Intent to Bid and upload documents without emailing the issuer. However, the non-compulsory clarification meeting date conflicts within the tender pack (front matter: 8 December 2026; narrative: 8 October 2026) and the optional RSVP required email by 5 December. Do not treat the meeting RSVP as compulsory or direct applicants to email. Keep unpublished pending independent review of the full pack and any publicly posted addenda. An approved-list appointment is not a guaranteed contract or work volume.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the organisation can meet the Category D dangerous-goods permit and truck-registration prequalification requirements.",
+        "Prepare the Safety Officer's SACPCMP or SAIOSH registration evidence.",
+        "Check the complete tender schedule for the specified TLBs, excavators, rotovators/rotary tillers and tipper/side-tip/skip trucks, including ownership or lease evidence.",
+        "Prepare the environmental specialist CVs and evidence of contaminated-soil remediation/rehabilitation projects, including the minimum project volume and reference or completion evidence required by the pack.",
+        "Confirm functionality evidence can reach the 70-point minimum.",
+        "Register the bidder's own company profile on Transnet's eTender Portal, log an Intent to Bid and upload the response before the deadline.",
+        "Do not assume placement on the approved list guarantees call-off work."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1030",
+      "slug": "gauteng-gde-gt-gde-047-2026-learner-educator-furniture",
+      "title": "Gauteng Department of Education GT/GDE/047/2026: Learner and educator furniture supply and delivery",
+      "issuer_name": "Gauteng Department of Education",
+      "issuer_aliases": [
+        "GDE",
+        "Gauteng Education"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "Appointment of service providers to supply and deliver learner and educator furniture to Gauteng Department of Education institutions for a fixed three-year term. Suppliers may select the Gauteng regions for which they are bidding. The tender requires substantial furniture-manufacturing workshop, equipment, transport, staffing, technical-standard and delivery capacity.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": "ZAR",
+      "amount_description": null,
+      "amount_conditions": "The reviewed tender documents do not state an overall contract value or guaranteed order volume. Pricing must be completed in the official Section 2 schedule.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-15",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "GDE Warehouse, 649 Rood Street, Hermanstad, Pretoria, and designated Gauteng schools"
+      ],
+      "sectors": [
+        "SEC-MANUFACTURING",
+        "SEC-EDUCATION-TRAINING"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1008-A",
+          "label": "Submit duly completed and signed original Section 1 and Section 2 tender documents, including the pricing schedule, with all pages included. A joint venture, consortium or partnership must include the required signed and dated teaming agreement.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-B",
+          "label": "Provide proof relating to the Furniture Manufacturing Workshop (FMW): title deed or other ownership document, proof of financing, or a lease agreement signed by both parties where the bidder is not the owner.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-C",
+          "label": "Provide ownership or valid lease evidence for at least one item of machinery in each of the four specified manufacturing categories: panel processing; solid wood and structure; finishing and support; and metal working.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "GATE-1008-D",
+          "label": "Score at least 70 out of 100 in the functionality evaluation. Shortlisted bidders are also subject to a site visit and must score at least 40 out of 60 in that separate site-visit evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1008-A",
+          "label": "Manufacturing and delivery capacity",
+          "description": "The tender evaluates the manufacturing workshop and machinery, and requires evidence for three trucks each with tare weight of at least 8,000 kg and GVM no more than 16,000 kg. It also specifies at least three drivers with Code C1 or higher licences and valid PrDP Goods Category G permits. Truck ownership, lease or letter-of-intent evidence and roadworthy documentation are specified in the pack.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        },
+        {
+          "id": "SCORE-1008-B",
+          "label": "Human resources and project management",
+          "description": "The tender calls for one Project Manager with an NQF level 5 qualification in Project Management and at least three years' project-management experience; one Administrator with at least NQF level 4; four carpenters with Trade Test Certificates; and four welders with Trade Test Certificates. Erratum 1 corrects the Project Manager criterion allocation to 10 points.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-C"
+        },
+        {
+          "id": "SCORE-1008-C",
+          "label": "Furniture supply and delivery references",
+          "description": "The pack asks for five signed reference letters on client letterhead for completed furniture supply-and-delivery projects in the previous five years. The scoring table assigns 25 points for five qualifying letters and zero points for no reference letter; each accepted letter must include the specified project details, scope, dates and signature.",
+          "gate_type": "scored",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1008-A"
+        }
+      ],
+      "preferences": [],
+      "exclusions": [],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the tender documents from the National Treasury eTender Publication Portal or the Gauteng Provincial Government advertised open tenders portal. The tender pack lists email as an alternative document-request route, but public portal access is available and an email request is not necessary."
+        },
+        {
+          "step": 2,
+          "description": "Review Section 1, Section 2A/pricing schedules, Annexure A, the official Questions and Answers document and Erratum 1 together. Erratum 1 replaces specified furniture descriptions, sets a maximum four-week delivery lead time from purchase order, and corrects the Project Manager points allocation and criteria."
+        },
+        {
+          "step": 3,
+          "description": "Assess whether the bidder can evidence the Furniture Manufacturing Workshop, the four machinery categories, three qualifying trucks, three qualifying drivers, required personnel, SANS compliance and the required furniture-project references."
+        },
+        {
+          "step": 4,
+          "description": "Complete the official Section 1 and Section 2 documents separately, include every page, all signatures and the required pricing and supporting documents."
+        },
+        {
+          "step": 5,
+          "description": "The official Questions and Answers document confirms that submission is physical hardcopy only. The downloaded Section 1 copy reviewed for this record appears to leave the SBD1 tender-box location field blank even though the Q&A refers bidders to that page; verify the complete official submission address from a publicly available issuer document before arranging delivery. Do not email the bid."
+        },
+        {
+          "step": 6,
+          "description": "The official Q&A confirms the closing deadline is 15 January 2027 at 11:00. Late bids are not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official GT/GDE/047/2026 Section 1 tender document",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=3f698fe4-e037-4ad8-b99e-d837c08e84be.pdf&downloadedFileName=GT+GDE+047+2026+-+Section+1.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official Gauteng Department of Education Questions and Answers",
+          "url": "https://www.etenders.gov.za/Home/Download/?blobName=cd05ae45-a238-4a23-86aa-40cef2b4a625.pdf&downloadedFileName=Questions+%26+Answers++GT+GDE+047+2026.pdf",
+          "source_type": "official_clarification"
+        },
+        {
+          "label": "Official GT/GDE/047/2026 Erratum 1",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=a431a123-6a35-4151-a0cb-b3c27cc5ddf0.pdf&downloadedFileName=Erratum+1+GT+GDE+047+2026.pdf",
+          "source_type": "official_corrigendum"
+        },
+        {
+          "label": "Gauteng Provincial Government advertised open tenders portal",
+          "url": "https://e-tenders.gauteng.gov.za/Pages/Advertised-Open-Tenders.aspx",
+          "source_type": "issuer_procurement_portal"
+        },
+        {
+          "label": "National Treasury eTender Publication Portal",
+          "url": "https://www.etenders.gov.za/",
+          "source_type": "official_procurement_portal"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1008-A",
+          "source_title": "GT/GDE/047/2026 Section 1 – invitation, scope, eligibility, requirements and evaluation",
+          "source_issuer": "Gauteng Department of Education",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=3f698fe4-e037-4ad8-b99e-d837c08e84be.pdf&downloadedFileName=GT+GDE+047+2026+-+Section+1.pdf",
+          "published_date": "2026-10-23",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "geography_scope",
+            "mandatory_gates",
+            "scored_criteria",
+            "application_steps",
+            "submission_method",
+            "briefing_required",
+            "amount_conditions"
+          ],
+          "evidence_note": "Official 75-page Section 1 reviewed. Confirms three-year furniture supply and delivery scope, Gauteng delivery locations, Furniture Manufacturing Workshop ownership/lease/financing evidence, machinery in four manufacturing categories, three qualifying trucks and three drivers, specified project and production personnel, SANS standards, a 70/100 functionality threshold and a later site-visit threshold of 40/60 for shortlisted bidders. The document identifies a 12-month warranty and delivery to the GDE Warehouse at 649 Rood Street, Hermanstad, Pretoria, or designated schools. The extracted first-page SBD1 tender-box location field appears blank in the copy reviewed."
+        },
+        {
+          "id": "SRC-1008-B",
+          "source_title": "GT/GDE/047/2026 official Questions and Answers",
+          "source_issuer": "Gauteng Department of Education",
+          "source_type": "official_clarification",
+          "url": "https://www.etenders.gov.za/Home/Download/?blobName=cd05ae45-a238-4a23-86aa-40cef2b4a625.pdf&downloadedFileName=Questions+%26+Answers++GT+GDE+047+2026.pdf",
+          "published_date": "2026-12-14",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "closing_date",
+            "closing_time",
+            "submission_method",
+            "applicant_types",
+            "application_steps"
+          ],
+          "evidence_note": "Official public Q&A confirms physical hardcopy submission only and closing on 15 January 2027 at 11:00. It says any interested bidders may apply and that non-manufacturers are not automatically excluded; however, non-owners of the Furniture Manufacturing Workshop must comply with the workshop lease/financing evidence requirement. The Q&A directs bidders to the SBD1 address on Section 1 page 1, which should be rechecked against a complete public issuer copy because that field appeared blank in the downloaded document reviewed."
+        },
+        {
+          "id": "SRC-1008-C",
+          "source_title": "GT/GDE/047/2026 Erratum 1",
+          "source_issuer": "Gauteng Department of Education",
+          "source_type": "official_corrigendum",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=a431a123-6a35-4151-a0cb-b3c27cc5ddf0.pdf&downloadedFileName=Erratum+1+GT+GDE+047+2026.pdf",
+          "published_date": "2026-12-14",
+          "accessed_at": "2026-12-21T17:08:00+02:00",
+          "supports_fields": [
+            "scored_criteria",
+            "application_steps",
+            "summary"
+          ],
+          "evidence_note": "Official Erratum 1 replaces specified learner/educator furniture specifications, changes the delivery lead time to no more than four weeks from receipt of the purchase order, and corrects the Project Manager functionality criterion to a minimum NQF level 5 Project Management qualification and at least three years' project-management experience, with the criterion allocated 10 points. Other tender conditions remain unchanged."
+        }
+      ],
+      "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
+      "verified_at": "2026-12-21T17:08:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T17:08:00+02:00",
+      "updated_at": "2026-12-21T17:08:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The public Q&A confirms any interested bidder may submit and non-manufacturers are not automatically disqualified, but a bidder that does not own the Furniture Manufacturing Workshop must meet the lease/financing evidence rule; manufacturing machinery, vehicle, staffing, functionality and later site-visit requirements remain material. This is not a simple reseller opportunity. The Section 1 copy retrieved for review appears to have a blank SBD1 tender-box location field while the Q&A tells bidders to use that address. Do not publish or direct submission until the exact physical address is confirmed from a complete official public notice/document. No issuer email was sent.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the exact physical tender-box address from a complete official issuer document before arranging delivery.",
+        "Check the bidder's Furniture Manufacturing Workshop ownership evidence, signed lease or financing documentation.",
+        "Confirm access to at least one qualifying machine in each of the four manufacturing categories and prepare ownership/lease evidence.",
+        "Confirm three qualifying trucks, vehicle records, roadworthy certificates and three Code C1-or-higher drivers with PrDP Goods Category G.",
+        "Prepare the Project Manager CV and NQF level 5 Project Management qualification plus three years of experience.",
+        "Prepare the Administrator, four carpenters and four welders' required qualifications and trade certificates.",
+        "Prepare five qualifying signed furniture supply-and-delivery reference letters to target all 25 company-experience points.",
+        "Prepare the project methodology, logistics plan, risk-mitigation strategies and SANS-compliant quality controls.",
+        "Apply Erratum 1's corrected furniture specifications and four-week maximum delivery lead time.",
+        "Complete both official tender sections and the pricing schedule, and deliver sealed physical hardcopy by 15 January 2027 at 11:00."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1027",
+      "slug": "dffe-b021-26-27-regional-security-services",
+      "title": "DFFE-B021 (26-27): Physical security services at DFFE offices in Eastern Cape, Western Cape, North West and Limpopo",
+      "issuer_name": "Department of Forestry, Fisheries and the Environment",
+      "issuer_aliases": [
+        "DFFE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "DFFE invites security providers to deliver physical guarding, access control, patrols and incident reporting at designated offices in the Eastern Cape, Western Cape, North West and Limpopo for 36 months. Work involves gate access/egress, monitoring parking areas, premises patrols, enforcing DFFE security protocols, recording incidents, emergency response, evacuation/first-aid/fire-safety preparedness and compliance with the National Bargaining Council for the Private Security Sector (NBCPSS). The tender allows bidders to select one or more of the four provinces, but a provider bidding for multiple provinces must demonstrate capacity for each and provide a separate pricing schedule for every selected province. Each province requires a different project leader. This is a labour-intensive multi-site contract; it is distinct from DFFE-B020 in PR #87, which covers Gauteng and North West.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated contract value or minimum monthly revenue is stated. The pricing schedules are by province and require per-guard rates, monthly totals and annual totals for Years 1–3, VAT inclusive. DFFE may negotiate with recommended providers. Bidders must price in compliance with the latest applicable NBCPSS Main Collective Agreement and include statutory/collective employment costs, uniforms, tools and equipment.",
+      "amount_conditions": "36 months from the later of signature of the SLA by both parties or issuance of the official purchase order. Offer validity is 120 days. The bidder must choose provinces in Table 1 and provide a separate price schedule for each selected province. No minimum contract hours or guaranteed workload is stated separately.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-15",
+      "closing_date": "2027-02-12",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-PROVINCE",
+      "provinces": [
+        "Eastern Cape",
+        "Western Cape",
+        "North West",
+        "Limpopo"
+      ],
+      "locations": [
+        "Eastern Cape: Bisho Office, 4 Muir Street Southernwood East London, 13 Phillip Frame Road Waverley Office Park East London",
+        "Western Cape: Foretrust Building, 10 Martin Hammerschlag Way Foreshore Cape Town; East Pier 1 & 2, 11 East Pier Road Cape Town; Saldanha Office, Main Harbour Saldanha Bay",
+        "North West: 58 Molopo Road, Mahikeng",
+        "Limpopo: Nylsvley Nature Reserve Storeroom, Modimolle; Modimolle Office, 35 Chris Hani Street; Makhado Storeroom, 110 Munnik Street; Tzaneen Storeroom, Voortrekker Street"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1027-A",
+          "label": "Submit a valid PSIRA registration certificate for the security-service provider company.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-B",
+          "label": "Submit current individual PSIRA registration certificates for every company director/owner, each showing at least Grade B registration.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_ownership",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-C",
+          "label": "Submit a valid bank letter with bank date stamp and signature confirming a minimum Grade B bank rating.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-D",
+          "label": "Submit a valid COIDA/Workman's Compensation Letter of Good Standing.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-E",
+          "label": "Submit proof of registration and a current Letter of Good Standing from the National Bargaining Council for the Private Security Sector (NBCPSS) and Affinity Health. If an alternative health-insurance arrangement is used, provide the valid letter of exception from the Bargaining Council.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-F",
+          "label": "Submit proof of valid Private Security Services Provident Fund (PSSPF) registration or proof of an applicable exemption.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-G",
+          "label": "Provide pricing aligned with the latest applicable NBCPSS Main Collective Agreement, with a copy of the wage rates used attached to the pricing schedule.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-H",
+          "label": "For every province selected, submit proof of an operational office in that province. Acceptable evidence includes municipal property rates/taxes in the company/director's name not older than three months, a valid lease agreement, or a stamped letter from Tribal/Traditional Authorities where applicable. DFFE reserves the right to verify office premises and supporting infrastructure such as two-way radio base stations.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_province",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-I",
+          "label": "Submit valid public-liability insurance with minimum cover of R5 million.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-J",
+          "label": "If bidding for more than one province, submit a single master bid document but demonstrate capacity and resources for every selected province, provide separate pricing schedules per province, and nominate a different project leader for each province. The project leader for each province must hold the relevant PSIRA physical-security-guarding qualification and be supported by a separate detailed CV showing experience.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_proposed_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-K",
+          "label": "Provide the master bid document bound, one matching USB electronic copy, B-BBEE certificate or qualifying sworn affidavit, CSD report or SARS TCS PIN, signed SBD1, SBD3.3, SBD4, SBD6.1, authority-to-sign letter and completed Consent and Indemnity Form (Annexure C). A JV/consortium must provide a signed agreement, relevant accreditation/credentials in joint-entity name signed by both parties, and the required supporting documents.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        },
+        {
+          "id": "GATE-1027-L",
+          "label": "Physically lodge the master original and matching USB copy in the bid box at DFFE, The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, by 12 February 2027 at 11:00 SAST. Optional clarification enquiries may be emailed at least seven calendar days before closing, but email is not required to obtain the public documents or submit the bid.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1027-A",
+          "label": "Functionality: 100 points; minimum threshold 60",
+          "description": "Proposed project plan/methodology/management (20 points): structured work breakdown, defined objectives, time-bound milestones/deliverables, detailed timeframes, resource allocation and risk management; full coverage of all six scores maximum. Project Leader qualifications (25 points): a different leader for each selected province, with Grade A PSIRA qualification 5, Grade B 4, no/below B 0. Project Leader experience (25 points): physical-security-guarding project-lead experience 5+ years=5, 4–<5=4, 3–<4=3, 2–<3=2, 1–<2=1, below 1=0. Company track record (30 points): successfully completed guarding projects for a period of 36 months or more, each backed by a signed positive client reference letter; five projects=full 30, four=24, three=18, two=12, one=6, none=0. Minimum 60/100 required to progress to price/preference evaluation.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1027-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "The tender states the 80/20 preference point system. The specified-goal table allocates 20 points where the bidder has more than 50% ownership by Black people, women or persons with disabilities; a bidder at 50% or below receives zero. Submit completed SBD6.1, current B-BBEE verification certificate or qualifying sworn affidavit and CSD report to claim points.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1027-A"
+        }
+      ],
+      "exclusions": [
+        "Failure to meet any mandatory PSIRA, bank rating, COIDA, NBCPSS/Affinity Health, PSSPF, wage-rate, provincial-office or R5m public-liability requirement results in disqualification.",
+        "A provider bidding for multiple provinces must submit a different project leader for each selected province; the same person cannot be allocated to more than one project leader role for scoring.",
+        "A bidder that scores below 60/100 on functionality does not progress to price and preference evaluation.",
+        "Prices must include all applicable statutory/collective labour costs, uniforms, tools of trade, radios, emergency response equipment and operating costs."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the complete official DFFE-B021 (26-27) tender pack directly from DFFE's public tenders register. The pack is publicly accessible; no email request, credentials or email application are required."
+        },
+        {
+          "step": 2,
+          "description": "Choose one or more provinces from Eastern Cape, Western Cape, North West and Limpopo. For each province selected, confirm the provider has operational office evidence and enough staff, response vehicles, radios and supervisors to deliver its listed shifts. One master bid is used for multiple provinces, but separate provincial pricing schedules and a different project leader for each province are required."
+        },
+        {
+          "step": 3,
+          "description": "Prepare the valid PSIRA company registration and Grade B or higher PSIRA registrations for all owners/directors, plus a valid Grade B bank-rating letter."
+        },
+        {
+          "step": 4,
+          "description": "Prepare COIDA Letter of Good Standing, NBCPSS and Affinity Health registration/good standing (or permitted alternative-health-insurance exemption), PSSPF registration/exemption, and proof of an operational office in every selected province."
+        },
+        {
+          "step": 5,
+          "description": "Obtain and submit public-liability insurance with minimum cover of R5 million. Prepare the rates aligned to the latest NBCPSS Main Collective Agreement and attach the wage schedule used."
+        },
+        {
+          "step": 6,
+          "description": "Prepare a detailed security project plan with structured work breakdown, objectives, milestones/deliverables, timeline, resource allocation and risk mitigation. Cover access/egress control, guarding, patrols, incident registers, evacuation, first aid, fire safety, security policy compliance and staff training."
+        },
+        {
+          "step": 7,
+          "description": "Nominate a separate project leader for each selected province, each with relevant PSIRA Grade B or A physical-security-guarding qualification and detailed CV. Grade A receives 5 qualification points and Grade B receives 4; 5+ years of guarding project-lead experience earns full experience points."
+        },
+        {
+          "step": 8,
+          "description": "Compile signed positive company reference letters for completed security-guarding contracts that lasted at least 36 months each. Five qualifying projects with five references earn the full 30 company-experience points; fewer projects score progressively less."
+        },
+        {
+          "step": 9,
+          "description": "Complete SBD1, SBD3.3, SBD4, SBD6.1, CSD/tax records, B-BBEE certificate or qualifying sworn affidavit, authority-to-sign letter and Consent and Indemnity Form (Annexure C). For a JV/consortium, include the signed agreement and the joint-entity accreditation/credential requirement as applicable."
+        },
+        {
+          "step": 10,
+          "description": "Price each selected province separately for Years 1–3, including all Grade C personnel, day/night shifts, uniforms, NBCPSS rates, radios, tools, response vehicles, emergency kit, training, VAT and other operating costs. No travel between a staff member's home and the DFFE office is reimbursed."
+        },
+        {
+          "step": 11,
+          "description": "The non-compulsory Microsoft Teams briefing is scheduled for 19 January 2027 from 11:00 to 12:30. Attendance is not compulsory; if attending virtually, provide supplier details in the Teams chat so the attendance register can be verified."
+        },
+        {
+          "step": 12,
+          "description": "Submit one bound master original and a matching electronic USB copy to DFFE's bid box at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane, before 12 February 2027 at 11:00 SAST. Optional written clarification questions may be emailed at least seven calendar days before close; no email is required to access the documents or submit. No issuer email was sent."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official DFFE-B021 (26-27) full tender pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb021.26.27physicalsecurityservices.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "DFFE official tenders register",
+          "url": "https://www.dffe.gov.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1027-A",
+          "source_title": "DFFE-B021 (26-27) – Physical Security Services at DFFE offices in Eastern Cape, Western Cape, North West and Limpopo",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "official_tender_pack",
+          "url": "https://www.dffe.gov.za/sites/default/files/tenders/dffeb021.26.27physicalsecurityservices.pdf",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T19:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official DFFE-B021 (26-27) PDF was accessed, read and inspected via text lines on 21 December 2026. The PDF screenshot endpoint was attempted on cover and evaluation pages but returned an internal inaccessible-PDF error; key facts are supported by readable PDF text and cross-checked against the official DFFE tenders register. The cover and SBD1 state bid DFFE-B021 (26-27), close 12 February 2027 at 11:00, a non-compulsory Microsoft Teams briefing 19 January 2027 11:00–12:30, 120-day bid validity and physical bid-box submission at The Environment House, 473 Steve Biko Road, corner Soutpansberg and Steve Biko Road, Arcadia, Pretoria/Tshwane. Enquiries/clarifications may be emailed to Tenders@dffe.gov.za at least 7 calendar days before close; the full PDF is public and no email is required for access or bid submission. The DFFE official tender-register table uses MM/DD/YYYY date format (also seen for DFFE-B020, B022 and B025) and lists DFFE-B021 as 02/12/2027 at 11:00, matching the PDF's 12 February 2027 date; it is not a DD/MM ambiguity. Service runs 36 months and covers offices in four provinces. Bidders can choose one or more provinces; a single bid document applies to multiple provinces if capacity is demonstrated, with separate pricing schedule per province and a different project leader for each province. Must show an operational office in every province bid for. Staffing shown in schedules: Eastern Cape Bisho 6, East London Muir 3, Waverley 1; Western Cape Cape Town Foretrust 6, East Pier 6, Saldanha 6; North West Mahikeng 1; Limpopo Nylsvley 3, Modimolle 3, Makhado 3, Tzaneen 3. All personnel are Grade C unarmed. Mandatory requirements include valid PSIRA company registration; Grade B individual PSIRA for all directors/owners; bank letter Grade B; COIDA good standing; NBCPSS and Affinity Health registration/good standing (or valid Bargaining Council exception for alternative insurance); PSSPF registration/exemption; wage rates aligned to latest NBCPSS Main Collective Agreement; proof of operational office per selected province; R5m public liability. Each shift's security staff must have evacuation/first-aid/fire-safety training. Equipment costs including handcuffs, whistles, occurrence/pocket books, registers, baton, reflective vest, radios, phone, torches, first-aid, breathalyser and response vehicle included; uniforms included. Phase 1 admin requires bound master bid, matching USB, B-BBEE certificate/affidavit and CSD/tax, SBD1/SBD3.3/SBD4/SBD6.1, joint venture agreement if relevant, authority-to-sign, consent/indemnity. Mandatory phase 2 failure is disqualification. Functionality threshold 60%. Scoring total 100: project plan/methodology 20 (six subheadings: work breakdown, defined objectives, milestones/deliverables, timeframes, resources, risk management); project leader qualification 25 (Grade A =5, Grade B=4, none/below B=0, different leader per selected province); project leader experience 25 (5+ years=5, 4–<5=4, 3–<4=3, 2–<3=2, 1–<2=1, <1=0); company guarding track record 30 (5 completed guarding projects each at least 36 months and five signed positive references gets full, progressive 6 pts per qualifying project). Preference 80/20, specific goal gives 20 points where >50% ownership by Black people OR Women OR people with disabilities; 0 for ≤50%. The pricing schedules have yearly price per guard and annual totals per selected province; all prices VAT inclusive and no home-to-office travel reimbursed. No fixed contract value stated. Contract commences from the later of SLA signing or official purchase order."
+        },
+        {
+          "id": "SRC-1027-B",
+          "source_title": "DFFE official tenders register – DFFE-B021 (2026/2027)",
+          "source_issuer": "Department of Forestry, Fisheries and the Environment",
+          "source_type": "issuer_procurement_index",
+          "url": "https://www.dffe.gov.za/tenders",
+          "published_date": "2026-12-15",
+          "accessed_at": "2026-12-21T19:45:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "intake_status"
+          ],
+          "evidence_note": "Official DFFE tenders page accessed 21 December 2026. Under 2026 open tenders it lists DFFE-B021 (2026/2027), advert date 15 December 2026, closing date/time 02/12/2027 - 11:00, and the same physical security services in Eastern Cape, Western Cape, North West and Limpopo with a non-compulsory Teams session on 19 January 2027 11:00–12:30. DFFE page uses MM/DD/YYYY formatting consistently on DFFE-B020 (02/08/2027), DFFE-B022 (02/15/2027) and DFFE-B025 (02/17/2027); thus 02/12/2027 maps to 12 February 2027."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T19:45:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T19:45:00+02:00",
+      "updated_at": "2026-12-21T19:45:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate, distinct from DFFE-B020 in PR #87 which covers Gauteng and North West (Pretoria/Brits). DFFE-B021 is a separate tender for Eastern Cape, Western Cape, North West and Limpopo. It passes the no-email rule: full bid PDF is publicly downloadable; the bidder can submit physically to the DFFE bid box with original master document and matching USB. Email is only optional written clarification contact at least seven calendar days before close; no email is required to obtain the pack or submit. No issuer email was sent. The cover/SBD1 and SBD3.3 agree on closing 12 February 2027 at 11:00. DFFE tender register displays 02/12/2027, which uses MM/DD/YYYY format, as shown by adjacent B020=02/08, B022=02/15, B025=02/17 and corresponds to 12 February, so no real deadline conflict. Tender allows province selection: one bid document for multiple provinces, but separate pricing schedules and sufficient resources per province; the project leader must be different in each selected province. Bidder requires operational office per selected province. This is a specialist labour-intensive security guarding contract, all officers Grade C unarmed, with province staffing tables and shift details. The same corporate group or ownership/directors may have a prior DFFE-B020 security service proposal; ensure independent delivery capacity and no double-counting of regional resources if bidding both DFFE B020 and B021. Do not infer cross-award prohibition; this is an internal capacity risk. The PDF screenshot renderer returned an internal error, so full-pack visual screenshot inspection was not completed; facts were checked against the extracted official PDF text plus the official DFFE tenders register. Keep PUB-VERIFICATION-REQUIRED until an independent reviewer checks province staffing, every Annexure A pricing schedule, all mandatory documents, and any current public addenda.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": true,
+      "briefing_datetime": "2027-01-19T11:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Choose one or more provinces (Eastern Cape, Western Cape, North West, Limpopo); confirm a valid operational office in every selected province and capacity for the relevant posts and 12-hour shifts.",
+        "For multiple provinces, prepare one master bid document, separate provincial price schedules, and a different PSIRA-qualified project leader for each selected province.",
+        "Prepare a valid PSIRA company registration and Grade B or higher PSIRA certificates for all company owners/directors.",
+        "Obtain a valid bank letter confirming at least Grade B rating, COIDA Letter of Good Standing, NBCPSS and Affinity Health registrations/good standing (or accepted exception), PSSPF registration/exemption, and R5m public-liability cover.",
+        "Prepare wage-rate calculations consistent with the latest NBCPSS Main Collective Agreement and attach the applicable rate schedule.",
+        "Compile recent operational-office proof for every chosen province: municipal rates/taxes not older than three months, lease or stamped traditional-authority letter where appropriate.",
+        "Develop a detailed security project plan addressing all six scored headings: work breakdown, measurable objectives, time-bound deliverables/milestones, schedule, resources and risk mitigation.",
+        "Nominate a different project leader for each province; attach PSIRA physical-security qualification and detailed CV. Grade A receives 5 points, Grade B 4; five or more years relevant experience earns the full experience score.",
+        "Prepare positive signed contactable company references for completed security guarding contracts of at least 36 months each; five qualifying projects yield the maximum 30 company-experience points.",
+        "Complete master bid bound, matching USB, SBD1/SBD3.3/SBD4/SBD6.1, B-BBEE certificate or sworn affidavit, CSD/SARS tax PIN, authority-to-sign letter, Consent and Indemnity Form, and joint-entity/consortium agreements where applicable.",
+        "Price each selected province separately for three years and include every applicable Grade C post/shift, statutory wage adjustment, uniform, tools, radios, response vehicle, emergency equipment, staff training, VAT and related cost. No home-to-office travel is reimbursed.",
+        "The non-compulsory Teams briefing is scheduled 19 January 2027, 11:00–12:30. If attending, enter supplier details in Teams chat; non-attendance is not disqualifying.",
+        "Deposit the original bound master and identical USB in DFFE's physical bid box at The Environment House, 473 Steve Biko Road, Arcadia, Pretoria/Tshwane, by 12 February 2027 at 11:00. No email application or email submission is required."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1028",
+      "slug": "cbrta-information-security-specialist-18-months",
+      "title": "C-BRTA/HO/2026-2027/06: Information Security Specialist",
+      "issuer_name": "Cross-Border Road Transport Agency",
+      "issuer_aliases": [
+        "C-BRTA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "C-BRTA seeks a dedicated Information Security Specialist through its Panel of Experts for an 18-month fixed-term engagement to improve the Agency's information-security and cybersecurity posture. The specialist will protect C-BRTA's IT assets and production/live platforms; monitor, detect, hunt and report suspicious/unauthorised activity; respond to incidents and support recovery; audit security standards and remediate non-compliance; develop and implement security policies/procedures; track malware; administer and monitor security profiles; investigate security exceptions; evaluate security applications and systems; advise the business and IT teams; support IT projects; manage vulnerabilities/data leakage and access permissions; maintain user account profiles; and provide day-to-day security support, incident plans and event/incident reports. Work may be remote, but some office attendance is required under C-BRTA's hybrid working policy.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No fixed overall price or budget is stated. The RFB requests a monthly fee and total price for the 18-month contract, including VAT. The bidder must price the Information Security Specialist resource.",
+      "amount_conditions": "Contract term is 18 months. The Agency requires the resource to commence immediately once procurement processes are completed. Pricing is monthly and totalled for 18 months. Bid validity is 120 days. The RFB says the fees will be negotiated; an acceptance of the bid may only indicate willingness to enter negotiations and may not result in a contract/order.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": null,
+      "closing_date": "2027-01-29",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-DELIVERY-SITE",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "C-BRTA Head Office, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1028-A",
+          "label": "The proposed Information Security Specialist resource(s) must demonstrate the required information-security management skills and at least seven years of experience in information-security management. A CV must be attached to the proposal setting out the specialist's relevant skills and experience. C-BRTA evaluates this as Comply/Not Comply and disqualifies bidders who fail the criterion.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposed_resource",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1028-A"
+        },
+        {
+          "id": "GATE-1028-B",
+          "label": "The proposal must conform to the stated objectives, full scope of work and deliverables: cybersecurity protection/prevention, monitoring/detection/threat hunting, incident response/recovery, security governance/risk, auditing/remediation of security-standard non-compliance, policy/procedure implementation, malware monitoring, security-profile administration, security-application evaluation, IT/business support, vulnerabilities/data leakage, user-access management and day-to-day security incident/planning/reporting.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "proposal_and_delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1028-A"
+        },
+        {
+          "id": "GATE-1028-C",
+          "label": "Submit a completed pricing schedule showing the monthly cost of the Information Security Specialist and total cost including VAT for all 18 months. The pricing table is part of the bid proposal.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1028-A"
+        },
+        {
+          "id": "GATE-1028-D",
+          "label": "Provide valid supplier/tax/CSD and prescribed bid documents: completed SBD1, SBD4, SBD6.1, bidder details and proof of authority to sign. C-BRTA says failure to provide required bidder information may render the bid invalid; the SBD1 provides a seven-day opportunity to rectify tax non-compliance before award.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1028-A"
+        },
+        {
+          "id": "GATE-1028-E",
+          "label": "For bidders with offices in the Republic of South Africa, the main bid conditions state that bids sent by internet or email will not be accepted. The cover page requires hand delivery/courier of the signed original hard copy to the C-BRTA Centurion reception bid box, with the delivery register signed. The SBD1 annexure separately says responses may be submitted by official email, but the main bid conditions take precedence over other documents; use the physical/courier route.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1028-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1028-A",
+          "label": "Comply/Not Comply functionality gate; all stated criteria must be met",
+          "description": "The RFB does not allocate a numeric functionality score. C-BRTA checks whether the proposal conforms to the objectives, scope and deliverables and whether the Information Security Specialist has the necessary skills plus at least seven years of information-security-management experience. Any failure is disqualifying; compliant bids proceed to the 80/20 preference-point stage.",
+          "gate_type": "scored",
+          "applies_to": "proposal_and_resource",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1028-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1028-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "After the Comply/Not Comply functionality gate, C-BRTA applies the 80/20 system: 80 points for price and 20 for specific goals. Specific-goal points are B-BBEE Level 1–4 (10), 100% women-owned enterprise (5), and enterprise owned by people with disabilities (5). Evidence includes B-BBEE certificate/sworn affidavit, CSD and a medical report for disability ownership.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1028-A"
+        }
+      ],
+      "exclusions": [
+        "Bidders failing the Comply/Not Comply requirements for the proposal scope, objectives, deliverables or the specialist's minimum seven years of information-security-management experience are disqualified.",
+        "The main bid conditions state no bid will be accepted by internet/email for a bidder with offices in the Republic of South Africa, notwithstanding a contradictory email-submission option in the SBD1 annexure.",
+        "Incomplete or inaccurate bidder information, missing pricing schedule or failure to comply with mandatory requirements may result in invalidity or disqualification."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official 44-page C-BRTA/HO/2026-2027/06 RFB from the public C-BRTA tender page. The tender pack is publicly accessible; no email request, access credential or emailed application is needed."
+        },
+        {
+          "step": 2,
+          "description": "Confirm the proposed Information Security Specialist has at least seven years of experience in information-security management. The RFB does not specify a named CISSP, CISM, ISO 27001 or other certification; do not infer a qualification not stated in the tender."
+        },
+        {
+          "step": 3,
+          "description": "Prepare a detailed CV showing relevant information-security-management skills and dated experience, including audit/remediation of standards non-compliance, security policies/procedures, malware monitoring, security controls, security applications, vulnerability/data-leakage management, access control, incident response and support for production/live platforms."
+        },
+        {
+          "step": 4,
+          "description": "Prepare the technical proposal against the objectives, scope and deliverables: cyber protection/prevention, monitoring/detection/threat hunting, incident response/recovery, governance/risk, day-to-day support, incident plans/reports, event/incident reports and information-security plans/reports. State that hybrid work is possible and some office attendance is required under C-BRTA's HR policy."
+        },
+        {
+          "step": 5,
+          "description": "Complete the monthly pricing schedule for the Information Security Specialist and the total 18-month price including VAT. The RFB also states that fees will be negotiated and that C-BRTA may negotiate further with bidders, so do not assume the monthly quote will be the final agreed commercial amount."
+        },
+        {
+          "step": 6,
+          "description": "Complete SBD1, SBD4, SBD6.1, bidder/company details, tax/CSD information, B-BBEE and/or sworn affidavit evidence, authority-to-sign documents and any other applicable returnables. The RFB disqualifies non-compliant proposals; it allows seven days to correct tax non-compliance before award."
+        },
+        {
+          "step": 7,
+          "description": "The non-compulsory Microsoft Teams briefing was held on 8 December 2026 at 14:00. Attendance was not compulsory and does not disqualify non-attendees."
+        },
+        {
+          "step": 8,
+          "description": "Physically hand-deliver or courier the signed original bid to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, bid box at reception. Sign the reception delivery register and ensure the bid is received before the officially advertised 29 January 2027 at 11:00 deadline. The RFB requests one original, one copy and a soft-copy version on a USB. Do not send by email/internet: the main bid conditions prohibit electronic submission by bidders with offices in RSA."
+        },
+        {
+          "step": 9,
+          "description": "The official page says tender questions close 22 January 2027. The PDF cover and SBD1 instead say 22 January 2026; do not rely on the 2026 date. No email is needed to obtain the tender or lodge the physical bid, and no issuer email was sent. Monitor the public C-BRTA tender page/register for a corrigendum."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official C-BRTA tender page – C-BRTA/HO/2026-2027/06 Information Security Specialist",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-appointment-of-a-service-provider-for-information-security-specialist",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official C-BRTA full RFB (44-page PDF)",
+          "url": "https://www.cbrta.co.za/uploads/files/C-BRTA-HO-2026-2027-06.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official C-BRTA tender register",
+          "url": "https://www.cbrta.co.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1028-A",
+          "source_title": "C-BRTA/HO/2026-2027/06 – Appointment of a Service Provider for Information Security Specialist (full 44-page RFB)",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://www.cbrta.co.za/uploads/files/C-BRTA-HO-2026-2027-06.pdf",
+          "published_date": "2026-11-25",
+          "accessed_at": "2026-12-21T19:50:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official 44-page C-BRTA RFB was accessed and visually inspected on 21 December 2026, with screenshots of the cover (PDF page 0), technical scope (PDF page 27), Comply/Not Comply evaluation (PDF page 29) and specific-goals table (PDF page 31). The RFB identifies C-BRTA/HO/2026-2027/06, publish 25 November 2026, a non-compulsory Teams briefing on 8 December 2026 at 14:00, 120-day validity, and hand-delivery/courier of bid responses to 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion (reception bid box). It says bidders must sign the reception register. Crucial date defect: the cover page says the bid closes 29 January 2026 at 11:00, and the SBD1 on PDF page 32 repeats 29 January 2026 at 11:00; the C-BRTA official tender page says close 29 January 2027 at 11:00. The cover says questions close 22 January 2026, while the official C-BRTA page states 22 January 2027. Since the RFB was published 25 November 2026 and the current agency page advertises a 2027 deadline, the 2026 dates are inconsistent/past; preserve as a material source discrepancy and keep intake status under verification. The main bid conditions clause 3.42 states bids from bidders with offices in RSA will not be accepted if sent via internet or email. SBD1 says responses may be submitted through official email, but clause 3.5 states bid conditions take precedence over other documentation; physical hand delivery/courier is the correct route for a South African bidder. RFB purpose and TOR state an 18-month Information Security Specialist resource through the Panel of Experts. Scope includes information-security compliance audits/remediation, policy/procedure development, malware tracking, security-profile monitoring, security application evaluation, business/IT advisory, extensive networking/database/systems/Web knowledge, vulnerability and data-leakage management, user-access controls, production/live support and hybrid work. Deliverables include daily security-environment maintenance, incident management plans/reports, event/incident response reports and information-security plans/reports. No named CISSP/CISM/ISO 27001 qualification was found; the stated mandatory resource requirement is relevant skills and at least seven years' information-security-management experience with a CV. Pricing schedule requires a monthly cost and total for 18 months including VAT. C-BRTA may negotiate fees. Evaluation is Comply/Not Comply; non-compliant bidders disqualified. The specialist's minimum 7-year experience and proposal conformity with objectives/scope/deliverables are evaluated. Compliant bids proceed to 80/20: B-BBEE Level 1–4=10, 100% women-owned=5, disability-owned=5. Administrative annexures include SBD1, SBD4, SBD6.1, CSD/tax evidence, authority to sign; clause 3.42's physical-only rule is explicit."
+        },
+        {
+          "id": "SRC-1028-B",
+          "source_title": "C-BRTA official tender detail page – C-BRTA/HO/2026-2027/06",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-appointment-of-a-service-provider-for-information-security-specialist",
+          "published_date": "2026-11-25",
+          "accessed_at": "2026-12-21T19:50:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "opening_date",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links"
+          ],
+          "evidence_note": "Official C-BRTA opportunity page accessed 21 December 2026. It lists C-BRTA/HO/2026-2027/06, publication date 25 November 2026, briefing 8 December 2026, closing 29 January 2027 at 11:00 and questions closing 22 January 2027. It links directly to the 44-page PDF. This is the source of the current advertised 2027 deadline, which conflicts with the printed cover and SBD1 date of 29 January 2026."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T19:50:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T19:50:00+02:00",
+      "updated_at": "2026-12-21T19:50:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The complete 44-page official RFB is publicly downloadable from C-BRTA's official tender page; no email request or login is required. The physical bid-box route is expressly stated on the cover. Although the annexed SBD1 says responses may be submitted by official email, the main bid conditions clause 3.42 prohibits internet/email bids from bidders with offices in the Republic; clause 3.5 gives bid conditions precedence over other documents. The no-email filter is therefore satisfied; use physical hand delivery/courier. No issuer email was sent. Material closing-date contradiction: the PDF cover and SBD1 both say 29 January 2026 at 11:00 and the question-deadline 22 January 2026, despite the tender being published 25 November 2026 and the current official C-BRTA tender page listing 29 January 2027 at 11:00 with questions by 22 January 2027. Keep the issuer intake as INTAKE-OPEN based on the current official opportunity page, but PUB-VERIFICATION-REQUIRED until a public corrigendum or officially corrected PDF resolves the date conflict. The RFB's non-compulsory Teams briefing of 8 December 2026 has passed; attendance was not mandatory. The main bid conditions clearly require physical delivery, one original + one copy + USB, and signing of reception register. The service is an 18-month specialist resource, with mandatory at least seven years of information security management experience and a Comply/Not Comply gate; no named security certification is listed in the reviewed PDF, so do not invent one. The monthly fee and 18-month total must be priced, but C-BRTA says fees will be negotiated. Keep internal pending independent second review.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2026-12-08T14:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Download the complete official 44-page C-BRTA/HO/2026-2027/06 RFB from the public tender page; it requires no email request or login.",
+        "Confirm the proposed specialist can demonstrate relevant information-security-management skills and at least seven years of information-security-management experience; prepare a detailed CV with dated work history and responsibilities.",
+        "Prepare a technical response covering security-standard audits/remediation, security policies/procedures, malware monitoring, security-profile management, security applications, business/IT advisory, vulnerability and data leakage, user-access management, live-production support, incident management and reporting.",
+        "Prepare the monthly service fee and the total including VAT for the full 18-month contract. Note the Agency says fees will be negotiated, so the proposal does not guarantee final price acceptance.",
+        "Complete SBD1, SBD4 and SBD6.1, CSD/tax information, B-BBEE or qualifying sworn-affidavit evidence, bidder information and authority-to-sign documentation.",
+        "The non-compulsory Microsoft Teams briefing took place on 8 December 2026 at 14:00; attendance is not a pass/fail requirement.",
+        "Use physical hand-delivery/courier to 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, bid box at reception. Submit one signed original, one copy and a USB version, and ensure the courier/bidder signs the delivery register.",
+        "Do not use email/internet submission if the bidder has offices in the Republic; main bid condition 3.42 prohibits it and clause 3.5 prioritises these bid conditions over the SBD1 email option.",
+        "Do not rely on the 2026 closing date printed on the PDF cover/SBD1. The official live C-BRTA page says 29 January 2027 at 11:00 and questions by 22 January 2027, but public correction is needed before publication; no issuer email was sent."
+      ]
     }
   ]
 }
