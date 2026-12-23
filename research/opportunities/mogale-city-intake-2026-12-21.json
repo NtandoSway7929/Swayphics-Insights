@@ -248,9 +248,14 @@
           "source_type": "issuer_opportunity_page"
         },
         {
-          "label": "Official full tender document",
-          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/MM%20%28IA%29%2001%20-%202027%20Readvert/TENDER%20DOCUMENT%20INTERNAL%20AUDIT%20%20FORENSIC%20SERVICES%20V1.pdf?_t=1796976937",
-          "source_type": "official_tender_pack"
+          "label": "National Treasury eTender exact-reference MM (IA) 02/2027 tender document (87 pages)",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=8b312c74-c3b3-49db-b9c3-15ec974fb1e8.pdf&downloadedFileName=TENDER+DOCUMENT+INTERNAL+AUDIT++FORENSIC+SERVICES+.pdf",
+          "source_type": "etender_portal_tender_document"
+        },
+        {
+          "label": "Mogale City tender-document link as exposed on the issuer notice (mismatched filename: MM (IA) 01/2027)",
+          "url": "https://mogalecity.gov.za/wp-content/uploads/Pdfs/Business%20Page/Tenders/Tenders%202026/MM%20(IA)%2001%20-%202027%20Readvert/TENDER%20DOCUMENT%20INTERNAL%20AUDIT%20%20FORENSIC%20SERVICES%20V1.pdf?_t=1796976937",
+          "source_type": "issuer_notice_attachment_mismatch"
         },
         {
           "label": "Mogale City current tender index",
@@ -407,6 +412,23 @@
             "evidence_items"
           ],
           "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies MM (IA) 02/2027, 15 February 2027 closing at 11:00, compulsory in-person briefing on 21 January 2027 at 11:00, and an 87-page tender pack. The pack includes the 2% CSR declaration. The PDF's tender conditions describe how to attach an addendum if one is issued; no separate addendum was identified in the current indexed search results. This does not prove that no separate portal attachment/addendum exists; the live exact-reference eTender attachment list must still be checked before publication/submission."
+        },
+        {
+          "id": "OPP-2026-1221-2001-ISSUER-ATTACHMENT-MISMATCH-20261223",
+          "source_title": "Mogale City MM (IA) 02/2027 notice — linked tender document filename mismatch",
+          "source_issuer": "Mogale City Local Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://mogalecity.gov.za/mm-ia-02-2027/",
+          "published_date": "2026-12-11",
+          "accessed_at": "2026-12-23T01:20:00+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The current official notice page identifies MM (IA) 02/2027 and states closing 15 February 2027 at 11:00. However, the tender-document hyperlink exposed on that exact notice resolves to a PDF stored in a directory/file named MM (IA) 01 - 2027 Readvert and titled as the MM (IA) 01/2027 tender document. This conflicts with the exact-reference 87-page MM (IA) 02/2027 PDF separately located on National Treasury eTenders. The issuer notice page's attachment mismatch is material. The eTender exact-reference PDF can be used as evidence of the portal-hosted MM (IA) 02/2027 pack, but the issuer-hosted attachment must not be represented as that pack or silently substituted. Keep internal-only until the issuer attachment discrepancy and live eTender attachment list are independently resolved. This check is source retrieval only, not a fresh full-pack review, independent review or editorial approval."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
@@ -417,7 +439,7 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep page-level source audit on 21 December 2026 separated Category 1 Internal Audit (including ICT Audit) from Category 2 Forensic Investigation. Each entered category requires independent 25/65 and per-criterion minimums; failure in one does not automatically disqualify the other category. Added two separate four-part scoring matrices, precise team positions/qualifications/experience, CV/SAQA, team retention/replacement, independent resources, forensic response SLAs, skills-transfer/reporting, distinct hourly-price schedules, 2% CSR and 2.5% SLA remedies. No guaranteed allocation or rotation.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep page-level source audit on 21 December 2026 separated Category 1 Internal Audit (including ICT Audit) from Category 2 Forensic Investigation. Each entered category requires independent 25/65 and per-criterion minimums; failure in one does not automatically disqualify the other category. Added two separate four-part scoring matrices, precise team positions/qualifications/experience, CV/SAQA, team retention/replacement, independent resources, forensic response SLAs, skills-transfer/reporting, distinct hourly-price schedules, 2% CSR and 2.5% SLA remedies. No guaranteed allocation or rotation. Additional source-integrity issue recorded 23 December 2026: the current MM (IA) 02/2027 issuer notice page links to a PDF named MM (IA) 01/2027 (Readvert), while an exact-reference MM (IA) 02/2027 PDF is separately available on eTenders. The mismatch is unresolved; the exact-reference eTender PDF is retained separately and the issuer-hosted mismatched attachment is not treated as the 02/2027 pack. Keep internal-only pending public-source reconciliation, live attachment-list inspection, independent review and editorial approval.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
