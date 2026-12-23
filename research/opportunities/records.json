@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-23",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -1151,6 +1151,912 @@
         "Price the full project, three virtual administrator training sessions, digital manual and three months of post-handover support; no budget is disclosed",
         "Deliver editable design files and export-ready assets and plan for project completion within three months",
         "Submit the sealed original bid to the Mogale City Civic Centre bid box by 9 February 2027 at 11:00 SAST; email and fax are not accepted"
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1029",
+      "slug": "cbrta-internet-connectivity-voip-email-dr-bc-60-months",
+      "title": "C-BRTA/HO/2026-2027/07: Internet connectivity, VoIP, virtual PABX, email/Mimecast, disaster recovery and business continuity services",
+      "issuer_name": "Cross-Border Road Transport Agency",
+      "issuer_aliases": [
+        "C-BRTA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "C-BRTA invites a specialist managed-services provider for a 60-month contract to modernise and operate internet connectivity, WAN and edge security across its Centurion head office and seven regional offices; deliver authoritative DNS/domain hosting, managed email services, Mimecast security and archiving, and provide VoIP, cloud PABX, SIP trunking and Microsoft Teams voice integration; and host/operate a Tier III disaster-recovery site plus a separate business-continuity alternative recovery workplace. Scope includes design, migration, hardware and subscription provisioning, security, monitoring, 24/7 support, incident management, replication, DR testing, business-continuity workstations, executive boardroom facilities, call management and full managed-service reporting.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated total contract value or fixed minimum expenditure is stated. The 100-page RFB provides a five-year pricing schedule with once-off setup/installation, monthly unit cost, total monthly cost and separate Year 1–5 totals for internet/connectivity, firewall subscriptions, network/domain services, email hosting/security/archiving, disaster-recovery and business-continuity site services, VoIP/cloud PABX/Teams, SIP/PSTN and voice users. The schedule includes 220 voice users; the service context includes 188 existing Teams Direct Routing users.",
+      "amount_conditions": "Contract term is 60 months, from 1 April 2027 through 31 March 2032. Full service readiness/Go-Live is a contractual milestone of 1 April 2027; implementation window is 60 calendar days and the RFB says contract award is therefore anchored no later than 31 January 2027. Late delivery may trigger service credits. Prices are required across five years and include once-off plus monthly/yearly prices. The tender uses an 80/20 preference system.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-11-26",
+      "closing_date": "2027-01-29",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [],
+      "locations": [
+        "C-BRTA Head Office, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, plus seven regional offices across South Africa; DR data centre must be 10–40 km from Centurion head office; separate BC alternative recovery work area"
+      ],
+      "sectors": [
+        "SEC-ICT",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1029-A",
+          "label": "Submit valid Tier III certification issued by an accredited/recognised certification body, or an official letter confirming current Tier III certification, for the data-centre facility proposed to host C-BRTA's disaster-recovery environment. Non-submission is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_dr_site",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-B",
+          "label": "Complete and sign Annexure A with the physical address and GPS coordinates of the proposed DR data centre and provide a current municipal statement showing that same physical address. The DR site must be in South Africa and 10–40 kilometres from the C-BRTA head office in Centurion. Non-submission is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "dr_site",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-C",
+          "label": "Complete and sign Annexure B with the physical address and GPS coordinates of the proposed business-continuity alternative recovery site and provide a current municipal statement showing that same physical address. Non-submission is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "bc_site",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-D",
+          "label": "Complete and sign Annexure C to confirm acceptance of C-BRTA's required service levels and Annexure D to confirm acceptance of the implementation timelines. Both are YES-marked immediate-disqualification items.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission_and_delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-E",
+          "label": "Submit the complete five-year pricing proposal in Annexure E, including once-off installation/configuration, monthly service costs and Year 1–Year 5 pricing for all in-scope components. Non-submission of the pricing schedule is an immediate disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-F",
+          "label": "Meet the Phase 3 technical functionality minimum of 70/100 to proceed to the site visit/inspection phase. The evaluation requires CVs/skills and experience tables for resources covering internet/connectivity/network/email and disaster-recovery/business-continuity services, past-performance references from similar locally completed projects over the last 10 years, and a technically complete solution covering all 55 functionality points.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-G",
+          "label": "Make the bidder's premises, proposed Tier III DR data centre and BC alternative recovery site available for C-BRTA's physical Phase 4 site visit. The site-visit evaluation is 100 points and requires at least 60/100 to proceed to price and specific-goal evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_sites",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "GATE-1029-H",
+          "label": "For bidders with offices in the Republic of South Africa, physically hand-deliver or courier the signed original tender to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, bid box at reception. Sign the reception delivery register and include a matching soft copy on USB. Main bid conditions clause 3.42 expressly rejects internet/email bids from RSA-office bidders, notwithstanding any conflicting wording in the SBD1 annexure.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1029-A",
+          "label": "Phase 3 technical functionality: 100 points; minimum 70",
+          "description": "Key resource skills and experience 20 points: internet/connectivity/network/email resource 15+ years=10, 9–14=8, 4–8=5, 0–3=0; DR/BC resource 25+ years=10, 16–24=8, 8–15=5, 0–7=0. Past performance 25 points: locally completed similar projects within the last 10 years; internet/connectivity/network/email 7+ projects=15, 5–6=10, 3–4=5, 0–2=0; DR/BC projects 5+=10, 3–4=8, 1–2=5, none=0. Key functionality 55 points: enterprise internet access (6), network architecture (5), failover (3), email hosting/routing (3), email security (3), email archiving/retrieval (3), firewall (5), DR architecture (3), DR methodology (3), DR planning/support (3), BC work-area approach (5), environmental facilities (3), BC network communications (3), VoIP/cloud PABX/Teams solution (4) and architecture (3).",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_solution",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        },
+        {
+          "id": "SCORE-1029-B",
+          "label": "Phase 4 site-visit/inspection functionality: 100 points; minimum 60",
+          "description": "C-BRTA physically inspects the bidder's premises and proposed DR and BC sites. Categories: DR data-centre facility/resilience (20); physical security/access control (15); DR infrastructure/connectivity readiness (15); BC work-recovery area (20); executive boardroom/management facilities (10); communications and user connectivity (10); supporting facilities and operational readiness (10). Evidence must be physically demonstrated; inadequate evidence receives zero for the affected criterion.",
+          "gate_type": "scored",
+          "applies_to": "bidder_and_sites",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1029-A",
+          "label": "80/20 price and specific-goals evaluation",
+          "description": "Only bidders who pass Phase 3 (70/100), Phase 4 site inspection (60/100) and administrative compliance progress to the 80/20 phase. Specific goals: B-BBEE Level 1–4 (10 points), women-owned enterprises (5) and enterprises owned by disabled people (5). Submit B-BBEE evidence/sworn affidavit, CSD and medical report for disability-owned claim.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1029-A"
+        }
+      ],
+      "exclusions": [
+        "Failure to submit Tier III certification, Annexure A (DR-site address/GPS/municipal statement), Annexure B (BC recovery site address/GPS/municipal statement), signed Annexure C service-level confirmation or Annexure D implementation-timeline confirmation results in immediate disqualification.",
+        "Phase 3 technical score below 70/100 does not proceed to Phase 4.",
+        "Phase 4 site inspection score below 60/100 does not proceed to price/specific-goals evaluation.",
+        "A bidder with offices in South Africa may not submit by email/internet under main clause 3.42, despite conflicting SBD1 wording.",
+        "The DR data centre must be Tier III or higher and 10–40 km from C-BRTA's Centurion head office; a separate physically available BC recovery site is also mandatory."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full 100-page official C-BRTA/HO/2026-2027/07 RFB from the public C-BRTA tender page or direct PDF. No email request, login or access credential is required to obtain the bid pack."
+        },
+        {
+          "step": 2,
+          "description": "Check whether the bidder can genuinely supply all integrated managed services for 60 months: redundant enterprise internet across the Centurion head office and seven regional offices, WAN/SD-WAN/edge security and firewalls, domain hosting and authoritative DNS, managed email, Mimecast security/archiving/DMARC, Cloud PABX/VoIP/Teams/SIP trunking, number porting, DR hosting/replication/testing and a separate BC recovery workspace."
+        },
+        {
+          "step": 3,
+          "description": "Secure a Tier III-certified DR data centre in South Africa located 10–40 km from C-BRTA's Centurion head office; obtain the current Tier III certificate/status letter."
+        },
+        {
+          "step": 4,
+          "description": "Complete Annexure A with the DR site's physical address and GPS coordinates and attach a current municipal statement showing the same physical address."
+        },
+        {
+          "step": 5,
+          "description": "Secure a separate, operational BC alternative recovery site with workstations/seating for at least 36 people, executive boardroom and communications facilities, secure access, power/network, printing/scanning/copying and suitable staff facilities. Complete Annexure B with address/GPS and attach current municipal statement."
+        },
+        {
+          "step": 6,
+          "description": "Prepare the bidder's premises, DR data centre and BC recovery site for physical inspection. The 100-point inspection covers facility/resilience, physical security, DR infrastructure/connectivity, BC work area, executive boardroom, communications and operational readiness."
+        },
+        {
+          "step": 7,
+          "description": "Assemble internet/connectivity/network/email resources and DR/BC specialists with the scored experience thresholds. Prepare CVs and skills tables: internet/network/email key resource 15+ years for full 10 points; DR/BC key resource 25+ years for full 10 points."
+        },
+        {
+          "step": 8,
+          "description": "Prepare similar completed project references from the last ten years: internet/connectivity/network/email 7+ projects for 15 points; DR/BC 5+ for 10 points. Each reference should identify client, scope, period and contact details."
+        },
+        {
+          "step": 9,
+          "description": "Write a complete technical proposal covering the 55-point key-functionality matrix: internet access, network architecture/failover, email hosting/security/archiving, firewall, DR design/method/support, BC work area/environment/network, and VoIP/Cloud PABX/Teams solution and architecture."
+        },
+        {
+          "step": 10,
+          "description": "Confirm acceptance of all mandatory service levels in Annexure C and implementation deadlines in Annexure D. Full-service go-live is 1 April 2027; contract award is anchored no later than 31 January 2027 and implementation has a 60-day core window; late delivery may trigger service credits."
+        },
+        {
+          "step": 11,
+          "description": "Complete the five-year Annexure E pricing schedule including once-off configuration, monthly and annual prices for internet/connectivity, firewalls, network/DNS, email/Mimecast, DR/BC site, Cloud PABX/Teams and associated costs."
+        },
+        {
+          "step": 12,
+          "description": "Complete SBD1, SBD4, SBD6.1, CSD/tax and B-BBEE documentation. Tax non-compliance may be corrected within seven days before award; omission of SBD6.1 results in zero specific-goal points. The non-compulsory Teams briefing of 7 December 2026 at 10:30 has passed."
+        },
+        {
+          "step": 13,
+          "description": "Physically hand-deliver/courier the signed original tender to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, bid box at reception; sign the reception register and include a matching soft copy on USB. Clause 3.42 rejects email/internet bids for bidders with RSA offices, notwithstanding the conflicting SBD1 email clause."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official C-BRTA/HO/2026-2027/07 tender page – connectivity, VoIP, email, DR and BC services",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-appointment-of-services-provider-to-supply-of-internet-connectivity-voip-virtual-pabx-email-mimecast-disaster-recovery-and-business-continuity-services",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official full C-BRTA internet connectivity/VoIP/DR/BC RFB (100-page PDF)",
+          "url": "https://www.cbrta.co.za/uploads/files/TENDER.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official C-BRTA tender register",
+          "url": "https://www.cbrta.co.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1029-A",
+          "source_title": "C-BRTA/HO/2026-2027/07 – Internet Connectivity, VoIP, Virtual PABX, Email/Mimecast, Disaster Recovery and Business Continuity (100-page RFB)",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://www.cbrta.co.za/uploads/files/TENDER.pdf",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T19:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full 100-page official C-BRTA RFB opened, text-reviewed and visually screenshot-inspected across cover, mandatory requirements, technical matrix, site inspection, service-level and implementation schedule and five-year price schedule on 21 December 2026. Cover identifies C-BRTA/HO/2026-2027/07, publish 26 November 2026, non-compulsory Microsoft Teams briefing 7 December 2026 at 10:30, 120-day validity, close 29 January 2027 at 11:00, hand-delivery/courier of signed hard-copy to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, reception bid box, signature in delivery register, and matching soft copy on USB. Questions by email at tenders@C-BRTA.co.za by 22 January 2027 at 16:00. Main conditions clause 3.42 prohibits email/internet bids from bidders with offices in RSA, even though SBD1 contains a conflicting email option; for a South African bidder, physical delivery is the correct route, and clause 3.5 establishes precedence of RFB conditions. The ToR states a 60-month contract period from 1 April 2027 to 31 March 2032. C-BRTA has head office in Centurion (220 staff) and seven regional offices (10–25 staff each), currently uses SD-WAN and Microsoft Azure/M365 E3; 188 Teams Direct Routing users. Scope includes modernisation of enterprise internet/WAN/SD-WAN and edge security; DNS/domain; Mimecast secure email/DMARC/archiving; firewall/FortiGate, FortiManager/FortiAnalyzer, ZTNA/FortiClient/Entra ID; VoIP/Cloud PABX/Teams/SIP trunk/PSTN and phone-number porting; Tier III DR and separate BC site; Veeam replication, DR testing, BC workstations/boardroom, 24x7 managed service. Mandatory Phase 1 immediate-disqualification: current Tier III certification for DR data centre; Annexure A DR address/GPS/current municipal account; DR location in South Africa 10–40 km from C-BRTA HQ; Annexure B separate BC alternative recovery-site physical address/GPS/current municipal account; signed Annexure C service-level confirmation; signed Annexure D implementation-timeline acceptance. Pricing schedule Annexure E is a YES immediate-disqualification item. Phase 3 technical functionality 100, minimum 70: key resource skills 20 (internet/network/email resources 15+ years=10, 9–14=8, 4–8=5; DR/BC 25+years=10, 16–24=8, 8–15=5); local project track record 25 (internet 7+ projects=15, 5–6=10, 3–4=5; DR/BC 5+=10, 3–4=8, 1–2=5); key functionality 55 (enterprise internet6, network design5, failover3, hosting/email routing3, email security3, archiving3, firewall5, DR architecture3, DR method3, DR support3, BC work area5, environmental facilities3, recovery-network comms3, VoIP/PABX/Teams solution4 and architecture3). Phase 4 physical site visit/inspection 100, minimum 60: DR site facility/resilience20, physical security/access15, DR infrastructure/connectivity readiness15, BC work-recovery area20, executive boardroom10, communications/connectivity10, supporting facilities/operational readiness10. Bidders must make their premises, proposed DR data centre and BC alternative site available for inspection. Phase 5 80/20: B-BBEE Level1–4=10, women-owned=5, disability-owned=5. Service levels include 24x7x365 monitoring, head office availability 99.95%, regional 99.5%, authoritative DNS 99.99%, Mimecast 99.99%, P1 response 15 min/resolution 4h, P2 response 1h/resolution 8h, DR/BC 99.9% availability, at least six DR/BC test days per year and two joint DR tests per year. Implementation timeline: contract award by 31 Jan 2027; HLD/LLD by 12 Feb; service go-live 1 Apr 2027; late delivery service credits. Annexure E gives five-year pricing columns, once-off and monthly costs for DIA, firewall, network/domain/DNS, email/Mimecast/DMARC/archiving, DR/BC, VoIP/PABX/Teams. No fixed total contract value is published."
+        },
+        {
+          "id": "SRC-1029-B",
+          "source_title": "Official C-BRTA tender page – C-BRTA/HO/2026-2027/07",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-appointment-of-services-provider-to-supply-of-internet-connectivity-voip-virtual-pabx-email-mimecast-disaster-recovery-and-business-continuity-services",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T19:55:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "intake_status",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official C-BRTA tender page says tender C-BRTA/HO/2026-2027/07, published 26 November 2026, non-compulsory briefing 7 December 2026 at 10:30, closing 29 January 2027 at 11:00, question deadline 22 January 2027 at 16:00, and directs full bid pack download from C-BRTA. Current official tender register also lists the same opportunity among advertised tenders. Close date/time and meeting particulars agree with the PDF cover."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T19:55:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T19:55:00+02:00",
+      "updated_at": "2026-12-21T19:55:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate, highly infrastructure-intensive and not suitable as a general IT-services lead. It passes the no-email rule because the full 100-page RFB is public and physical/courier submission is mandatory for South African bidders under clause 3.42, although SBD1 contains a conflicting email option. Optional written enquiries may be emailed by 22 January 2027 at 16:00; no email is required for access or submission and no issuer email was sent. Bid closes 29 January 2027 at 11:00; non-compulsory briefing 7 December 2026 at 10:30 has passed. The 60-month term is 1 April 2027 to 31 March 2032. Mandatory pass/fail requirements are unusually high: Tier III DR data centre certificate, DR location within South Africa and 10–40 km from C-BRTA HQ, a separate BC alternative recovery site, GPS and municipal evidence for both locations, and signed acceptance of service levels/timelines. Phase 3 requires 70/100; Phase 4 physical inspection requires 60/100 and the bidder's premises, DR site and BC site must be available for inspection. Implementation requires contract award by 31 January 2027, readiness/go-live 1 April 2027, with service credits for lateness. No fixed contract value is published. Keep PUB-VERIFICATION-REQUIRED pending independent second review of site requirements, all eight regional service schedules, Annexures A–E, five-year pricing rows and actual readiness/resources for 60 months. This opportunity requires a Tier III data centre with a near-Centurion DR location plus a physically accessible separate BC recovery site, not merely cloud hosting.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2026-12-07T10:30:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the provider or consortium can deliver a 60-month enterprise managed-services contract for eight C-BRTA sites (Centurion head office plus seven regional offices) and achieve full go-live by 1 April 2027.",
+        "Secure a Tier III-certified DR data centre in South Africa located 10–40 km from C-BRTA's Centurion head office; obtain the current Tier III certificate/status letter.",
+        "Complete Annexure A with the DR site's physical address and GPS coordinates and attach a current municipal statement showing that address.",
+        "Secure a separate, operational BC alternative recovery site with workstations/seating for at least 36 people, executive boardroom and communications facilities, secure access, power/network, printing/scanning/copying and suitable staff facilities. Complete Annexure B with address/GPS and attach current municipal statement.",
+        "Prepare the bidder's premises, DR data centre and BC recovery site for physical inspection. The 100-point inspection covers facility/resilience, physical security, DR infrastructure/connectivity, BC workspace, executive boardroom, communications and operational readiness; minimum 60/100.",
+        "Assemble internet/connectivity/network/email resources and DR/BC specialists with scored experience thresholds. Prepare CVs and skills tables: internet/network/email key resource 15+ years for full 10 points; DR/BC key resource 25+ years for full 10 points.",
+        "Prepare completed similar-project references from the last ten years: internet/connectivity/network/email 7+ projects for 15 points; DR/BC 5+ for 10 points. Include client, scope, period and contact details.",
+        "Write a complete technical proposal covering internet access, network architecture/failover, email hosting/security/archiving, firewall, DR design/method/support, BC work area/environment/network and VoIP/Cloud PABX/Teams solution and architecture.",
+        "Confirm acceptance of all service levels in Annexure C, including 24x7x365 monitoring, network availability 99.95% head office and 99.5% regional offices, DNS/Mimecast availability 99.99%, P1 response 15 minutes/resolution 4 hours, DR/BC availability 99.9%, at least six test days/year and two joint DR tests/year.",
+        "Confirm acceptance of Annexure D implementation timelines: contract award by 31 January 2027, HLD/LLD by 12 February, full go-live by 1 April 2027; budget adequate project team, circuits, hardware and site readiness to avoid service credits.",
+        "Complete the five-year Annexure E pricing schedule (once-off installation/configuration and monthly/annual cost) for all categories: DIA connectivity, firewalls/security subscriptions, DNS/domain hosting, email/Mimecast/DMARC/archiving, DR/BC site and incident simulation, VoIP/cloud PABX/Teams/SIP/PSTN/voice users.",
+        "Complete SBD1, SBD4, SBD6.1, CSD/tax and B-BBEE evidence. Tax non-compliance may be corrected within seven days before award; omission of SBD6.1 means zero specific-goal points.",
+        "The non-compulsory Teams briefing on 7 December 2026 at 10:30 has passed; attendance is not a disqualification gate.",
+        "Submit the signed original hard-copy tender and matching USB by hand/courier to the C-BRTA reception bid box, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria. Sign the delivery register. Clause 3.42 prohibits email/internet bids for RSA-office bidders, notwithstanding the conflicting SBD1 email clause."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1030",
+      "slug": "cbrta-office-furniture-panel-supply-delivery-assembly-60-months",
+      "title": "C-BRTA/HO/2026-2027/10: Panel of five suppliers for office-furniture supply, delivery, installation and assembly",
+      "issuer_name": "Cross-Border Road Transport Agency",
+      "issuer_aliases": [
+        "C-BRTA"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT"
+      ],
+      "summary": "C-BRTA invites experienced furniture suppliers to form a panel of up to five service providers for a 60-month needs-based arrangement to supply, deliver, install and assemble new office furniture across its Centurion head office and regional offices, and where required disassemble existing furniture as part of installation. The catalogue includes boardroom tables, server units, desks, chairs, sofas and soft seating, cupboards, filing cabinets and related office furniture. Suppliers must provide current catalogues when updated; deviations from the published specifications must be approved by the Bid Adjudication Committee before procurement. Orders are issued as needs arise over the five-year panel term.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No total contract value, guaranteed minimum order volume or firm price schedule is stated in the panel RFB. The panel is needs-based for 60 months; suppliers are later engaged through task directives/quotations and specific orders. Appointment of up to five providers is based on functionality ranking. The evaluation furniture plan of 20 offices, each with a desk, chair, round table, four chairs, pedestal and cupboard, is expressly for project-plan evaluation only and is not a guaranteed order quantity.",
+      "amount_conditions": "Specific-goal/price evaluation applies at the later RFQ stage. The RFB requires price quotes and pricing schedules as part of task directives/quotations. A provider remains responsible for goods until C-BRTA completes assembly inspection and accepts delivery; provider must repair damage to C-BRTA premises/property caused during delivery/assembly.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-12-10",
+      "closing_date": "2027-02-10",
+      "closing_time": "11:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-INDIVIDUAL-SOLE-PROPRIETOR",
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY",
+        "APP-COOPERATIVE",
+        "APP-TRUST-OTHER",
+        "APP-CONSORTIUM-JV"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-GROWTH"
+      ],
+      "geography_scope": "GEO-NATIONAL",
+      "provinces": [
+        "Gauteng",
+        "Mpumalanga",
+        "KwaZulu-Natal",
+        "Limpopo",
+        "Northern Cape",
+        "North West",
+        "Free State"
+      ],
+      "locations": [
+        "C-BRTA Head Office, Eco Point Office Park, Block A, Eco Park, 350 Witch-Hazel Avenue, Centurion, Gauteng",
+        "44 Murray Street, Nelspruit/Mbombela, Mpumalanga",
+        "John Ross House, 16th Floor, Margaret Mncadi Avenue, Durban, KwaZulu-Natal",
+        "109 Ruiter Street, Mokopane, Limpopo",
+        "Stand 1070, De Drift Plaza, Louisvale Road, Upington, Northern Cape",
+        "No. 7 Bhyat Centre, corner Coetzee and Gerrit Maritz Street, Zeerust, North West",
+        "32 Voortrekker Street, Ladybrand, Free State",
+        "Traffic Control Centre, Weighbridge, National Road N1, Musina, Limpopo"
+      ],
+      "sectors": [
+        "SEC-RETAIL",
+        "SEC-MANUFACTURING",
+        "SEC-PROFESSIONAL-SERVICES"
+      ],
+      "target_groups": [],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1030-A",
+          "label": "Submit a sealed bid by hand delivery or courier to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, with receipt logged at reception. Main bid condition clause 3.42 prohibits internet/email submissions from bidders with offices in the Republic of South Africa; this prevails over the contradictory SBD1 line that says responses may be emailed.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-B",
+          "label": "Submit completed and signed bidder forms (including SBD1, SBD4 and the preference claim form) and CSD/tax compliance evidence. The Phase 1 administrative table marks these documents as non-submission items that do not trigger immediate disqualification on the initial YES/NO checklist, although tax non-compliance must be remedied within seven days before award and failure to provide complete/inaccurate bid documents may result in disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-C",
+          "label": "The provider must be capable of supplying, delivering, installing and assembling new furniture at C-BRTA's eight listed offices in South Africa and must assist with disassembly of existing furniture where required. Furniture items must match the published specifications or be equivalent; deviations/variations from the specifications require prior Bid Adjudication Committee authorisation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and_delivery",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-D",
+          "label": "Provide the requested project lead/client-liaison CV and senior carpentry artisan CV, together with company furniture project references and signed warranty/guarantee confirmation, for the functionality evaluation. The documents are scored and the bidder must achieve at least 75/100 overall; failure to provide CVs/reference letters or warranty evidence reduces points and may prevent meeting the functionality threshold.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_project_team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        },
+        {
+          "id": "GATE-1030-E",
+          "label": "Submit a project plan and quality-management plan showing deliverables, activities, timelines and responsibilities, and submit a maintenance/repair/replacement plan showing the process and turnaround time from receipt of request to redelivery.",
+          "gate_type": "scored",
+          "applies_to": "proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        }
+      ],
+      "scored_criteria": [
+        {
+          "id": "SCORE-1030-A",
+          "label": "Functionality: 100 points; minimum threshold 75",
+          "description": "Past performance/experience 30 points: signed dated client reference letters on client letterheads for locally completed office-furniture supply/delivery/installation/assembly projects of similar scope during the previous six years; number of references (5+=10, 3–4=7, 1–2=5, none/irrelevant=0) and combined contract value (>R3m=20, R2,000,001–R3m=10, R1,000,001–R2m=5, below R1m or missing=0). Personnel capacity 20 points: project manager/client liaison with Matric/Grade 12+ and CV (more than 8 years=10, 6–8=7, 3–5=5, below 3=0); senior carpentry artisan CV (more than 8 years=10, 6–8=7, 3–5=5, below 3=0). Warranty 20 points: seating (5+ years=10, 2–4 years=5, 6–12 months=3, below 6 months/no guarantee=0); carpentry workmanship (more than 24 months=10, 12–24=5, 6–11=3, below 6/no warranty=0). Project and quality plan 20 points: activities=10, activities/timelines/deliverables=15, plus quality-management timelines and key-resource responsibilities=20. Maintenance plan 10 points: no plan or more than 10 working days=0; 5–10 working days=5; less than 5 working days=10. Bidders below 75/100 are not considered further.",
+          "gate_type": "scored",
+          "applies_to": "applicant_and_proposal",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        }
+      ],
+      "preferences": [
+        {
+          "id": "PREF-1030-A",
+          "label": "80/20 price and specific-goals evaluation at RFQ stage",
+          "description": "The RFB states that Phase 3 price/specific-goals evaluation applies at the RFQ stage. The specific goals are B-BBEE Level 1–4 (10 points), women-owned enterprises (5 points) and enterprises owned by people with disabilities (5 points), with B-BBEE/sworn affidavit, CSD and medical-report verification as specified. These points are not the initial panel functionality ranking.",
+          "gate_type": "preference",
+          "applies_to": "subsequent_rfq",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1030-A"
+        }
+      ],
+      "exclusions": [
+        "Bidders below the 75/100 functionality threshold are not considered further for panel appointment.",
+        "Bid submissions from bidders with offices in the Republic of South Africa may not be made via the internet or email under clause 3.42, notwithstanding the SBD1 option.",
+        "C-BRTA may appoint no more than five providers based on highest functionality scores; ties are resolved by drawing lots.",
+        "The panel is needs-based and does not guarantee minimum order volumes, values, frequency or revenue.",
+        "The supplier remains responsible for furniture/goods until C-BRTA's assembly inspection and acceptance and must repair any damage caused during delivery/assembly."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download and review the complete 66-page RFB from C-BRTA's public tender page. The bid pack is publicly accessible; no email request or login is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm capacity to supply, deliver, install and assemble office furniture at eight C-BRTA sites across Gauteng, Mpumalanga, KwaZulu-Natal, Limpopo, Northern Cape, North West and Free State, with removal/disassembly of existing items where required."
+        },
+        {
+          "step": 3,
+          "description": "Prepare five or more signed, dated client reference letters on different clients' letterheads for similar local furniture projects successfully completed in the last six years. To achieve full experience score, combined project value must exceed R3 million."
+        },
+        {
+          "step": 4,
+          "description": "Nominate a project manager/client liaison with Matric/Grade 12 or higher and prepare a detailed CV (more than eight years receives 10 points). Nominate a senior carpentry artisan and prepare a CV showing employment history and relevant experience (more than eight years receives 10 points)."
+        },
+        {
+          "step": 5,
+          "description": "Provide written/certified proof of seating warranties of five years or more and carpentry-workmanship warranties over 24 months to claim full warranty points."
+        },
+        {
+          "step": 6,
+          "description": "Prepare a project and quality-management plan with item specification controls, activities, responsibilities, timelines, deliverables, inspection/quality checks and site-by-site delivery/installation arrangements for the 20-office evaluation model. The model is for evaluation only, not guaranteed order quantities."
+        },
+        {
+          "step": 7,
+          "description": "Prepare a repair/replacement maintenance plan that completes the process from request receipt to redelivery within less than five working days for full 10 points."
+        },
+        {
+          "step": 8,
+          "description": "Prepare product catalogues/specifications for boardroom tables, desks, chairs, visitor/draughtsman chairs, couches/soft seating, cupboards, filing cabinets, server units and related office furniture. Submit updated catalogues when requested during the panel term; deviations from specifications require prior BAC approval."
+        },
+        {
+          "step": 9,
+          "description": "Complete and sign SBD1, SBD4, SBD6.1, CSD/tax information and all other bid forms. Tax non-compliance may be corrected within seven days before award; SBD6.1 omission leads to zero preference points."
+        },
+        {
+          "step": 10,
+          "description": "The non-compulsory Microsoft Teams briefing is scheduled for 13 January 2027; the official cover gives the date but no specific start time. Attendance is not compulsory and is not a disqualification condition."
+        },
+        {
+          "step": 11,
+          "description": "Physically hand-deliver or courier the signed bid to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, Pretoria, at the reception bid box before 10 February 2027 at 11:00. Sign the reception delivery register. Clause 3.42 expressly rejects email/internet bids from RSA-office bidders despite SBD1's contradictory email option."
+        },
+        {
+          "step": 12,
+          "description": "After panel appointment, anticipate order-specific quotations/task directives; the 80/20 price and specific-goal scoring is stated to apply at the RFQ stage. C-BRTA may appoint up to five providers based on functionality and use a draw of lots to resolve tied scores."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official C-BRTA/HO/2026-2027/10 tender page – office-furniture supply panel",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-appointment-of-a-panel-of-five-service-providers-to-supply-delivery-install-and-assemble-office-furniture-at-c-brta-offices-for-60-months",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official C-BRTA full 66-page office-furniture RFB",
+          "url": "https://www.cbrta.co.za/uploads/files/C-BRTA-HO-2026-2027-10.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "Official C-BRTA tender register",
+          "url": "https://www.cbrta.co.za/tenders",
+          "source_type": "issuer_procurement_index"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1030-A",
+          "source_title": "C-BRTA/HO/2026-2027/10 – Panel of five service providers to supply, deliver, install and assemble office furniture (66-page RFB)",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "official_tender_pack",
+          "url": "https://www.cbrta.co.za/uploads/files/C-BRTA-HO-2026-2027-10.pdf",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-21T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official 66-page C-BRTA PDF opened, text-reviewed and visually screenshot-inspected on 21 December 2026, including cover, scope and office addresses, product examples, administrative evaluation, functionality and SBD1/main submission clauses. Cover confirms bid C-BRTA/HO/2026-2027/10, publish 10 December 2026, non-compulsory Teams briefing on 13 January 2027 (date given but no time specified on cover), 120-day validity, close 10 February 2027 at 11:00, and physical hand delivery/courier to C-BRTA, 350 Witch-Hazel Avenue, Eco Point Office Park, Block A, Eco Park, Centurion, reception bid box; bidder must sign register on delivery. Main clause 3.42 expressly states RSA-office bidders' bids are not accepted via internet/email, despite contradictory SBD1 email line; main conditions prevail. Enquiries may be emailed. C-BRTA intends to appoint at most five highest-scoring providers for 60 months on a needs basis. Eight offices: Centurion (Gauteng); Nelspruit/Mbombela (Mpumalanga); Durban (KZN); Mokopane and Musina (Limpopo); Upington (Northern Cape); Zeerust (North West); Ladybrand (Free State). Scope includes new office furniture supply/delivery/install/assembly and disassembly of existing furniture when required. Product families include boardroom furniture, server units, soft seating, office chairs, desks, cupboards, filing cabinets and related goods. Suppliers must submit recent catalogues as they change; deviations require BAC approval. Functionality total 100, minimum 75. Past performance 30: 5+ client references=10; combined project value >R3m=20. References must concern local similar completed projects in last six years; same client counts once for number but project values are combined. Personnel 20: project manager/client liaison Matric/Grade 12+ and CV (more than 8 years=10, 6–8=7, 3–5=5); senior carpentry artisan CV (more than 8 years=10, 6–8=7, 3–5=5). Warranty 20: seating (5+ years=10) and carpentry workmanship (>24 months=10), certificates/written confirmations required. Project/quality plan 20: activities=10; activities, timelines and deliverables=15; plus quality management timelines and key-resource responsibilities=20. Project plan example for 20 offices (desk, chair, round table, four chairs, pedestal, cupboard each) is expressly for evaluation only. Maintenance plan 10: repair/replacement turnaround under five working days=10; 5–10 days=5; no plan or >10 days=0. Price/specific goals is 80/20 and expressly applies at later RFQ stage (not initial panel functionality); B-BBEE levels1–4=10, women-owned=5, disabled-owned=5. Administrative checklist: SBD1, CSD/tax (7 days to correct), SBD4 and SBD6.1 all marked NO on immediate-disqualification list; incomplete/inaccurate documentation and failure to meet requirements can still lead to rejection, SBD6.1 omission gives zero specific-goal points. No fixed panel value or guaranteed orders/quantity."
+        },
+        {
+          "id": "SRC-1030-B",
+          "source_title": "C-BRTA Official tender page – C-BRTA/HO/2026-2027/10 office furniture panel",
+          "source_issuer": "Cross-Border Road Transport Agency",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.cbrta.co.za/tenders/request-for-bid-the-appointment-of-a-panel-of-five-service-providers-to-supply-delivery-install-and-assemble-office-furniture-at-c-brta-offices-for-60-months",
+          "published_date": "2026-12-10",
+          "accessed_at": "2026-12-21T20:00:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official C-BRTA tender page accessed 21 December 2026. Lists C-BRTA/HO/2026-2027/10, published 10 December 2026, non-compulsory briefing 13 January 2027, close 10 February 2027 at 11:00, 120-day bid validity, physical bid-box/courier route to Centurion, and direct link to full RFB. Neither page nor cover gives a briefing start time."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T20:00:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T20:00:00+02:00",
+      "updated_at": "2026-12-21T20:00:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. The full official 66-page PDF and C-BRTA opportunity page are publicly accessible; no email request or credentials are needed. Main bid condition clause 3.42 explicitly rejects internet/email bids from bidders with offices in South Africa despite SBD1's contradictory email submission line; physical hand-delivery/courier is required for RSA bidders. Optional enquiries by email are not required to access or submit. No issuer email was sent. Bid closes 10 February 2027 at 11:00; cover states non-compulsory briefing 13 January 2027 but no start time. C-BRTA aims to appoint up to five providers for 60 months on a needs basis across eight offices in Gauteng, Mpumalanga, KZN, Limpopo, Northern Cape, North West and Free State. Functionality 75/100 minimum; references, project lead and carpentry CVs, warranty, project/quality and maintenance plans scored. Price/specific goals (80/20) apply at later RFQ stage. No value or minimum quantities are guaranteed; 20-office project plan example is expressly for evaluation only, not guaranteed orders. The initial administrative table marks SBD1, CSD/tax, SBD4 and SBD6.1 as NO immediate-disqualification items; all required documents still need completion and tax non-compliance corrected within seven days before award. Updated catalogue requirement applies during panel term; deviations need BAC approval. Keep PUB-VERIFICATION-REQUIRED until an independent second review checks the 20-office evaluation model, reference value aggregation, warranty, maintenance turnaround and after-sales obligations. Do not present panel appointment as guaranteed revenue.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": null,
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Download the full official 66-page RFB; confirm 10 February 2027 at 11:00 SAST and the 13 January 2027 non-compulsory briefing date. Official sources do not state the briefing time.",
+        "Confirm ability to supply, deliver, install and assemble office furniture at eight C-BRTA sites across Gauteng, Mpumalanga, KwaZulu-Natal, Limpopo, Northern Cape, North West and Free State.",
+        "Prepare five or more signed, dated client reference letters on distinct clients' letterheads for similar local furniture projects completed in the previous six years. Combined project value above R3m earns the maximum experience score.",
+        "Nominate a project manager/client liaison with Matric/Grade 12 or higher and a senior carpentry artisan; provide CVs with dated work histories. More than eight years earns full points for each role.",
+        "Provide documentary warranty confirmation: seating five years or longer and carpentry workmanship over 24 months for maximum warranty points.",
+        "Prepare a project and quality plan with deliverables, activities, timelines, quality management milestones and responsibilities. The 20-office model is only an evaluation example.",
+        "Prepare a maintenance plan that completes repair/replacement and redelivery within less than five working days for maximum points.",
+        "Prepare product catalogues/specifications for boardroom tables, desks, chairs, soft seating, cupboards, filing cabinets, server units and related furniture; keep catalogues updated and obtain BAC approval for deviations.",
+        "Complete SBD1, SBD4, SBD6.1, CSD/tax and all bid forms. Tax non-compliance may be corrected within seven days before award; lack of SBD6.1 results in zero preference points.",
+        "Understand that the panel has up to five providers, 75/100 functionality minimum and 80/20 price/specific-goals at RFQ stage; needs-based panel appointment guarantees no volume or revenue.",
+        "For a South African bidder, do not submit via email; clause 3.42 overrides the SBD1 email line. Hand-deliver/courier the signed bid to the Centurion reception bid box and sign the delivery register."
+      ]
+    },
+    {
+      "id": "OPP-2026-1221-1031",
+      "slug": "coe-ps-f-03-2027-primary-banking-cash-management",
+      "title": "PS-F 03-2027: Appointment of a primary bank for banking, cash collection, cash management and cash-handling services",
+      "issuer_name": "City of Ekurhuleni Metropolitan Municipality",
+      "issuer_aliases": [
+        "City of Ekurhuleni",
+        "CoE"
+      ],
+      "opportunity_type": "TYPE-PUBLIC-PROCUREMENT",
+      "primary_instrument": "FIN-NONE",
+      "secondary_instruments": [],
+      "support_modalities": [
+        "SUP-PROCUREMENT",
+        "SUP-TECHNICAL"
+      ],
+      "summary": "The City of Ekurhuleni seeks to appoint one bank as its primary banker for a three-year period, from 1 July 2027 to 30 June 2030, to provide core banking, municipal collections and payment facilities, cash collection/cash-in-transit, cash management, cash handling, electronic banking and inter-account transfer services. The successful bank must integrate electronically with the City's systems, provide APIs for transfers and statements, manage cash received at municipal sites, supply and maintain cash-securing devices and cash-counting machines, operate/serve a cash office at the Ekurhuleni Fresh Produce Market in Springs, provide cash-in-transit pickup and insurance, and provide a dedicated relationship-banking team and SLA. This is a bank-only institutional procurement, not an SME funding opportunity or a general fintech/software tender.",
+      "amount_min": null,
+      "amount_max": null,
+      "amount_currency": null,
+      "amount_description": "No estimated overall three-year contract value is stated in the reviewed RFB. Form K and the price summary evaluate the three-year total, including bidder escalation for periods 2 and 3. Pricing covers banking and electronic banking services, cash collections, devices, cash counting machines, cash-in-transit, deposit books, on-site cash office, API integration and other value-added services. Some quantities (for example 59 cash-securing devices, about 145 cash-counting machines and 1,500 deposit books) are current or indicative and may vary with operational need; they are not guaranteed purchase volumes.",
+      "amount_conditions": "The successful bidder must provide the City with an overdraft maximum facility of R500 million for the duration of the tender period, subject to the bank's standard annual credit review and MFMA section 45(4)(a) requirements. The facility must be available from 1 July to the end of each financial year and be redeemed at each financial year-end. The City expects banking facilities/services to be ready for parallel running by 1 May 2027 and implemented by 1 July 2027; transition and setup costs are borne by the bidder and priced into Form K.",
+      "intake_status": "INTAKE-OPEN",
+      "publication_status": "PUB-VERIFICATION-REQUIRED",
+      "opening_date": "2026-11-26",
+      "closing_date": "2027-02-09",
+      "closing_time": "10:00 SAST",
+      "no_fixed_deadline": false,
+      "applicant_types": [
+        "APP-PRIVATE-COMPANY",
+        "APP-PUBLIC-COMPANY"
+      ],
+      "business_stages": [
+        "STG-ESTABLISHED",
+        "STG-SCALE"
+      ],
+      "geography_scope": "GEO-LOCAL-MUNICIPALITY",
+      "provinces": [
+        "Gauteng"
+      ],
+      "locations": [
+        "City of Ekurhuleni Metropolitan Municipality, Gauteng",
+        "Golden Heights Building, Ground Floor, 141 Victoria Street, Germiston"
+      ],
+      "sectors": [
+        "SEC-PROFESSIONAL-SERVICES",
+        "SEC-ICT",
+        "SEC-MULTI-SECTOR"
+      ],
+      "target_groups": [
+        "City of Ekurhuleni residents, ratepayers, service users, suppliers and employees"
+      ],
+      "mandatory_gates": [
+        {
+          "id": "GATE-1031-A",
+          "label": "The bidder must be registered as a bank in terms of the Banks Act 94 of 1990 and submit proof of registration issued/recognised by the Prudential Authority. Bidders that do not meet this minimum requirement are rejected and not evaluated further.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-B",
+          "label": "The bidder must be a member of and participate in the clearing system of the Payments Association of South Africa (PASA), with proof of valid PASA membership and related approved certification/legislated compliance for cash-handling services (including applicable South African Reserve Bank requirements). Bidders that do not meet this minimum requirement are rejected before evaluation.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-C",
+          "label": "Provide a written confirmation letter committing to make an overdraft maximum facility of R500 million available to the City of Ekurhuleni for the tender period. The facility is subject to the bank's standard annual credit review, must not be reduced below R500 million without informing the City, must be available from 1 July to the end of each financial year, and must be redeemed at each financial year-end in accordance with MFMA section 45(4)(a). The facility is part of the banking service being procured, not a financing requirement for a non-bank applicant.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-banking-service",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-D",
+          "label": "Submit two signed, contactable reference letters on the clients' letterheads from public-sector or large corporate clients for whom the bank has previously provided the combined banking services required: banking, cash collection, cash management and cash-handling. Each letter must state the client contact details and the relevant services delivered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-E",
+          "label": "Submit a draft banking Service Level Agreement with terms and conditions, and provide an approved organisational structure/list and CVs for the dedicated relationship-banking/contract-management team. Include relevant professional-body good-standing evidence for team members where registered.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-project-team",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-F",
+          "label": "Submit a written confirmation that the bank will participate in the City's multi-banking arrangements alongside other major banks. The City intends to appoint one primary bank while retaining multi-bank facilities for frictionless payments and collections; failure to confirm participation results in disqualification.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-G",
+          "label": "Submit a banking services implementation plan with project milestones, timeframes, systems installation and testing, working systems interfaces, documented user procedures/manuals, and staff training. Facilities must be ready for parallel running from 1 May 2027 and fully implemented by 1 July 2027; transition costs from award to 30 June 2027 are for the bank's account and must be priced into Form K.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-implementation",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-H",
+          "label": "Complete Form K with a three-year price proposal, including the applicable banking service, cash collection/management/handling, cash devices and cash-in-transit items. The bid is evaluated using the three-year total including applicable VAT and the bidder's proposed escalation for periods 2 and 3. The cover states 90 points for price and 10 for specific goals.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-I",
+          "label": "Submit required City bid forms, CSD/tax-compliance information, insurance cover details, draft SLA, relationship-team structure/CVs, multi-banking confirmation and supporting implementation plan. Bids must use the City's issued documents and be complete, sealed and endorsed with the contract number and description.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "applicant_and-submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        },
+        {
+          "id": "GATE-1031-J",
+          "label": "Lodge a sealed hard-copy bid in Bid Box 7, Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, entering via 65 F H Odendaal Street, no later than 9 February 2027 at 10:00 SAST. The official notice states that email and telefax bids are not acceptable.",
+          "gate_type": "mandatory_pass_fail",
+          "applies_to": "submission",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        }
+      ],
+      "scored_criteria": [],
+      "preferences": [
+        {
+          "id": "PREF-1031-A",
+          "label": "90/10 price and specific-goals evaluation",
+          "description": "The official invitation states that the bid is evaluated using 90 points for price and a maximum of 10 points for specific goals. The three-year total including applicable VAT and bidder escalation for periods 2 and 3 is the evaluated price. The applicable specific-goal requirements should be completed using the issued forms; no extra ownership weighting is inferred beyond the bid's stated 10-point maximum.",
+          "gate_type": "preference",
+          "applies_to": "bid",
+          "status": "confirmed",
+          "source_evidence_id": "SRC-1031-A"
+        }
+      ],
+      "exclusions": [
+        "Bidders that are not registered under the Banks Act 94 of 1990 or are not PASA members participating in the clearing system are rejected before further evaluation.",
+        "The bank must commit to a R500 million overdraft facility for the duration of the contract in accordance with the stated availability/redemption arrangements.",
+        "Bidders without the two required references for public-sector or large corporate banking/cash services, dedicated relationship team evidence, multi-banking confirmation or implementation plan may fail minimum requirements.",
+        "Bids submitted by email or telefax are not accepted.",
+        "The City will appoint one bank as primary banker; estimated quantities are for evaluation purposes only and no separate minimum banking/cash service volumes are guaranteed."
+      ],
+      "application_steps": [
+        {
+          "step": 1,
+          "description": "Download the full official PS-F 03-2027 bid pack free from the City of Ekurhuleni tender page or the National Treasury eTender portal. No email request, access credential or email application is required."
+        },
+        {
+          "step": 2,
+          "description": "Confirm that the bidding institution is registered as a bank under the Banks Act 94 of 1990 and is a current PASA member participating in the South African clearing system. This tender is not open to ordinary non-bank suppliers, fintech developers or SMEs without the required bank status."
+        },
+        {
+          "step": 3,
+          "description": "Prepare proof of valid bank registration and PASA membership/related regulatory cash-handling compliance. Include the written undertaking to provide the City with a R500 million overdraft maximum facility for the contract period, subject to the stated annual credit review, annual availability and financial-year-end redemption."
+        },
+        {
+          "step": 4,
+          "description": "Compile two signed reference letters from public-sector or large corporate clients on their letterheads confirming the bank delivered banking, cash collection, cash management and cash-handling services. Include contactable referees and service details."
+        },
+        {
+          "step": 5,
+          "description": "Prepare the dedicated relationship-banking/contract-management team structure, named staff list and CVs, professional-board good-standing evidence where relevant, and the draft SLA with terms and conditions."
+        },
+        {
+          "step": 6,
+          "description": "Prepare a written confirmation that the bank will participate in CoE's multi-banking arrangements alongside other major banks. The City will appoint one primary bank but requires frictionless multi-bank payment and collection operations."
+        },
+        {
+          "step": 7,
+          "description": "Prepare the banking implementation plan with milestones and timeframes for systems installation/testing, API/network interfaces, manuals, training and parallel running by 1 May 2027; fully implement services on 1 July 2027. The successful bank bears transition/setup costs to 30 June 2027, so include these in pricing."
+        },
+        {
+          "step": 8,
+          "description": "Assess and price the cash-management scope: 59 existing cash-securing devices (quantity may vary), about 145 cash-counting machines, CIT collection once per day/five times per week at specified sites with insurance, an on-site cash office at the Ekurhuleni Fresh Produce Market, deposit books, POS/card terminals and all relevant electronic-banking services/APIs."
+        },
+        {
+          "step": 9,
+          "description": "Complete Form K for the three-year period. The evaluated price is the three-year total including applicable VAT and the bidder's proposed escalation for periods 2 and 3. Include all fees/charges for banking, cash handling, collection, devices, CIT, API integration and transition; unpriced costs may be deemed included in quoted rates."
+        },
+        {
+          "step": 10,
+          "description": "Complete City-issued forms and declarations, CSD/tax evidence, insurance details and the required bid submissions. The generic financial-capability evaluation asks for evidence of access to credit/financing, bank statements or DFI funding commitments, but the RFB does not provide a numeric amount for that separate bidder-financial-evidence criterion in the excerpt reviewed."
+        },
+        {
+          "step": 11,
+          "description": "The information session was held on 24 November 2026 at 11:00 at Ekurhuleni Finance Head Office, 4th Floor Boardroom, East Wing, Germiston. Under the City's official open-tenders policy all information sessions are non-compulsory, so not attending does not disqualify."
+        },
+        {
+          "step": 12,
+          "description": "Submit the sealed, externally endorsed hard-copy bid to Bid Box 7, Ground Floor, Golden Heights, 141 Victoria Street (corner Victoria and F H Odendaal Streets), Germiston 1400, entering via 65 F H Odendaal Street, before 9 February 2027 at 10:00 SAST. Email and telefax bids are explicitly not accepted."
+        }
+      ],
+      "submission_method": "physical",
+      "official_links": [
+        {
+          "label": "Official City of Ekurhuleni PS-F 03-2027 tender page",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/ps-f-03-2027/",
+          "source_type": "issuer_opportunity_page"
+        },
+        {
+          "label": "Official National Treasury eTender full PS-F 03-2027 banking bid document (approx. 100 pages)",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=afe834e4-30f7-496b-b147-77aeb98ebb1b.pdf&downloadedFileName=PS-F+03-+2027-+FINAL+BID+DOCUMENT+BANKING.pdf",
+          "source_type": "official_tender_pack"
+        },
+        {
+          "label": "City of Ekurhuleni official open-tenders information-session policy",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "source_type": "issuer_procurement_policy_page"
+        }
+      ],
+      "evidence_items": [
+        {
+          "id": "SRC-1031-A",
+          "source_title": "PS-F 03-2027 – Appointment of a Bank for Banking, Cash Collection, Cash Management and Cash-Handling Services",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=afe834e4-30f7-496b-b147-77aeb98ebb1b.pdf&downloadedFileName=PS-F+03-+2027-+FINAL+BID+DOCUMENT+BANKING.pdf",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T20:05:00+02:00",
+          "supports_fields": [
+            "title",
+            "summary",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "preferences",
+            "applicant_types",
+            "geography_scope",
+            "provinces",
+            "locations",
+            "sectors",
+            "submission_method",
+            "application_steps",
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Full official City of Ekurhuleni PS-F 03-2027 bid document on National Treasury eTender opened and screenshot-inspected at cover, banking requirements, minimum requirements, references and service requirements (including cash devices, cash counting, CIT and APIs) on 21 December 2026. Cover identifies Department of Finance/Treasury, PS-F 03-2027, appointment of a bank from 1 July 2027 to 30 June 2030, close 9 February 2027 at 10:00, 120-day validity, 90 price points/10 specific-goal points, free City website download, and physical sealed bid in Bid Box 7 at Golden Heights, Ground Floor, 141 Victoria Street, corner F H Odendaal, Germiston 1400, entrance at 65 F H Odendaal; email and telefax bids are not acceptable. Information session was 24 November 2026 at 11:00 at Ekurhuleni Finance Head Office, 4th Floor Boardroom, Germiston; the City's official procurement policy says information/briefing sessions are non-compulsory and non-attendance cannot disqualify. The RFB states one primary bank will be appointed and it must participate in City's multi-banking arrangements. Minimum eligibility: registration under Banks Act 94 of 1990 (Prudential Authority) and PASA membership/participation in the clearing system with related regulatory compliance; bidders failing are rejected before further evaluation. Required documents: insurance cover; written commitment to provide R500m maximum overdraft facility; two signed/contactable references from public-sector or large corporate clients for banking, cash collection, cash management and cash handling; draft SLA; dedicated relationship-banking team structure/list/CVs and professional good-standing if relevant; multi-banking participation letter; implementation plan. R500m overdraft must be available each financial year from 1 July to FY-end and redeemed at year-end per MFMA section 45(4)(a), subject to standard annual review; it cannot be reduced below R500m without informing City. Banking services include deposit/payment facilities, interest on net aggregated balances, municipal bill-payment at all bidder branches, deposit error/rejected electronic payment resolution/report within 48h, 1,500 specialized triplicate deposit books over three years, VPN and electronic APIs for inter-bank transfer via EFT/RTC/PayShap/SWIFT, real-time balance/statement download, single/batch EFT, consolidated debits, fleet/travel card, account statements, card/POS terminals and API integration. Cash-securing devices: current 59, volume may vary; bank must ensure high-speed counting/validation, same-day full value on cash acceptance, take transport risk and insure all cash losses, and supply CIT. Around 145 cash-counting/counterfeit-detection machines are present; pricing includes sale and post-warranty maintenance. CIT pickups at close of business: 1 per day, 5 per week, including insurance; exact locations/frequencies are in Annexure D. An on-site cash office is required at CoE Fresh Produce Market in Springs, with cash office setup/monthly costs and cash/cash-device/CIT services (other official page references support it). Form K covers three-year total inclusive applicable VAT, including proposed escalation for periods 2 and 3; estimated quantities are evaluation only; award is one primary bank. Generic evaluation considers facilities/equipment, turnover, staffing, references and financial ability; financial ability options include proof of credit/financing, bank statements or DFI commitments. No explicit overall contract value is given."
+        },
+        {
+          "id": "SRC-1031-B",
+          "source_title": "Official City of Ekurhuleni PS-F 03-2027 tender page",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_opportunity_page",
+          "url": "https://www.ekurhuleni.gov.za/business/tenders/ps-f-03-2027/",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-21T20:05:00+02:00",
+          "supports_fields": [
+            "title",
+            "opening_date",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "intake_status",
+            "submission_method",
+            "official_links"
+          ],
+          "evidence_note": "Official City tender listing identifies PS-F 03-2027 for appointment of a bank for banking, cash collection, management and cash handling from 1 July 2027 to 30 June 2030; closing 9 February 2027 at 10:00; information session 24 November 2026 at 11:00 in Germiston; free document download; 90/10 price/specific-goal system; sealed physical deposit in Bid Box 7 at Golden Heights, Ground Floor, 141 Victoria Street, Germiston. The notice says email and telefax bids are not acceptable."
+        },
+        {
+          "id": "SRC-1031-C",
+          "source_title": "City of Ekurhuleni Open Tenders – information-session attendance rule",
+          "source_issuer": "City of Ekurhuleni Metropolitan Municipality",
+          "source_type": "issuer_procurement_policy_page",
+          "url": "https://www.ekurhuleni.gov.za/for-my-business/tenders/open-tenders/",
+          "published_date": null,
+          "accessed_at": "2026-12-21T20:05:00+02:00",
+          "supports_fields": [
+            "briefing_required",
+            "briefing_datetime",
+            "attendance_prequalification"
+          ],
+          "evidence_note": "Official City Open Tenders policy page states that from 25 November 2016 all information/briefing sessions are non-compulsory and bidders cannot be disqualified for non-attendance. This applies to PS-F 03-2027's 24 November 2026 information session."
+        }
+      ],
+      "verification_level": "VER-FULL-PACK-CHECKED",
+      "verified_at": "2026-12-21T20:05:00+02:00",
+      "next_review_at": "2027-01-05",
+      "created_at": "2026-12-21T20:05:00+02:00",
+      "updated_at": "2026-12-21T20:05:00+02:00",
+      "published_at": null,
+      "archived_at": null,
+      "supersedes_id": null,
+      "correction_note": "Internal-only candidate. This is a specialist bank-only tender, not a general SME or fintech opportunity. The official City page and full National Treasury PDF are publicly accessible; no email request or login is required. Submission is a sealed physical bid in Bid Box 7 in Germiston; the notice explicitly rejects email and telefax bids. The information session took place 24 November 2026 at 11:00 and is non-compulsory under the City's official Open Tenders policy. Close date/time is 9 February 2027 at 10:00. Minimum eligibility requires a bank registered under Banks Act 94 of 1990 and PASA membership/clearing participation; non-compliant bidders are rejected before evaluation. Additional required documents include a written commitment to make a R500 million overdraft available to the City in accordance with the stated fiscal-year availability/redemption arrangements, two references from public-sector/large corporate clients covering the combined banking/cash services, draft SLA, dedicated relationship team with CVs, multi-banking participation commitment and implementation plan. One primary bank is appointed and must participate in multi-banking. The contract term is 1 July 2027–30 June 2030. No estimated overall contract value or guaranteed volumes are published; Form K evaluates three-year total including escalation. Quantities such as 59 cash-secure devices and about 145 counting machines are current/indicative and may vary. A 90/10 price/specific-goals evaluation is stated on the cover. No issuer email was sent. Keep PUB-VERIFICATION-REQUIRED pending independent second review of banking eligibility, R500m overdraft terms, full Form K and the separate site-level cash/CIT/branch requirements. This candidate is not appropriate for general SMEs; it is only relevant to eligible banks meeting the specific legal/regulatory and infrastructure requirements.",
+      "sample_fixture": false,
+      "publicly_publishable": false,
+      "briefing_required": false,
+      "briefing_datetime": "2026-11-24T11:00:00+02:00",
+      "attendance_prequalification": false,
+      "preparation_checklist": [
+        "Confirm the institution is a bank registered under the Banks Act 94 of 1990 and a PASA member participating in the South African clearing system. This is a minimum eligibility gate.",
+        "Prepare the written commitment to make the City an overdraft facility of R500 million for the three-year contract, available from 1 July to each financial year-end and redeemed at each year-end under MFMA section 45(4)(a), subject to annual credit review.",
+        "Obtain two signed, contactable client reference letters from public-sector or large corporate clients confirming previous delivery of banking, cash collection, cash management and cash-handling services.",
+        "Prepare insurance cover details, draft SLA, dedicated relationship-banking team structure/list/CVs and relevant professional-body good-standing evidence, plus a written commitment to the City's multi-banking arrangements.",
+        "Develop the complete implementation plan to run facilities in parallel from 1 May 2027 and implement by 1 July 2027: system installation/testing, VPN/API interconnection, procedures/user manuals and City staff training. Include transition costs through 30 June 2027 in Form K.",
+        "Plan for CoE banking products: cash deposits/payments, electronic banking, net interest calculation across accounts, municipal bill payment at branches, electronic transfers (EFT/RTC/PayShap/SWIFT), real-time statement/balance APIs, single/batch EFT, consolidated debit, deposit error correction and 48-hour reporting.",
+        "Assess and price the physical cash infrastructure: 59 existing cash-securing devices (quantity may vary), approximately 145 cash-counting machines, counterfeit detection, high-speed cash validation, same-day full value after cash device acceptance and full cash-loss risk insurance.",
+        "Price and operationalise CIT cash pickups at close of business, one pickup daily/five weekly as stated in Form K, with insurance; check Annexure D for exact sites/frequency.",
+        "Include the on-site cash office at the Ekurhuleni Fresh Produce Market in Springs, including set-up, monthly operating cost, cash services, terminals/counting/protection devices and CIT arrangement.",
+        "Complete Form K for the three-year period, include escalations for periods 2 and 3 and make all charges explicit; evaluated price is the three-year total including applicable VAT. Estimated quantities are for evaluation only.",
+        "Complete the City forms and CSD/tax/compliance material; confirm the information in the bid is complete and sealed, and externally endorse it with contract number and description.",
+        "The 24 November 2026, 11:00 Germiston information session has passed and is non-compulsory. Attendance is not required and cannot disqualify a bidder.",
+        "Deliver the sealed bid to Bid Box 7, Ground Floor, Golden Heights, 141 Victoria Street, Germiston 1400, via 65 F H Odendaal Street, before 9 February 2027 at 10:00 SAST. Email and telefax bids are not accepted."
       ]
     }
   ]
