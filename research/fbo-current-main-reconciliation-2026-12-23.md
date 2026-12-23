@@ -117,3 +117,27 @@ The exact-reference eTender V2 pack was re-fetched. MBD 6.2 expressly identifies
 The same pack includes generic GCC spare-parts provisions, but the reviewed evidence does not establish whether separately priced spare lids, wheels or axles are treated as part of the designated product for the threshold. The clarification gate remains open. Do not extend the 100% threshold to every component as a settled interpretation, and do not say the spare-component question is resolved.
 
 These targeted checks are source/clauses rechecks only; they do not replace complete live portal attachment-list inspection, a full independent pack review, second-person review or editorial approval. All five Mogale candidates remain internal-only.
+
+## 10. IDS (R&T) and CDS (PS) operational-sequence rechecks — 23 December 2026
+
+### IDS (R&T) 04/2027
+
+The exact-reference 54-page National Treasury eTender PDF was fetched and rechecked. It confirms:
+- SS60 anionic stablemix emulsion drums must comply with SANS 4001:BT3.
+- A quality certificate is required for each order.
+- Delivery is required within seven working days after receipt of a works/official order.
+- Minimum order quantity is 20 drums, with transport, delivery and off-loading included.
+- The performance KPI requires replacement of inferior product within seven working days after notification.
+
+The exact eTender PDF link and retrieval evidence are now attached to the IDS record. These terms are internally consistent as separate delivery and replacement obligations. Live attachment-list/addendum status remains unverified.
+
+### CDS (PS) 03/2027
+
+The exact-reference V1 pack was re-fetched. It states:
+- Delivery of ordered road-marking products is due within five working days after receipt of an official order.
+- The municipality reserves a two-week paint-quality testing period before the whole quantity can be delivered as per the order.
+- Non-compliant paint must be collected and replaced at the supplier's cost within two weeks after notification.
+
+The relationship between the five-working-day order delivery period and the two-week pre-delivery quality-testing period is not operationally sequenced in the retrieved wording. It remains an issuer-clarification gate: the record does not assume whether the test period precedes the official order, is included within the five days, or authorises staged/held delivery.
+
+These targeted rechecks do not constitute a complete live portal attachment-list inspection, independent second-person review or editorial approval. Both candidates remain internal-only.
