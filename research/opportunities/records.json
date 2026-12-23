@@ -738,11 +738,11 @@
       "verified_at": "2026-12-15T00:10:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-24",
+      "updated_at": "2026-12-24T01:30:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "The official MBD1 invitation states closing on 19 January 2027 at 12:00 PM, and the separate Municipal-Manager-signed advert dated 4 December 2026 also states 12h00. However, clause 4.1 of the same full tender pack states that bids close at 12:00 AM on the closing date. This is a material contradiction in the operative pack. Keep intake status INTAKE-UNKNOWN, leave closing_time unset, and keep the record internal-only until a public issuer addendum/corrigendum resolves the conflict. Do not rely on a private email response.",
+      "correction_note": "The official MBD1 invitation states closing on 19 January 2027 at 12:00 PM, and the separate Municipal-Manager-signed advert dated 4 December 2026 also states 12h00. However, clause 4.1 of the same full tender pack states that bids close at 12:00 AM on the closing date. The National Treasury eTender live opportunities listing still shows NKO 61/2026 as a current advertised opportunity on 24 December 2026, so intake_status remains INTAKE-OPEN. The conflicting closing times remain unresolved: leave closing_time unset and keep publication held until a public issuer addendum/corrigendum resolves the contradiction. Do not rely on a private email response or silently choose one of the times.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
@@ -758,7 +758,7 @@
         "Prepare project-leader and project-team CVs, certified IDs and relevant qualifications",
         "Evidence the training venue/infrastructure, tools, equipment, learning materials and administrative support systems",
         "Complete the schedule of rates/bill of quantities and check the 70/100 technical threshold criteria",
-        "Submit the sealed bid to the correct Civic Centre tender box by 19 January 2027 at 12:00 SAST; no email or fax submission"
+        "Do not rely on either stated closing time until the municipality publishes a formal clarification; the operative tender pack conflicts with both the MBD1 invitation and signed advert. Keep the opportunity internal-only pending public clarification."
       ]
     },
     {
