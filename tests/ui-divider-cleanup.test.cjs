@@ -118,7 +118,7 @@ test("homepage tool callouts use full-width content and inset padding on mobile"
 
 test("all published pages use refreshed stylesheet versions", () => {
   const expected = new Map([
-    ["insights.css", "20261221-tool-promo-mobile-spacing-1"],
+    ["insights.css", "20261223-stacked-intros-1"],
     ["community.css", "20261221-clean-ui-1&feedback=2"],
     ["newsletter.css", "20261221-clean-ui-1&feedback=2"],
     ["brand-gradient.css", "20261221-clean-ui-1"],
