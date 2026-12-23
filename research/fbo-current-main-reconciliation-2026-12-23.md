@@ -99,3 +99,21 @@ The two documents must not be treated as interchangeable. The issuer notice's li
 The other four issuer notice pages currently expose the following tender-pack links matching their tender references: CDS (PS) 03/2027 V1, F (R) 04/2027 plus Annexures A and B, IDS (R&T) 04/2027 V1, and IEM (IWM) 02/2027 V2. The pages state closing dates of 11 February 2027, 8 February 2027, 12 February 2027 and 10 February 2027 respectively, each at 11:00. This page retrieval is not proof that the live eTender attachment lists contain no separate addenda, and does not close the remaining candidate-specific technical clarifications.
 
 The MM attachment mismatch, issuer notice recheck and direct eTender source are now recorded in the internal intake JSON. No publication status was promoted. No public feed, merge or deployment change was made.
+
+## 9. Targeted pack-clause rechecks and source-link correction — 23 December 2026
+
+### F (R) 04/2027 — payment versus incidental-services clauses
+
+The exact-reference 67-page National Treasury eTender PDF was re-fetched. GCC clause 13.2 is about pricing incidental services: where not included in the contract price, those prices must be agreed in advance and cannot exceed the supplier's prevailing rates for similar services. It is not a payment-settlement clause.
+
+The same GCC contains clause 16.1 (method and conditions of payment to be specified) and clause 16.3 (payment promptly, and no later than 30 days after invoice/claim). This provides a general outer payment period in the incorporated GCC, but the method/conditions and their interaction with the F (R) service's specific revenue/remittance model still require full contractual reading. The record's settlement/contractual gate is therefore not closed. No claim is made that the municipality will pay within a particular operational settlement cycle.
+
+A source-link integrity correction was made in the F (R) record: an IDS (R&T) 04/2027 eTender PDF had been mistakenly included in F's official_links. That unrelated URL has been removed; the exact-reference F (R) 04/2027 eTender PDF remains.
+
+### IEM (IWM) 02/2027 — local-content scope narrowed, not resolved
+
+The exact-reference eTender V2 pack was re-fetched. MBD 6.2 expressly identifies the designated product as **Plastic Wheelie bins** and stipulates a **100%** minimum local production/content threshold. The declaration describes local content as a percentage of bid price excluding VAT, calculated under SATS 1286:2011.
+
+The same pack includes generic GCC spare-parts provisions, but the reviewed evidence does not establish whether separately priced spare lids, wheels or axles are treated as part of the designated product for the threshold. The clarification gate remains open. Do not extend the 100% threshold to every component as a settled interpretation, and do not say the spare-component question is resolved.
+
+These targeted checks are source/clauses rechecks only; they do not replace complete live portal attachment-list inspection, a full independent pack review, second-person review or editorial approval. All five Mogale candidates remain internal-only.
