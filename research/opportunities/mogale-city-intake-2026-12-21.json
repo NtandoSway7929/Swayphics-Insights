@@ -1324,6 +1324,11 @@
           "label": "National Treasury eTender portal PDF copy",
           "url": "https://www.etenders.gov.za/home/Download?blobName=b3460b82-3b0d-4b53-9e78-c84cc3efeda7.pdf&downloadedFileName=TENDER+DOCUMENT+PREPAID+VENDING+F%28R%29+04-2027.pdf",
           "source_type": "etender_portal_tender_document"
+        },
+        {
+          "label": "National Treasury eTender-hosted tender document — IDS (R&T) 04/2027",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=817dd67c-140f-40a4-b989-db64ea044e4d.pdf&downloadedFileName=TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS.pdf",
+          "source_type": "official_tender_pack"
         }
       ],
       "evidence_items": [
@@ -1510,17 +1515,36 @@
             "evidence_items"
           ],
           "evidence_note": "An exact-reference eTender PDF was located and opened on 23 December 2026. The portal copy identifies F (R) 04/2027, 8 February 2027 closing at 11:00, compulsory in-person briefing on 18 January 2027 at 11:00, and the 67-page tender pack. The pack includes the 2% CSR declaration. No separate addendum was identified in the current indexed search results; this does not prove that no separate portal attachment/addendum exists. Recheck the live exact-reference eTender attachment list before publication/submission."
+        },
+        {
+          "id": "OPP-2026-1221-2004-ETENDER-PACK-20261223",
+          "source_title": "National Treasury eTender-hosted tender document — IDS (R&T) 04/2027",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download?blobName=817dd67c-140f-40a4-b989-db64ea044e4d.pdf&downloadedFileName=TENDER%20DOCUMENT%20BITUMEN%20EMULSION%20DRUMS.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T02:33:09+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The exact-reference National Treasury eTender download URL was located and the PDF content fetched on 23 December 2026. The document identifies tender IDS (R&T) 04/2027, 54 pages, with the 12 February 2027 11:00 closing time and 25 January 2027 11:00 compulsory briefing. This confirms the eTender-hosted pack itself. It does not establish the complete live portal attachment list or whether separate addenda/corrigenda are attached; those remain unverified."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T06:40:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-23T01:00:00+02:00",
+      "updated_at": "2026-12-23T02:33:09+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep scope/security/service audit on 21 December 2026 added data-encryption, quarterly backup/restore, annual SOC, municipal data ownership, 24/7 support, 4–8 hour query SLA, maximum 4-hour interruption, full-loss remittance and insurance, 30-minute replication, 14-day implementation and detailed reference/presentation criteria. Two issuer clarifications remain mandatory: outlet count (90 vs 80; listed areas sum to 89) and the referenced but unindexed Annexures A and B. Advertised intake remains listed as open on the issuer index, but the record is not actionable for publication or bid-preparation sign-off until issuer clarifies the outlet-count conflict and supplies Annexures A/B. Do not present this as an unqualified open opportunity. Correction on 21 December 2026: Annexures A and B were obtained as separate official eTender attachments; an earlier preparer note incorrectly implied they were absent. The outstanding blocker is the outlet schedule: Annexure A has 89 rows and apparent outside-area/non-unique entries, while the main clause says 90, geographic allocations sum to 89 and KPI table says 80. Annexure B SOP now included as an official evidence item and security gate.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep scope/security/service audit on 21 December 2026 added data-encryption, quarterly backup/restore, annual SOC, municipal data ownership, 24/7 support, 4–8 hour query SLA, maximum 4-hour interruption, full-loss remittance and insurance, 30-minute replication, 14-day implementation and detailed reference/presentation criteria. Two issuer clarifications remain mandatory: outlet count (90 vs 80; listed areas sum to 89) and the referenced but unindexed Annexures A and B. Advertised intake remains listed as open on the issuer index, but the record is not actionable for publication or bid-preparation sign-off until issuer clarifies the outlet-count conflict and supplies Annexures A/B. Do not present this as an unqualified open opportunity. Correction on 21 December 2026: Annexures A and B were obtained as separate official eTender attachments; an earlier preparer note incorrectly implied they were absent. The outstanding blocker is the outlet schedule: Annexure A has 89 rows and apparent outside-area/non-unique entries, while the main clause says 90, geographic allocations sum to 89 and KPI table says 80. Annexure B SOP now included as an official evidence item and security gate. 23 December 2026 eTender recheck: exact-reference eTender-hosted PDF located and content fetched. The existence and content of the eTender-hosted pack are now confirmed; the complete live portal attachment list and separate addendum/corrigendum status remain unverified. This is source retrieval only, not a new full-pack review, independent review or editorial approval.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
@@ -1686,6 +1710,11 @@
           "label": "Mogale City current tender index",
           "url": "https://mogalecity.gov.za/mogale-city/work-in/tenders/",
           "source_type": "issuer_procurement_index"
+        },
+        {
+          "label": "National Treasury eTender-hosted tender document V2 — IEM (IWM) 02/2027",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=0435aae0-a22a-4ae3-abe1-ace1f471359e.pdf&downloadedFileName=TENDER+DOCUMENT+IEM+%28IWM%29++02-2027+240L+REFUSE+WHEELY+BINS+V2.pdf",
+          "source_type": "official_tender_pack"
         }
       ],
       "evidence_items": [
@@ -1837,17 +1866,36 @@
             "evidence_items"
           ],
           "evidence_note": "The individual Mogale City issuer notice and its linked V2 tender pack were opened on 23 December 2026. The issuer notice still lists the opportunity as open, closing 10 February 2027 at 11:00; the linked 80-page V2 pack confirms the current issuer-hosted version. A directly indexed eTender portal PDF/attachment list for this exact reference was not located in the current search. This is a discovery limitation, not proof that the portal listing or addenda do not exist. Keep exact-reference eTender attachment verification outstanding."
+        },
+        {
+          "id": "OPP-2026-1221-2005-ETENDER-PACK-20261223",
+          "source_title": "National Treasury eTender-hosted tender document V2 — IEM (IWM) 02/2027",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=0435aae0-a22a-4ae3-abe1-ace1f471359e.pdf&downloadedFileName=TENDER+DOCUMENT+IEM+%28IWM%29++02-2027+240L+REFUSE+WHEELY+BINS+V2.pdf",
+          "published_date": null,
+          "accessed_at": "2026-12-23T02:33:09+02:00",
+          "supports_fields": [
+            "title",
+            "closing_date",
+            "closing_time",
+            "briefing_required",
+            "briefing_datetime",
+            "official_links",
+            "evidence_items"
+          ],
+          "evidence_note": "The exact-reference National Treasury eTender download URL was located and the PDF content fetched on 23 December 2026. The document identifies tender IEM (IWM) 02/2027, V2, 80 pages, with the 10 February 2027 11:00 closing time and 19 January 2027 11:00 compulsory briefing. This confirms the eTender-hosted V2 pack itself. It does not establish the complete live portal attachment list or whether separate addenda/corrigenda are attached; those remain unverified."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
       "verified_at": "2026-12-21T05:50:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-21T05:00:00+02:00",
-      "updated_at": "2026-12-23T01:00:00+02:00",
+      "updated_at": "2026-12-23T02:33:09+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep V2 source audit on 21 December 2026 refined MBD 6.2 signature, calculation, declaration C/D/E, 5-year retention and subcontract controls; identified a further clarification point on whether the local-content threshold applies to separately priced spare lids, replacement wheels and axles. Added exact technical marking/dimension/weight? (weight not specified), sample testing/batch rejection, rate validity/adjustment, volume and multi-provider allocation, functionality scoring and 2.5% SLA penalty consequences.",
+      "correction_note": "Internal intake candidate only. Preliminary source review completed; detailed pack verification, latest addendum check, independent second-person review and editorial approval are outstanding. Do not publish. Corrected on 21 December 2026 after page-level reinspection: the mandatory-documents section explicitly requires signed compulsory briefing attendance register completion, signed pricing schedule, signatory authority and no missing pages; non-compliance means the bid is not further evaluated. Added full common checklist distinctions, acceptable municipal-account alternatives and the IEM MBD 6.2/Annex C local-content gate. Deep V2 source audit on 21 December 2026 refined MBD 6.2 signature, calculation, declaration C/D/E, 5-year retention and subcontract controls; identified a further clarification point on whether the local-content threshold applies to separately priced spare lids, replacement wheels and axles. Added exact technical marking/dimension/weight? (weight not specified), sample testing/batch rejection, rate validity/adjustment, volume and multi-provider allocation, functionality scoring and 2.5% SLA penalty consequences. 23 December 2026 eTender recheck: exact-reference eTender-hosted PDF located and content fetched. The existence and content of the eTender-hosted pack are now confirmed; the complete live portal attachment list and separate addendum/corrigendum status remain unverified. This is source retrieval only, not a new full-pack review, independent review or editorial approval.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
