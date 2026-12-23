@@ -6146,7 +6146,7 @@
       "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": "2026-11-26",
-      "closing_date": "2027-01-12",
+      "closing_date": "2027-01-26",
       "closing_time": "14:00 SAST",
       "no_fixed_deadline": false,
       "applicant_types": [
@@ -6286,17 +6286,53 @@
             "amount_conditions"
           ],
           "evidence_note": "Official 95-page RFP pack confirms issue date 26 November 2026, close 12 January 2027 at 14:00, a three-year approved contractor list covering Gauteng, Mpumalanga, North West, Free State and KwaZulu-Natal, and electronic submission through Transnet's self-service e-Tender Submission Portal. The pack instructs bidders to register their own company profile, log an Intent to Bid and upload documents; emailed bids are not accepted. It sets prequalification requirements for two Category D PrDPs/dangerous-goods truck registration and a registered Safety Officer, plus a 70/100 functionality threshold. Equipment and specialist-experience details are recorded in the scoring criteria. The clarification meeting is labelled non-compulsory, but its front-page table gives 8 December while the narrative text says 8 October and asks for email RSVP by 5 December; this conflict is retained as an editorial caveat, not an application gate."
+        },
+        {
+          "id": "SRC-1029-B",
+          "source_title": "Transnet Pipelines RFP TPL/2026/06/0383/7086/RFP — official deadline, submission and eligibility recheck",
+          "source_issuer": "Transnet SOC Ltd",
+          "source_type": "official_tender_pack",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=29058e04-14b7-44e4-8e58-4b4d5d62bc0e.pdf&downloadedFileName=Nov+Final+Merged+PDF.pdf",
+          "published_date": "2026-11-26",
+          "accessed_at": "2026-12-24T00:55:00+02:00",
+          "supports_fields": [
+            "closing_date",
+            "closing_time",
+            "submission_method",
+            "mandatory_gates",
+            "scored_criteria",
+            "briefing_required",
+            "correction_note"
+          ],
+          "evidence_note": "Official 95-page Transnet Pipelines RFP re-opened on 24 December 2026. Pages 1, 4, 8–12 reconfirm the closing date of 12 January 2027 at 14:00 SAST; self-service Transnet e-Tender Submission Portal route (company-specific registration, log Intent to Bid, upload; emailed bid submissions not accepted); two Category D PrDPs and dangerous-goods truck registration; registered Safety Officer; 70/100 functionality minimum; equipment and contaminated-soil remediation experience requirements. The clarification meeting remains non-compulsory, but the pack contains conflicting dates: front-page table says 8 December 2026, while narrative says 8 October 2026 and asks for email RSVP by 5 December. This optional briefing inconsistency does not change the official bid deadline or portal submission route. No issuer email was sent."
+        },
+        {
+          "id": "SRC-1029-C",
+          "source_title": "Transnet Pipelines RFP TPL/2026/06/0383/7086/RFP — Addendum No. 1",
+          "source_issuer": "Transnet SOC Ltd, Transnet Pipelines Procurement",
+          "source_type": "official_corrigendum",
+          "url": "https://www.etenders.gov.za/home/Download/?blobName=6b66ada9-c9b4-4b38-9509-db26c2f95750.pdf&downloadedFileName=Rehab+and+Remediation+Addendum++No.+1+091226.pdf",
+          "published_date": "2026-12-09",
+          "accessed_at": "2026-12-24T01:10:00+02:00",
+          "supports_fields": [
+            "closing_date",
+            "closing_time",
+            "mandatory_gates",
+            "scored_criteria",
+            "correction_note"
+          ],
+          "evidence_note": "Official signed Transnet Pipelines Addendum No. 1 dated 9 December 2026, approved 10 December 2026, re-opened and checked 24 December 2026. Page 2 explicitly extends the closing date from 12 January 2027 to 26 January 2027 at 14H00. Page 1 corrects the dangerous-goods truck licence-disc prequalification evidence: the minimum two D-category operator-card licence-disc photographs/copies are for tipper trucks, side tippers or skip trucks; 'super sucker' is deleted from that criterion. Page 3 contains an addendum receipt acknowledgement form with instructions to email it to the issuer and include it among tender returnables. This email instruction is an official bidder requirement for acknowledgement, not an email bid-submission route; the bid itself remains via Transnet e-Tender Submission Portal."
         }
       ],
       "verification_level": "VER-PRIMARY-SOURCE-CHECKED",
-      "verified_at": "2026-12-21T17:08:00+02:00",
+      "verified_at": "2026-12-24T01:10:00+02:00",
       "next_review_at": "2027-01-05",
       "created_at": "2026-12-21T17:08:00+02:00",
-      "updated_at": "2026-12-21T17:08:00+02:00",
+      "updated_at": "2026-12-24T01:10:00+02:00",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "Internal-only candidate. The application route itself is a public self-service Transnet e-Tender Submission Portal; bidders register a company profile, log an Intent to Bid and upload documents without emailing the issuer. However, the non-compulsory clarification meeting date conflicts within the tender pack (front matter: 8 December 2026; narrative: 8 October 2026) and the optional RSVP required email by 5 December. Do not treat the meeting RSVP as compulsory or direct applicants to email. Keep unpublished pending independent review of the full pack and any publicly posted addenda. An approved-list appointment is not a guaranteed contract or work volume.",
+      "correction_note": "Internal-only candidate. Official Addendum No. 1 dated 9 December 2026 (approved 10 December) extends the closing date to 26 January 2027 at 14:00 SAST and amends the dangerous-goods truck licence-disc evidence from super-sucker trucks to tipper trucks, side tippers or skip trucks. The bidder must acknowledge receipt of Addendum No. 1 by emailing the signed receipt form to the named issuer contact before closing and include it with tender returnables; this is a specific addendum-acknowledgement requirement, not the bid submission route. Tender offers themselves must be uploaded through Transnet's e-Tender Submission Portal; emailed tender offers are not accepted. The non-compulsory briefing-date inconsistency remains an editorial caveat. Keep unpublished pending independent second review and further addenda check.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": false,
