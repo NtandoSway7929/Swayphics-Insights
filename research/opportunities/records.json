@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-15",
+  "snapshot_date": "2026-12-23",
   "purpose": "Canonical internal opportunity registry. Records are not public listings until second review and editorial approval.",
   "records": [
     {
@@ -387,6 +387,14 @@
           "applies_to": "applicant",
           "status": "confirmed",
           "source_evidence_id": "SRC-0002"
+        },
+        {
+          "id": "GATE-1003-D",
+          "label": "The OneDrive submission-link access process is not documented as a public self-service route in the reviewed tender pack; whether bidders can obtain access without issuer contact is unconfirmed.",
+          "gate_type": "unclear",
+          "applies_to": "applicant",
+          "status": "clarification_required",
+          "source_evidence_id": "SRC-0002"
         }
       ],
       "scored_criteria": [],
@@ -395,18 +403,14 @@
       "application_steps": [
         {
           "step": 1,
-          "description": "Register for the compulsory Microsoft Teams briefing before 15 January 2027 at 11:00."
+          "description": "The official tender pack says electronic submissions use a OneDrive link, but the public documents reviewed do not describe a public self-service process for obtaining that link."
         },
         {
           "step": 2,
-          "description": "Submit consolidated clarification questions by 19 January 2027 if required."
-        },
-        {
-          "step": 3,
-          "description": "Request the tender submission link and submit electronically before 28 January 2027 at 23:55 SAST."
+          "description": "Do not assume that the existing procurement_portal classification is correct, and do not email the issuer to request access. Keep this candidate on hold until the issuer publishes an accessible non-email route for all bidders."
         }
       ],
-      "submission_method": "procurement_portal",
+      "submission_method": "other",
       "official_links": [
         {
           "label": "Official DBSA RFP225/2026 full tender pack",
@@ -482,7 +486,7 @@
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
-      "correction_note": "The current official DBSA procurement index lists RFP225/2026 under OPEN RFPs, with the 28 January 2027 23:55 closing date and 15 January 2027 compulsory briefing. The tender pack requires bidders to request a submission link and then upload electronically; it does not publish the submission URL or specify a public self-service route for obtaining it. Do not email DBSA to unlock access under the directory's public-access/no-email rule. Keep internal-only until an independently accessible submission route is publicly documented; no emailed bid responses are accepted.",
+      "correction_note": "The current official DBSA procurement index lists RFP225/2026 under OPEN RFPs, with the 28 January 2027 23:55 closing date and 15 January 2027 compulsory briefing. The tender pack requires bidders to request a submission link and then upload electronically; it does not publish the submission URL or specify a public self-service route for obtaining it. The submission_method is therefore classified as other, not procurement_portal, until an independently accessible submission route is publicly documented. Do not email DBSA to unlock access under the directory's public-access/no-email rule. Keep internal-only; no emailed bid responses are accepted.",
       "sample_fixture": false,
       "publicly_publishable": false,
       "briefing_required": true,
