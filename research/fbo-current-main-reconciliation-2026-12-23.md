@@ -52,12 +52,14 @@ The workflow update preserves all current-main path filters, including the publi
 
 The five candidates remain a separate internal intake dataset. They are not merged into the canonical six-record registry and are not included in the public feed.
 
-Outstanding candidate-level gates remain as recorded in issue #59 and the Mogale intake JSON, including:
-- exact-reference eTender attachment/addendum checks before any bid or publication decision;
+Outstanding candidate-level gates remain as recorded in issue #59 and the Mogale intake JSON:
+- **eTender source check (23 December):** exact-reference eTender PDFs were located for MM (IA) 02/2027, CDS (PS) 03/2027 V1 and F (R) 04/2027. The official Mogale City issuer-hosted packs were opened for IDS (R&T) 04/2027 V1 and IEM (IWM) 02/2027 V2, but a directly indexed eTender PDF/attachment list for those two references was not located. No separate addendum surfaced in the indexed results for the three located eTender PDFs; that does not prove no separate portal addendum exists. The live exact-reference eTender attachment list still needs to be checked for all five before any bid/publication decision.
 - F (R) 04/2027 outlet-count and Annexure A reconciliation, plus settlement timing and clause 13.2 wording;
 - CDS (PS) 03/2027 paint-test sequencing and delivery-time clarification;
 - IEM (IWM) 02/2027 interpretation of the 100% local-content threshold across separately priced spare components;
 - independent second-person review and separate editorial approval for all five.
+
+All five candidate records now carry 23 December source evidence items for the current issuer archive/notice and the exact eTender or official issuer-hosted pack located. Their `verified_at` values remain the earlier full-pack review timestamps; the 23 December work is recorded as a source/portal check, not a new independent full review. Next review is set to 24 December 2026.
 
 The source checks and detailed structured records are preparer work, not independent review.
 
