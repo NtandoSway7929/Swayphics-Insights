@@ -523,7 +523,7 @@
       "amount_currency": "ZAR",
       "amount_description": null,
       "amount_conditions": "Tender document fee stated in the notice is R1,851.38. This is not the contract value. No minimum work volume is promised.",
-      "intake_status": "INTAKE-UNKNOWN",
+      "intake_status": "INTAKE-OPEN",
       "publication_status": "PUB-VERIFICATION-REQUIRED",
       "opening_date": null,
       "closing_date": "2027-01-19",
@@ -703,13 +703,27 @@
             "submission_method"
           ],
           "evidence_note": "The separate one-page Municipal-Manager-signed advert was inspected on 23 December 2026. It is dated 4 December 2026 and states completed bid documentation must be deposited in the tender box before 12h00 on 19 January 2027. It confirms the noon time in the advert but does not amend clause 4.1's contradictory 12:00 AM term in the full tender pack."
+        },
+        {
+          "id": "SRC-1004-D",
+          "source_title": "National Treasury eTender live opportunity listing — NKO 61/2026 active-status recheck",
+          "source_issuer": "National Treasury eTender Portal",
+          "source_type": "official_procurement_index",
+          "url": "https://www.etenders.gov.za/Home/opportunities?filter=0&search=181725",
+          "published_date": null,
+          "accessed_at": "2026-12-24",
+          "supports_fields": [
+            "intake_status",
+            "closing_date"
+          ],
+          "evidence_note": "The live National Treasury eTender opportunities page was checked on 24 December 2026 and lists NKO 61/2026 in the currently advertised opportunities table. This supports INTAKE-OPEN and confirms the listing remains active on the portal. The portal listing does not resolve the conflicting closing times in the tender pack; closing_time remains null and publication remains held."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
       "verified_at": "2026-12-15T00:10:00+02:00",
       "next_review_at": "2026-12-24",
       "created_at": "2026-12-14T20:00:00+02:00",
-      "updated_at": "2026-12-23T00:45:00+02:00",
+      "updated_at": "2026-12-24",
       "published_at": null,
       "archived_at": null,
       "supersedes_id": null,
