@@ -726,17 +726,17 @@
           "source_type": "official_procurement_index",
           "url": "https://www.etenders.gov.za/Home/opportunities?filter=0&search=181725",
           "published_date": null,
-          "accessed_at": "2026-12-24",
+          "accessed_at": "2026-12-24T01:15:59+02:00",
           "supports_fields": [
             "intake_status",
             "closing_date"
           ],
-          "evidence_note": "The live National Treasury eTender opportunities page was checked on 24 December 2026 and lists NKO 61/2026 in the currently advertised opportunities table. This supports INTAKE-OPEN and confirms the listing remains active on the portal. The portal listing does not resolve the conflicting closing times in the tender pack; closing_time remains null and publication remains held."
+          "evidence_note": "The live National Treasury eTender currently advertised opportunities page was checked on 24 December 2026 at 01:15 SAST and lists NKO 61/2026 among current advertised opportunities. This supports INTAKE-OPEN only. The portal listing does not resolve the conflicting closing times in the tender pack; closing_time remains null and publication remains held. This was a live-status recheck, not an independent second-human review."
         }
       ],
       "verification_level": "VER-FULL-PACK-CHECKED",
-      "verified_at": "2026-12-15T00:10:00+02:00",
-      "next_review_at": "2026-12-24",
+      "verified_at": "2026-12-24T01:30:00+02:00",
+      "next_review_at": "2026-12-30",
       "created_at": "2026-12-14T20:00:00+02:00",
       "updated_at": "2026-12-24T01:30:00+02:00",
       "published_at": null,
