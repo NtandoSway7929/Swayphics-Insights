@@ -53,7 +53,7 @@ The workflow update preserves all current-main path filters, including the publi
 The five candidates remain a separate internal intake dataset. They are not merged into the canonical six-record registry and are not included in the public feed.
 
 Outstanding candidate-level gates remain as recorded in issue #59 and the Mogale intake JSON:
-- **eTender source check (23 December):** exact-reference eTender PDFs were located for MM (IA) 02/2027, CDS (PS) 03/2027 V1 and F (R) 04/2027. The official Mogale City issuer-hosted packs were opened for IDS (R&T) 04/2027 V1 and IEM (IWM) 02/2027 V2, but a directly indexed eTender PDF/attachment list for those two references was not located. No separate addendum surfaced in the indexed results for the three located eTender PDFs; that does not prove no separate portal addendum exists. The live exact-reference eTender attachment list still needs to be checked for all five before any bid/publication decision.
+- **eTender source check (23 December):** exact-reference eTender-hosted PDFs have now been located and fetched for all five candidates: MM (IA) 02/2027 (87-page pack), CDS (PS) 03/2027 V1 (58-page pack), F (R) 04/2027 (67-page pack), IDS (R&T) 04/2027 (54-page pack), and IEM (IWM) 02/2027 V2 (80-page pack). The IDS and IEM direct eTender download URLs and retrieval evidence are recorded in the intake JSON. This confirms the eTender-hosted pack documents, but not the complete live portal attachment lists or whether separate addenda/corrigenda are attached. Those live attachment-list checks remain outstanding for all five before any bid/publication decision. Do not interpret no addendum surfaced in indexed searches as proof that none exists.
 - F (R) 04/2027 outlet-count and Annexure A reconciliation, plus settlement timing and clause 13.2 wording;
 - CDS (PS) 03/2027 paint-test sequencing and delivery-time clarification;
 - IEM (IWM) 02/2027 interpretation of the 100% local-content threshold across separately priced spare components;
@@ -80,3 +80,8 @@ The source checks and detailed structured records are preparer work, not indepen
 4. Amend issue #56 so its resolution criteria follow the public-access/no-email source rule.
 5. Keep PR #54 and the original PR #61 draft branches unmerged; supersede them only after the clean replacement PR is verified.
 6. Obtain a genuinely independent reviewer before any publication promotion. Editorial approval remains a separate gate.
+
+
+## 7. Additional eTender pack retrieval — 23 December 2026
+
+The exact-reference eTender download URLs for IDS (R&T) 04/2027 and IEM (IWM) 02/2027 V2 were located and the PDF contents fetched. IDS is the 54-page tender document; IEM is the 80-page V2 tender document. Their direct portal download URLs and retrieval evidence have been added to the corresponding internal intake records. This closes the earlier gap concerning discovery of the eTender-hosted pack PDFs. It does **not** close the separate live portal attachment-list/addendum check: the full current attachment lists for all five references still require direct portal inspection. No record has been promoted, and no publication or merge approval is implied.
