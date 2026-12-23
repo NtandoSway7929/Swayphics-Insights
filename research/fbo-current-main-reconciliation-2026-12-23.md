@@ -85,3 +85,17 @@ The source checks and detailed structured records are preparer work, not indepen
 ## 7. Additional eTender pack retrieval — 23 December 2026
 
 The exact-reference eTender download URLs for IDS (R&T) 04/2027 and IEM (IWM) 02/2027 V2 were located and the PDF contents fetched. IDS is the 54-page tender document; IEM is the 80-page V2 tender document. Their direct portal download URLs and retrieval evidence have been added to the corresponding internal intake records. This closes the earlier gap concerning discovery of the eTender-hosted pack PDFs. It does **not** close the separate live portal attachment-list/addendum check: the full current attachment lists for all five references still require direct portal inspection. No record has been promoted, and no publication or merge approval is implied.
+
+## 8. MM (IA) 02/2027 issuer attachment mismatch — 23 December 2026
+
+A fresh retrieval of the five individual Mogale City issuer notice pages identified a material source-integrity discrepancy for MM (IA) 02/2027:
+
+- The current official notice at https://mogalecity.gov.za/mm-ia-02-2027/ identifies **MM (IA) 02/2027** and states a closing date of **15 February 2027 at 11:00**.
+- The tender-document hyperlink exposed on that notice resolves to a Mogale City PDF stored under a directory named **MM (IA) 01 - 2027 Readvert** and titled as the MM (IA) 01/2027 tender document.
+- A separate exact-reference **MM (IA) 02/2027** 87-page PDF is available on National Treasury eTenders at https://www.etenders.gov.za/home/Download?blobName=8b312c74-c3b3-49db-b9c3-15ec974fb1e8.pdf&downloadedFileName=TENDER+DOCUMENT+INTERNAL+AUDIT++FORENSIC+SERVICES+.pdf.
+
+The two documents must not be treated as interchangeable. The issuer notice's linked file is recorded as a mismatched attachment, not as the 02/2027 tender pack. The exact-reference eTender PDF remains separately recorded as the portal-hosted pack. The discrepancy is unresolved and requires authoritative public-source reconciliation; the live eTender attachment list must also be inspected for addenda/corrigenda. MM (IA) 02/2027 remains internal-only and `PUB-VERIFICATION-REQUIRED` / `publicly_publishable:false`.
+
+The other four issuer notice pages currently expose the following tender-pack links matching their tender references: CDS (PS) 03/2027 V1, F (R) 04/2027 plus Annexures A and B, IDS (R&T) 04/2027 V1, and IEM (IWM) 02/2027 V2. The pages state closing dates of 11 February 2027, 8 February 2027, 12 February 2027 and 10 February 2027 respectively, each at 11:00. This page retrieval is not proof that the live eTender attachment lists contain no separate addenda, and does not close the remaining candidate-specific technical clarifications.
+
+The MM attachment mismatch, issuer notice recheck and direct eTender source are now recorded in the internal intake JSON. No publication status was promoted. No public feed, merge or deployment change was made.
